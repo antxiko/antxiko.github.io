@@ -17,6 +17,30 @@
     <summary type="text">FX (Félix Espina) used the disassembly to translate Snatcher into Spanish and sent what he found. Now `make` works from a clean clone, the script reader knows four more orders (and the map shows seven menu options it was losing), the text pages are cut where the script enters them, and the leftovers that are not text are marked. And a new curiosity: sixteen names of Konami's team, Hideo Kojima among them, hidden as answers in the Gaudi's file of people.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/temptations-paginas</id>
+    <title>Temptations: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/temptations-disassembly/"/>
+    <published>2026-11-26T11:59:14+01:00</published>
+    <updated>2026-11-26T11:59:14+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game and its 29 screens, then the curiosities and the bugs, and at the end what is under the hood (getting started, the tape, the code and how it was done) and the tools. The home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kingsvalley-paginas</id>
+    <title>King's Valley: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingsValley-disassembly/"/>
+    <published>2026-11-26T11:51:19+01:00</published>
+    <updated>2026-11-26T11:51:19+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game (the pyramids, the explorer, the mummies and the trap walls, the screens and the music), then the curiosities and at the end what is under the hood. The pictures that were on the home page now have their own pages, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/galious-paginas</id>
+    <title>The Maze of Galious: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MazeOfGalious-disassembly/"/>
+    <published>2026-11-26T11:46:46+01:00</published>
+    <updated>2026-11-26T11:46:46+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game (the castle and the worlds, Popolon and Aphrodite, the enemies, the bosses, the items and the shops, and the music), then the curiosities and at the end what is under the hood. The home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/warinmiddleearth-cartucho-mejorado-rom</id>
     <title>War in Middle Earth: the enhanced cartridge, as a patch that gives the ROM</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarinMiddleEarth-MSX-Patch/"/>
@@ -143,29 +167,5 @@
     <published>2026-11-14T22:00:00+01:00</published>
     <updated>2026-11-14T22:00:00+01:00</updated>
     <summary type="text">The eleven screens of every scene, bottom to top, built by running the ROM with each screen tile set, and checked against the recording through the scrolling window.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/igamangetsu-mapas</id>
-    <title>Iga Ninpouchou Mangetsu-jou: the maps of the seven stages</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IgaNinpouchouMangetsujou-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T21:00:00+01:00</published>
-    <updated>2026-11-14T21:00:00+01:00</updated>
-    <summary type="text">The bridge, the courtyard, the four castle floors and the boss tower, every screen built by running the ROM and checked against the recording: 9,255 of 10,958 aligned frames come out identical.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/moai-mapas</id>
-    <title>Moai no Hihou: the maps of the 32 stages</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MoaiNoHihou-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T20:00:00+01:00</published>
-    <updated>2026-11-14T20:00:00+01:00</updated>
-    <summary type="text">All 32 stages whole, built by running the ROM the way the game builds them when the view scrolls, and checked against the recording: half of the recorded frames come out identical tile for tile.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/koneko-mapas</id>
-    <title>Koneko no Daibouken: the maps of the 18 stages</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonekoNoDaibouken-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T19:00:00+01:00</published>
-    <updated>2026-11-14T19:00:00+01:00</updated>
-    <summary type="text">Every screen of every stage, built by running the ROM with the tiles of its scene, in three maps (one per town), checked against the recorded screens.</summary>
   </entry>
 </feed>

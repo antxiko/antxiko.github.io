@@ -5093,6 +5093,53 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="temptations-paginas", clave="temptations",
+         clase="actualiza", fecha="2026-11-26T11:59:14+01:00",
+         titulo=dict(en="Temptations: the web in three blocks",
+                     es="Temptations: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game and its 29 screens, then "
+                "the curiosities and the bugs, and at the end what is under the hood "
+                "(getting started, the tape, the code and how it was done) and the "
+                "tools. The home page keeps the numbers and the list of pages. The "
+                "old addresses lead to the new pages.",
+             es="Las páginas se reordenan: primero el juego y sus 29 pantallas, "
+                "después las curiosidades y los bugs, y al final lo de por dentro "
+                "(empezar, la cinta, el código y cómo se hizo) y las herramientas. La "
+                "portada se queda con las cifras y la lista de páginas. Las "
+                "direcciones de antes llevan a las páginas nuevas.")),
+    dict(id="kingsvalley-paginas", clave="kingsvalley",
+         clase="actualiza", fecha="2026-11-26T11:51:19+01:00",
+         titulo=dict(en="King's Valley: the web in three blocks",
+                     es="King's Valley: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game (the pyramids, the "
+                "explorer, the mummies and the trap walls, the screens and the "
+                "music), then the curiosities and at the end what is under the hood. "
+                "The pictures that were on the home page now have their own pages, "
+                "and the home page keeps the numbers and the list of pages. The old "
+                "addresses lead to the new pages.",
+             es="Las páginas se reordenan: primero el juego (las pirámides, el "
+                "explorador, las momias y los muros trampa, las pantallas y la "
+                "música), después las curiosidades y al final lo de por dentro. Las "
+                "imágenes que estaban en la portada tienen ya sus páginas, y la "
+                "portada se queda con las cifras y la lista de páginas. Las "
+                "direcciones de antes llevan a las páginas nuevas.")),
+    dict(id="galious-paginas", clave="galious",
+         clase="actualiza", fecha="2026-11-26T11:46:46+01:00",
+         titulo=dict(en="The Maze of Galious: the web in three blocks",
+                     es="The Maze of Galious: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game (the castle and the "
+                "worlds, Popolon and Aphrodite, the enemies, the bosses, the items "
+                "and the shops, and the music), then the curiosities and at the end "
+                "what is under the hood. The home page keeps the numbers and the "
+                "list of pages. The old addresses lead to the new pages.",
+             es="Las páginas se reordenan: primero el juego (el castillo y los "
+                "mundos, Popolon y Afrodita, los enemigos, los jefes, los objetos y "
+                "las tiendas, y la música), después las curiosidades y al final lo "
+                "de por dentro. La portada se queda con las cifras y la lista de "
+                "páginas. Las direcciones de antes llevan a las páginas nuevas.")),
     dict(id="warinmiddleearth-cartucho-mejorado-rom", clave="warinmiddleearth-patch",
          clase="actualiza", fecha="2026-11-15T22:00:00+01:00",
          enlace="https://antxiko.github.io/WarinMiddleEarth-MSX-Patch/",

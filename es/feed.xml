@@ -17,6 +17,30 @@
     <summary type="text">FX (Félix Espina) usó el desensamblado para traducir Snatcher al castellano y mandó lo que encontró. Ahora `make` funciona desde un clon limpio, el lector del guion conoce cuatro órdenes más (y el mapa enseña siete opciones de menú que se perdía), las páginas de texto se cortan donde entra el guion y los restos que no son texto salen marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/temptations-paginas</id>
+    <title>Temptations: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/temptations-disassembly/"/>
+    <published>2026-11-26T11:59:14+01:00</published>
+    <updated>2026-11-26T11:59:14+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego y sus 29 pantallas, después las curiosidades y los bugs, y al final lo de por dentro (empezar, la cinta, el código y cómo se hizo) y las herramientas. La portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/kingsvalley-paginas</id>
+    <title>King's Valley: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingsValley-disassembly/"/>
+    <published>2026-11-26T11:51:19+01:00</published>
+    <updated>2026-11-26T11:51:19+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego (las pirámides, el explorador, las momias y los muros trampa, las pantallas y la música), después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya sus páginas, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/galious-paginas</id>
+    <title>The Maze of Galious: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MazeOfGalious-disassembly/"/>
+    <published>2026-11-26T11:46:46+01:00</published>
+    <updated>2026-11-26T11:46:46+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego (el castillo y los mundos, Popolon y Afrodita, los enemigos, los jefes, los objetos y las tiendas, y la música), después las curiosidades y al final lo de por dentro. La portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/warinmiddleearth-cartucho-mejorado-rom</id>
     <title>War in Middle Earth: el cartucho mejorado, con un parche que da la ROM</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarinMiddleEarth-MSX-Patch/"/>
@@ -143,29 +167,5 @@
     <published>2026-11-14T22:00:00+01:00</published>
     <updated>2026-11-14T22:00:00+01:00</updated>
     <summary type="text">Las once pantallas de cada escena, de abajo arriba, montadas ejecutando la ROM con el juego de casillas de cada pantalla, y cotejadas con la grabación a través de la ventana que corre.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/igamangetsu-mapas</id>
-    <title>Iga Ninpouchou Mangetsu-jou: los mapas de las siete fases</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IgaNinpouchouMangetsujou-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T21:00:00+01:00</published>
-    <updated>2026-11-14T21:00:00+01:00</updated>
-    <summary type="text">El puente, el patio, los cuatro pisos del castillo y la torre del jefe, cada pantalla montada ejecutando la ROM y cotejada con la grabación: 9.255 de 10.958 cuadros alineados salen iguales.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/moai-mapas</id>
-    <title>Moai no Hihou: los mapas de las 32 fases</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MoaiNoHihou-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T20:00:00+01:00</published>
-    <updated>2026-11-14T20:00:00+01:00</updated>
-    <summary type="text">Las 32 fases enteras, montadas ejecutando la ROM como las monta el juego al mover la vista, y cotejadas con la grabación: la mitad de los cuadros grabados salen iguales casilla a casilla.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/koneko-mapas</id>
-    <title>Koneko no Daibouken: los mapas de las 18 fases</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonekoNoDaibouken-disassembly/THE-STAGES.html"/>
-    <published>2026-11-14T19:00:00+01:00</published>
-    <updated>2026-11-14T19:00:00+01:00</updated>
-    <summary type="text">Todas las pantallas de todas las fases, montadas ejecutando la ROM con las casillas de su escena, en tres mapas (uno por pueblo), cotejados con las pantallas grabadas.</summary>
   </entry>
 </feed>
