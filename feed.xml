@@ -17,6 +17,14 @@
     <summary type="text">FX (Félix Espina) used the disassembly to translate Snatcher into Spanish and sent what he found. Now `make` works from a clean clone, the script reader knows four more orders (and the map shows seven menu options it was losing), the text pages are cut where the script enters them, and the leftovers that are not text are marked. And a new curiosity: sixteen names of Konami's team, Hideo Kojima among them, hidden as answers in the Gaudi's file of people.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/elevatoraction-sg-sprites-musica</id>
+    <title>Elevator Action (SG-1000): sprites and music from your own ROM</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/THE-MUSIC.html"/>
+    <published>2026-11-26T13:34:51+01:00</published>
+    <updated>2026-11-26T13:34:51+01:00</updated>
+    <summary type="text">make sprites draws the 64 sprite drawings and a GIF per animation; make musica runs the ROM's sound engine on an emulated SN76489 and saves the 28 pieces as MP3. Neither is published: they are made on your machine. Also fixed: what looked like a muzzle flash is the document in the agent's hand, with a flashing 500 above.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/elevatoraction-sg-publicado</id>
     <title>Elevator Action for the SG-1000: the commented disassembly</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/"/>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/SkyJaguar-disassembly/"/>
     <published>2026-11-26T12:57:44+01:00</published>
     <updated>2026-11-26T12:57:44+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/shalom-paginas</id>
-    <title>Shalom: Knightmare III: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shalom-disassembly/"/>
-    <published>2026-11-26T12:57:37+01:00</published>
-    <updated>2026-11-26T12:57:37+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>

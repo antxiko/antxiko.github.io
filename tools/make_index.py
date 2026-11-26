@@ -5161,6 +5161,20 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="elevatoraction-sg-sprites-musica", clave="elevatoraction-sg",
+         clase="actualiza", fecha="2026-11-26T13:34:51+01:00",
+         enlace="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/THE-MUSIC.html",
+         titulo=dict(en="Elevator Action (SG-1000): sprites and music from your own ROM",
+                     es="Elevator Action (SG-1000): los sprites y la m&uacute;sica con tu ROM"),
+         resumen=dict(
+             en="make sprites draws the 64 sprite drawings and a GIF per animation; make musica runs the ROM's sound "
+                "engine on an emulated SN76489 and saves the 28 pieces as MP3. Neither is published: they are made on "
+                "your machine. Also fixed: what looked like a muzzle flash is the document in the agent's hand, with a "
+                "flashing 500 above.",
+             es="make sprites pinta los 64 dibujos de sprite y un GIF por animaci&oacute;n; make musica ejecuta el motor "
+                "de sonido de la ROM con un SN76489 emulado y guarda las 28 piezas en MP3. No se publica nada: sale en tu "
+                "m&aacute;quina. Y corregido: lo que parec&iacute;a el fogonazo del arma es el documento en la mano del "
+                "agente, con un 500 parpadeando encima.")),
     dict(id="elevatoraction-sg-publicado", clave="elevatoraction-sg",
          clase="nuevo", fecha="2026-11-26T13:27:20+01:00",
          enlace="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/",
