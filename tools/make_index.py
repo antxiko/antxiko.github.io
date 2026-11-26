@@ -5075,6 +5075,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="snatcher-informe-de-fx", clave="snatcher",
+         clase="actualiza", fecha="2026-11-26T20:00:00+01:00",
+         enlace="https://antxiko.github.io/Snatcher-disassembly/",
+         titulo=dict(en="Snatcher: what FX found while translating it, fixed and checked",
+                     es="Snatcher: lo que encontró FX al traducirlo, arreglado y comprobado"),
+         resumen=dict(
+             en="FX (Félix Espina) used the disassembly to translate Snatcher into Spanish and sent "
+                "what he found. Now `make` works from a clean clone, the script reader knows four more "
+                "orders (and the map shows seven menu options it was losing), the text pages are cut "
+                "where the script enters them, and the leftovers that are not text are marked. And a "
+                "new curiosity: sixteen names of Konami's team, Hideo Kojima among them, hidden as "
+                "answers in the Gaudi's file of people.",
+             es="FX (Félix Espina) usó el desensamblado para traducir Snatcher al castellano y mandó "
+                "lo que encontró. Ahora `make` funciona desde un clon limpio, el lector del guion "
+                "conoce cuatro órdenes más (y el mapa enseña siete opciones de menú que se perdía), las "
+                "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
+                "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
+                "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
     dict(id="warinmiddleearth-cartucho-mejorado-rom", clave="warinmiddleearth-patch",
          clase="actualiza", fecha="2026-11-15T22:00:00+01:00",
          enlace="https://antxiko.github.io/WarinMiddleEarth-MSX-Patch/",
