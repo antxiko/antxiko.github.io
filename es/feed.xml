@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 102 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 103 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
@@ -15,6 +15,14 @@
     <published>2026-11-26T20:00:00+01:00</published>
     <updated>2026-11-26T20:00:00+01:00</updated>
     <summary type="text">FX (Félix Espina) usó el desensamblado para traducir Snatcher al castellano y mandó lo que encontró. Ahora `make` funciona desde un clon limpio, el lector del guion conoce cuatro órdenes más (y el mapa enseña siete opciones de menú que se perdía), las páginas de texto se cortan donde entra el guion y los restos que no son texto salen marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/elevatoraction-publicado</id>
+    <title>Elevator Action: el desensamblado comentado</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-disassembly/"/>
+    <published>2026-11-26T12:31:21+01:00</published>
+    <updated>2026-11-26T12:31:21+01:00</updated>
+    <summary type="text">El cartucho de Taito de 1985, reensamblado byte a byte y comentado al 49,9 %. El edificio sale de ejecutar la ROM y está cotejado con openMSX tile a tile; las puertas rojas y el ascensor que baja al coche se sortean en cada ronda; un fallo deja la lámpara que cae corrida dos bytes durante toda la ronda 1; y el cartucho lleva una copia de la memoria de un MSX, teclas de función incluidas.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/circus-paginas</id>
@@ -159,13 +167,5 @@
     <published>2026-11-15T14:00:00+01:00</published>
     <updated>2026-11-15T14:00:00+01:00</updated>
     <summary type="text">La tragaperras del tablero, forzada en openMSX, gira en un GIF: tres cifras, 0, 5 y 5, y sin premio.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/excitingjockey-pistas</id>
-    <title>Exciting Jockey: las nueve pistas enteras</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ExcitingJockey-disassembly/THE-RACES.html"/>
-    <published>2026-11-15T13:00:00+01:00</published>
-    <updated>2026-11-15T13:00:00+01:00</updated>
-    <summary type="text">Cada carrera de la salida a la meta, de 1.200 a 3.600 metros, montada ejecutando la ROM columna a columna como corre la pista, con sus arbustos, carteles, vallas y rías.</summary>
   </entry>
 </feed>

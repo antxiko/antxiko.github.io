@@ -2996,6 +2996,41 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="elevatoraction",
+        grupo="ports",
+        titulo="Elevator Action",
+        anio=1985,
+        repo="https://github.com/antxiko/ElevatorAction-disassembly",
+        web="https://antxiko.github.io/ElevatorAction-disassembly/",
+        meta=dict(
+            en="Taito &middot; MSX &middot; 32 KB cartridge",
+            es="Taito &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A spy works his way down thirty floors by lift and escalator to the car in the basement. "
+               "<b>The red doors and the lift that reaches the car are drawn by lot each round</b>, and the "
+               "cartridge carries <b>a copy of the memory of the MSX it was burnt with</b>, function keys "
+               "included.",
+            es="Un espía baja treinta plantas en ascensor y escalera mecánica hasta el coche del sótano. "
+               "<b>Las puertas rojas y el ascensor que llega al coche se sortean en cada ronda</b>, y el "
+               "cartucho lleva dentro <b>una copia de la memoria del MSX con el que se grabó</b>, teclas de "
+               "función incluidas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13361, i)} of code, {cif(19407, i)} of data "
+                          f"&middot; {cif(857, i)} routines &middot; commented "
+                          f"to <b>49.9%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13361, i)} de código, {cif(19407, i)} de datos "
+                          f"&middot; {cif(857, i)} rutinas &middot; comentado "
+                          f"al <b>49,9 %</b>"),
+        ),
+        nota=dict(en=None, es=None),
+    ),
+    dict(
         clave="pitfall",
         grupo="ports",
         titulo="Pitfall!",
@@ -5093,6 +5128,21 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="elevatoraction-publicado", clave="elevatoraction",
+         clase="nuevo", fecha="2026-11-26T12:31:21+01:00",
+         enlace="https://antxiko.github.io/ElevatorAction-disassembly/",
+         titulo=dict(en="Elevator Action: the commented disassembly",
+                     es="Elevator Action: el desensamblado comentado"),
+         resumen=dict(
+             en="Taito's 1985 cartridge, reassembled byte for byte and commented to 49.9%. The building comes "
+                "from running the ROM and is checked against openMSX tile by tile; the red doors and the lift "
+                "down to the car are drawn by lot each round; a bug leaves the falling lamp two bytes off for "
+                "the whole of round 1; and the cartridge carries a copy of an MSX's memory, function keys and all.",
+             es="El cartucho de Taito de 1985, reensamblado byte a byte y comentado al 49,9 %. El edificio sale "
+                "de ejecutar la ROM y está cotejado con openMSX tile a tile; las puertas rojas y el ascensor que "
+                "baja al coche se sortean en cada ronda; un fallo deja la lámpara que cae corrida dos bytes "
+                "durante toda la ronda 1; y el cartucho lleva una copia de la memoria de un MSX, teclas de "
+                "función incluidas.")),
     dict(id="circus-paginas", clave="circus",
          clase="actualiza", fecha="2026-11-26T12:30:12+01:00",
          titulo=dict(en="Circus Charlie: the web in three blocks",
