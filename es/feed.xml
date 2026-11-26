@@ -17,155 +17,155 @@
     <summary type="text">FX (Félix Espina) usó el desensamblado para traducir Snatcher al castellano y mandó lo que encontró. Ahora `make` funciona desde un clon limpio, el lector del guion conoce cuatro órdenes más (y el mapa enseña siete opciones de menú que se perdía), las páginas de texto se cortan donde entra el guion y los restos que no son texto salen marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/elevatoraction-publicado</id>
-    <title>Elevator Action: el desensamblado comentado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-disassembly/"/>
-    <published>2026-11-26T12:31:21+01:00</published>
-    <updated>2026-11-26T12:31:21+01:00</updated>
-    <summary type="text">El cartucho de Taito de 1985, reensamblado byte a byte y comentado al 49,9 %. El edificio sale de ejecutar la ROM y está cotejado con openMSX tile a tile; las puertas rojas y el ascensor que baja al coche se sortean en cada ronda; un fallo deja la lámpara que cae corrida dos bytes durante toda la ronda 1; y el cartucho lleva una copia de la memoria de un MSX, teclas de función incluidas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/circus-paginas</id>
-    <title>Circus Charlie: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CircusCharlie-disassembly/"/>
-    <published>2026-11-26T12:30:12+01:00</published>
-    <updated>2026-11-26T12:30:12+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/pingpong-paginas</id>
+    <title>Konami's Ping Pong: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisPingPong-disassembly/"/>
+    <published>2026-11-26T13:05:48+01:00</published>
+    <updated>2026-11-26T13:05:48+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dunkshot-paginas</id>
-    <title>Dunk Shot: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DunkShot-disassembly/"/>
-    <published>2026-11-26T12:26:58+01:00</published>
-    <updated>2026-11-26T12:26:58+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/yiearkungfu2-paginas</id>
+    <title>Yie Ar Kung-Fu II: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/YieArKungFu2-disassembly/"/>
+    <published>2026-11-26T13:05:44+01:00</published>
+    <updated>2026-11-26T13:05:44+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/comicbakery-paginas</id>
-    <title>Comic Bakery: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComicBakery-disassembly/"/>
-    <published>2026-11-26T12:26:44+01:00</published>
-    <updated>2026-11-26T12:26:44+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/trailblazer-paginas</id>
+    <title>Trailblazer: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Trailblazer-disassembly/"/>
+    <published>2026-11-26T13:05:40+01:00</published>
+    <updated>2026-11-26T13:05:40+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/casioworldopen-paginas</id>
-    <title>Casio World Open: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CasioWorldOpen-disassembly/"/>
-    <published>2026-11-26T12:26:39+01:00</published>
-    <updated>2026-11-26T12:26:39+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/timepilot-paginas</id>
+    <title>Time Pilot: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TimePilot-disassembly/"/>
+    <published>2026-11-26T13:05:21+01:00</published>
+    <updated>2026-11-26T13:05:21+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bomberman-paginas</id>
-    <title>Bomber Man: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Bomberman-disassembly/"/>
-    <published>2026-11-26T12:26:24+01:00</published>
-    <updated>2026-11-26T12:26:24+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/pippols-paginas</id>
+    <title>Pippols: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pippols-disassembly/"/>
+    <published>2026-11-26T13:05:18+01:00</published>
+    <updated>2026-11-26T13:05:18+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/baseball-paginas</id>
-    <title>Konami's Baseball: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisBaseball-disassembly/"/>
-    <published>2026-11-26T12:17:39+01:00</published>
-    <updated>2026-11-26T12:17:39+01:00</updated>
+    <id>tag:antxiko.github.io,2026:novedad/es/monkey-paginas</id>
+    <title>Monkey Academy: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MonkeyAcademy-disassembly/"/>
+    <published>2026-11-26T13:05:15+01:00</published>
+    <updated>2026-11-26T13:05:15+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/temptations-paginas</id>
-    <title>Temptations: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/temptations-disassembly/"/>
-    <published>2026-11-26T11:59:14+01:00</published>
-    <updated>2026-11-26T11:59:14+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego y sus 29 pantallas, después las curiosidades y los bugs, y al final lo de por dentro (empezar, la cinta, el código y cómo se hizo) y las herramientas. La portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/frogger-paginas</id>
+    <title>Frogger: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Frogger-disassembly/"/>
+    <published>2026-11-26T13:05:12+01:00</published>
+    <updated>2026-11-26T13:05:12+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kingsvalley-paginas</id>
-    <title>King's Valley: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingsValley-disassembly/"/>
-    <published>2026-11-26T11:51:19+01:00</published>
-    <updated>2026-11-26T11:51:19+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego (las pirámides, el explorador, las momias y los muros trampa, las pantallas y la música), después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya sus páginas, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/billiards-paginas</id>
+    <title>Konami's Billiards: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisBilliards-disassembly/"/>
+    <published>2026-11-26T13:05:09+01:00</published>
+    <updated>2026-11-26T13:05:09+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/galious-paginas</id>
-    <title>The Maze of Galious: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MazeOfGalious-disassembly/"/>
-    <published>2026-11-26T11:46:46+01:00</published>
-    <updated>2026-11-26T11:46:46+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego (el castillo y los mundos, Popolon y Afrodita, los enemigos, los jefes, los objetos y las tiendas, y la música), después las curiosidades y al final lo de por dentro. La portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/athletic-paginas</id>
+    <title>Athletic Land: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AthleticLand-disassembly/"/>
+    <published>2026-11-26T13:05:06+01:00</published>
+    <updated>2026-11-26T13:05:06+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/warinmiddleearth-cartucho-mejorado-rom</id>
-    <title>War in Middle Earth: el cartucho mejorado, con un parche que da la ROM</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarinMiddleEarth-MSX-Patch/"/>
-    <published>2026-11-15T22:00:00+01:00</published>
-    <updated>2026-11-15T22:00:00+01:00</updated>
-    <summary type="text">El juego es mudo en cinta; el cartucho mejorado toca ahora tres canciones de Araubi (menú, mapa y batallas; la tecla M las calla), tiene tres ilustraciones nuevas para el arranque, la victoria y la derrota, escribe enteros seis nombres de lugar y ya no dibuja rayado el mapa general. Descarga war_cartucho.bps de la web y aplícalo con RomPatcher.js o Floating IPS a tu propia cinta: sale la ROM de 64 KB. La web, además, ordenada y con la descarga a mano en todas las páginas.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/roadfighter-paginas</id>
+    <title>Road Fighter: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RoadFighter-disassembly/"/>
+    <published>2026-11-26T13:02:30+01:00</published>
+    <updated>2026-11-26T13:02:30+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pooyan-arcade</id>
-    <title>Pooyan con los gráficos de la recreativa: un parche para MSX2, en curso</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pooyan-Arcade-MSX2-Patch/"/>
-    <published>2026-11-15T21:00:00+01:00</published>
-    <updated>2026-11-15T21:00:00+01:00</updated>
-    <summary type="text">El Pooyan de MSX (Konami y Hudson Soft, 1985) en un MSX2 con los gráficos de la recreativa de 1982: sprites en parejas para tres colores por línea, las casillas, el logotipo y la paleta de la recreativa, y su bonus de las fresas. Trabajo en curso; un IPS para tu propio volcado, no se distribuye ninguna ROM.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/descubrimiento-paginas</id>
+    <title>El Descubrimiento de America: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Descubrimiento-disassembly/"/>
+    <published>2026-11-26T13:02:16+01:00</published>
+    <updated>2026-11-26T13:02:16+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/twinbee-enhanced</id>
-    <title>Twin Bee Enhanced: el parche para MSX2 con los gráficos de Guantxip y música SCC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TwinBee-Enhanced-MSX2-Patch/"/>
-    <published>2026-11-15T20:00:00+01:00</published>
-    <updated>2026-11-15T20:00:00+01:00</updated>
-    <summary type="text">El Twin Bee de Konami (1986) en MSX2: scroll al píxel sobre un mapa de bits, las cinco fases y sus jefes con los gráficos de Guantxip, tres colores por línea de sprite, la música SCC de la Konami Game Collection y una pausa con el marcador. Un IPS para tu propio volcado; no se distribuye ninguna ROM.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/vampirekiller-paginas</id>
+    <title>Vampire Killer: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/VampireKiller-disassembly/"/>
+    <published>2026-11-26T12:58:15+01:00</published>
+    <updated>2026-11-26T12:58:15+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/snatcher</id>
-    <title>Snatcher, desmontado: tres disquetes, y una sección nueva para los disquetes de Konami</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Snatcher-disassembly/"/>
-    <published>2026-11-15T19:00:00+01:00</published>
-    <updated>2026-11-15T19:00:00+01:00</updated>
-    <summary type="text">La aventura ciberpunk de Konami para MSX2 (1988): sus 4.320 sectores con su dueño y los tres discos rehechos byte a byte. Un mapa de las 251 escenas del guion (¡con destripes!), 154 dibujos pintados por el motor, 45 músicas tocadas por su controlador y el depurador que Konami se dejó en el disco 1. Uranai Sensation pasa a la sección nueva.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/usas-paginas</id>
+    <title>The Treasure of Usas: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TreasureOfUsas-disassembly/"/>
+    <published>2026-11-26T12:58:12+01:00</published>
+    <updated>2026-11-26T12:58:12+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/uranaisensation</id>
-    <title>Konami's Uranai Sensation, desmontado: el primer disquete</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/UranaiSensation-disassembly/"/>
-    <published>2026-11-15T18:00:00+01:00</published>
-    <updated>2026-11-15T18:00:00+01:00</updated>
-    <summary type="text">El adivino de Konami para MSX2 (1988), el primer disquete de la serie: sus 1.440 sectores, cada uno con su dueño, y el disco rehecho byte a byte. Las pantallas pintadas ejecutando el disco, los textos traducidos, cómo se calcula el porcentaje del grupo sanguíneo y de dónde sale la suerte de la omikuji.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/tennis-paginas</id>
+    <title>Konami's Tennis: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisTennis-disassembly/"/>
+    <published>2026-11-26T12:58:09+01:00</published>
+    <updated>2026-11-26T12:58:09+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/youkaiyashiki-jefes-final</id>
-    <title>Youkai Yashiki: los jefes, el final y los yokai tipo a tipo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/YoukaiYashiki-disassembly/THE-PLACES.html"/>
-    <published>2026-11-15T17:00:00+01:00</published>
-    <updated>2026-11-15T17:00:00+01:00</updated>
-    <summary type="text">Los cinco sucesos pintados ejecutando el juego, cada uno con su GIF; la chica del final; los 23 tipos de enemigo cotejados en 35.966 cuadros. Dos fallos nuevos. Gracias a Nestor Sancho.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/synthesizer-paginas</id>
+    <title>Konami's Synthesizer: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiSynthesizer-disassembly/"/>
+    <published>2026-11-26T12:58:04+01:00</published>
+    <updated>2026-11-26T12:58:04+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/youkaiyashiki-dibujos</id>
-    <title>Youkai Yashiki: los 64 dibujos de los sprites</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/YoukaiYashiki-disassembly/THE-SPRITES.html"/>
-    <published>2026-11-15T16:00:00+01:00</published>
-    <updated>2026-11-15T16:00:00+01:00</updated>
-    <summary type="text">Cada dibujo de la tabla de sprites con el codigo que lo pone; el 0x90 es el unico sin uso. La pausa, grabada. Gracias a Nestor Sancho.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/soccer-paginas</id>
+    <title>Konami's Soccer: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisSoccer-disassembly/"/>
+    <published>2026-11-26T12:58:00+01:00</published>
+    <updated>2026-11-26T12:58:00+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/eaglefighter-repostaje</id>
-    <title>Eagle Fighter: el repostaje en vuelo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EagleFighter-disassembly/THE-GAME.html"/>
-    <published>2026-11-15T15:00:00+01:00</published>
-    <updated>2026-11-15T15:00:00+01:00</updated>
-    <summary type="text">La cisterna que solo sale desde la fase 3, forzada en openMSX: baja, cuatro avisos, el avion se engancha y llena el deposito.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/skyjaguar-paginas</id>
+    <title>Sky Jaguar: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SkyJaguar-disassembly/"/>
+    <published>2026-11-26T12:57:44+01:00</published>
+    <updated>2026-11-26T12:57:44+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
   <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pachinkoufo-tragaperras</id>
-    <title>Pachinko UFO: la tragaperras girando</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PachinkoUFO-disassembly/THE-MACHINES.html"/>
-    <published>2026-11-15T14:00:00+01:00</published>
-    <updated>2026-11-15T14:00:00+01:00</updated>
-    <summary type="text">La tragaperras del tablero, forzada en openMSX, gira en un GIF: tres cifras, 0, 5 y 5, y sin premio.</summary>
+    <id>tag:antxiko.github.io,2026:novedad/es/shalom-paginas</id>
+    <title>Shalom: Knightmare III: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shalom-disassembly/"/>
+    <published>2026-11-26T12:57:37+01:00</published>
+    <updated>2026-11-26T12:57:37+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rastan-paginas</id>
+    <title>Rastan Saga: la web en tres bloques</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RastanSaga-disassembly/"/>
+    <published>2026-11-26T12:57:33+01:00</published>
+    <updated>2026-11-26T12:57:33+01:00</updated>
+    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>
