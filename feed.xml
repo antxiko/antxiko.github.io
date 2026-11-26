@@ -17,6 +17,54 @@
     <summary type="text">FX (Félix Espina) used the disassembly to translate Snatcher into Spanish and sent what he found. Now `make` works from a clean clone, the script reader knows four more orders (and the map shows seven menu options it was losing), the text pages are cut where the script enters them, and the leftovers that are not text are marked. And a new curiosity: sixteen names of Konami's team, Hideo Kojima among them, hidden as answers in the Gaudi's file of people.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/circus-paginas</id>
+    <title>Circus Charlie: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CircusCharlie-disassembly/"/>
+    <published>2026-11-26T12:30:12+01:00</published>
+    <updated>2026-11-26T12:30:12+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dunkshot-paginas</id>
+    <title>Dunk Shot: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DunkShot-disassembly/"/>
+    <published>2026-11-26T12:26:58+01:00</published>
+    <updated>2026-11-26T12:26:58+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/comicbakery-paginas</id>
+    <title>Comic Bakery: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComicBakery-disassembly/"/>
+    <published>2026-11-26T12:26:44+01:00</published>
+    <updated>2026-11-26T12:26:44+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/casioworldopen-paginas</id>
+    <title>Casio World Open: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CasioWorldOpen-disassembly/"/>
+    <published>2026-11-26T12:26:39+01:00</published>
+    <updated>2026-11-26T12:26:39+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/bomberman-paginas</id>
+    <title>Bomber Man: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Bomberman-disassembly/"/>
+    <published>2026-11-26T12:26:24+01:00</published>
+    <updated>2026-11-26T12:26:24+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/baseball-paginas</id>
+    <title>Konami's Baseball: the web in three blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamisBaseball-disassembly/"/>
+    <published>2026-11-26T12:17:39+01:00</published>
+    <updated>2026-11-26T12:17:39+01:00</updated>
+    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/temptations-paginas</id>
     <title>Temptations: the web in three blocks</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/temptations-disassembly/"/>
@@ -119,53 +167,5 @@
     <published>2026-11-15T13:00:00+01:00</published>
     <updated>2026-11-15T13:00:00+01:00</updated>
     <summary type="text">Every race from the start to the finish, 1,200 to 3,600 metres, built by running the ROM column by column the way the track scrolls, with its bushes, signs, fences and water jumps.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/iceworld-mapas</id>
-    <title>Ice World: the 52 maps</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IceWorld-disassembly/THE-STAGES.html"/>
-    <published>2026-11-15T12:00:00+01:00</published>
-    <updated>2026-11-15T12:00:00+01:00</updated>
-    <summary type="text">Every maze the game counts, built by running the ROM the way each stage starts, and checked against the seven recorded stages: all identical.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/eaglefighter-fases</id>
-    <title>Eagle Fighter: the sixteen stage screens</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EagleFighter-disassembly/THE-STAGES.html"/>
-    <published>2026-11-15T11:00:00+01:00</published>
-    <updated>2026-11-15T11:00:00+01:00</updated>
-    <summary type="text">The screen every stage starts with, built by running the ROM: the game has no map, and what changes is the ground colour and the horizon, which repeat every eight stages. Checked against the two recorded stages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/exoidezarea5-mapa</id>
-    <title>Exoide-Z Area 5: the whole map</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ExoideZArea5-disassembly/THE-STAGES.html"/>
-    <published>2026-11-15T10:00:00+01:00</published>
-    <updated>2026-11-15T10:00:00+01:00</updated>
-    <summary type="text">The whole trip, all 81 positions, built by running the ROM in order on the same machine, with every change of tiles, and checked against the recording that goes through them all.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/issunboushi-mapas</id>
-    <title>Issun-boushi no Donnamondai: the maps of the five scenes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IssunBoushi-disassembly/THE-SCENES.html"/>
-    <published>2026-11-15T09:00:00+01:00</published>
-    <updated>2026-11-15T09:00:00+01:00</updated>
-    <summary type="text">Each scene whole: the river as the game scrolls it (every row reversed) and the land where the oni waits, built by running the ROM and checked against the recordings.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/youkaiyashiki-planos</id>
-    <title>Youkai Yashiki: the plans of the places</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/YoukaiYashiki-disassembly/THE-PLACES.html"/>
-    <published>2026-11-14T23:00:00+01:00</published>
-    <updated>2026-11-14T23:00:00+01:00</updated>
-    <summary type="text">Every screen of every place in its spot on the plan, built by running the ROM, including a sixth place reached by five doors that no recording had visited, and four screens that are on no plan.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/sealofhades-mapas</id>
-    <title>The Seal of Hades: the maps of the six scenes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SealOfHades-disassembly/THE-SCENES.html"/>
-    <published>2026-11-14T22:00:00+01:00</published>
-    <updated>2026-11-14T22:00:00+01:00</updated>
-    <summary type="text">The eleven screens of every scene, bottom to top, built by running the ROM with each screen tile set, and checked against the recording through the scrolling window.</summary>
   </entry>
 </feed>

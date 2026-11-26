@@ -5093,6 +5093,96 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="circus-paginas", clave="circus",
+         clase="actualiza", fecha="2026-11-26T12:30:12+01:00",
+         titulo=dict(en="Circus Charlie: the web in three blocks",
+                     es="Circus Charlie: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="dunkshot-paginas", clave="dunkshot",
+         clase="actualiza", fecha="2026-11-26T12:26:58+01:00",
+         titulo=dict(en="Dunk Shot: the web in three blocks",
+                     es="Dunk Shot: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="comicbakery-paginas", clave="comicbakery",
+         clase="actualiza", fecha="2026-11-26T12:26:44+01:00",
+         titulo=dict(en="Comic Bakery: the web in three blocks",
+                     es="Comic Bakery: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="casioworldopen-paginas", clave="casioworldopen",
+         clase="actualiza", fecha="2026-11-26T12:26:39+01:00",
+         titulo=dict(en="Casio World Open: the web in three blocks",
+                     es="Casio World Open: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="bomberman-paginas", clave="bomberman",
+         clase="actualiza", fecha="2026-11-26T12:26:24+01:00",
+         titulo=dict(en="Bomber Man: the web in three blocks",
+                     es="Bomber Man: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="baseball-paginas", clave="baseball",
+         clase="actualiza", fecha="2026-11-26T12:17:39+01:00",
+         titulo=dict(en="Konami's Baseball: the web in three blocks",
+                     es="Konami's Baseball: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
     dict(id="temptations-paginas", clave="temptations",
          clase="actualiza", fecha="2026-11-26T11:59:14+01:00",
          titulo=dict(en="Temptations: the web in three blocks",
