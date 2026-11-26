@@ -5161,6 +5161,66 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="f1spirit-paginas", clave="f1spirit",
+         clase="actualiza", fecha="2026-11-26T13:38:24+01:00",
+         titulo=dict(en="F-1 Spirit: the web in three blocks",
+                     es="F-1 Spirit: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="colt36-paginas", clave="colt36",
+         clase="actualiza", fecha="2026-11-26T13:36:28+01:00",
+         titulo=dict(en="Colt 36: the web in three blocks",
+                     es="Colt 36: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="alehop-paginas", clave="alehop",
+         clase="actualiza", fecha="2026-11-26T13:36:24+01:00",
+         titulo=dict(en="Ale Hop!: the web in three blocks",
+                     es="Ale Hop!: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="stardust-paginas", clave="stardust",
+         clase="actualiza", fecha="2026-11-26T13:36:21+01:00",
+         titulo=dict(en="Stardust: the web in three blocks",
+                     es="Stardust: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
     dict(id="elevatoraction-sg-sprites-musica", clave="elevatoraction-sg",
          clase="actualiza", fecha="2026-11-26T13:34:51+01:00",
          enlace="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/THE-MUSIC.html",
@@ -5175,6 +5235,51 @@ NOVEDADES = [
                 "de sonido de la ROM con un SN76489 emulado y guarda las 28 piezas en MP3. No se publica nada: sale en tu "
                 "m&aacute;quina. Y corregido: lo que parec&iacute;a el fogonazo del arma es el documento en la mano del "
                 "agente, con un 500 parpadeando encima.")),
+    dict(id="pitfall-paginas", clave="pitfall",
+         clase="actualiza", fecha="2026-11-26T13:30:28+01:00",
+         titulo=dict(en="Pitfall!: the web in three blocks",
+                     es="Pitfall!: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="3dgolf-paginas", clave="3dgolf",
+         clase="actualiza", fecha="2026-11-26T13:30:24+01:00",
+         titulo=dict(en="3D Golf Simulation: the web in three blocks",
+                     es="3D Golf Simulation: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="mahjong-paginas", clave="mahjong",
+         clase="actualiza", fecha="2026-11-26T13:30:17+01:00",
+         titulo=dict(en="Konami's Mahjong: the web in three blocks",
+                     es="Konami's Mahjong: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
     dict(id="elevatoraction-sg-publicado", clave="elevatoraction-sg",
          clase="nuevo", fecha="2026-11-26T13:27:20+01:00",
          enlace="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/",
@@ -5187,6 +5292,156 @@ NOVEDADES = [
              es="El cartucho de Sega de 1985, reensamblado byte a byte y comentado al 46,2 %. Medido contra el de MSX, "
                 "casi no comparten código: Sega lo reescribió. Quince edificios pintados desde la ROM, nueve clases de "
                 "enemigo con sus reglas, teclado y un jr que debía ser jr z.")),
+    dict(id="yiearkungfu-paginas", clave="yiearkungfu",
+         clase="actualiza", fecha="2026-11-26T13:24:42+01:00",
+         titulo=dict(en="Yie Ar Kung-Fu: the web in three blocks",
+                     es="Yie Ar Kung-Fu: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="twinbee-paginas", clave="twinbee",
+         clase="actualiza", fecha="2026-11-26T13:24:38+01:00",
+         titulo=dict(en="Twin Bee: the web in three blocks",
+                     es="Twin Bee: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="knightmare-paginas", clave="knightmare",
+         clase="actualiza", fecha="2026-11-26T13:24:34+01:00",
+         titulo=dict(en="Knightmare: the web in three blocks",
+                     es="Knightmare: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="boxing-paginas", clave="boxing",
+         clase="actualiza", fecha="2026-11-26T13:24:31+01:00",
+         titulo=dict(en="Konami's Boxing: the web in three blocks",
+                     es="Konami's Boxing: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="antarctic-paginas", clave="antarctic",
+         clase="actualiza", fecha="2026-11-26T13:20:16+01:00",
+         titulo=dict(en="Antarctic Adventure: the web in three blocks",
+                     es="Antarctic Adventure: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="goonies-paginas", clave="goonies",
+         clase="actualiza", fecha="2026-11-26T13:20:13+01:00",
+         titulo=dict(en="The Goonies: the web in three blocks",
+                     es="The Goonies: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="supercobra-paginas", clave="supercobra",
+         clase="actualiza", fecha="2026-11-26T13:20:09+01:00",
+         titulo=dict(en="Super Cobra: the web in three blocks",
+                     es="Super Cobra: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="cabbagepatch-paginas", clave="cabbagepatch",
+         clase="actualiza", fecha="2026-11-26T13:20:04+01:00",
+         titulo=dict(en="Cabbage Patch Kids: the web in three blocks",
+                     es="Cabbage Patch Kids: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="kingkong2-paginas", clave="kingkong2",
+         clase="actualiza", fecha="2026-11-26T13:20:01+01:00",
+         titulo=dict(en="King Kong 2: Yomigaeru Densetsu: the web in three blocks",
+                     es="King Kong 2: Yomigaeru Densetsu: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
+    dict(id="demonia-paginas", clave="demonia",
+         clase="actualiza", fecha="2026-11-26T13:19:57+01:00",
+         titulo=dict(en="Demonia: the web in three blocks",
+                     es="Demonia: la web en tres bloques"),
+         resumen=dict(
+             en="The pages are rearranged: first the game, then the curiosities "
+                "and at the end what is under the hood. The pictures that were on "
+                "the home page have their own page, and the home page keeps the "
+                "numbers and the list of pages. The old addresses lead to the new "
+                "pages.",
+             es="Las páginas se reordenan: primero el juego, después las "
+                "curiosidades y al final lo de por dentro. Las imágenes que "
+                "estaban en la portada tienen ya su página, y la portada se "
+                "queda con las cifras y la lista de páginas. Las direcciones "
+                "de antes llevan a las páginas nuevas.")),
     dict(id="pingpong-paginas", clave="pingpong",
          clase="actualiza", fecha="2026-11-26T13:05:48+01:00",
          titulo=dict(en="Konami's Ping Pong: the web in three blocks",
