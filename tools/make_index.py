@@ -3031,6 +3031,39 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="elevatoraction-sg",
+        grupo="ports",
+        titulo="Elevator Action (SG-1000)",
+        anio=1985,
+        repo="https://github.com/antxiko/ElevatorAction-SG1000-disassembly",
+        web="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/",
+        meta=dict(
+            en="Sega &middot; SG-1000 &middot; 32 KB cartridge",
+            es="Sega &middot; SG-1000 &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The same spy and the same tower as on the MSX, but <b>Sega wrote it from scratch</b>: of 8,174 "
+               "six-instruction sequences, only one matches. Fifteen fixed buildings, enemies that think with lists "
+               "of rules and press a virtual joypad, and a clock that lets every agent loose after four minutes.",
+            es="El mismo espía y el mismo rascacielos que en MSX, pero <b>Sega lo escribió de cero</b>: de 8.174 "
+               "secuencias de seis instrucciones, solo una coincide. Quince edificios fijos, enemigos que piensan con "
+               "listas de reglas y pulsan un mando virtual, y un reloj que a los cuatro minutos suelta a todos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17431, i)} of code, {cif(15337, i)} of data "
+                          f"&middot; {cif(952, i)} routines &middot; commented "
+                          f"to <b>46.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17431, i)} de código, {cif(15337, i)} de datos "
+                          f"&middot; {cif(952, i)} rutinas &middot; comentado "
+                          f"al <b>46,2 %</b>"),
+        ),
+        nota=dict(en=None, es=None),
+    ),
+    dict(
         clave="pitfall",
         grupo="ports",
         titulo="Pitfall!",
@@ -5128,6 +5161,18 @@ NOVEDADES = [
                 "páginas de texto se cortan donde entra el guion y los restos que no son texto salen "
                 "marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos "
                 "Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.")),
+    dict(id="elevatoraction-sg-publicado", clave="elevatoraction-sg",
+         clase="nuevo", fecha="2026-11-26T13:27:20+01:00",
+         enlace="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/",
+         titulo=dict(en="Elevator Action for the SG-1000: the commented disassembly",
+                     es="Elevator Action de SG-1000: el desensamblado comentado"),
+         resumen=dict(
+             en="Sega's 1985 cartridge, reassembled byte for byte and commented to 46.2%. Measured against the MSX "
+                "version, it shares almost no code: Sega rewrote it. Fifteen buildings painted from the ROM, nine kinds "
+                "of enemy with their rules, keyboard support and a jr that should have been a jr z.",
+             es="El cartucho de Sega de 1985, reensamblado byte a byte y comentado al 46,2 %. Medido contra el de MSX, "
+                "casi no comparten código: Sega lo reescribió. Quince edificios pintados desde la ROM, nueve clases de "
+                "enemigo con sus reglas, teclado y un jr que debía ser jr z.")),
     dict(id="pingpong-paginas", clave="pingpong",
          clase="actualiza", fecha="2026-11-26T13:05:48+01:00",
          titulo=dict(en="Konami's Ping Pong: the web in three blocks",

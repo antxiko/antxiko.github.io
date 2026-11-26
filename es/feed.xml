@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 103 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 104 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
@@ -15,6 +15,14 @@
     <published>2026-11-26T20:00:00+01:00</published>
     <updated>2026-11-26T20:00:00+01:00</updated>
     <summary type="text">FX (Félix Espina) usó el desensamblado para traducir Snatcher al castellano y mandó lo que encontró. Ahora `make` funciona desde un clon limpio, el lector del guion conoce cuatro órdenes más (y el mapa enseña siete opciones de menú que se perdía), las páginas de texto se cortan donde entra el guion y los restos que no son texto salen marcados. Y una curiosidad nueva: dieciséis nombres del equipo de Konami, entre ellos Hideo Kojima, escondidos como respuestas en el fichero de personas de la Gaudí.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/elevatoraction-sg-publicado</id>
+    <title>Elevator Action de SG-1000: el desensamblado comentado</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/"/>
+    <published>2026-11-26T13:27:20+01:00</published>
+    <updated>2026-11-26T13:27:20+01:00</updated>
+    <summary type="text">El cartucho de Sega de 1985, reensamblado byte a byte y comentado al 46,2 %. Medido contra el de MSX, casi no comparten código: Sega lo reescribió. Quince edificios pintados desde la ROM, nueve clases de enemigo con sus reglas, teclado y un jr que debía ser jr z.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/pingpong-paginas</id>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shalom-disassembly/"/>
     <published>2026-11-26T12:57:37+01:00</published>
     <updated>2026-11-26T12:57:37+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/rastan-paginas</id>
-    <title>Rastan Saga: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RastanSaga-disassembly/"/>
-    <published>2026-11-26T12:57:33+01:00</published>
-    <updated>2026-11-26T12:57:33+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>
