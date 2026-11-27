@@ -5186,6 +5186,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="f1spirit3d-dibujos-limpios", clave="f1spirit3d",
+         clase="actualiza", fecha="2026-11-27T10:08:20+01:00",
+         enlace="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/THE-PICTURES.html",
+         titulo=dict(en="F-1 Spirit 3D Special: the pictures page, without the rubbish",
+                     es="F-1 Spirit 3D Special: la página de los dibujos, sin basura"),
+         resumen=dict(
+             en="The whole video memory pages showed tables, leftovers of the previous screen and a SCREEN 12 "
+                "picture painted as SCREEN 5. Now only what is pictures: the circuit maps, the setting pieces, the "
+                "opening card, the road, the landscape and the pits font, each with the routine that puts it there.",
+             es="Las páginas enteras de la memoria de vídeo sacaban tablas, restos de la pantalla anterior y un dibujo "
+                "de SCREEN 12 pintado como SCREEN 5. Ahora solo lo que son dibujos: los planos de los circuitos, las "
+                "piezas de los ajustes, la ficha del disco de apertura, la carretera, el paisaje y la fuente de los "
+                "boxes, cada uno con la rutina que lo pone.")),
     dict(id="f1spirit3d-publicado", clave="f1spirit3d",
          clase="nuevo", fecha="2026-11-27T09:30:22+01:00",
          enlace="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/",
