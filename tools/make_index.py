@@ -2565,6 +2565,47 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kgc1",
+        grupo="konami-disco",
+        titulo="Konami Game Collection Vol. 1",
+        anio=1988,
+        repo="https://github.com/antxiko/KonamiGameCollection1-disassembly",
+        web="https://antxiko.github.io/KonamiGameCollection1-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX &middot; two 720 KB disks &middot; RA006",
+            es="Konami &middot; MSX &middot; dos disquetes de 720 KB &middot; RA006",
+        ),
+        claim=dict(
+            en="Two floppies. On the first, <b>Knightmare, Antarctic Adventure, Yie Ar Kung-Fu and Yie Ar "
+               "Kung-Fu II</b>, rebuilt to run in RAM and with new music for the SCC sound cartridge. On the "
+               "second, a <b>secret edition of King&rsquo;s Valley</b> with 60 stages, keywords (one of them "
+               "hidden) and a <b>stage editor</b> that saves to the disk.",
+            es="Dos disquetes. En el primero, <b>Knightmare, Antarctic Adventure, Yie Ar Kung-Fu y Yie Ar "
+               "Kung-Fu II</b>, montados de nuevo para correr en RAM y con m&uacute;sica nueva para el cartucho "
+               "de sonido SCC. En el segundo, una <b>edici&oacute;n secreta de King&rsquo;s Valley</b> de 60 "
+               "fases, con claves (una de ellas escondida) y un <b>editor de fases</b> que guarda en el disco.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(2880, i)} sectors &middot; rebuilds both disks <b>byte for byte</b> "
+                          f"&middot; 19 modules, {cif(82966, i)} of code &middot; every change against "
+                          f"each cartridge explained &middot; commented to <b>40.0%</b>"),
+            es=lambda i: (f"{cif(2880, i)} sectores &middot; rehace los dos discos <b>byte a byte</b> "
+                          f"&middot; 19 m&oacute;dulos, {cif(82966, i)} de c&oacute;digo &middot; cada "
+                          f"cambio contra cada cartucho, explicado &middot; comentado al <b>40,0 %</b>"),
+        ),
+        nota=dict(
+            en="Both disks run by our own Z80 (the second with a small file BDOS): the title, the menu, the "
+               "King&rsquo;s Valley title and the editor screens match openMSX&rsquo;s video memory byte for "
+               "byte; the 16 SCC tunes played by the disk&rsquo;s own driver, which writes the same as "
+               "openMSX with the SCC+.",
+            es="Los dos discos ejecutados por nuestro propio Z80 (el segundo, con una BDOS de ficheros "
+               "m&iacute;nima): el t&iacute;tulo, el men&uacute;, el t&iacute;tulo de King&rsquo;s Valley y "
+               "las pantallas del editor dan los mismos bytes que la memoria de v&iacute;deo de openMSX; las "
+               "16 m&uacute;sicas SCC, tocadas por el motor del propio disco, que escribe lo mismo que openMSX "
+               "con el SCC+.",
+        ),
+    ),
+    dict(
         clave="sparkie",
         grupo="konami-otros",
         titulo="Sparkie",
@@ -5227,6 +5268,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kgc1-publicado", clave="kgc1",
+         clase="nuevo", fecha="2026-11-27T22:47:00+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollection1-disassembly/",
+         titulo=dict(en="Konami Game Collection Vol. 1, taken apart: four cartridges and a King's Valley editor",
+                     es="Konami Game Collection Vol. 1, desmontado: cuatro cartuchos y un editor de King's Valley"),
+         resumen=dict(
+             en="Two disks (1988, RA006): Knightmare, Antarctic Adventure, Yie Ar Kung-Fu and Yie Ar Kung-Fu II, "
+                "with every byte that differs from each cartridge explained; and a 60-stage King's Valley with a "
+                "hidden fourth keyword and a stage editor. Both disks rebuilt byte for byte; the screens and the "
+                "16 SCC tunes, checked against openMSX.",
+             es="Dos discos (1988, RA006): Knightmare, Antarctic Adventure, Yie Ar Kung-Fu y Yie Ar Kung-Fu II, con "
+                "cada byte distinto de cada cartucho explicado; y un King's Valley de 60 fases con una cuarta clave "
+                "escondida y un editor de fases. Los dos discos rehechos byte a byte; las pantallas y las 16 "
+                "músicas SCC, cotejadas con openMSX.")),
     dict(id="kgc2-publicado", clave="kgc2",
          clase="nuevo", fecha="2026-11-27T17:24:43+01:00",
          enlace="https://antxiko.github.io/KonamiGameCollection2-disassembly/",

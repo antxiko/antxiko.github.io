@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 106 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 107 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-11-27T17:24:43+01:00</updated>
+  <updated>2026-11-27T22:47:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kgc1-publicado</id>
+    <title>Konami Game Collection Vol. 1, taken apart: four cartridges and a King's Valley editor</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection1-disassembly/"/>
+    <published>2026-11-27T22:47:00+01:00</published>
+    <updated>2026-11-27T22:47:00+01:00</updated>
+    <summary type="text">Two disks (1988, RA006): Knightmare, Antarctic Adventure, Yie Ar Kung-Fu and Yie Ar Kung-Fu II, with every byte that differs from each cartridge explained; and a 60-stage King's Valley with a hidden fourth keyword and a stage editor. Both disks rebuilt byte for byte; the screens and the 16 SCC tunes, checked against openMSX.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/kgc2-publicado</id>
     <title>Konami Game Collection Vol. 2, taken apart: five cartridges on one disk</title>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Goonies-disassembly/"/>
     <published>2026-11-26T13:20:13+01:00</published>
     <updated>2026-11-26T13:20:13+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/supercobra-paginas</id>
-    <title>Super Cobra: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperCobra-disassembly/"/>
-    <published>2026-11-26T13:20:09+01:00</published>
-    <updated>2026-11-26T13:20:09+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>
