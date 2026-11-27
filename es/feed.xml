@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 104 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 105 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-11-26T20:00:00+01:00</updated>
+  <updated>2026-11-27T09:30:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/f1spirit3d-publicado</id>
+    <title>F-1 Spirit 3D Special, desmontado: tres disquetes para MSX2+</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/"/>
+    <published>2026-11-27T09:30:22+01:00</published>
+    <updated>2026-11-27T09:30:22+01:00</updated>
+    <summary type="text">La Fórmula 1 en 3D de Konami (1988): los tres discos rehechos byte a byte y los 19 módulos comentados al 59,8 %. Las 20 músicas, con MSX-MUSIC y sin ella, todos los textos traducidos, la memoria de vídeo de cada pantalla, el podio y el fin de temporada, y el BATTLE entre dos MSX unidos por un cable de mando a mando, con su esquema.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/snatcher-informe-de-fx</id>
     <title>Snatcher: lo que encontró FX al traducirlo, arreglado y comprobado</title>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingKong2-disassembly/"/>
     <published>2026-11-26T13:20:01+01:00</published>
     <updated>2026-11-26T13:20:01+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/demonia-paginas</id>
-    <title>Demonia: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Demonia-disassembly/"/>
-    <published>2026-11-26T13:19:57+01:00</published>
-    <updated>2026-11-26T13:19:57+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>

@@ -2481,6 +2481,49 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="f1spirit3d",
+        grupo="konami-disco",
+        titulo="F-1 Spirit 3D Special",
+        anio=1988,
+        repo="https://github.com/antxiko/F1Spirit3DSpecial-disassembly",
+        web="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX2+ &middot; three 720 KB disks",
+            es="Konami &middot; MSX2+ &middot; tres disquetes de 720 KB",
+        ),
+        claim=dict(
+            en="Formula 1 seen from behind the car, on the <b>MSX2+</b>: the road bends because the "
+               "game changes the V9958&rsquo;s horizontal scroll <b>on every line</b>. Its three disks "
+               "taken apart, every tune <b>with MSX-MUSIC and without it</b>, every text, the video "
+               "memory of each screen, and <b>BATTLE between two MSX</b> joined by a joystick cable, "
+               "recorded by running two copies of the game at once.",
+            es="La F&oacute;rmula 1 vista desde detr&aacute;s del coche, en <b>MSX2+</b>: la carretera "
+               "se curva porque el juego cambia el desplazamiento horizontal del V9958 <b>en cada "
+               "l&iacute;nea</b>. Sus tres disquetes desmontados, todas las m&uacute;sicas <b>con "
+               "MSX-MUSIC y sin ella</b>, todos los textos, la memoria de v&iacute;deo de cada pantalla "
+               "y el <b>BATTLE entre dos MSX</b> unidos por un cable de mando a mando, grabado corriendo "
+               "dos copias del juego a la vez.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(4320, i)} sectors &middot; rebuilds the three disks "
+                          f"<b>byte for byte</b> &middot; 19 modules, {cif(77378, i)} of code &middot; "
+                          f"{cif(5011, i)} routines &middot; commented to <b>59.8%</b>"),
+            es=lambda i: (f"{cif(4320, i)} sectores &middot; rehace los tres discos "
+                          f"<b>byte a byte</b> &middot; 19 m&oacute;dulos, {cif(77378, i)} de "
+                          f"c&oacute;digo &middot; {cif(5011, i)} rutinas &middot; comentado al "
+                          f"<b>59,8 %</b>"),
+        ),
+        nota=dict(
+            en="The game run from its disks by our own Z80 and V9958; the 20 tunes recorded from "
+               "openMSX and checked frame by frame against the music program run here (0 frames "
+               "different); the cable deduced from the protocol in the listing.",
+            es="El juego ejecutado desde sus discos por nuestro propio Z80 y V9958; las 20 "
+               "m&uacute;sicas grabadas de openMSX y cotejadas cuadro a cuadro con su programa de "
+               "m&uacute;sica ejecutado aqu&iacute; (0 cuadros distintos); el cable, sacado del "
+               "protocolo del listado.",
+        ),
+    ),
+    dict(
         clave="sparkie",
         grupo="konami-otros",
         titulo="Sparkie",
@@ -5143,6 +5186,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="f1spirit3d-publicado", clave="f1spirit3d",
+         clase="nuevo", fecha="2026-11-27T09:30:22+01:00",
+         enlace="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/",
+         titulo=dict(en="F-1 Spirit 3D Special, taken apart: three disks for the MSX2+",
+                     es="F-1 Spirit 3D Special, desmontado: tres disquetes para MSX2+"),
+         resumen=dict(
+             en="Konami's 3D Formula 1 (1988): the three disks rebuilt byte for byte and the 19 modules "
+                "commented to 59.8%. The 20 tunes, with MSX-MUSIC and without it, every text translated, "
+                "the video memory of each screen, the podium and the end of the season, and BATTLE "
+                "between two MSX joined by a joystick cable, with the wiring.",
+             es="La Fórmula 1 en 3D de Konami (1988): los tres discos rehechos byte a byte y los 19 "
+                "módulos comentados al 59,8 %. Las 20 músicas, con MSX-MUSIC y sin ella, todos los "
+                "textos traducidos, la memoria de vídeo de cada pantalla, el podio y el fin de temporada, "
+                "y el BATTLE entre dos MSX unidos por un cable de mando a mando, con su esquema.")),
     dict(id="snatcher-informe-de-fx", clave="snatcher",
          clase="actualiza", fecha="2026-11-26T20:00:00+01:00",
          enlace="https://antxiko.github.io/Snatcher-disassembly/",

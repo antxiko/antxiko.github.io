@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 104 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 105 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-11-26T20:00:00+01:00</updated>
+  <updated>2026-11-27T09:30:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/f1spirit3d-publicado</id>
+    <title>F-1 Spirit 3D Special, taken apart: three disks for the MSX2+</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/"/>
+    <published>2026-11-27T09:30:22+01:00</published>
+    <updated>2026-11-27T09:30:22+01:00</updated>
+    <summary type="text">Konami's 3D Formula 1 (1988): the three disks rebuilt byte for byte and the 19 modules commented to 59.8%. The 20 tunes, with MSX-MUSIC and without it, every text translated, the video memory of each screen, the podium and the end of the season, and BATTLE between two MSX joined by a joystick cable, with the wiring.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/snatcher-informe-de-fx</id>
     <title>Snatcher: what FX found while translating it, fixed and checked</title>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingKong2-disassembly/"/>
     <published>2026-11-26T13:20:01+01:00</published>
     <updated>2026-11-26T13:20:01+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/demonia-paginas</id>
-    <title>Demonia: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Demonia-disassembly/"/>
-    <published>2026-11-26T13:19:57+01:00</published>
-    <updated>2026-11-26T13:19:57+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>
