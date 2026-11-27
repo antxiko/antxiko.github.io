@@ -2524,6 +2524,47 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kgc2",
+        grupo="konami-disco",
+        titulo="Konami Game Collection Vol. 2",
+        anio=1988,
+        repo="https://github.com/antxiko/KonamiGameCollection2-disassembly",
+        web="https://antxiko.github.io/KonamiGameCollection2-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX &middot; one 720 KB disk &middot; RA007",
+            es="Konami &middot; MSX &middot; un disquete de 720 KB &middot; RA007",
+        ),
+        claim=dict(
+            en="Five Konami cartridges on one floppy: <b>Konami&rsquo;s Boxing, Konami&rsquo;s Tennis, "
+               "Billiards, Hyper Olympic 1 and Hyper Sports 2</b>. Not copies of the ROMs: Konami rebuilt "
+               "them to run in RAM, <b>switched off its own anti-copy traps</b>, turned Billiards into "
+               "<b>Video Hustler</b> with a new menu and, with the SCC sound cartridge, loads new music "
+               "for three of them.",
+            es="Cinco cartuchos de Konami en un disquete: <b>Konami&rsquo;s Boxing, Konami&rsquo;s Tennis, "
+               "Billiards, Hyper Olympic 1 e Hyper Sports 2</b>. No son copias de la ROM: Konami los "
+               "volvi&oacute; a montar para que corran en RAM, <b>les quit&oacute; sus propias trampas "
+               "anticopia</b>, convirti&oacute; Billiards en <b>Video Hustler</b> con un men&uacute; nuevo "
+               "y, con el cartucho de sonido SCC, carga m&uacute;sica nueva para tres de ellos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk <b>byte for byte</b> "
+                          f"&middot; 14 modules, {cif(54167, i)} of code &middot; every change against "
+                          f"each cartridge explained &middot; commented to <b>40.3%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco <b>byte a byte</b> "
+                          f"&middot; 14 m&oacute;dulos, {cif(54167, i)} de c&oacute;digo &middot; cada "
+                          f"cambio contra cada cartucho, explicado &middot; comentado al <b>40,3 %</b>"),
+        ),
+        nota=dict(
+            en="The loader run by our own Z80: the title and the menu match openMSX&rsquo;s video "
+               "memory byte for byte; the 14 SCC tunes played by the disk&rsquo;s own driver, which "
+               "writes the same as openMSX with the SCC+ (893, 835 and 436 writes).",
+            es="El cargador ejecutado por nuestro propio Z80: el t&iacute;tulo y el men&uacute; dan "
+               "los mismos bytes que la memoria de v&iacute;deo de openMSX; las 14 m&uacute;sicas SCC, "
+               "tocadas por el motor del propio disco, que escribe lo mismo que openMSX con el SCC+ "
+               "(893, 835 y 436 escrituras).",
+        ),
+    ),
+    dict(
         clave="sparkie",
         grupo="konami-otros",
         titulo="Sparkie",
@@ -5186,6 +5227,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kgc2-publicado", clave="kgc2",
+         clase="nuevo", fecha="2026-11-27T17:24:43+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollection2-disassembly/",
+         titulo=dict(en="Konami Game Collection Vol. 2, taken apart: five cartridges on one disk",
+                     es="Konami Game Collection Vol. 2, desmontado: cinco cartuchos en un disquete"),
+         resumen=dict(
+             en="Konami's Boxing, Konami's Tennis, Billiards, Hyper Olympic 1 and Hyper Sports 2 on one disk (1988, "
+                "RA007): the disk rebuilt byte for byte and every byte that differs from each cartridge explained. "
+                "Konami switched off its own anti-copy traps to run them in RAM and turned Billiards into Video "
+                "Hustler with a keyboard menu. The title, the menu and the 14 SCC tunes, checked against openMSX.",
+             es="Konami's Boxing, Konami's Tennis, Billiards, Hyper Olympic 1 e Hyper Sports 2 en un disco (1988, "
+                "RA007): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Konami "
+                "desactivó sus propias trampas anticopia para que corran en RAM y convirtió Billiards en Video "
+                "Hustler con un menú para teclado. El título, el menú y las 14 músicas SCC, cotejados con openMSX.")),
     dict(id="f1spirit3d-dibujos-limpios", clave="f1spirit3d",
          clase="actualiza", fecha="2026-11-27T10:08:20+01:00",
          enlace="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/THE-PICTURES.html",
