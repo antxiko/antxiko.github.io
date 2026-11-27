@@ -2488,8 +2488,8 @@ DESENSAMBLADOS = [
         repo="https://github.com/antxiko/F1Spirit3DSpecial-disassembly",
         web="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/",
         meta=dict(
-            en="Konami &middot; MSX2+ &middot; three 720 KB disks &middot; RA005",
-            es="Konami &middot; MSX2+ &middot; tres disquetes de 720 KB &middot; RA005",
+            en="Konami and Panasoft &middot; MSX2+ &middot; three 720 KB disks &middot; RA005 / SW-M007",
+            es="Konami y Panasoft &middot; MSX2+ &middot; tres disquetes de 720 KB &middot; RA005 / SW-M007",
         ),
         claim=dict(
             en="Formula 1 seen from behind the car, on the <b>MSX2+</b>: the road bends because the "
@@ -5192,11 +5192,11 @@ NOVEDADES = [
          titulo=dict(en="F-1 Spirit 3D Special, taken apart: three disks for the MSX2+",
                      es="F-1 Spirit 3D Special, desmontado: tres disquetes para MSX2+"),
          resumen=dict(
-             en="Konami's 3D Formula 1 (1988): the three disks rebuilt byte for byte and the 19 modules "
+             en="The 3D Formula 1 that Konami and Panasoft made together (1988): the three disks rebuilt byte for byte and the 19 modules "
                 "commented to 59.8%. The 20 tunes, with MSX-MUSIC and without it, every text translated, "
                 "the video memory of each screen, the podium and the end of the season, and BATTLE "
                 "between two MSX joined by a joystick cable, with the wiring.",
-             es="La Fórmula 1 en 3D de Konami (1988): los tres discos rehechos byte a byte y los 19 "
+             es="La Fórmula 1 en 3D que hicieron a medias Konami y Panasoft (1988): los tres discos rehechos byte a byte y los 19 "
                 "módulos comentados al 59,8 %. Las 20 músicas, con MSX-MUSIC y sin ella, todos los "
                 "textos traducidos, la memoria de vídeo de cada pantalla, el podio y el fin de temporada, "
                 "y el BATTLE entre dos MSX unidos por un cable de mando a mando, con su esquema.")),
