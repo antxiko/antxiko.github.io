@@ -10,11 +10,11 @@
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/f1spirit3d-dibujos-limpios</id>
-    <title>F-1 Spirit 3D Special: the pictures page, without the rubbish</title>
+    <title>F-1 Spirit 3D Special: the video memory pictures, fixed</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/THE-PICTURES.html"/>
     <published>2026-11-27T10:08:20+01:00</published>
     <updated>2026-11-27T10:08:20+01:00</updated>
-    <summary type="text">The whole video memory pages showed tables, leftovers of the previous screen and a SCREEN 12 picture painted as SCREEN 5. Now only what is pictures: the circuit maps, the setting pieces, the opening card, the road, the landscape and the pits font, each with the routine that puts it there.</summary>
+    <summary type="text">The four video memory pages of nine screens, now with only what each screen's program writes: every byte is stamped with the frame it was written in, and leftovers of earlier screens show as black. The SCREEN 12 car of the title is painted as YJK. Title, opening disk, menus, bodies, settings, race, pits, podium and end of the season.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/f1spirit3d-publicado</id>
