@@ -2488,8 +2488,8 @@ DESENSAMBLADOS = [
         repo="https://github.com/antxiko/F1Spirit3DSpecial-disassembly",
         web="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/",
         meta=dict(
-            en="Konami &middot; MSX2+ &middot; three 720 KB disks",
-            es="Konami &middot; MSX2+ &middot; tres disquetes de 720 KB",
+            en="Konami &middot; MSX2+ &middot; three 720 KB disks &middot; RA005",
+            es="Konami &middot; MSX2+ &middot; tres disquetes de 720 KB &middot; RA005",
         ),
         claim=dict(
             en="Formula 1 seen from behind the car, on the <b>MSX2+</b>: the road bends because the "
