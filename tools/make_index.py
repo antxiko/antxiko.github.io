@@ -2606,6 +2606,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kgc3",
+        grupo="konami-disco",
+        titulo="Konami Game Collection Vol. 3",
+        anio=1989,
+        repo="https://github.com/antxiko/KonamiGameCollection3-disassembly",
+        web="https://antxiko.github.io/KonamiGameCollection3-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX &middot; 720 KB disk &middot; RA008",
+            es="Konami &middot; MSX &middot; disquete de 720 KB &middot; RA008",
+        ),
+        claim=dict(
+            en="Five Konami shoot&rsquo;em ups on one floppy: <b>TwinBee, Super Cobra, Sky Jaguar, Time Pilot and "
+               "Nemesis</b>, rebuilt to run in RAM and with new music for the SCC sound cartridge. <b>Nemesis comes "
+               "twice</b>: whole in the sound cartridge&rsquo;s RAM, or without the BIOS in 64 KB, reading each "
+               "stage from the disk.",
+            es="Cinco matamarcianos de Konami en un disquete: <b>TwinBee, Super Cobra, Sky Jaguar, Time Pilot y "
+               "Nemesis</b>, montados de nuevo para correr en RAM y con m&uacute;sica nueva para el cartucho de "
+               "sonido SCC. <b>Nemesis viene dos veces</b>: entero en la RAM del cartucho de sonido, o sin la BIOS "
+               "en 64 KB, leyendo del disco lo de cada fase.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk <b>byte for byte</b> "
+                          f"&middot; 26 modules, {cif(103633, i)} of code &middot; every change against "
+                          f"each cartridge explained &middot; commented to <b>34.5%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco <b>byte a byte</b> "
+                          f"&middot; 26 m&oacute;dulos, {cif(103633, i)} de c&oacute;digo &middot; cada "
+                          f"cambio contra cada cartucho, explicado &middot; comentado al <b>34,5 %</b>"),
+        ),
+        nota=dict(
+            en="The loader run by our own Z80: the title and the menu match openMSX&rsquo;s video memory byte for "
+               "byte; the 35 SCC tunes played by the disk&rsquo;s own driver, which writes the same as openMSX "
+               "with the SCC+ (9,206 writes with Super Cobra).",
+            es="El cargador ejecutado por nuestro propio Z80: el t&iacute;tulo y el men&uacute; dan los mismos "
+               "bytes que la memoria de v&iacute;deo de openMSX; las 35 m&uacute;sicas SCC, tocadas por el motor "
+               "del propio disco, que escribe lo mismo que openMSX con el SCC+ (9.206 escrituras con Super Cobra).",
+        ),
+    ),
+    dict(
         clave="sparkie",
         grupo="konami-otros",
         titulo="Sparkie",
@@ -5268,6 +5306,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kgc3-publicado", clave="kgc3",
+         clase="nuevo", fecha="2026-11-28T18:00:00+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollection3-disassembly/",
+         titulo=dict(en="Konami Game Collection Vol. 3, taken apart: five shoot'em ups and two Nemesis",
+                     es="Konami Game Collection Vol. 3, desmontado: cinco matamarcianos y dos Nemesis"),
+         resumen=dict(
+             en="TwinBee, Super Cobra, Sky Jaguar, Time Pilot and Nemesis on one disk (1989, RA008): the disk rebuilt "
+                "byte for byte and every byte that differs from each cartridge explained. Nemesis comes twice, whole "
+                "in the SCC cartridge's RAM or without the BIOS reading each stage from the disk; Sky Jaguar stores "
+                "its graphics uncompressed and Time Pilot loses two menu options. The title, the menu and the 35 SCC "
+                "tunes, checked against openMSX.",
+             es="TwinBee, Super Cobra, Sky Jaguar, Time Pilot y Nemesis en un disco (1989, RA008): el disco rehecho "
+                "byte a byte y cada byte distinto de cada cartucho, explicado. Nemesis viene dos veces, entero en la "
+                "RAM del cartucho SCC o sin la BIOS leyendo del disco cada fase; Sky Jaguar lleva sus gráficos sin "
+                "comprimir y Time Pilot pierde dos opciones del menú. El título, el menú y las 35 músicas SCC, "
+                "cotejados con openMSX.")),
     dict(id="kgc1-publicado", clave="kgc1",
          clase="nuevo", fecha="2026-11-27T22:47:00+01:00",
          enlace="https://antxiko.github.io/KonamiGameCollection1-disassembly/",
