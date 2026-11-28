@@ -2681,6 +2681,42 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kgcex",
+        grupo="konami-disco",
+        titulo="Konami Game Collection Extra",
+        anio=1989,
+        repo="https://github.com/antxiko/KonamiGameCollectionExtra-disassembly",
+        web="https://antxiko.github.io/KonamiGameCollectionExtra-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX / MSX2 &middot; 720 KB disk &middot; 番外編",
+            es="Konami &middot; MSX / MSX2 &middot; disquete de 720 KB &middot; 番外編",
+        ),
+        claim=dict(
+            en="The last disk of the series: <b>Pippols, Hyper Rally and Road Fighter</b>, and <b>four new MSX2 "
+               "mini-games</b> that never came out on cartridge: stealing mochi from a monk, catching noodles from "
+               "two bamboo chutes, pairs with Konami cartridges and pieces in a row on an 18 x 18 board.",
+            es="El &uacute;ltimo disco de la serie: <b>Pippols, Hyper Rally y Road Fighter</b>, y <b>cuatro minijuegos "
+               "nuevos para MSX2</b> que no salieron en cartucho: robarle mochis a un monje, coger fideos de dos "
+               "ca&ntilde;as de bamb&uacute;, parejas con cartuchos de Konami y fichas en raya en un tablero de 18 x 18.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk <b>byte for byte</b> "
+                          f"&middot; 24 modules, {cif(95677, i)} of code &middot; the four mini-games read "
+                          f"and commented &middot; commented to <b>43.6%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco <b>byte a byte</b> "
+                          f"&middot; 24 m&oacute;dulos, {cif(95677, i)} de c&oacute;digo &middot; los cuatro "
+                          f"minijuegos le&iacute;dos y comentados &middot; comentado al <b>43,6 %</b>"),
+        ),
+        nota=dict(
+            en="The loader run by our own Z80: the title and the four menus match openMSX pixel for pixel; the 22 "
+               "SCC tunes played by the disk&rsquo;s own driver, which writes the same as openMSX with the SCC+ "
+               "(9,993 writes with Tsururin Kun).",
+            es="El cargador ejecutado por nuestro propio Z80: el t&iacute;tulo y los cuatro men&uacute;s, iguales "
+               "p&iacute;xel a p&iacute;xel a openMSX; las 22 m&uacute;sicas SCC, tocadas por el motor del propio "
+               "disco, que escribe lo mismo que openMSX con el SCC+ (9.993 escrituras con Tsururin Kun).",
+        ),
+    ),
+    dict(
         clave="sparkie",
         grupo="konami-otros",
         titulo="Sparkie",
@@ -5343,6 +5379,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kgcex-publicado", clave="kgcex",
+         clase="nuevo", fecha="2026-11-28T21:36:00+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollectionExtra-disassembly/",
+         titulo=dict(en="Konami Game Collection Extra, taken apart: three cartridges and four MSX2 mini-games",
+                     es="Konami Game Collection Extra, desmontado: tres cartuchos y cuatro minijuegos MSX2"),
+         resumen=dict(
+             en="The fifth and last disk (1989, 番外編): Pippols, Hyper Rally and Road Fighter against their cartridges, "
+                "and four mini-games that only exist here, read from their code: Tsururin Kun (steal the monk's "
+                "mochi), Hyper Somen (noodles down two bamboo chutes), Title Awase (pairs) and Ago Board (in a row, "
+                "with captures). A test routine left in Title Awase and a tune nobody plays. The disk rebuilt byte "
+                "for byte; the menus and 22 SCC tunes, checked against openMSX.",
+             es="El quinto y último disco (1989, 番外編): Pippols, Hyper Rally y Road Fighter contra sus cartuchos, y "
+                "cuatro minijuegos que solo existen aquí, leídos de su código: Tsururin Kun (robarle mochis al monje), "
+                "Hyper Somen (fideos por dos cañas de bambú), Title Awase (parejas) y Ago Board (en raya, con capturas). "
+                "Una rutina de pruebas olvidada en Title Awase y una música que nadie toca. El disco rehecho byte a "
+                "byte; los menús y 22 músicas SCC, cotejados con openMSX.")),
     dict(id="kgc4-publicado", clave="kgc4",
          clase="nuevo", fecha="2026-11-28T21:05:00+01:00",
          enlace="https://antxiko.github.io/KonamiGameCollection4-disassembly/",
