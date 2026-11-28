@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 108 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 109 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-11-28T18:00:00+01:00</updated>
+  <updated>2026-11-28T21:05:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/kgc4-publicado</id>
+    <title>Konami Game Collection Vol. 4, desmontado: cinco cartuchos de deporte</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection4-disassembly/"/>
+    <published>2026-11-28T21:05:00+01:00</published>
+    <updated>2026-11-28T21:05:00+01:00</updated>
+    <summary type="text">Soccer, Ping Pong, Golf, Hyper Olympic 2 e Hyper Sports 3 en un disco (1988, RA009): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Soccer baja sus variables 0x800 bytes, Golf traía una trampa anticopia que el disco desactiva y Ping Pong ocupa 32 KB para un juego de 16. El título, el menú y las 13 músicas SCC, cotejados con openMSX.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/kgc3-despachador</id>
+    <title>Konami Game Collection Vol. 3: una tabla de Nemesis que salía como código</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection3-disassembly/"/>
+    <published>2026-11-28T21:00:00+01:00</published>
+    <updated>2026-11-28T21:00:00+01:00</updated>
+    <summary type="text">En el Nemesis del cartucho de sonido, 10 bytes de 0xA01F salían como código: son la tabla que sigue a la llamada al despachador, la del cartucho con sus cinco direcciones corridas. La causa era que la herramienta de cobertura contaba como del juego el código del menú en 0xA000; un test nuevo comprueba que ningún bloque de datos cubre una dirección ejecutada.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/kgc3-publicado</id>
     <title>Konami Game Collection Vol. 3, desmontado: cinco matamarcianos y dos Nemesis</title>
@@ -150,22 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Knightmare-disassembly/"/>
     <published>2026-11-26T13:24:34+01:00</published>
     <updated>2026-11-26T13:24:34+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/boxing-paginas</id>
-    <title>Konami's Boxing: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Boxing-disassembly/"/>
-    <published>2026-11-26T13:24:31+01:00</published>
-    <updated>2026-11-26T13:24:31+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/antarctic-paginas</id>
-    <title>Antarctic Adventure: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AntarcticAdventure-disassembly/"/>
-    <published>2026-11-26T13:20:16+01:00</published>
-    <updated>2026-11-26T13:20:16+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>

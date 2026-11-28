@@ -2628,10 +2628,10 @@ DESENSAMBLADOS = [
         ),
         datos=dict(
             en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk <b>byte for byte</b> "
-                          f"&middot; 26 modules, {cif(103633, i)} of code &middot; every change against "
+                          f"&middot; 26 modules, {cif(103623, i)} of code &middot; every change against "
                           f"each cartridge explained &middot; commented to <b>34.5%</b>"),
             es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco <b>byte a byte</b> "
-                          f"&middot; 26 m&oacute;dulos, {cif(103633, i)} de c&oacute;digo &middot; cada "
+                          f"&middot; 26 m&oacute;dulos, {cif(103623, i)} de c&oacute;digo &middot; cada "
                           f"cambio contra cada cartucho, explicado &middot; comentado al <b>34,5 %</b>"),
         ),
         nota=dict(
@@ -2641,6 +2641,43 @@ DESENSAMBLADOS = [
             es="El cargador ejecutado por nuestro propio Z80: el t&iacute;tulo y el men&uacute; dan los mismos "
                "bytes que la memoria de v&iacute;deo de openMSX; las 35 m&uacute;sicas SCC, tocadas por el motor "
                "del propio disco, que escribe lo mismo que openMSX con el SCC+ (9.206 escrituras con Super Cobra).",
+        ),
+    ),
+    dict(
+        clave="kgc4",
+        grupo="konami-disco",
+        titulo="Konami Game Collection Vol. 4",
+        anio=1988,
+        repo="https://github.com/antxiko/KonamiGameCollection4-disassembly",
+        web="https://antxiko.github.io/KonamiGameCollection4-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX &middot; 720 KB disk &middot; RA009",
+            es="Konami &middot; MSX &middot; disquete de 720 KB &middot; RA009",
+        ),
+        claim=dict(
+            en="Five Konami sports cartridges on one floppy: <b>Soccer, Ping Pong, Golf, Hyper Olympic 2 and Hyper "
+               "Sports 3</b>, rebuilt to run in RAM and with new music for the SCC sound cartridge. <b>Soccer moves "
+               "its whole memory</b> 2 KB down, and Golf loses its anti-copy trap.",
+            es="Cinco cartuchos de deporte de Konami en un disquete: <b>Soccer, Ping Pong, Golf, Hyper Olympic 2 e "
+               "Hyper Sports 3</b>, montados de nuevo para correr en RAM y con m&uacute;sica nueva para el cartucho "
+               "de sonido SCC. <b>Soccer se muda de memoria</b> 2 KB m&aacute;s abajo, y Golf pierde su trampa "
+               "anticopia.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk <b>byte for byte</b> "
+                          f"&middot; 14 modules, {cif(78867, i)} of code &middot; every change against "
+                          f"each cartridge explained &middot; commented to <b>42.0%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco <b>byte a byte</b> "
+                          f"&middot; 14 m&oacute;dulos, {cif(78867, i)} de c&oacute;digo &middot; cada "
+                          f"cambio contra cada cartucho, explicado &middot; comentado al <b>42,0 %</b>"),
+        ),
+        nota=dict(
+            en="The loader run by our own Z80: the title and the menu match openMSX&rsquo;s video memory byte for "
+               "byte; the 13 SCC tunes played by the disk&rsquo;s own driver, which writes the same as openMSX "
+               "with the SCC+ (4,416 writes with Soccer).",
+            es="El cargador ejecutado por nuestro propio Z80: el t&iacute;tulo y el men&uacute; dan los mismos "
+               "bytes que la memoria de v&iacute;deo de openMSX; las 13 m&uacute;sicas SCC, tocadas por el motor "
+               "del propio disco, que escribe lo mismo que openMSX con el SCC+ (4.416 escrituras con Soccer).",
         ),
     ),
     dict(
@@ -5306,6 +5343,34 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kgc4-publicado", clave="kgc4",
+         clase="nuevo", fecha="2026-11-28T21:05:00+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollection4-disassembly/",
+         titulo=dict(en="Konami Game Collection Vol. 4, taken apart: five sports cartridges",
+                     es="Konami Game Collection Vol. 4, desmontado: cinco cartuchos de deporte"),
+         resumen=dict(
+             en="Soccer, Ping Pong, Golf, Hyper Olympic 2 and Hyper Sports 3 on one disk (1988, RA009): the disk rebuilt "
+                "byte for byte and every byte that differs from each cartridge explained. Soccer moves its variables "
+                "0x800 bytes down, Golf had an anti-copy trap that the disk switches off and Ping Pong takes 32 KB for "
+                "a 16 KB game. The title, the menu and the 13 SCC tunes, checked against openMSX.",
+             es="Soccer, Ping Pong, Golf, Hyper Olympic 2 e Hyper Sports 3 en un disco (1988, RA009): el disco rehecho "
+                "byte a byte y cada byte distinto de cada cartucho, explicado. Soccer baja sus variables 0x800 bytes, "
+                "Golf traía una trampa anticopia que el disco desactiva y Ping Pong ocupa 32 KB para un juego de 16. "
+                "El título, el menú y las 13 músicas SCC, cotejados con openMSX.")),
+    dict(id="kgc3-despachador", clave="kgc3",
+         clase="actualiza", fecha="2026-11-28T21:00:00+01:00",
+         enlace="https://antxiko.github.io/KonamiGameCollection3-disassembly/",
+         titulo=dict(en="Konami Game Collection Vol. 3: a table in Nemesis that was shown as code",
+                     es="Konami Game Collection Vol. 3: una tabla de Nemesis que salía como código"),
+         resumen=dict(
+             en="In the sound-cartridge Nemesis, 10 bytes at 0xA01F were listed as code: they are the table after the "
+                "call to the dispatcher, the cartridge's with its five addresses shifted. The cause was the coverage "
+                "tool counting the menu's code at 0xA000 as the game's; a new test now checks that no data block covers "
+                "an executed address.",
+             es="En el Nemesis del cartucho de sonido, 10 bytes de 0xA01F salían como código: son la tabla que sigue a "
+                "la llamada al despachador, la del cartucho con sus cinco direcciones corridas. La causa era que la "
+                "herramienta de cobertura contaba como del juego el código del menú en 0xA000; un test nuevo comprueba "
+                "que ningún bloque de datos cubre una dirección ejecutada.")),
     dict(id="kgc3-publicado", clave="kgc3",
          clase="nuevo", fecha="2026-11-28T18:00:00+01:00",
          enlace="https://antxiko.github.io/KonamiGameCollection3-disassembly/",
