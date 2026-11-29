@@ -248,7 +248,7 @@ class TestPortada(unittest.TestCase):
                       "descubrimiento", "bomberman", "dunkshot"}
         self.assertEqual(por_grupo["konami"], konami)
         self.assertEqual(por_grupo["konami-disco"], discos)
-        self.assertEqual(discos, {"uranaisensation", "snatcher", "f1spirit3d", "kgc2", "kgc1", "kgc3", "kgc4", "kgcex"})
+        self.assertEqual(discos, {"uranaisensation", "snatcher", "sdsnatcher", "f1spirit3d", "kgc2", "kgc1", "kgc3", "kgc4", "kgcex"})
         self.assertEqual(por_grupo["konami-otros"], otros)
         self.assertEqual(por_grupo["msx-exclusive"], exclusivos)
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}

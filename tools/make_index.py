@@ -2481,6 +2481,46 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="sdsnatcher",
+        grupo="konami-disco",
+        titulo="SD Snatcher",
+        anio=1990,
+        repo="https://github.com/antxiko/SDSnatcher-disassembly",
+        web="https://antxiko.github.io/SDSnatcher-disassembly/",
+        meta=dict(
+            en="Konami &middot; MSX2 + SCC+ sound cartridge &middot; three 720 KB disks",
+            es="Konami &middot; MSX2 + cartucho de sonido SCC+ &middot; tres disquetes de 720 KB",
+        ),
+        claim=dict(
+            en="Snatcher retold as an <b>action RPG</b>: Gillian Seed walks Neo Kobe zone by zone and fights the "
+               "Snatchers in turn-based battles, aiming the sight at the enemy. The <b>24 zones</b> painted from "
+               "the disks, <b>66 enemies</b> in GIFs where the combat code plays a turn, its <b>floating-point "
+               "interpreter</b> and its curves, the items, and 95 tunes played by its own driver.",
+            es="Snatcher contado como un <b>RPG de acci&oacute;n</b>: Gillian Seed recorre Neo Kobe por zonas y "
+               "pelea con los Snatcher en combates por turnos, apuntando la mira al enemigo. Las <b>24 zonas</b> "
+               "pintadas desde los discos, <b>66 enemigos</b> en GIF donde el c&oacute;digo del combate juega un "
+               "turno, su <b>int&eacute;rprete de coma flotante</b> y sus curvas, los objetos y 95 m&uacute;sicas "
+               "tocadas por su propio controlador.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(4320, i)} sectors &middot; rebuilds the three disks <b>byte for byte</b> "
+                          f"&middot; 71 code modules, {cif(87221, i)} of code &middot; {cif(5924, i)} routines "
+                          f"&middot; commented to <b>66.9%</b> &middot; the copy protection explained"),
+            es=lambda i: (f"{cif(4320, i)} sectores &middot; rehace los tres discos <b>byte a byte</b> "
+                          f"&middot; 71 m&oacute;dulos de c&oacute;digo, {cif(87221, i)} de c&oacute;digo &middot; "
+                          f"{cif(5924, i)} rutinas &middot; comentado al <b>66,9 %</b> &middot; la protecci&oacute;n "
+                          f"anticopia explicada"),
+        ),
+        nota=dict(
+            en="The game run from the three DMK dumps by our own Z80, V9938 and SCC+ with RAM; one zone checked "
+               "against the running engine (the block sheet and the palette, the same bytes), and the 97 tunes "
+               "that sound, the same writes as openMSX.",
+            es="El juego ejecutado desde los tres volcados DMK por nuestro propio Z80, V9938 y SCC+ con RAM; una "
+               "zona cotejada con el motor en marcha (la hoja de bloques y la paleta, los mismos bytes), y las 97 "
+               "m&uacute;sicas que suenan, las mismas escrituras que openMSX.",
+        ),
+    ),
+    dict(
         clave="f1spirit3d",
         grupo="konami-disco",
         titulo="F-1 Spirit 3D Special",
@@ -5379,6 +5419,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sdsnatcher-publicado", clave="sdsnatcher",
+         clase="nuevo", fecha="2026-11-29T23:40:00+01:00",
+         enlace="https://antxiko.github.io/SDSnatcher-disassembly/",
+         titulo=dict(en="SD Snatcher, taken apart: the action RPG on three disks",
+                     es="SD Snatcher, desmontado: el RPG de acción en tres disquetes"),
+         resumen=dict(
+             en="Konami's 1990 action RPG for the MSX2, its three disks rebuilt byte for byte from 71 modules and "
+                "the copy protection explained (a sector that has to fail). The 24 zones of Neo Kobe painted from the "
+                "disks, 66 enemies in GIFs where the combat code plays a turn, the floating-point interpreter of the "
+                "combat and its curves, the 35 items, the opening translated, and 95 tunes played by the game's own "
+                "driver on its SCC+ cartridge with RAM, checked against openMSX.",
+             es="El RPG de acción de Konami de 1990 para MSX2, sus tres discos rehechos byte a byte desde 71 módulos "
+                "y la protección anticopia explicada (un sector que tiene que fallar). Las 24 zonas de Neo Kobe "
+                "pintadas desde los discos, 66 enemigos en GIF donde el código del combate juega un turno, el "
+                "intérprete de coma flotante del combate y sus curvas, los 35 objetos, la apertura traducida y 95 "
+                "músicas tocadas por el propio controlador en su cartucho SCC+ con RAM, cotejadas con openMSX.")),
     dict(id="kgcex-publicado", clave="kgcex",
          clase="nuevo", fecha="2026-11-28T21:36:00+01:00",
          enlace="https://antxiko.github.io/KonamiGameCollectionExtra-disassembly/",
