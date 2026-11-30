@@ -5419,6 +5419,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sdsnatcher-caras-escenas", clave="sdsnatcher",
+         clase="actualiza", fecha="2026-11-30T14:16:00+01:00",
+         enlace="https://antxiko.github.io/SDSnatcher-disassembly/",
+         titulo=dict(en="SD Snatcher: the enemies with their colours, every zone, all the texts, the faces and the scenes",
+                     es="SD Snatcher: los enemigos con sus colores, todas las zonas, todos los textos, las caras y las escenas"),
+         resumen=dict(
+             en="The enemies redone with the palette of the place where they fight (70 GIFs, each with its area), the "
+                "maps with photos of the game taken in every area (91 parts checked against the map), the texts of the "
+                "36 rooms translated into English and Spanish, 20 character faces drawn by the game itself, and the "
+                "scenes played by the game: the prologue, the scene on disk 3 and the ending, 35 GIFs with their 161 "
+                "lines translated.",
+             es="Los enemigos rehechos con la paleta del sitio donde pelean (70 GIF, cada uno con su área), los mapas "
+                "con fotos del juego llevado a cada área (91 partes cotejadas con el mapa), los textos de las 36 salas "
+                "traducidos al inglés y al español, 20 caras de personajes pintadas por el propio juego y las escenas "
+                "jugadas por el juego: el prólogo, la escena del disco 3 y el final, 35 GIF con sus 161 frases "
+                "traducidas.")),
     dict(id="sdsnatcher-publicado", clave="sdsnatcher",
          clase="nuevo", fecha="2026-11-29T23:40:00+01:00",
          enlace="https://antxiko.github.io/SDSnatcher-disassembly/",
