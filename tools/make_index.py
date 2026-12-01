@@ -5463,6 +5463,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="golvellius-fallos-titulo", clave="golvellius",
+         clase="actualiza", fecha="2026-12-01T23:30:00+01:00",
+         enlace="https://antxiko.github.io/Golvellius-disassembly/SECRETS.html",
+         titulo=dict(en="Golvellius: two bugs in the title words, and three hints only at random",
+                     es="Golvellius: dos fallos en las palabras del título y tres pistas solo al azar"),
+         resumen=dict(
+             en="At power-on the first word typed on the title only works if it has 8 letters (the RAM starts at "
+                "zero and the words are padded with spaces), and the letter counter is also the password pointer. "
+                "Three hints are read only in the random-hint house, a hidden entrance that needs exactly 30 sword "
+                "swings, and the two caves without a boss say ANOTHER CAVE.",
+             es="Al encender, la primera palabra que se escribe en el título solo vale si tiene 8 letras (la RAM "
+                "empieza a cero y las palabras van con espacios), y el contador de letras es también el puntero de "
+                "la contraseña. Tres pistas solo se leen en la casa de la pista al azar, una entrada escondida que "
+                "pide exactamente 30 espadazos, y las dos cuevas sin jefe dicen ANOTHER CAVE.")),
     dict(id="golvellius-publicado", clave="golvellius",
          clase="nuevo", fecha="2026-12-01T21:00:00+01:00",
          enlace="https://antxiko.github.io/Golvellius-disassembly/",
