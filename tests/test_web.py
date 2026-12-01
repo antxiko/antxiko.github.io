@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "msx-exclusive", "ports", "casio"])
+                         ["konami", "konami-disco", "konami-otros", "compile", "msx-exclusive", "ports", "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
                      for g in mi.GRUPOS}
@@ -251,9 +251,12 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(discos, {"uranaisensation", "snatcher", "sdsnatcher", "f1spirit3d", "kgc2", "kgc1", "kgc3", "kgc4", "kgcex"})
         self.assertEqual(por_grupo["konami-otros"], otros)
         self.assertEqual(por_grupo["msx-exclusive"], exclusivos)
+        compile_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Compile")}
+        self.assertEqual(por_grupo["compile"], compile_)
+        self.assertIn("golvellius", compile_)
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi

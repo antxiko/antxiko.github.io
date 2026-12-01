@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 111 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 112 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-11-30T14:16:00+01:00</updated>
+  <updated>2026-12-01T21:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/golvellius-publicado</id>
+    <title>Golvellius, taken apart: the first Compile game in the series</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Golvellius-disassembly/"/>
+    <published>2026-12-01T21:00:00+01:00</published>
+    <updated>2026-12-01T21:00:00+01:00</updated>
+    <summary type="text">Compile's 1987 action adventure for the MSX, its 128 KB MegaROM rebuilt byte for byte and commented to 45.4%. The 144-screen world and the 11 caves painted from the ROM, the enemies and the eight bosses played in GIF, the 35 tunes from its own engine checked against openMSX, every text translated, and the secrets from the code: ten words on the title that change Kelesis's face, a sound test hidden on the first screen and the 73 hidden entrances.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/sdsnatcher-caras-escenas</id>
     <title>SD Snatcher: the enemies with their colours, every zone, all the texts, the faces and the scenes</title>
@@ -159,13 +167,5 @@
     <published>2026-11-26T13:30:17+01:00</published>
     <updated>2026-11-26T13:30:17+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/elevatoraction-sg-publicado</id>
-    <title>Elevator Action for the SG-1000: the commented disassembly</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/"/>
-    <published>2026-11-26T13:27:20+01:00</published>
-    <updated>2026-11-26T13:27:20+01:00</updated>
-    <summary type="text">Sega's 1985 cartridge, reassembled byte for byte and commented to 46.2%. Measured against the MSX version, it shares almost no code: Sega rewrote it. Fifteen buildings painted from the ROM, nine kinds of enemy with their rules, keyboard support and a jr that should have been a jr z.</summary>
   </entry>
 </feed>

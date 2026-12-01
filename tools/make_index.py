@@ -3272,6 +3272,49 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="golvellius",
+        grupo="compile",
+        titulo="Golvellius",
+        anio=1987,
+        repo="https://github.com/antxiko/Golvellius-disassembly",
+        web="https://antxiko.github.io/Golvellius-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX &middot; 128 KB MegaROM (ASCII 16 KB)",
+            es="Compile &middot; MSX &middot; MegaROM de 128 KB (ASCII de 16 KB)",
+        ),
+        claim=dict(
+            en="Kelesis crosses a world of <b>144 screens</b> and <b>11 caves</b>, eight of them with a boss, up to "
+               "GOLVELLIUS. The world and the caves painted from the ROM and identical to what the game "
+               "builds, the enemies and the bosses played in GIF, 35 tunes from its own engine, and the secrets "
+               "taken from the code: <b>ten words on the title</b> that change Kelesis&rsquo;s face, a "
+               "<b>sound test</b> hidden on the first screen and the conditions of the 73 hidden entrances.",
+            es="Kelesis recorre un mundo de <b>144 pantallas</b> y <b>11 cuevas</b>, ocho de ellas con jefe, "
+               "hasta GOLVELLIUS. El mundo y las cuevas pintados desde la ROM e id&eacute;nticos a lo que "
+               "monta el juego, los enemigos y los jefes jugados en GIF, 35 m&uacute;sicas de su propio motor y "
+               "los secretos sacados del c&oacute;digo: <b>diez palabras en el t&iacute;tulo</b> que cambian la "
+               "cara de Kelesis, una <b>prueba de sonido</b> escondida en la primera pantalla y las condiciones "
+               "de las 73 entradas escondidas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29501, i)} of code, {cif(101571, i)} of data "
+                          f"&middot; {cif(1848, i)} routines &middot; commented "
+                          f"to <b>45.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29501, i)} de c&oacute;digo, {cif(101571, i)} de datos "
+                          f"&middot; {cif(1848, i)} rutinas &middot; comentado "
+                          f"al <b>45,4 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the 35 tunes give the same PSG writes as openMSX on "
+               "every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador; las 35 m&uacute;sicas dan las mismas "
+               "escrituras al PSG que openMSX en todos los cuadros.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -4495,6 +4538,7 @@ GRUPOS = [
     dict(id="konami-disco", titulo=dict(en="Konami on disk", es="Konami en disquete")),
     dict(id="konami-otros", titulo=dict(en="Konami, published by others",
                                         es="Konami, publicados por otros")),
+    dict(id="compile", titulo=dict(en="Compile", es="Compile")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5419,6 +5463,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="golvellius-publicado", clave="golvellius",
+         clase="nuevo", fecha="2026-12-01T21:00:00+01:00",
+         enlace="https://antxiko.github.io/Golvellius-disassembly/",
+         titulo=dict(en="Golvellius, taken apart: the first Compile game in the series",
+                     es="Golvellius, desmontado: el primer Compile de la serie"),
+         resumen=dict(
+             en="Compile's 1987 action adventure for the MSX, its 128 KB MegaROM rebuilt byte for byte and commented to "
+                "45.4%. The 144-screen world and the 11 caves painted from the ROM, the enemies and the eight bosses "
+                "played in GIF, the 35 tunes from its own engine checked against openMSX, every text translated, and "
+                "the secrets from the code: ten words on the title that change Kelesis's face, a sound test hidden "
+                "on the first screen and the 73 hidden entrances.",
+             es="La aventura de acción de Compile de 1987 para MSX, su MegaROM de 128 KB rehecho byte a byte y comentado "
+                "al 45,4 %. El mundo de 144 pantallas y las 11 cuevas pintados desde la ROM, los enemigos y los ocho "
+                "jefes jugados en GIF, las 35 músicas de su propio motor cotejadas con openMSX, todos los textos "
+                "traducidos y los secretos sacados del código: diez palabras en el título que cambian la cara de "
+                "Kelesis, una prueba de sonido escondida en la primera pantalla y las 73 entradas escondidas.")),
     dict(id="sdsnatcher-caras-escenas", clave="sdsnatcher",
          clase="actualiza", fecha="2026-11-30T14:16:00+01:00",
          enlace="https://antxiko.github.io/SDSnatcher-disassembly/",
