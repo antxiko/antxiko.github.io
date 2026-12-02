@@ -3357,6 +3357,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cagliostro",
+        grupo="toho",
+        titulo="Lupin III - Cagliostro no Shiro",
+        anio=1987,
+        repo="https://github.com/antxiko/LupinCagliostro-disassembly",
+        web="https://antxiko.github.io/LupinCagliostro-disassembly/",
+        meta=dict(
+            en="Toho &middot; MSX2 &middot; 128 KB MegaROM (ASCII 8 KB)",
+            es="Toho &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 8 KB)",
+        ),
+        claim=dict(
+            en="Lupin breaks into Cagliostro&rsquo;s castle to rescue Clarisse: seven stages, from the castle to "
+               "the clock tower, with the Count waiting at the top. The 7 stages built room by room by the "
+               "game&rsquo;s own routines, its enemies, the Count and Clarisse played in GIF, the 8 songs identical "
+               "to openMSX frame by frame, the texts and the French ending translated, every graphic in the ROM, and "
+               "the secrets: the <b>AHO</b> and <b>BAKA</b> passwords that reboot the computer, the one that makes "
+               "Lupin invincible and how every password is made.",
+            es="Lupin entra en el castillo de Cagliostro a rescatar a Clarisse: siete fases, del castillo a la torre "
+               "del reloj, con el Conde esperando arriba. Las 7 fases montadas habitaci&oacute;n a habitaci&oacute;n "
+               "por las propias rutinas del juego, sus enemigos, el Conde y Clarisse jugados en GIF, las 8 "
+               "m&uacute;sicas id&eacute;nticas a openMSX cuadro a cuadro, los textos y el final en franc&eacute;s "
+               "traducidos, todos los gr&aacute;ficos de la ROM y los secretos: las contrase&ntilde;as <b>AHO</b> y "
+               "<b>BAKA</b> que reinician el ordenador, la que hace invencible a Lupin y c&oacute;mo se fabrica cada "
+               "contrase&ntilde;a.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(23395, i)} of code, {cif(107677, i)} of data "
+                          f"&middot; {cif(1410, i)} routines &middot; commented "
+                          f"to <b>44.2%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(23395, i)} de c&oacute;digo, {cif(107677, i)} de datos "
+                          f"&middot; {cif(1410, i)} rutinas &middot; comentado "
+                          f"al <b>44,2 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its first room is byte for byte the game&rsquo;s VRAM and its "
+               "8 songs match openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; su primera habitaci&oacute;n es byte a byte la VRAM "
+               "del juego y sus 8 m&uacute;sicas coinciden con openMSX.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -4661,6 +4706,7 @@ GRUPOS = [
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
+    dict(id="toho", titulo=dict(en="Toho", es="Toho")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5585,6 +5631,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cagliostro-publicado", clave="cagliostro",
+         clase="nuevo", fecha="2026-12-02T23:30:00+01:00",
+         enlace="https://antxiko.github.io/LupinCagliostro-disassembly/",
+         titulo=dict(en="Lupin III - Cagliostro no Shiro, taken apart: the first Toho game in the series",
+                     es="Lupin III - Cagliostro no Shiro, desmontado: el primer Toho de la serie"),
+         resumen=dict(
+             en="Toho's 1987 Lupin III game for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to "
+                "44.2%. The 7 stages built room by room by the game's own routines, the enemies, the Count and "
+                "Clarisse played in GIF, the 8 songs from its own engine identical to openMSX frame by frame, the "
+                "texts and the French ending translated, every graphic in the ROM, and the secrets from the code: two "
+                "passwords that reboot the computer, one that makes Lupin invincible, and how every password is made.",
+             es="El Lupin III de Toho de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al "
+                "44,2 %. Las 7 fases montadas habitación a habitación por las propias rutinas del juego, los enemigos, "
+                "el Conde y Clarisse jugados en GIF, las 8 músicas de su propio motor idénticas a openMSX cuadro a "
+                "cuadro, los textos y el final en francés traducidos, todos los gráficos de la ROM y los secretos "
+                "sacados del código: dos contraseñas que reinician el ordenador, una que hace invencible a Lupin y "
+                "cómo se fabrica cada contraseña.")),
     dict(id="malaya-publicado", clave="malaya",
          clase="nuevo", fecha="2026-12-02T23:00:00+01:00",
          enlace="https://antxiko.github.io/MalayaNoHihou-disassembly/",

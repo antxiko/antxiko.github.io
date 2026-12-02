@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 115 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 116 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-02T23:00:00+01:00</updated>
+  <updated>2026-12-02T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/cagliostro-publicado</id>
+    <title>Lupin III - Cagliostro no Shiro, desmontado: el primer Toho de la serie</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LupinCagliostro-disassembly/"/>
+    <published>2026-12-02T23:30:00+01:00</published>
+    <updated>2026-12-02T23:30:00+01:00</updated>
+    <summary type="text">El Lupin III de Toho de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 44,2 %. Las 7 fases montadas habitación a habitación por las propias rutinas del juego, los enemigos, el Conde y Clarisse jugados en GIF, las 8 músicas de su propio motor idénticas a openMSX cuadro a cuadro, los textos y el final en francés traducidos, todos los gráficos de la ROM y los secretos sacados del código: dos contraseñas que reinician el ordenador, una que hace invencible a Lupin y cómo se fabrica cada contraseña.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/malaya-publicado</id>
     <title>Malaya no Hihou, desmontado: el primer Pony Canyon de la serie</title>
@@ -159,13 +167,5 @@
     <published>2026-11-27T17:24:43+01:00</published>
     <updated>2026-11-27T17:24:43+01:00</updated>
     <summary type="text">Konami's Boxing, Konami's Tennis, Billiards, Hyper Olympic 1 e Hyper Sports 2 en un disco (1988, RA007): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Konami desactivó sus propias trampas anticopia para que corran en RAM y convirtió Billiards en Video Hustler con un menú para teclado. El título, el menú y las 14 músicas SCC, cotejados con openMSX.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/f1spirit3d-dibujos-limpios</id>
-    <title>F-1 Spirit 3D Special: las imágenes de la memoria de vídeo, arregladas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/THE-PICTURES.html"/>
-    <published>2026-11-27T10:08:20+01:00</published>
-    <updated>2026-11-27T10:08:20+01:00</updated>
-    <summary type="text">Las cuatro páginas de la memoria de vídeo de nueve pantallas, ahora solo con lo que escribe el programa de cada una: cada byte lleva el cuadro en que se escribió, y los restos de pantallas anteriores salen en negro. El coche en SCREEN 12 del título se pinta como YJK. Título, disco de apertura, menús, carrocerías, ajustes, carrera, boxes, podio y fin de temporada.</summary>
   </entry>
 </feed>
