@@ -3402,6 +3402,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="babylon",
+        grupo="toho",
+        titulo="Lupin III - Babylon no Ougon Densetsu",
+        anio=1988,
+        repo="https://github.com/antxiko/LupinBabylon-disassembly",
+        web="https://antxiko.github.io/LupinBabylon-disassembly/",
+        meta=dict(
+            en="Toho &middot; MSX2 &middot; 128 KB MegaROM (ASCII 8 KB)",
+            es="Toho &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 8 KB)",
+        ),
+        claim=dict(
+            en="A woman from Babylon who came with Halley&rsquo;s comet asks Lupin for the seven Rosetta stones: "
+               "seven stages through the city, the desert, the caves and the ruins of Babylon. The stages drawn room "
+               "by room from the ROM, the enemies played in GIF with our own emulator, the 14 songs identical to "
+               "openMSX frame by frame, every text translated, every graphic in the ROM, and the secrets: the "
+               "<b>SETDMODE</b> pause code for endless lives, the stage you pick on the keyboard when continuing, "
+               "the roulette and the two bonus games.",
+            es="Una mujer venida de Babilonia con el cometa Halley le pide a Lupin las siete Rosetas: siete fases por "
+               "la ciudad, el desierto, las cuevas y las ruinas de Babilonia. Las fases dibujadas habitaci&oacute;n a "
+               "habitaci&oacute;n desde la ROM, los enemigos jugados en GIF con nuestro emulador, las 14 "
+               "m&uacute;sicas id&eacute;nticas a openMSX cuadro a cuadro, todos los textos traducidos, todos los "
+               "gr&aacute;ficos de la ROM y los secretos: la clave <b>SETDMODE</b> de la pausa (vidas sin fin), la "
+               "fase que se elige con el teclado al continuar, la ruleta y los dos juegos de premio.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(15176, i)} of code, {cif(115896, i)} of data "
+                          f"&middot; {cif(732, i)} routines &middot; commented "
+                          f"to <b>55.1%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(15176, i)} de c&oacute;digo, {cif(115896, i)} de datos "
+                          f"&middot; {cif(732, i)} rutinas &middot; comentado "
+                          f"al <b>55,1 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its first room and Lupin are byte for byte the game&rsquo;s "
+               "VRAM, the pause code is checked in the running game and its 14 songs match openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; su primera habitaci&oacute;n y Lupin son byte a "
+               "byte la VRAM del juego, la clave de la pausa est&aacute; comprobada en el juego ejecutado y sus 14 "
+               "m&uacute;sicas coinciden con openMSX.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -5631,6 +5676,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="babylon-publicado", clave="babylon",
+         clase="nuevo", fecha="2026-12-02T23:55:00+01:00",
+         enlace="https://antxiko.github.io/LupinBabylon-disassembly/",
+         titulo=dict(en="Lupin III - Babylon no Ougon Densetsu, taken apart: the second Toho Lupin",
+                     es="Lupin III - Babylon no Ougon Densetsu, desmontado: el segundo Lupin de Toho"),
+         resumen=dict(
+             en="Toho's 1988 Lupin III game for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to "
+                "55.1%. The 7 stages drawn room by room from the ROM with their enemies and treasures, the enemies "
+                "played in GIF with our own emulator, the 14 songs from its own engine identical to openMSX frame by "
+                "frame, every text of the woman from Babylon translated, every graphic in the ROM, and the secrets "
+                "from the code, checked in the running game: the SETDMODE pause code for endless lives and the stage "
+                "you choose on the keyboard when continuing.",
+             es="El Lupin III de Toho de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al "
+                "55,1 %. Las 7 fases dibujadas habitación a habitación desde la ROM con sus enemigos y tesoros, los "
+                "enemigos jugados en GIF con nuestro emulador, las 14 músicas de su propio motor idénticas a openMSX "
+                "cuadro a cuadro, todos los textos de la mujer de Babilonia traducidos, todos los gráficos de la ROM "
+                "y los secretos sacados del código y comprobados en el juego ejecutado: la clave SETDMODE de la pausa "
+                "(vidas sin fin) y la fase que se elige con el teclado al continuar.")),
     dict(id="cagliostro-publicado", clave="cagliostro",
          clase="nuevo", fecha="2026-12-02T23:30:00+01:00",
          enlace="https://antxiko.github.io/LupinCagliostro-disassembly/",

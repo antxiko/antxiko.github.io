@@ -261,7 +261,7 @@ class TestPortada(unittest.TestCase):
         pony = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "pony-canyon"}
         self.assertEqual(pony, {"malaya"})
         toho = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toho"}
-        self.assertEqual(toho, {"cagliostro"})
+        self.assertEqual(toho, {"cagliostro", "babylon"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
         self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho)
