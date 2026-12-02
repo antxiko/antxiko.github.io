@@ -17,6 +17,14 @@
     <summary type="text">Gibson's body, Harry and Mika wounded, Random Hajile and the map of Sid Garden laid over Moscow's depend on what the game has loaded before, so they are now drawn by playing the scene as the game does: the script's flags, the area's entry, the scripts that come first (the door loads Gibson's body) and the event run by the game's own interpreter. All 25 faces are on the page.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/alcazar-musicas</id>
+    <title>Alcazar: the two tunes in MP3</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/THE-SOUND.html"/>
+    <published>2026-12-02T14:57:12+01:00</published>
+    <updated>2026-12-02T14:57:12+01:00</updated>
+    <summary type="text">The kingdom map and the throne, played by the cartridge itself and checked against openMSX write by write: 0 frames different. The map tune goes up a step every pass and takes eight to repeat.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/alcazar-publicado</id>
     <title>Alcazar - The Forgotten Fortress: the commented disassembly</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/"/>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/AleHop-disassembly/"/>
     <published>2026-11-26T13:36:24+01:00</published>
     <updated>2026-11-26T13:36:24+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/stardust-paginas</id>
-    <title>Stardust: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Stardust-MSX-disassembly/"/>
-    <published>2026-11-26T13:36:21+01:00</published>
-    <updated>2026-11-26T13:36:21+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>

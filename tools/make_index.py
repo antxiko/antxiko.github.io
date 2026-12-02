@@ -5556,6 +5556,16 @@ NOVEDADES = [
                 "dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el "
                 "juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el "
                 "cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.")),
+    dict(id="alcazar-musicas", clave="alcazar",
+         clase="actualiza", fecha="2026-12-02T14:57:12+01:00",
+         enlace="https://antxiko.github.io/Alcazar-disassembly/THE-SOUND.html",
+         titulo=dict(en="Alcazar: the two tunes in MP3",
+                     es="Alcazar: las dos músicas en MP3"),
+         resumen=dict(
+             en="The kingdom map and the throne, played by the cartridge itself and checked against openMSX write by "
+                "write: 0 frames different. The map tune goes up a step every pass and takes eight to repeat.",
+             es="El mapa del reino y el trono, tocadas por el propio cartucho y cotejadas con openMSX escritura a "
+                "escritura: 0 cuadros distintos. La del mapa sube un escalón en cada vuelta y tarda ocho en repetirse.")),
     dict(id="alcazar-publicado", clave="alcazar",
          clase="nuevo", fecha="2026-12-02T14:39:55+01:00",
          enlace="https://antxiko.github.io/Alcazar-disassembly/",
