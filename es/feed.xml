@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 114 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 115 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-02T18:00:00+01:00</updated>
+  <updated>2026-12-02T23:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/malaya-publicado</id>
+    <title>Malaya no Hihou, desmontado: el primer Pony Canyon de la serie</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/"/>
+    <published>2026-12-02T23:00:00+01:00</published>
+    <updated>2026-12-02T23:00:00+01:00</updated>
+    <summary type="text">La aventura de Pony Canyon de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 40,7 %. Las 508 pantallas del mundo montadas por las propias rutinas del juego, los enemigos y jefes jugados en GIF, las 10 canciones de su propio motor idénticas a openMSX cuadro a cuadro, los 92 mensajes y el final traducidos, y los secretos sacados del código: la contraseña DEBUG, la prueba de músicas y un selector de pantallas escondido. Y una firma en la ROM que no está en los créditos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/sdsnatcher-cinco-caras</id>
     <title>SD Snatcher: los cinco cuadros que faltaban, jugando la escena entera</title>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Colt36-disassembly/"/>
     <published>2026-11-26T13:36:28+01:00</published>
     <updated>2026-11-26T13:36:28+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/alehop-paginas</id>
-    <title>Ale Hop!: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AleHop-disassembly/"/>
-    <published>2026-11-26T13:36:24+01:00</published>
-    <updated>2026-11-26T13:36:24+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>

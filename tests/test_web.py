@@ -233,7 +233,8 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "msx-exclusive", "ports", "casio"])
+                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "pony-canyon", "msx-exclusive", "ports",
+                          "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
                      for g in mi.GRUPOS}
@@ -257,9 +258,11 @@ class TestPortada(unittest.TestCase):
         capcom = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Capcom")}
         self.assertEqual(por_grupo["capcom"], capcom)
         self.assertIn("higemaru", capcom)
+        pony = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "pony-canyon"}
+        self.assertEqual(pony, {"malaya"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi

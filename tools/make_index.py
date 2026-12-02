@@ -3315,6 +3315,48 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="malaya",
+        grupo="pony-canyon",
+        titulo="Malaya no Hihou",
+        anio=1988,
+        repo="https://github.com/antxiko/MalayaNoHihou-disassembly",
+        web="https://antxiko.github.io/MalayaNoHihou-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB MegaROM (ASCII 16 KB)",
+            es="Pony Canyon &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 16 KB)",
+        ),
+        claim=dict(
+            en="An adventurer, a magic sword and a cursed temple on top of the mountain: <b>the treasure of "
+               "Malaya</b>. The 508 screens of the world built by the game&rsquo;s own routines, the enemies and "
+               "bosses played in GIF, its 10 songs identical to openMSX frame by frame, the 92 messages and the "
+               "ending translated, every graphic in the ROM, and the secrets: the <b>DEBUG</b> password, the music "
+               "test and a hidden <b>screen selector</b>.",
+            es="Un aventurero, una espada m&aacute;gica y un templo maldito en lo alto de la monta&ntilde;a: "
+               "<b>el tesoro de Malaya</b>. Las 508 pantallas del mundo montadas por las propias rutinas del juego, "
+               "los enemigos y jefes jugados en GIF, sus 10 canciones id&eacute;nticas a openMSX cuadro a cuadro, "
+               "los 92 mensajes y el final traducidos, todos los gr&aacute;ficos de la ROM y los secretos: la "
+               "contrase&ntilde;a <b>DEBUG</b>, la prueba de m&uacute;sicas y un <b>selector de pantallas</b> "
+               "escondido.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(24727, i)} of code, {cif(106345, i)} of data "
+                          f"&middot; {cif(1618, i)} routines &middot; commented "
+                          f"to <b>40.7%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(24727, i)} de c&oacute;digo, {cif(106345, i)} de datos "
+                          f"&middot; {cif(1618, i)} rutinas &middot; comentado "
+                          f"al <b>40,7 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its screens and its 10 songs match openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; sus pantallas y sus 10 canciones coinciden con "
+               "openMSX.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -4618,6 +4660,7 @@ GRUPOS = [
                                         es="Konami, publicados por otros")),
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
+    dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5542,6 +5585,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="malaya-publicado", clave="malaya",
+         clase="nuevo", fecha="2026-12-02T23:00:00+01:00",
+         enlace="https://antxiko.github.io/MalayaNoHihou-disassembly/",
+         titulo=dict(en="Malaya no Hihou, taken apart: the first Pony Canyon game in the series",
+                     es="Malaya no Hihou, desmontado: el primer Pony Canyon de la serie"),
+         resumen=dict(
+             en="Pony Canyon's 1988 adventure for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to "
+                "40.7%. The 508 screens of the world built by the game's own routines, the enemies and bosses played in "
+                "GIF, the 10 songs from its own engine identical to openMSX frame by frame, the 92 messages and the "
+                "ending translated, and the secrets from the code: the DEBUG password, the music test and a hidden "
+                "screen selector. Plus a signature in the ROM that is not in the credits.",
+             es="La aventura de Pony Canyon de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al "
+                "40,7 %. Las 508 pantallas del mundo montadas por las propias rutinas del juego, los enemigos y jefes "
+                "jugados en GIF, las 10 canciones de su propio motor idénticas a openMSX cuadro a cuadro, los 92 "
+                "mensajes y el final traducidos, y los secretos sacados del código: la contraseña DEBUG, la prueba de "
+                "músicas y un selector de pantallas escondido. Y una firma en la ROM que no está en los créditos.")),
     dict(id="sdsnatcher-cinco-caras", clave="sdsnatcher",
          clase="actualiza", fecha="2026-12-02T18:00:00+01:00",
          enlace="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html",
