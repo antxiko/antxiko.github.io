@@ -3272,6 +3272,49 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="higemaru",
+        grupo="capcom",
+        titulo="Higemaru Makaijima",
+        anio=1987,
+        repo="https://github.com/antxiko/HigemaruMakaijima-disassembly",
+        web="https://antxiko.github.io/HigemaruMakaijima-disassembly/",
+        meta=dict(
+            en="Capcom &middot; MSX2 &middot; 128 KB MegaROM (ASCII 16 KB)",
+            es="Capcom &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 16 KB)",
+        ),
+        claim=dict(
+            en="Higemaru sails a sea of <b>seven islands</b> after Captain Beard&rsquo;s treasure, throwing "
+               "barrels at their bosses. The sea, the islands, the hidden island and the pirate ships painted "
+               "from the ROM and identical to what the game builds, the <b>ten bosses</b> and the enemies played "
+               "in GIF, 17 tunes from its own engine, the 25 messages translated, and the secrets: the "
+               "<b>earthquake</b> that raises a new island, the <b>STOP + SELECT</b> reset and the two endings.",
+            es="Higemaru navega un mar de <b>siete islas</b> tras el tesoro del capit&aacute;n Beard, lanzando "
+               "barriles a sus jefes. El mar, las islas, la isla escondida y los barcos piratas pintados desde la "
+               "ROM e id&eacute;nticos a lo que monta el juego, los <b>diez jefes</b> y los enemigos jugados en "
+               "GIF, 17 m&uacute;sicas de su propio motor, los 25 mensajes traducidos y los secretos: el "
+               "<b>temblor</b> que hace salir una isla nueva, el reinicio de <b>STOP + SELECT</b> y los dos "
+               "finales.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(28706, i)} of code, {cif(102366, i)} of data "
+                          f"&middot; {cif(1811, i)} routines &middot; commented "
+                          f"to <b>44.8%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(28706, i)} de c&oacute;digo, {cif(102366, i)} de datos "
+                          f"&middot; {cif(1811, i)} rutinas &middot; comentado "
+                          f"al <b>44,8 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; 16 of the 17 tunes give the same PSG writes as openMSX on "
+               "every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador; 16 de las 17 m&uacute;sicas dan las mismas "
+               "escrituras al PSG que openMSX en todos los cuadros.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -4539,6 +4582,7 @@ GRUPOS = [
     dict(id="konami-otros", titulo=dict(en="Konami, published by others",
                                         es="Konami, publicados por otros")),
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
+    dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5463,6 +5507,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="higemaru-publicado", clave="higemaru",
+         clase="nuevo", fecha="2026-12-02T12:00:00+01:00",
+         enlace="https://antxiko.github.io/HigemaruMakaijima-disassembly/",
+         titulo=dict(en="Higemaru Makaijima, taken apart: the first Capcom game in the series",
+                     es="Higemaru Makaijima, desmontado: el primer Capcom de la serie"),
+         resumen=dict(
+             en="Capcom's 1987 sea adventure for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to "
+                "44.8%. The sea, the seven islands, the hidden island and the pirate ships painted from the ROM, the ten "
+                "bosses, the enemies and Higemaru played in GIF, the 17 tunes from its own engine checked against "
+                "openMSX, the 25 messages translated, and the secrets from the code: the earthquake that raises a new "
+                "island, the STOP + SELECT reset and the two endings.",
+             es="La aventura marinera de Capcom de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado "
+                "al 44,8 %. El mar, las siete islas, la isla escondida y los barcos piratas pintados desde la ROM, los "
+                "diez jefes, los enemigos y Higemaru jugados en GIF, las 17 músicas de su propio motor cotejadas con "
+                "openMSX, los 25 mensajes traducidos y los secretos sacados del código: el temblor que hace salir una "
+                "isla nueva, el reinicio de STOP + SELECT y los dos finales.")),
     dict(id="golvellius-fallos-titulo", clave="golvellius",
          clase="actualiza", fecha="2026-12-01T23:30:00+01:00",
          enlace="https://antxiko.github.io/Golvellius-disassembly/SECRETS.html",
