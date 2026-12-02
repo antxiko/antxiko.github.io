@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 113 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 114 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
@@ -15,6 +15,14 @@
     <published>2026-12-02T18:00:00+01:00</published>
     <updated>2026-12-02T18:00:00+01:00</updated>
     <summary type="text">El cadáver de Gibson, Harry y Mika heridos, Random Hajile y el mapa de Sid Garden sobre el de Moscú dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/alcazar-publicado</id>
+    <title>Alcazar - The Forgotten Fortress: el desensamblado comentado</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/"/>
+    <published>2026-12-02T14:39:55+01:00</published>
+    <updated>2026-12-02T14:39:55+01:00</updated>
+    <summary type="text">El cartucho de Activision de 1985, reensamblado byte a byte y comentado al 40,1 %. No llama nunca a la BIOS, juega entero dentro de la interrupción y traduce al AY órdenes de sonido del SN76489. Cuatro reinos, siete demonios, cada sprite con quién lo pone y un nivel sin balsa.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/higemaru-publicado</id>
@@ -159,13 +167,5 @@
     <published>2026-11-26T13:36:21+01:00</published>
     <updated>2026-11-26T13:36:21+01:00</updated>
     <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/elevatoraction-sg-sprites-musica</id>
-    <title>Elevator Action (SG-1000): los sprites y la música con tu ROM</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ElevatorAction-SG1000-disassembly/THE-MUSIC.html"/>
-    <published>2026-11-26T13:34:51+01:00</published>
-    <updated>2026-11-26T13:34:51+01:00</updated>
-    <summary type="text">make sprites pinta los 64 dibujos de sprite y un GIF por animación; make musica ejecuta el motor de sonido de la ROM con un SN76489 emulado y guarda las 28 piezas en MP3. No se publica nada: sale en tu máquina. Y corregido: lo que parecía el fogonazo del arma es el documento en la mano del agente, con un 500 parpadeando encima.</summary>
   </entry>
 </feed>

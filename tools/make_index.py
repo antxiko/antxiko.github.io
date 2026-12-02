@@ -3426,6 +3426,41 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="alcazar",
+        grupo="ports",
+        titulo="Alcazar - The Forgotten Fortress",
+        anio=1985,
+        repo="https://github.com/antxiko/Alcazar-disassembly",
+        web="https://antxiko.github.io/Alcazar-disassembly/",
+        meta=dict(
+            en="Activision / Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision / Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="An explorer crosses a kingdom of castles to sit on the Alcazar's throne. The game <b>never calls the "
+               "BIOS</b>, keeps the VDP registers in its own header and plays sound effects written for the "
+               "<b>SN76489</b>, translating them to the MSX's AY as they sound. Seven demons, eleven objects and four "
+               "kingdoms, all of it run from the ROM and checked against openMSX.",
+            es="Un explorador cruza un reino de castillos para sentarse en el trono del Alcázar. El juego <b>no llama "
+               "nunca a la BIOS</b>, guarda los registros del VDP en su propia cabecera y toca efectos escritos para el "
+               "<b>SN76489</b>, que traduce al AY del MSX mientras suenan. Siete demonios, once objetos y cuatro reinos, "
+               "todo ejecutando la ROM y cotejado con openMSX.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9449, i)} of code, {cif(6935, i)} of data "
+                          f"&middot; {cif(542, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9449, i)} de código, {cif(6935, i)} de datos "
+                          f"&middot; {cif(542, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(en=None, es=None),
+    ),
+    dict(
         clave="pitfall",
         grupo="ports",
         titulo="Pitfall!",
@@ -5521,6 +5556,18 @@ NOVEDADES = [
                 "dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el "
                 "juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el "
                 "cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.")),
+    dict(id="alcazar-publicado", clave="alcazar",
+         clase="nuevo", fecha="2026-12-02T14:39:55+01:00",
+         enlace="https://antxiko.github.io/Alcazar-disassembly/",
+         titulo=dict(en="Alcazar - The Forgotten Fortress: the commented disassembly",
+                     es="Alcazar - The Forgotten Fortress: el desensamblado comentado"),
+         resumen=dict(
+             en="Activision's 1985 cartridge, reassembled byte for byte and commented to 40.1%. It never calls the BIOS, "
+                "runs the whole game inside the interrupt and translates SN76489 sound commands to the AY. Four kingdoms, "
+                "seven demons, every sprite with who draws it, and a level with no raft.",
+             es="El cartucho de Activision de 1985, reensamblado byte a byte y comentado al 40,1 %. No llama nunca a la "
+                "BIOS, juega entero dentro de la interrupción y traduce al AY órdenes de sonido del SN76489. Cuatro "
+                "reinos, siete demonios, cada sprite con quién lo pone y un nivel sin balsa.")),
     dict(id="higemaru-publicado", clave="higemaru",
          clase="nuevo", fecha="2026-12-02T12:00:00+01:00",
          enlace="https://antxiko.github.io/HigemaruMakaijima-disassembly/",
