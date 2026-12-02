@@ -17,6 +17,14 @@
     <summary type="text">Pony Canyon's 1988 adventure for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to 40.7%. The 508 screens of the world built by the game's own routines, the enemies and bosses played in GIF, the 10 songs from its own engine identical to openMSX frame by frame, the 92 messages and the ending translated, and the secrets from the code: the DEBUG password, the music test and a hidden screen selector. Plus a signature in the ROM that is not in the credits.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/malaya-el-mapa</id>
+    <title>Malaya no Hihou: the map redone, in 5 stages, with its areas and doors</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
+    <published>2026-12-02T18:28:23+01:00</published>
+    <updated>2026-12-02T18:28:23+01:00</updated>
+    <summary type="text">The old map was the world list ten by ten. Now it is walked as the game walks it: 605 positions, 484 screens, edges crossed by their tiles' collision (walls, ladders, the jump with and without boots), doors to their labels, and the 5 stages each great door closes (STAGE n CLEAR). One diagram per stage, each area drawn in its shape and named from what its villagers say. On the way, a correction: the 29 'screens with broken objects' in Curiosities were gaps in the list that also serve as door labels; the game never enters them.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/sdsnatcher-cinco-caras</id>
     <title>SD Snatcher: the five pictures that were missing, with the whole scene played</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html"/>
@@ -158,14 +166,6 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit-disassembly/"/>
     <published>2026-11-26T13:38:24+01:00</published>
     <updated>2026-11-26T13:38:24+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/colt36-paginas</id>
-    <title>Colt 36: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Colt36-disassembly/"/>
-    <published>2026-11-26T13:36:28+01:00</published>
-    <updated>2026-11-26T13:36:28+01:00</updated>
     <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>

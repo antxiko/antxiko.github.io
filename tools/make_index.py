@@ -3327,12 +3327,12 @@ DESENSAMBLADOS = [
         ),
         claim=dict(
             en="An adventurer, a magic sword and a cursed temple on top of the mountain: <b>the treasure of "
-               "Malaya</b>. The 508 screens of the world built by the game&rsquo;s own routines, the enemies and "
+               "Malaya</b>. The 484 screens of the world built by the game&rsquo;s own routines, the enemies and "
                "bosses played in GIF, its 10 songs identical to openMSX frame by frame, the 92 messages and the "
                "ending translated, every graphic in the ROM, and the secrets: the <b>DEBUG</b> password, the music "
                "test and a hidden <b>screen selector</b>.",
             es="Un aventurero, una espada m&aacute;gica y un templo maldito en lo alto de la monta&ntilde;a: "
-               "<b>el tesoro de Malaya</b>. Las 508 pantallas del mundo montadas por las propias rutinas del juego, "
+               "<b>el tesoro de Malaya</b>. Las 484 pantallas del mundo montadas por las propias rutinas del juego, "
                "los enemigos y jefes jugados en GIF, sus 10 canciones id&eacute;nticas a openMSX cuadro a cuadro, "
                "los 92 mensajes y el final traducidos, todos los gr&aacute;ficos de la ROM y los secretos: la "
                "contrase&ntilde;a <b>DEBUG</b>, la prueba de m&uacute;sicas y un <b>selector de pantallas</b> "
@@ -5601,6 +5601,24 @@ NOVEDADES = [
                 "jugados en GIF, las 10 canciones de su propio motor idénticas a openMSX cuadro a cuadro, los 92 "
                 "mensajes y el final traducidos, y los secretos sacados del código: la contraseña DEBUG, la prueba de "
                 "músicas y un selector de pantallas escondido. Y una firma en la ROM que no está en los créditos.")),
+    dict(id="malaya-el-mapa", clave="malaya",
+         clase="actualiza", fecha="2026-12-02T18:28:23+01:00",
+         enlace="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html",
+         titulo=dict(en="Malaya no Hihou: the map redone, in 5 stages, with its areas and doors",
+                     es="Malaya no Hihou: el mapa rehecho, en 5 fases, con sus zonas y puertas"),
+         resumen=dict(
+             en="The old map was the world list ten by ten. Now it is walked as the game walks it: 605 positions, 484 "
+                "screens, edges crossed by their tiles' collision (walls, ladders, the jump with and without boots), "
+                "doors to their labels, and the 5 stages each great door closes (STAGE n CLEAR). One diagram per "
+                "stage, each area drawn in its shape and named from what its villagers say. On the way, a "
+                "correction: the 29 'screens with broken objects' in Curiosities were gaps in the list that also "
+                "serve as door labels; the game never enters them.",
+             es="El mapa de antes era la lista del mundo de diez en diez. Ahora se recorre como lo recorre el juego: "
+                "605 posiciones, 484 pantallas, bordes que se cruzan según el choque de sus casillas (paredes, "
+                "escaleras, el salto con y sin botas), puertas a su etiqueta y las 5 fases que cierra cada puerta "
+                "grande (STAGE n CLEAR). Un esquema por fase, cada zona dibujada a su forma y con el nombre que le "
+                "dan sus vecinos. De paso, una corrección: las 29 «pantallas con objetos rotos» de Curiosidades eran "
+                "huecos de la lista que hacen también de etiqueta de las puertas; el juego no entra nunca.")),
     dict(id="sdsnatcher-cinco-caras", clave="sdsnatcher",
          clase="actualiza", fecha="2026-12-02T18:00:00+01:00",
          enlace="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html",
