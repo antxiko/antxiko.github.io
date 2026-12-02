@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-02T12:00:00+01:00</updated>
+  <updated>2026-12-02T18:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/sdsnatcher-cinco-caras</id>
+    <title>SD Snatcher: los cinco cuadros que faltaban, jugando la escena entera</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html"/>
+    <published>2026-12-02T18:00:00+01:00</published>
+    <updated>2026-12-02T18:00:00+01:00</updated>
+    <summary type="text">El cadáver de Gibson, Harry y Mika heridos, Random Hajile y el mapa de Sid Garden sobre el de Moscú dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/higemaru-publicado</id>
     <title>Higemaru Makaijima, desmontado: el primer Capcom de la serie</title>
@@ -159,13 +167,5 @@
     <published>2026-11-26T13:34:51+01:00</published>
     <updated>2026-11-26T13:34:51+01:00</updated>
     <summary type="text">make sprites pinta los 64 dibujos de sprite y un GIF por animación; make musica ejecuta el motor de sonido de la ROM con un SN76489 emulado y guarda las 28 piezas en MP3. No se publica nada: sale en tu máquina. Y corregido: lo que parecía el fogonazo del arma es el documento en la mano del agente, con un 500 parpadeando encima.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pitfall-paginas</id>
-    <title>Pitfall!: la web en tres bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pitfall-MSX-disassembly/"/>
-    <published>2026-11-26T13:30:28+01:00</published>
-    <updated>2026-11-26T13:30:28+01:00</updated>
-    <summary type="text">Las páginas se reordenan: primero el juego, después las curiosidades y al final lo de por dentro. Las imágenes que estaban en la portada tienen ya su página, y la portada se queda con las cifras y la lista de páginas. Las direcciones de antes llevan a las páginas nuevas.</summary>
   </entry>
 </feed>

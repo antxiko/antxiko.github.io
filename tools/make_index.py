@@ -5507,6 +5507,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sdsnatcher-cinco-caras", clave="sdsnatcher",
+         clase="actualiza", fecha="2026-12-02T18:00:00+01:00",
+         enlace="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html",
+         titulo=dict(en="SD Snatcher: the five pictures that were missing, with the whole scene played",
+                     es="SD Snatcher: los cinco cuadros que faltaban, jugando la escena entera"),
+         resumen=dict(
+             en="Gibson's body, Harry and Mika wounded, Random Hajile and the map of Sid Garden laid over Moscow's "
+                "depend on what the game has loaded before, so they are now drawn by playing the scene as the game "
+                "does: the script's flags, the area's entry, the scripts that come first (the door loads Gibson's "
+                "body) and the event run by the game's own interpreter. All 25 faces are on the page.",
+             es="El cadáver de Gibson, Harry y Mika heridos, Random Hajile y el mapa de Sid Garden sobre el de Moscú "
+                "dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el "
+                "juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el "
+                "cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.")),
     dict(id="higemaru-publicado", clave="higemaru",
          clase="nuevo", fecha="2026-12-02T12:00:00+01:00",
          enlace="https://antxiko.github.io/HigemaruMakaijima-disassembly/",
