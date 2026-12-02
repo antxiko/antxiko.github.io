@@ -5601,6 +5601,40 @@ NOVEDADES = [
                 "jugados en GIF, las 10 canciones de su propio motor idénticas a openMSX cuadro a cuadro, los 92 "
                 "mensajes y el final traducidos, y los secretos sacados del código: la contraseña DEBUG, la prueba de "
                 "músicas y un selector de pantallas escondido. Y una firma en la ROM que no está en los créditos.")),
+    dict(id="higemaru-mapas-reales", clave="higemaru",
+         clase="actualiza", fecha="2026-12-02T18:48:02+01:00",
+         enlace="https://antxiko.github.io/HigemaruMakaijima-disassembly/THE-MAPS.html",
+         titulo=dict(en="Higemaru Makaijima: the maps at full resolution",
+                     es="Higemaru Makaijima: los mapas a resolución real"),
+         resumen=dict(
+             en="The islands and the sea are still shown at a quarter on the page, now without blurring, and clicking "
+                "any of them opens it at 1:1 (one screen, 256 x 240) instead of at half size. The sea, before and "
+                "after the earthquake, now has its full-size version too.",
+             es="Las islas y el mar se siguen viendo a un cuarto en la página, ahora sin difuminar, y pinchando en "
+                "cualquiera se abre a 1:1 (una pantalla, 256 x 240) en vez de a la mitad. El mar, antes y después del "
+                "temblor, también tiene ya su versión a tamaño real.")),
+    dict(id="malaya-mapa-real", clave="malaya",
+         clase="actualiza", fecha="2026-12-02T18:46:05+01:00",
+         enlace="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html",
+         titulo=dict(en="Malaya no Hihou: the map at full resolution",
+                     es="Malaya no Hihou: el mapa a resolución real"),
+         resumen=dict(
+             en="Every picture on the map page now comes in two: a scaled-down one to look at and, by clicking it, "
+                "the real one at 1:1, each screen at 256 x 144, with no filter blurring the pixels.",
+             es="Cada imagen de la página del mapa va ahora en dos: una reducida para verla y, pinchando, la real a "
+                "1:1, cada pantalla a 256 x 144, sin filtros que difuminen el píxel.")),
+    dict(id="alcazar-fuente", clave="alcazar",
+         clase="actualiza", fecha="2026-12-02T18:39:57+01:00",
+         enlace="https://antxiko.github.io/Alcazar-disassembly/THE-TEXTS.html",
+         titulo=dict(en="Alcazar: the font, character by character, with its codes",
+                     es="Alcazar: la fuente, carácter a carácter, con sus códigos"),
+         resumen=dict(
+             en="The font picture was a strip with no codes the page shrank until it could not be read. Now it is a "
+                "grid with each character's code, and the text is fixed: D and B are small capitals, not big ones, "
+                "and 0x11, 0x12 and 0x25 are the comma and two full stops.",
+             es="La imagen de la fuente era una tira sin códigos que la página encogía hasta no leerse. Ahora es una "
+                "rejilla con el código de cada carácter, y el texto está corregido: la D y la B son versalitas, no "
+                "mayúsculas grandes, y el 0x11, el 0x12 y el 0x25 son la coma y dos puntos.")),
     dict(id="malaya-el-mapa", clave="malaya",
          clase="actualiza", fecha="2026-12-02T18:28:23+01:00",
          enlace="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html",

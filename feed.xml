@@ -17,6 +17,30 @@
     <summary type="text">Pony Canyon's 1988 adventure for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to 40.7%. The 508 screens of the world built by the game's own routines, the enemies and bosses played in GIF, the 10 songs from its own engine identical to openMSX frame by frame, the 92 messages and the ending translated, and the secrets from the code: the DEBUG password, the music test and a hidden screen selector. Plus a signature in the ROM that is not in the credits.</summary>
   </entry>
   <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/higemaru-mapas-reales</id>
+    <title>Higemaru Makaijima: the maps at full resolution</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HigemaruMakaijima-disassembly/THE-MAPS.html"/>
+    <published>2026-12-02T18:48:02+01:00</published>
+    <updated>2026-12-02T18:48:02+01:00</updated>
+    <summary type="text">The islands and the sea are still shown at a quarter on the page, now without blurring, and clicking any of them opens it at 1:1 (one screen, 256 x 240) instead of at half size. The sea, before and after the earthquake, now has its full-size version too.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/malaya-mapa-real</id>
+    <title>Malaya no Hihou: the map at full resolution</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
+    <published>2026-12-02T18:46:05+01:00</published>
+    <updated>2026-12-02T18:46:05+01:00</updated>
+    <summary type="text">Every picture on the map page now comes in two: a scaled-down one to look at and, by clicking it, the real one at 1:1, each screen at 256 x 144, with no filter blurring the pixels.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/alcazar-fuente</id>
+    <title>Alcazar: the font, character by character, with its codes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-02T18:39:57+01:00</published>
+    <updated>2026-12-02T18:39:57+01:00</updated>
+    <summary type="text">The font picture was a strip with no codes the page shrank until it could not be read. Now it is a grid with each character's code, and the text is fixed: D and B are small capitals, not big ones, and 0x11, 0x12 and 0x25 are the comma and two full stops.</summary>
+  </entry>
+  <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/malaya-el-mapa</id>
     <title>Malaya no Hihou: the map redone, in 5 stages, with its areas and doors</title>
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
@@ -143,29 +167,5 @@
     <published>2026-11-27T10:08:20+01:00</published>
     <updated>2026-11-27T10:08:20+01:00</updated>
     <summary type="text">The four video memory pages of nine screens, now with only what each screen's program writes: every byte is stamped with the frame it was written in, and leftovers of earlier screens show as black. The SCREEN 12 car of the title is painted as YJK. Title, opening disk, menus, bodies, settings, race, pits, podium and end of the season.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/f1spirit3d-publicado</id>
-    <title>F-1 Spirit 3D Special, taken apart: three disks for the MSX2+</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit3DSpecial-disassembly/"/>
-    <published>2026-11-27T09:30:22+01:00</published>
-    <updated>2026-11-27T09:30:22+01:00</updated>
-    <summary type="text">The 3D Formula 1 that Konami and Panasoft made together (1988): the three disks rebuilt byte for byte and the 19 modules commented to 59.8%. The 20 tunes, with MSX-MUSIC and without it, every text translated, the video memory of each screen, the podium and the end of the season, and BATTLE between two MSX joined by a joystick cable, with the wiring.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/snatcher-informe-de-fx</id>
-    <title>Snatcher: what FX found while translating it, fixed and checked</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Snatcher-disassembly/"/>
-    <published>2026-11-26T20:00:00+01:00</published>
-    <updated>2026-11-26T20:00:00+01:00</updated>
-    <summary type="text">FX (Félix Espina) used the disassembly to translate Snatcher into Spanish and sent what he found. Now `make` works from a clean clone, the script reader knows four more orders (and the map shows seven menu options it was losing), the text pages are cut where the script enters them, and the leftovers that are not text are marked. And a new curiosity: sixteen names of Konami's team, Hideo Kojima among them, hidden as answers in the Gaudi's file of people.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/f1spirit-paginas</id>
-    <title>F-1 Spirit: the web in three blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Spirit-disassembly/"/>
-    <published>2026-11-26T13:38:24+01:00</published>
-    <updated>2026-11-26T13:38:24+01:00</updated>
-    <summary type="text">The pages are rearranged: first the game, then the curiosities and at the end what is under the hood. The pictures that were on the home page have their own page, and the home page keeps the numbers and the list of pages. The old addresses lead to the new pages.</summary>
   </entry>
 </feed>
