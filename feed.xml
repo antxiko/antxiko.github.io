@@ -14,7 +14,7 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Bosconian-disassembly/"/>
     <published>2026-12-03T12:00:00+01:00</published>
     <updated>2026-12-03T12:00:00+01:00</updated>
-    <summary type="text">Namcot's 1984 Bosconian for the MSX, its 16 KB cartridge rebuilt byte for byte (the 32 KB dump sees each half twice) and commented to 40.6%. The whole game runs inside the VDP interrupt as cooperative tasks. The eight maps at full size, games played in GIF by an automatic pilot on our own emulator, the four tunes from its own engine, the digitised BLAST OFF voice (3,504 samples a second, measured in openMSX), the five conditions, and the secrets from the code: a round bonus cut off by an unconditional jump, frame-by-frame play in the pause and RED!! for taking too long.</summary>
+    <summary type="text">Namcot's 1984 Bosconian for the MSX, its 16 KB cartridge rebuilt byte for byte (the 32 KB dump sees each half twice) and commented to 40.6%. The whole game runs inside the VDP interrupt as cooperative tasks. The eight maps at full size, games played in GIF by an automatic pilot on our own emulator, the four tunes from its own engine and the digitised BLAST OFF voice, all identical to openMSX (3,504 samples a second), the five conditions, and the secrets, checked in the running game: a round bonus cut off by an unconditional jump, frame-by-frame play in the pause and RED!! for taking too long.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/babylon-publicado</id>

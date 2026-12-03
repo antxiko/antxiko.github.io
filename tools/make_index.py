@@ -3440,10 +3440,12 @@ DESENSAMBLADOS = [
                           f"al <b>40,6 %</b>"),
         ),
         nota=dict(
-            en="The cartridge run by our own emulator; its title screen is the same picture as openMSX&rsquo;s VRAM, "
-               "and the length of the voice is measured in openMSX.",
+            en="The cartridge run by our own emulator; its title is the same picture as openMSX&rsquo;s VRAM, its four "
+               "tunes give the same PSG registers as openMSX on every frame, and the voice&rsquo;s 4,806 samples are "
+               "the ones that reach openMSX&rsquo;s PSG.",
             es="El cartucho ejecutado por nuestro propio emulador; su t&iacute;tulo es la misma imagen que la VRAM "
-               "de openMSX, y la duraci&oacute;n de la voz est&aacute; medida en openMSX.",
+               "de openMSX, sus cuatro m&uacute;sicas dan los mismos registros del PSG que openMSX en todos los "
+               "cuadros y las 4.806 muestras de la voz son las que llegan al PSG de openMSX.",
         ),
     ),
     dict(
@@ -5731,15 +5733,15 @@ NOVEDADES = [
              en="Namcot's 1984 Bosconian for the MSX, its 16 KB cartridge rebuilt byte for byte (the 32 KB dump sees "
                 "each half twice) and commented to 40.6%. The whole game runs inside the VDP interrupt as cooperative "
                 "tasks. The eight maps at full size, games played in GIF by an automatic pilot on our own emulator, "
-                "the four tunes from its own engine, the digitised BLAST OFF voice (3,504 samples a second, measured "
-                "in openMSX), the five conditions, and the secrets from the code: a round bonus cut off by an "
+                "the four tunes from its own engine and the digitised BLAST OFF voice, all identical to openMSX "
+                "(3,504 samples a second), the five conditions, and the secrets, checked in the running game: a round bonus cut off by an "
                 "unconditional jump, frame-by-frame play in the pause and RED!! for taking too long.",
              es="El Bosconian de Namcot de 1984 para MSX, su cartucho de 16 KB rehecho byte a byte (el volcado de 32 "
                 "KB ve cada mitad dos veces) y comentado al 40,6 %. Todo el juego corre dentro de la interrupción del "
                 "VDP repartido en tareas. Los ocho mapas a tamaño real, partidas jugadas en GIF por un piloto "
-                "automático en nuestro emulador, las cuatro músicas de su propio motor, la voz digitalizada de BLAST "
-                "OFF (3.504 muestras por segundo, medidas en openMSX), las cinco condiciones y los secretos sacados "
-                "del código: una bonificación de ronda desconectada por un salto sin condición, el cuadro a cuadro "
+                "automático en nuestro emulador, las cuatro músicas de su propio motor y la voz digitalizada de BLAST "
+                "OFF, idénticas a openMSX (3.504 muestras por segundo), las cinco condiciones y los secretos, "
+                "comprobados en el juego ejecutado: una bonificación de ronda desconectada por un salto sin condición, el cuadro a cuadro "
                 "de la pausa y el RED!! por tardar.")),
     dict(id="babylon-publicado", clave="babylon",
          clase="nuevo", fecha="2026-12-02T23:55:00+01:00",
