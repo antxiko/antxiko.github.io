@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 118 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 119 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-03T12:00:00+01:00</updated>
+  <updated>2026-12-03T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/quinpl-publicado</id>
+    <title>Quinpl, taken apart: Bit2's cartridge and its MSX2+ disk</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Quinpl-disassembly/"/>
+    <published>2026-12-03T23:30:00+01:00</published>
+    <updated>2026-12-03T23:30:00+01:00</updated>
+    <summary type="text">Bit2's 1988 Quinpl for the MSX2, its 256 KB MegaROM rebuilt byte for byte and commented to 40.0%, and its MSX2+ disk, 24 modules rebuilt byte for byte too. The 52 stages built by the game, the demos and the six bosses in GIF, the 13 songs in PSG and MSX-MUSIC and the disk's new ones identical to openMSX, the SCREEN 12 pictures, every text translated and a routine by routine table between both versions. Inside: the titles and a whole picture of Nyancle, Bit2's other game; demos that read Z80 code as input; a typo in the ending; a bug of the disk that leaves the second ending silent; and the code it shares with Konami's Gryzor, discovered by Manuel Pazos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/bosconian-publicado</id>
     <title>Bosconian, taken apart: Namco’s space shooter on the MSX</title>
@@ -159,13 +167,5 @@
     <published>2026-11-28T21:00:00+01:00</published>
     <updated>2026-11-28T21:00:00+01:00</updated>
     <summary type="text">In the sound-cartridge Nemesis, 10 bytes at 0xA01F were listed as code: they are the table after the call to the dispatcher, the cartridge's with its five addresses shifted. The cause was the coverage tool counting the menu's code at 0xA000 as the game's; a new test now checks that no data block covers an executed address.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/kgc3-publicado</id>
-    <title>Konami Game Collection Vol. 3, taken apart: five shoot'em ups and two Nemesis</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection3-disassembly/"/>
-    <published>2026-11-28T18:00:00+01:00</published>
-    <updated>2026-11-28T18:00:00+01:00</updated>
-    <summary type="text">TwinBee, Super Cobra, Sky Jaguar, Time Pilot and Nemesis on one disk (1989, RA008): the disk rebuilt byte for byte and every byte that differs from each cartridge explained. Nemesis comes twice, whole in the SCC cartridge's RAM or without the BIOS reading each stage from the disk; Sky Jaguar stores its graphics uncompressed and Time Pilot loses two menu options. The title, the menu and the 35 SCC tunes, checked against openMSX.</summary>
   </entry>
 </feed>

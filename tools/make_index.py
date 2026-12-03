@@ -3449,6 +3449,54 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="quinpl",
+        grupo="bit2",
+        titulo="Quinpl",
+        anio=1988,
+        repo="https://github.com/antxiko/Quinpl-disassembly",
+        web="https://antxiko.github.io/Quinpl-disassembly/",
+        meta=dict(
+            en="Bit&sup2; &middot; MSX2 &middot; 256 KB MegaROM (ASCII 8 KB), and its MSX2+ disk version",
+            es="Bit&sup2; &middot; MSX2 &middot; MegaROM de 256 KB (ASCII 8 KB), y su versi&oacute;n en disco para MSX2+",
+        ),
+        claim=dict(
+            en="A kid against bored gods who want to turn him into a frog: 52 stages of throwing stakes that stick in "
+               "the wall, climbing on them and breaking it. The cartridge and the MSX2+ disk, both taken apart and "
+               "rebuilt byte for byte: the 52 stages built by the game, its demos and bosses played in GIF, the 13 "
+               "songs in PSG and MSX-MUSIC identical to openMSX, the disk&rsquo;s SCREEN 12 pictures and the routine "
+               "by routine table between both, and what they hide: the titles and a picture of <b>Nyancle</b>, "
+               "Bit&sup2;&rsquo;s other game, demos that read code instead of input, and the code it shares with "
+               "Konami&rsquo;s <b>Gryzor</b>, discovered by Manuel Pazos.",
+            es="Un chaval contra unos dioses aburridos que lo quieren convertir en rana: 52 fases de lanzar estacas "
+               "que se clavan en la pared, subirse encima y romperla. El cartucho y el disco para MSX2+, desmontados "
+               "y rehechos byte a byte los dos: las 52 fases montadas por el juego, sus demos y jefes jugados en GIF, "
+               "las 13 canciones en PSG y MSX-MUSIC id&eacute;nticas a openMSX, las im&aacute;genes de SCREEN 12 del "
+               "disco y la tabla rutina a rutina entre los dos, y lo que esconden: los letreros y una imagen de "
+               "<b>Nyancle</b>, el otro juego de Bit&sup2;, demos que leen c&oacute;digo en vez de pulsaciones, y el "
+               "c&oacute;digo que comparte con el <b>Gryzor</b> de Konami, que descubri&oacute; Manuel Pazos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29367, i)} of code, {cif(101705, i)} of data "
+                          f"&middot; {cif(1860, i)} routines &middot; commented "
+                          f"to <b>40.0%</b> &middot; disk: 24 modules, <b>42.3%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29367, i)} de c&oacute;digo, {cif(101705, i)} de datos "
+                          f"&middot; {cif(1860, i)} rutinas &middot; comentado "
+                          f"al <b>40,0 %</b> &middot; disco: 24 m&oacute;dulos, <b>42,3 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge and the disk run by our own emulator; the 26 songs and the disk&rsquo;s 32 pieces give "
+               "the same registers as openMSX on every frame, and its four intro pictures are byte for byte "
+               "openMSX&rsquo;s VRAM.",
+            es="El cartucho y el disco ejecutados por nuestro propio emulador; las 26 canciones y las 32 piezas del "
+               "disco dan los mismos registros que openMSX en todos los cuadros, y sus cuatro im&aacute;genes de la "
+               "introducci&oacute;n son byte a byte la VRAM de openMSX.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -4800,6 +4848,7 @@ GRUPOS = [
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
     dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
+    dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5724,6 +5773,26 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="quinpl-publicado", clave="quinpl",
+         clase="nuevo", fecha="2026-12-03T23:30:00+01:00",
+         enlace="https://antxiko.github.io/Quinpl-disassembly/",
+         titulo=dict(en="Quinpl, taken apart: Bit2's cartridge and its MSX2+ disk",
+                     es="Quinpl, desmontado: el cartucho de Bit2 y su disco para MSX2+"),
+         resumen=dict(
+             en="Bit2's 1988 Quinpl for the MSX2, its 256 KB MegaROM rebuilt byte for byte and commented to 40.0%, "
+                "and its MSX2+ disk, 24 modules rebuilt byte for byte too. The 52 stages built by the game, the demos "
+                "and the six bosses in GIF, the 13 songs in PSG and MSX-MUSIC and the disk's new ones identical to "
+                "openMSX, the SCREEN 12 pictures, every text translated and a routine by routine table between both "
+                "versions. Inside: the titles and a whole picture of Nyancle, Bit2's other game; demos that read Z80 "
+                "code as input; a typo in the ending; a bug of the disk that leaves the second ending silent; and the "
+                "code it shares with Konami's Gryzor, discovered by Manuel Pazos.",
+             es="El Quinpl de Bit2 de 1988 para MSX2, su MegaROM de 256 KB rehecho byte a byte y comentado al 40,0 %, "
+                "y su disco para MSX2+, 24 módulos rehechos byte a byte también. Las 52 fases montadas por el juego, "
+                "las demos y los seis jefes en GIF, las 13 canciones en PSG y MSX-MUSIC y las nuevas del disco "
+                "idénticas a openMSX, las imágenes de SCREEN 12, todos los textos traducidos y una tabla rutina a "
+                "rutina entre las dos versiones. Dentro: los letreros y una imagen entera de Nyancle, el otro juego de "
+                "Bit2; demos que leen código Z80 como pulsaciones; una errata en el final; un fallo del disco que deja "
+                "mudo el segundo final; y el código que comparte con el Gryzor de Konami, que descubrió Manuel Pazos.")),
     dict(id="bosconian-publicado", clave="bosconian",
          clase="nuevo", fecha="2026-12-03T12:00:00+01:00",
          enlace="https://antxiko.github.io/Bosconian-disassembly/",
