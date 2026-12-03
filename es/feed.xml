@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 117 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 118 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-02T23:55:00+01:00</updated>
+  <updated>2026-12-03T12:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/bosconian-publicado</id>
+    <title>Bosconian, desmontado: el matamarcianos de Namco en MSX</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Bosconian-disassembly/"/>
+    <published>2026-12-03T12:00:00+01:00</published>
+    <updated>2026-12-03T12:00:00+01:00</updated>
+    <summary type="text">El Bosconian de Namcot de 1984 para MSX, su cartucho de 16 KB rehecho byte a byte (el volcado de 32 KB ve cada mitad dos veces) y comentado al 40,6 %. Todo el juego corre dentro de la interrupción del VDP repartido en tareas. Los ocho mapas a tamaño real, partidas jugadas en GIF por un piloto automático en nuestro emulador, las cuatro músicas de su propio motor, la voz digitalizada de BLAST OFF (3.504 muestras por segundo, medidas en openMSX), las cinco condiciones y los secretos sacados del código: una bonificación de ronda desconectada por un salto sin condición, el cuadro a cuadro de la pausa y el RED!! por tardar.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/babylon-publicado</id>
     <title>Lupin III - Babylon no Ougon Densetsu, desmontado: el segundo Lupin de Toho</title>
@@ -159,13 +167,5 @@
     <published>2026-11-28T18:00:00+01:00</published>
     <updated>2026-11-28T18:00:00+01:00</updated>
     <summary type="text">TwinBee, Super Cobra, Sky Jaguar, Time Pilot y Nemesis en un disco (1989, RA008): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Nemesis viene dos veces, entero en la RAM del cartucho SCC o sin la BIOS leyendo del disco cada fase; Sky Jaguar lleva sus gráficos sin comprimir y Time Pilot pierde dos opciones del menú. El título, el menú y las 35 músicas SCC, cotejados con openMSX.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kgc1-publicado</id>
-    <title>Konami Game Collection Vol. 1, desmontado: cuatro cartuchos y un editor de King's Valley</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection1-disassembly/"/>
-    <published>2026-11-27T22:47:00+01:00</published>
-    <updated>2026-11-27T22:47:00+01:00</updated>
-    <summary type="text">Dos discos (1988, RA006): Knightmare, Antarctic Adventure, Yie Ar Kung-Fu y Yie Ar Kung-Fu II, con cada byte distinto de cada cartucho explicado; y un King's Valley de 60 fases con una cuarta clave escondida y un editor de fases. Los dos discos rehechos byte a byte; las pantallas y las 16 músicas SCC, cotejadas con openMSX.</summary>
   </entry>
 </feed>

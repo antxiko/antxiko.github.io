@@ -3402,6 +3402,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bosconian",
+        grupo="namcot",
+        titulo="Bosconian",
+        anio=1984,
+        repo="https://github.com/antxiko/Bosconian-disassembly",
+        web="https://antxiko.github.io/Bosconian-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1981 arcade space shooter on the MSX: a ship flying in eight directions through a "
+               "wrap-around space, breaking green six-cannon stations among mines, asteroids, missiles, formations "
+               "and a spy. The <b>eight maps</b> drawn at full size from the ROM, games played in GIF by an automatic "
+               "pilot on our own emulator, the four tunes from its own engine and the digitised <b>BLAST OFF</b> "
+               "voice, the five conditions, and the secrets: a <b>round bonus</b> that never runs, frame-by-frame "
+               "play in the pause and RED!! for taking too long.",
+            es="La recreativa de Namco de 1981 en MSX: una nave que vuela en ocho direcciones por un espacio que da "
+               "la vuelta, rompiendo estaciones verdes de seis ca&ntilde;ones entre minas, asteroides, misiles, "
+               "formaciones y un esp&iacute;a. Los <b>ocho mapas</b> dibujados a tama&ntilde;o real desde la ROM, "
+               "partidas jugadas en GIF por un piloto autom&aacute;tico en nuestro emulador, las cuatro "
+               "m&uacute;sicas de su propio motor y la <b>voz digitalizada</b> de BLAST OFF, las cinco condiciones "
+               "y los secretos: una <b>bonificaci&oacute;n de ronda</b> que nunca se ejecuta, el cuadro a cuadro de "
+               "la pausa y el RED!! por tardar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7203, i)} of code, {cif(9181, i)} of data "
+                          f"&middot; {cif(440, i)} routines &middot; commented "
+                          f"to <b>40.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7203, i)} de c&oacute;digo, {cif(9181, i)} de datos "
+                          f"&middot; {cif(440, i)} rutinas &middot; comentado "
+                          f"al <b>40,6 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its title screen is the same picture as openMSX&rsquo;s VRAM, "
+               "and the length of the voice is measured in openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; su t&iacute;tulo es la misma imagen que la VRAM "
+               "de openMSX, y la duraci&oacute;n de la voz est&aacute; medida en openMSX.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -4752,6 +4797,7 @@ GRUPOS = [
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
+    dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5676,6 +5722,25 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bosconian-publicado", clave="bosconian",
+         clase="nuevo", fecha="2026-12-03T12:00:00+01:00",
+         enlace="https://antxiko.github.io/Bosconian-disassembly/",
+         titulo=dict(en="Bosconian, taken apart: Namco&rsquo;s space shooter on the MSX",
+                     es="Bosconian, desmontado: el matamarcianos de Namco en MSX"),
+         resumen=dict(
+             en="Namcot's 1984 Bosconian for the MSX, its 16 KB cartridge rebuilt byte for byte (the 32 KB dump sees "
+                "each half twice) and commented to 40.6%. The whole game runs inside the VDP interrupt as cooperative "
+                "tasks. The eight maps at full size, games played in GIF by an automatic pilot on our own emulator, "
+                "the four tunes from its own engine, the digitised BLAST OFF voice (3,504 samples a second, measured "
+                "in openMSX), the five conditions, and the secrets from the code: a round bonus cut off by an "
+                "unconditional jump, frame-by-frame play in the pause and RED!! for taking too long.",
+             es="El Bosconian de Namcot de 1984 para MSX, su cartucho de 16 KB rehecho byte a byte (el volcado de 32 "
+                "KB ve cada mitad dos veces) y comentado al 40,6 %. Todo el juego corre dentro de la interrupción del "
+                "VDP repartido en tareas. Los ocho mapas a tamaño real, partidas jugadas en GIF por un piloto "
+                "automático en nuestro emulador, las cuatro músicas de su propio motor, la voz digitalizada de BLAST "
+                "OFF (3.504 muestras por segundo, medidas en openMSX), las cinco condiciones y los secretos sacados "
+                "del código: una bonificación de ronda desconectada por un salto sin condición, el cuadro a cuadro "
+                "de la pausa y el RED!! por tardar.")),
     dict(id="babylon-publicado", clave="babylon",
          clase="nuevo", fecha="2026-12-02T23:55:00+01:00",
          enlace="https://antxiko.github.io/LupinBabylon-disassembly/",
