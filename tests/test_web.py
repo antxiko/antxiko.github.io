@@ -265,7 +265,7 @@ class TestPortada(unittest.TestCase):
         namcot = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "namcot"}
         self.assertEqual(namcot, {"bosconian"})
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
-        self.assertEqual(bit2, {"quinpl"})
+        self.assertEqual(bit2, {"quinpl", "nyancle"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
         self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho - namcot - bit2)

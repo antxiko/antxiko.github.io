@@ -3497,6 +3497,53 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="nyancle",
+        grupo="bit2",
+        titulo="Nyancle Racing",
+        anio=1988,
+        repo="https://github.com/antxiko/NyancleRacing-disassembly",
+        web="https://antxiko.github.io/NyancleRacing-disassembly/",
+        meta=dict(
+            en="Bit&sup2; / Matsushita &middot; MSX2 &middot; 720 KB disk (own loader)",
+            es="Bit&sup2; / Matsushita &middot; MSX2 &middot; disquete de 720 KB (carga propia)",
+        ),
+        claim=dict(
+            en="Hovercraft races on Famicle Island: five races of three legs, doors to choose a route, pits with a "
+               "shop and a hospital, and sweets to pay with. The whole disk taken apart and rebuilt byte for byte: "
+               "every one of its 1,440 sectors with an owner, the 15 courses drawn by the game&rsquo;s own routine, "
+               "the songs in PSG and MSX-MUSIC identical to openMSX, games played in GIF, every text translated, the "
+               "copy protection of sector 0x0E, a debug leftover, two bugs, and what it shares with <b>Quinpl</b>, "
+               "Bit&sup2;&rsquo;s other 1988 game.",
+            es="Carreras de aerodeslizadores en la isla Famicle: cinco carreras de tres tramos, puertas para elegir "
+               "camino, boxes con tienda y hospital, y caramelos para pagar. El disquete entero desmontado y rehecho "
+               "byte a byte: cada uno de sus 1.440 sectores con due&ntilde;o, los 15 circuitos dibujados por la "
+               "propia rutina del juego, las canciones en PSG y MSX-MUSIC id&eacute;nticas a openMSX, partidas "
+               "jugadas en GIF, todos los textos traducidos, la protecci&oacute;n del sector 0x0E, un resto de "
+               "depuraci&oacute;n, dos fallos, y lo que comparte con <b>Quinpl</b>, el otro juego de Bit&sup2; de "
+               "1988.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(50176, i)} bytes in 9 modules &middot; <b>0</b> unexplained "
+                          f"&middot; rebuilds the disk <b>byte for byte</b> &middot; "
+                          f"{cif(28490, i)} of code, {cif(21686, i)} of data "
+                          f"&middot; {cif(1656, i)} routines &middot; commented "
+                          f"to <b>41.4%</b> &middot; 1,440 sectors, all with an owner"),
+            es=lambda i: (f"{cif(50176, i)} bytes en 9 m&oacute;dulos &middot; <b>0</b> sin explicar "
+                          f"&middot; rehace el disco <b>byte a byte</b> &middot; "
+                          f"{cif(28490, i)} de c&oacute;digo, {cif(21686, i)} de datos "
+                          f"&middot; {cif(1656, i)} rutinas &middot; comentado "
+                          f"al <b>41,4 %</b> &middot; 1.440 sectores, todos con due&ntilde;o"),
+        ),
+        nota=dict(
+            en="The disk run by our own emulator; its 56 song recordings give the same PSG and OPLL registers as "
+               "openMSX on every frame, and the first leg&rsquo;s screen and the title picture are byte for byte "
+               "openMSX&rsquo;s VRAM.",
+            es="El disquete ejecutado por nuestro propio emulador; sus 56 grabaciones de canciones dan los mismos "
+               "registros del PSG y del OPLL que openMSX en todos los cuadros, y la pantalla del primer tramo y la "
+               "imagen del t&iacute;tulo son byte a byte la VRAM de openMSX.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -5773,6 +5820,29 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="nyancle-publicado", clave="nyancle",
+         clase="nuevo", fecha="2026-12-04T03:00:00+01:00",
+         enlace="https://antxiko.github.io/NyancleRacing-disassembly/",
+         titulo=dict(en="Nyancle Racing, taken apart: Bit2's hovercraft race on disk",
+                     es="Nyancle Racing, desmontado: la carrera de aerodeslizadores de Bit2 en disquete"),
+         resumen=dict(
+             en="Bit2 and Matsushita's 1988 Nyancle Racing for the MSX2, its 720 KB disk rebuilt byte for byte from "
+                "nine modules commented to 41.4%, every one of its 1,440 sectors with an owner. The 15 courses drawn "
+                "by the game's own routine, the title, the start, a leg, the routes, the pits and the ending played "
+                "in GIF, the songs in PSG and MSX-MUSIC identical to openMSX in 56 recordings, every text translated "
+                "with the game's own letter table, and every picture with its palette. Inside: the copy protection "
+                "of sector 0x0E, an unused letter sheet, a debug counter skipped by a jump, a bug that never lets "
+                "you brush the left side, a pause that shows 10 lives as a ball, an old MSX-DOS disk underneath, and "
+                "the code it shares with Quinpl, whose disk keeps Nyancle's MSX2+ picture byte for byte.",
+             es="El Nyancle Racing de Bit2 y Matsushita de 1988 para MSX2, su disquete de 720 KB rehecho byte a byte "
+                "con nueve módulos comentados al 41,4 %, cada uno de sus 1.440 sectores con dueño. Los 15 circuitos "
+                "dibujados por la propia rutina del juego, el título, la salida, un tramo, los caminos, los boxes y "
+                "el final jugados en GIF, las canciones en PSG y MSX-MUSIC idénticas a openMSX en 56 grabaciones, "
+                "todos los textos traducidos con la tabla de letras del propio juego, y todas las imágenes con su "
+                "paleta. Dentro: la protección del sector 0x0E, una hoja de letras sin usar, un contador de "
+                "depuración que salta un jr, un fallo por el que nunca se roza por la izquierda, una pausa que "
+                "enseña 10 vidas como una bola, un disco de MSX-DOS debajo, y el código que comparte con Quinpl, "
+                "cuyo disco guarda la imagen de MSX2+ de Nyancle byte a byte.")),
     dict(id="quinpl-publicado", clave="quinpl",
          clase="nuevo", fecha="2026-12-03T23:30:00+01:00",
          enlace="https://antxiko.github.io/Quinpl-disassembly/",

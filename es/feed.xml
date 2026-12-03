@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 119 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 120 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-03T23:30:00+01:00</updated>
+  <updated>2026-12-04T03:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/nyancle-publicado</id>
+    <title>Nyancle Racing, desmontado: la carrera de aerodeslizadores de Bit2 en disquete</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NyancleRacing-disassembly/"/>
+    <published>2026-12-04T03:00:00+01:00</published>
+    <updated>2026-12-04T03:00:00+01:00</updated>
+    <summary type="text">El Nyancle Racing de Bit2 y Matsushita de 1988 para MSX2, su disquete de 720 KB rehecho byte a byte con nueve módulos comentados al 41,4 %, cada uno de sus 1.440 sectores con dueño. Los 15 circuitos dibujados por la propia rutina del juego, el título, la salida, un tramo, los caminos, los boxes y el final jugados en GIF, las canciones en PSG y MSX-MUSIC idénticas a openMSX en 56 grabaciones, todos los textos traducidos con la tabla de letras del propio juego, y todas las imágenes con su paleta. Dentro: la protección del sector 0x0E, una hoja de letras sin usar, un contador de depuración que salta un jr, un fallo por el que nunca se roza por la izquierda, una pausa que enseña 10 vidas como una bola, un disco de MSX-DOS debajo, y el código que comparte con Quinpl, cuyo disco guarda la imagen de MSX2+ de Nyancle byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/quinpl-publicado</id>
     <title>Quinpl, desmontado: el cartucho de Bit2 y su disco para MSX2+</title>
@@ -159,13 +167,5 @@
     <published>2026-11-28T21:05:00+01:00</published>
     <updated>2026-11-28T21:05:00+01:00</updated>
     <summary type="text">Soccer, Ping Pong, Golf, Hyper Olympic 2 e Hyper Sports 3 en un disco (1988, RA009): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Soccer baja sus variables 0x800 bytes, Golf traía una trampa anticopia que el disco desactiva y Ping Pong ocupa 32 KB para un juego de 16. El título, el menú y las 13 músicas SCC, cotejados con openMSX.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kgc3-despachador</id>
-    <title>Konami Game Collection Vol. 3: una tabla de Nemesis que salía como código</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection3-disassembly/"/>
-    <published>2026-11-28T21:00:00+01:00</published>
-    <updated>2026-11-28T21:00:00+01:00</updated>
-    <summary type="text">En el Nemesis del cartucho de sonido, 10 bytes de 0xA01F salían como código: son la tabla que sigue a la llamada al despachador, la del cartucho con sus cinco direcciones corridas. La causa era que la herramienta de cobertura contaba como del juego el código del menú en 0xA000; un test nuevo comprueba que ningún bloque de datos cubre una dirección ejecutada.</summary>
   </entry>
 </feed>
