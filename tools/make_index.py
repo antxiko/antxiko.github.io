@@ -5962,6 +5962,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tetrisbps-disquete", clave="tetrisbps",
+         clase="actualiza", fecha="2026-12-04T22:00:00+01:00",
+         enlace="https://antxiko.github.io/TetrisBPS-disassembly/CARTRIDGE-AND-DISK.html",
+         titulo=dict(en="Tetris by BPS: the disk too, with a photo for the end of every round",
+                     es="El Tetris de BPS: tambi&eacute;n el disquete, con una foto para el final de cada ronda"),
+         resumen=dict(
+             en="The disk version taken apart and rebuilt byte for byte, all 1440 sectors explained. Where the "
+                "cartridge shows one picture at the end of a round, the disk shows six SCREEN 8 photos, one per round, "
+                "identical to openMSX; its title and map are other drawings, the credits come in pages, and the "
+                "sector 41 protection is checked at start-up and before every game. The music is the same, byte for "
+                "byte. And what the other two disks change: the joystick, the protection and one instrument of "
+                "TECHNOTRIS.",
+             es="La versi&oacute;n en disquete desmontada y rehecha byte a byte, con sus 1440 sectores explicados. "
+                "Donde el cartucho ense&ntilde;a una imagen al acabar cada ronda, el disco ense&ntilde;a seis fotos "
+                "de SCREEN 8, una por ronda, id&eacute;nticas a openMSX; su t&iacute;tulo y su mapa son otros "
+                "dibujos, los cr&eacute;ditos van por p&aacute;ginas, y la protecci&oacute;n del sector 41 se mira al "
+                "arrancar y antes de cada partida. La m&uacute;sica es la misma, byte a byte. Y lo que cambian los "
+                "otros dos disquetes: el mando, la protecci&oacute;n y un instrumento de TECHNOTRIS.")),
     dict(id="tetrisbps-publicado", clave="tetrisbps",
          clase="nuevo", fecha="2026-12-04T12:00:00+01:00",
          enlace="https://antxiko.github.io/TetrisBPS-disassembly/",
