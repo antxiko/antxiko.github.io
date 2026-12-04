@@ -3590,6 +3590,53 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="nuclearbowls",
+        grupo="zigurat",
+        titulo="Nuclear Bowls",
+        anio=1986,
+        repo="https://github.com/antxiko/NuclearBowls-disassembly",
+        web="https://antxiko.github.io/NuclearBowls-disassembly/",
+        meta=dict(
+            en="Diabolic / Zigurat &middot; MSX &middot; cassette tape",
+            es="Diabolic / Zigurat &middot; MSX &middot; cinta de cassette",
+        ),
+        claim=dict(
+            en="Bowls has to mend the reactor of a nuclear power plant before the clock runs out: the whole tape taken "
+               "apart and rebuilt byte for byte, from the BASIC loader to its eight machine code files. The map of the "
+               "45 rooms built by the game itself, every sprite and the 143 room drawings, the music identical to "
+               "openMSX, the voice the loading speaks, and the whole way to the end: which object opens what, the "
+               "lift, the reactor and the <b>eight switches</b> with their random combination.",
+            es="Bowls tiene que arreglar el reactor de una central nuclear antes de que se acabe el reloj: la cinta "
+               "entera desmontada y rehecha byte a byte, del cargador en BASIC a sus ocho ficheros de c&oacute;digo "
+               "m&aacute;quina. El mapa de las 45 salas montado por el propio juego, todos los sprites y los 143 "
+               "dibujos de las salas, la m&uacute;sica id&eacute;ntica a openMSX, la voz que dice la carga y el camino "
+               "entero hasta el final: qu&eacute; objeto abre qu&eacute;, el ascensor, el reactor y los <b>ocho "
+               "interruptores</b> con su combinaci&oacute;n al azar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(59798, i)} bytes in 8 listings &middot; <b>0</b> unexplained "
+                          f"&middot; rebuilds the tape <b>byte for byte</b> &middot; "
+                          f"{cif(7709, i)} of code, {cif(52089, i)} of data "
+                          f"&middot; {cif(747, i)} routines and labels &middot; commented "
+                          f"to <b>76.3%</b>"),
+            es=lambda i: (f"{cif(59798, i)} bytes en 8 listados &middot; <b>0</b> sin explicar "
+                          f"&middot; rehace la cinta <b>byte a byte</b> &middot; "
+                          f"{cif(7709, i)} de c&oacute;digo, {cif(52089, i)} de datos "
+                          f"&middot; {cif(747, i)} rutinas y etiquetas &middot; comentado "
+                          f"al <b>76,3 %</b>"),
+        ),
+        nota=dict(
+            en="The tape run by our own emulator with the machine&rsquo;s real BIOS; the music gives the same PSG "
+               "registers as openMSX on every frame, the whole VRAM of the game is byte for byte openMSX&rsquo;s, the "
+               "pace of the loop matches within 1%, and every room drawing matches what the game&rsquo;s own code "
+               "paints.",
+            es="La cinta ejecutada por nuestro propio emulador con la BIOS de verdad de la m&aacute;quina; la "
+               "m&uacute;sica da los mismos registros del PSG que openMSX en todos los cuadros, la VRAM entera de la "
+               "partida es byte a byte la de openMSX, el ritmo del bucle coincide dentro del 1 % y cada dibujo de las "
+               "salas coincide con lo que pinta el propio c&oacute;digo del juego.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -4943,6 +4990,7 @@ GRUPOS = [
     dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
+    dict(id="zigurat", titulo=dict(en="Zigurat", es="Zigurat")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5867,6 +5915,27 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="nuclearbowls-publicado", clave="nuclearbowls",
+         clase="nuevo", fecha="2026-12-04T05:00:00+01:00",
+         enlace="https://antxiko.github.io/NuclearBowls-disassembly/",
+         titulo=dict(en="Nuclear Bowls, taken apart: Diabolic's first game, on tape",
+                     es="Nuclear Bowls, desmontado: el primer juego de Diabolic, en cinta"),
+         resumen=dict(
+             en="Diabolic's 1986 Nuclear Bowls for the MSX, published by Zigurat: its tape rebuilt byte for byte from "
+                "a BASIC loader and eight listings, not a byte unexplained. The map of the 45 rooms built by the game's "
+                "own code, every sprite and the 143 room drawings checked against the game's routine, the music "
+                "identical to openMSX, the voice of the loading, and a game in GIF at the MSX's pace. Inside: the way "
+                "to the end (the lift that needs an object, the reactor's two parts, the eight switches with a random "
+                "combination that end the game if the reactor is not mended), a hidden room drawn over another, bytes "
+                "the loader never copies, and 1986 on the menu but 1987 at the end.",
+             es="El Nuclear Bowls de Diabolic de 1986 para MSX, publicado por Zigurat: su cinta rehecha byte a byte "
+                "con un cargador en BASIC y ocho listados, sin un byte sin explicar. El mapa de las 45 salas montado "
+                "por el propio c&oacute;digo del juego, todos los sprites y los 143 dibujos de las salas comprobados "
+                "con la rutina del juego, la m&uacute;sica id&eacute;ntica a openMSX, la voz de la carga y una partida "
+                "en GIF al ritmo del MSX. Dentro: el camino hasta el final (el ascensor que pide un objeto, las dos "
+                "piezas del reactor, los ocho interruptores con una combinaci&oacute;n al azar que acaban la partida "
+                "si el reactor no est&aacute; arreglado), una sala escondida que se dibuja encima de otra, bytes que "
+                "el cargador nunca copia, y 1986 en el men&uacute; pero 1987 en el final.")),
     dict(id="mutanzone-publicado", clave="mutanzone",
          clase="nuevo", fecha="2026-12-04T04:00:00+01:00",
          enlace="https://antxiko.github.io/MutanZone-disassembly/",
