@@ -3590,6 +3590,52 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tetrisbps",
+        grupo="bps",
+        titulo="Tetris",
+        anio=1988,
+        repo="https://github.com/antxiko/TetrisBPS-disassembly",
+        web="https://antxiko.github.io/TetrisBPS-disassembly/",
+        meta=dict(
+            en="Bullet-Proof Software &middot; MSX2 &middot; 128 KB cartridge",
+            es="Bullet-Proof Software &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Bullet-Proof Software's Tetris: six rounds of ten stages of 25 lines, garbage rows and Saint Basil's "
+               "Cathedral at the end of each round. A program written in C that copies itself into RAM and a Goblin "
+               "Sound engine with <b>two arrangements of every song</b>, for MSX-MUSIC and for the PSG. The whole ROM "
+               "rebuilt byte for byte, the 7 songs in both versions identical to openMSX, games in GIF, every picture "
+               "from the ROM, a hidden sound test and a demo that records your last game.",
+            es="El Tetris de Bullet-Proof Software: seis rondas de diez fases de 25 l&iacute;neas, filas de basura y "
+               "la catedral de San Basilio al acabar cada ronda. Un programa escrito en C que se copia a la RAM y un "
+               "motor de Goblin Sound con <b>dos arreglos de cada canci&oacute;n</b>, para MSX-MUSIC y para el PSG. "
+               "La ROM entera rehecha byte a byte, las 7 canciones en las dos versiones id&eacute;nticas a openMSX, "
+               "partidas en GIF, todos los dibujos sacados de la ROM, una prueba de sonido escondida y una "
+               "demostraci&oacute;n que se graba con la &uacute;ltima partida.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes in 15 listings &middot; <b>0</b> unexplained "
+                          f"&middot; rebuilds the ROM <b>byte for byte</b> &middot; "
+                          f"{cif(22816, i)} of code, {cif(108256, i)} of data "
+                          f"&middot; {cif(1086, i)} routines and labels &middot; commented "
+                          f"to <b>40.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes en 15 listados &middot; <b>0</b> sin explicar "
+                          f"&middot; rehace la ROM <b>byte a byte</b> &middot; "
+                          f"{cif(22816, i)} de c&oacute;digo, {cif(108256, i)} de datos "
+                          f"&middot; {cif(1086, i)} rutinas y etiquetas &middot; comentado "
+                          f"al <b>40,4 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the music gives the same PSG and OPLL registers as openMSX "
+               "on every frame in all 14 versions, the four screens decoded from the ROM match the VRAM the game "
+               "leaves, and the demo&rsquo;s screen 600 frames in is byte for byte openMSX&rsquo;s.",
+            es="El cartucho ejecutado por nuestro propio emulador; la m&uacute;sica da los mismos registros del PSG "
+               "y del OPLL que openMSX en todos los cuadros de las 14 versiones, las cuatro pantallas sacadas de la "
+               "ROM coinciden con la VRAM que deja el juego, y la pantalla de la demostraci&oacute;n a los 600 "
+               "cuadros es byte a byte la de openMSX.",
+        ),
+    ),
+    dict(
         clave="nuclearbowls",
         grupo="zigurat",
         titulo="Nuclear Bowls",
@@ -4991,6 +5037,7 @@ GRUPOS = [
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
     dict(id="zigurat", titulo=dict(en="Zigurat", es="Zigurat")),
+    dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5915,6 +5962,27 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tetrisbps-publicado", clave="tetrisbps",
+         clase="nuevo", fecha="2026-12-04T12:00:00+01:00",
+         enlace="https://antxiko.github.io/TetrisBPS-disassembly/",
+         titulo=dict(en="Tetris by BPS, taken apart: a game in C with two arrangements of every song",
+                     es="El Tetris de BPS, desmontado: un juego en C con dos arreglos de cada canci&oacute;n"),
+         resumen=dict(
+             en="Bullet-Proof Software's 1988 Tetris for the MSX2: its 128 KB ROM rebuilt byte for byte from 15 "
+                "listings, not a byte unexplained. A program written in C (the compiler's library is still there) "
+                "that runs entirely in RAM, with Goblin Sound's music engine in page 0 RAM. The 7 songs in their "
+                "MSX-MUSIC and PSG arrangements, identical to openMSX register by register; the four screens, the "
+                "pieces, blocks and letters drawn from the ROM; games in GIF at the MSX's pace. Inside: a hidden sound "
+                "test (hold space while switching on), a demo that records your last game, a sleeping bug in the music "
+                "engine and the factory high scores, headed by one of the programmers.",
+             es="El Tetris de Bullet-Proof Software de 1988 para MSX2: su ROM de 128 KB rehecha byte a byte con 15 "
+                "listados, sin un byte sin explicar. Un programa escrito en C (sigue dentro la biblioteca del "
+                "compilador) que corre entero en la RAM, con el motor de m&uacute;sica de Goblin Sound en la RAM de "
+                "la p&aacute;gina 0. Las 7 canciones en sus arreglos de MSX-MUSIC y de PSG, id&eacute;nticas a openMSX "
+                "registro a registro; las cuatro pantallas, las piezas, los bloques y las letras sacados de la ROM; "
+                "partidas en GIF al ritmo del MSX. Dentro: una prueba de sonido escondida (el espacio pulsado al "
+                "encender), una demostraci&oacute;n que se graba con la &uacute;ltima partida, un fallo dormido en el "
+                "motor de m&uacute;sica y los records de f&aacute;brica, encabezados por uno de los programadores.")),
     dict(id="nuclearbowls-publicado", clave="nuclearbowls",
          clase="nuevo", fecha="2026-12-04T05:00:00+01:00",
          enlace="https://antxiko.github.io/NuclearBowls-disassembly/",
