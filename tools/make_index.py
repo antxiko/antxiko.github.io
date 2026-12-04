@@ -3726,6 +3726,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="trueno",
+        grupo="dinamic",
+        titulo="El Capit&aacute;n Trueno",
+        anio=1989,
+        repo="https://github.com/antxiko/CapitanTrueno-disassembly",
+        web="https://antxiko.github.io/CapitanTrueno-disassembly/",
+        meta=dict(
+            en="Dinamic / Gamesoft &middot; MSX &middot; two-sided cassette tape",
+            es="Dinamic / Gamesoft &middot; MSX &middot; cinta de cassette de dos caras",
+        ),
+        claim=dict(
+            en="The comic-book knight, with Crisp&iacute;n and Goliath, in two parts: a 57-screen castle and a road "
+               "that scrolls sideways. Both sides of the tape taken apart and rebuilt byte for byte; both maps drawn "
+               "whole from their data, every sprite with who uses it, games as GIFs and the password that opens the "
+               "second part: <b>625138</b>.",
+            es="El caballero del tebeo, con Crisp&iacute;n y Goliath, en dos partes: un castillo de 57 pantallas y un "
+               "camino que se recorre de lado. Las dos caras de la cinta desmontadas y rehechas byte a byte; los dos "
+               "mapas enteros dibujados desde sus datos, todos los dibujos con qui&eacute;n los usa, partidas en GIF "
+               "y la clave que abre la segunda parte: <b>625138</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(91822, i)} bytes in 10 listings &middot; <b>0</b> unexplained "
+                          f"&middot; rebuilds both tapes <b>byte for byte</b> &middot; "
+                          f"{cif(26476, i)} of code, {cif(65346, i)} of data "
+                          f"&middot; {cif(1994, i)} routines and labels &middot; commented "
+                          f"to <b>42.6%</b>"),
+            es=lambda i: (f"{cif(91822, i)} bytes en 10 listados &middot; <b>0</b> sin explicar "
+                          f"&middot; rehace las dos cintas <b>byte a byte</b> &middot; "
+                          f"{cif(26476, i)} de c&oacute;digo, {cif(65346, i)} de datos "
+                          f"&middot; {cif(1994, i)} rutinas y etiquetas &middot; comentado "
+                          f"al <b>42,6 %</b>"),
+        ),
+        nota=dict(
+            en="The tape run by our own emulator with the machine&rsquo;s real BIOS; the whole VRAM is byte for byte "
+               "openMSX&rsquo;s in the menu, standing and walking with the scenery scrolling, the 57 screens of part 1 "
+               "and the loading screen match what the game&rsquo;s own code paints, and the four stretches of part 2 "
+               "are assembled with the game&rsquo;s own column routine.",
+            es="La cinta ejecutada por nuestro propio emulador con la BIOS de verdad de la m&aacute;quina; la VRAM "
+               "entera es byte a byte la de openMSX en el men&uacute;, quieto y andando con el decorado en marcha, las "
+               "57 pantallas de la parte 1 y la pantalla de carga coinciden con lo que pinta el propio c&oacute;digo "
+               "del juego, y los cuatro tramos de la parte 2 se montan con la rutina de columnas del propio juego.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -5080,6 +5124,7 @@ GRUPOS = [
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
     dict(id="zigurat", titulo=dict(en="Zigurat", es="Zigurat")),
+    dict(id="dinamic", titulo=dict(en="Dinamic", es="Dinamic")),
     dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
@@ -6005,6 +6050,26 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="trueno-publicado", clave="trueno",
+         clase="nuevo", fecha="2026-12-05T00:18:42+01:00",
+         enlace="https://antxiko.github.io/CapitanTrueno-disassembly/",
+         titulo=dict(en="El Capitán Trueno, taken apart: Dinamic's comic-book knight on a two-sided tape",
+                     es="El Capitán Trueno, desmontado: el caballero del tebeo de Dinamic en una cinta de dos caras"),
+         resumen=dict(
+             en="Dinamic and Gamesoft's 1989 El Capitán Trueno for the MSX, both sides of its tape rebuilt byte for "
+                "byte from ten listings commented to 42.6%, not a byte unexplained. The 57-screen castle of part 1 "
+                "drawn from its data and identical to what the game paints, the four scrolling stretches of part 2 "
+                "assembled whole, every sprite and scenery piece with who uses it, and games played in GIF at the "
+                "MSX's pace. Inside: the password 625138 that opens part 2, the testing values the BASIC loader "
+                "erases, a remote debugging monitor left by Gamesoft, MS-DOS messages on the tape, two different sets "
+                "of credits and no music at all.",
+             es="El Capitán Trueno de Dinamic y Gamesoft de 1989 para MSX, las dos caras de su cinta rehechas byte a "
+                "byte con diez listados comentados al 42,6 %, sin un byte sin explicar. El castillo de 57 pantallas de "
+                "la parte 1 dibujado desde sus datos e idéntico a lo que pinta el juego, los cuatro tramos con "
+                "desplazamiento de la parte 2 montados enteros, todos los dibujos y piezas del decorado con quién "
+                "los usa, y partidas en GIF al ritmo del MSX. Dentro: la clave 625138 que abre la parte 2, los valores "
+                "de prueba que borra el cargador BASIC, un monitor de depuración que dejó Gamesoft, mensajes de "
+                "MS-DOS en la cinta, dos créditos distintos y ni una música.")),
     dict(id="crusader-publicado", clave="crusader",
          clase="nuevo", fecha="2026-12-04T23:30:00+01:00",
          enlace="https://antxiko.github.io/Crusader-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 124 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 125 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-04T23:30:00+01:00</updated>
+  <updated>2026-12-05T00:18:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/trueno-publicado</id>
+    <title>El Capitán Trueno, desmontado: el caballero del tebeo de Dinamic en una cinta de dos caras</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CapitanTrueno-disassembly/"/>
+    <published>2026-12-05T00:18:42+01:00</published>
+    <updated>2026-12-05T00:18:42+01:00</updated>
+    <summary type="text">El Capitán Trueno de Dinamic y Gamesoft de 1989 para MSX, las dos caras de su cinta rehechas byte a byte con diez listados comentados al 42,6 %, sin un byte sin explicar. El castillo de 57 pantallas de la parte 1 dibujado desde sus datos e idéntico a lo que pinta el juego, los cuatro tramos con desplazamiento de la parte 2 montados enteros, todos los dibujos y piezas del decorado con quién los usa, y partidas en GIF al ritmo del MSX. Dentro: la clave 625138 que abre la parte 2, los valores de prueba que borra el cargador BASIC, un monitor de depuración que dejó Gamesoft, mensajes de MS-DOS en la cinta, dos créditos distintos y ni una música.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/crusader-publicado</id>
     <title>Crusader, desmontado: el caballero de Pony Canyon, escrito por Compile</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T12:00:00+01:00</published>
     <updated>2026-12-02T12:00:00+01:00</updated>
     <summary type="text">La aventura marinera de Capcom de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 44,8 %. El mar, las siete islas, la isla escondida y los barcos piratas pintados desde la ROM, los diez jefes, los enemigos y Higemaru jugados en GIF, las 17 músicas de su propio motor cotejadas con openMSX, los 25 mensajes traducidos y los secretos sacados del código: el temblor que hace salir una isla nueva, el reinicio de STOP + SELECT y los dos finales.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/golvellius-fallos-titulo</id>
-    <title>Golvellius: dos fallos en las palabras del título y tres pistas solo al azar</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Golvellius-disassembly/SECRETS.html"/>
-    <published>2026-12-01T23:30:00+01:00</published>
-    <updated>2026-12-01T23:30:00+01:00</updated>
-    <summary type="text">Al encender, la primera palabra que se escribe en el título solo vale si tiene 8 letras (la RAM empieza a cero y las palabras van con espacios), y el contador de letras es también el puntero de la contraseña. Tres pistas solo se leen en la casa de la pista al azar, una entrada escondida que pide exactamente 30 espadazos, y las dos cuevas sin jefe dicen ANOTHER CAVE.</summary>
   </entry>
 </feed>

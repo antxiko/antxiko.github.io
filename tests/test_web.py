@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "zigurat", "bps", "msx-exclusive", "ports",
+                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "zigurat", "dinamic", "bps", "msx-exclusive", "ports",
                           "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
@@ -269,11 +269,13 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(bit2, {"quinpl", "nyancle"})
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
+        dinamic = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "dinamic"}
+        self.assertEqual(dinamic, {"trueno"})
         bps = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bps"}
         self.assertEqual(bps, {"tetrisbps"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho - namcot - bit2 - opera - zigurat - bps)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho - namcot - bit2 - opera - zigurat - dinamic - bps)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi
