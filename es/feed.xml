@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 120 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 121 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-04T03:00:00+01:00</updated>
+  <updated>2026-12-04T04:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/mutanzone-publicado</id>
+    <title>Mutan Zone, desmontado: la cinta de dos caras de Opera Soft</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MutanZone-disassembly/"/>
+    <published>2026-12-04T04:00:00+01:00</published>
+    <updated>2026-12-04T04:00:00+01:00</updated>
+    <summary type="text">El Mutan Zone de Opera Soft de 1989 para MSX, las dos caras de su cinta rehechas byte a byte con cinco listados comentados al 42,0 %, sin un byte sin explicar. Los dos niveles enteros dibujados desde sus datos con cada objeto en su sitio, todos los dibujos comprobados con la propia rutina de pintar del juego, las cuatro músicas idénticas a openMSX, y la demo que Opera grabó en la cinta, el minijuego de tiro, el laberinto en 3D y la aeromoto jugados en GIF al ritmo del MSX. Dentro: dos trucos de teclado (CHARLY para vidas infinitas, EGOS para que los enemigos no maten), presentaciones que reparten las vidas de la partida, teclas de color, seguir desde un punto de control con BS, rutinas de la parte 1 sin usar dentro de la parte 2 y MSX-DOS en la cinta.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/nyancle-publicado</id>
     <title>Nyancle Racing, desmontado: la carrera de aerodeslizadores de Bit2 en disquete</title>
@@ -159,13 +167,5 @@
     <published>2026-11-28T21:36:00+01:00</published>
     <updated>2026-11-28T21:36:00+01:00</updated>
     <summary type="text">El quinto y último disco (1989, 番外編): Pippols, Hyper Rally y Road Fighter contra sus cartuchos, y cuatro minijuegos que solo existen aquí, leídos de su código: Tsururin Kun (robarle mochis al monje), Hyper Somen (fideos por dos cañas de bambú), Title Awase (parejas) y Ago Board (en raya, con capturas). Una rutina de pruebas olvidada en Title Awase y una música que nadie toca. El disco rehecho byte a byte; los menús y 22 músicas SCC, cotejados con openMSX.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kgc4-publicado</id>
-    <title>Konami Game Collection Vol. 4, desmontado: cinco cartuchos de deporte</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KonamiGameCollection4-disassembly/"/>
-    <published>2026-11-28T21:05:00+01:00</published>
-    <updated>2026-11-28T21:05:00+01:00</updated>
-    <summary type="text">Soccer, Ping Pong, Golf, Hyper Olympic 2 e Hyper Sports 3 en un disco (1988, RA009): el disco rehecho byte a byte y cada byte distinto de cada cartucho, explicado. Soccer baja sus variables 0x800 bytes, Golf traía una trampa anticopia que el disco desactiva y Ping Pong ocupa 32 KB para un juego de 16. El título, el menú y las 13 músicas SCC, cotejados con openMSX.</summary>
   </entry>
 </feed>

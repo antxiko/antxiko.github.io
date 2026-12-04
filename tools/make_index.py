@@ -3544,6 +3544,52 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mutanzone",
+        grupo="opera",
+        titulo="Mutan Zone",
+        anio=1989,
+        repo="https://github.com/antxiko/MutanZone-disassembly",
+        web="https://antxiko.github.io/MutanZone-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; two-sided cassette tape",
+            es="Opera Soft &middot; MSX &middot; cinta de cassette de dos caras",
+        ),
+        claim=dict(
+            en="A soldier against the mutants on side A and a flying bike with missiles and bombs on side B: both "
+               "sides of the tape taken apart and rebuilt byte for byte. Both levels drawn whole from their data, "
+               "every object sprite, the four songs identical to openMSX, the demo Opera recorded on the tape played "
+               "in GIF, the shooting minigame and the 3D maze of the title screens (which decide how many lives you "
+               "start with), and two keyboard cheats: <b>CHARLY</b> and <b>EGOS</b>.",
+            es="Un soldado contra los mutantes en la cara A y una aeromoto con misiles y bombas en la cara B: las dos "
+               "caras de la cinta desmontadas y rehechas byte a byte. Los dos niveles enteros dibujados desde sus "
+               "datos, todos los dibujos de los objetos, las cuatro m&uacute;sicas id&eacute;nticas a openMSX, la "
+               "demo que Opera grab&oacute; en la cinta en GIF, el minijuego de tiro y el laberinto en 3D de las "
+               "presentaciones (que deciden con cu&aacute;ntas vidas se empieza) y dos trucos de teclado: "
+               "<b>CHARLY</b> y <b>EGOS</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(111109, i)} bytes in 5 listings &middot; <b>0</b> unexplained "
+                          f"&middot; rebuilds both tapes <b>byte for byte</b> &middot; "
+                          f"{cif(27595, i)} of code, {cif(83514, i)} of data "
+                          f"&middot; {cif(2492, i)} routines and labels &middot; commented "
+                          f"to <b>42.0%</b>"),
+            es=lambda i: (f"{cif(111109, i)} bytes en 5 listados &middot; <b>0</b> sin explicar "
+                          f"&middot; rehace las dos cintas <b>byte a byte</b> &middot; "
+                          f"{cif(27595, i)} de c&oacute;digo, {cif(83514, i)} de datos "
+                          f"&middot; {cif(2492, i)} rutinas y etiquetas &middot; comentado "
+                          f"al <b>42,0 %</b>"),
+        ),
+        nota=dict(
+            en="The tape run by our own emulator, real loader included; the four songs give the same PSG registers "
+               "as openMSX on every frame, the whole VRAM of the demo and of the part 2 game is byte for byte "
+               "openMSX&rsquo;s, and every sprite, screen and level matches what the game&rsquo;s own code paints.",
+            es="La cinta ejecutada por nuestro propio emulador, cargador de verdad incluido; las cuatro m&uacute;sicas "
+               "dan los mismos registros del PSG que openMSX en todos los cuadros, la VRAM entera de la demo y de la "
+               "partida de la parte 2 es byte a byte la de openMSX, y cada dibujo, pantalla y nivel coincide con lo "
+               "que pinta el propio c&oacute;digo del juego.",
+        ),
+    ),
+    dict(
         clave="babylon",
         grupo="toho",
         titulo="Lupin III - Babylon no Ougon Densetsu",
@@ -4896,6 +4942,7 @@ GRUPOS = [
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
     dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
+    dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -5820,6 +5867,28 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mutanzone-publicado", clave="mutanzone",
+         clase="nuevo", fecha="2026-12-04T04:00:00+01:00",
+         enlace="https://antxiko.github.io/MutanZone-disassembly/",
+         titulo=dict(en="Mutan Zone, taken apart: Opera Soft's two-sided tape",
+                     es="Mutan Zone, desmontado: la cinta de dos caras de Opera Soft"),
+         resumen=dict(
+             en="Opera Soft's 1989 Mutan Zone for the MSX, both sides of its tape rebuilt byte for byte from five "
+                "listings commented to 42.0%, not a byte unexplained. Both levels drawn whole from their data with "
+                "every object in place, every sprite checked against the game's own drawing routine, the four songs "
+                "identical to openMSX, and the demo Opera recorded on the tape, the shooting minigame, the 3D maze and "
+                "the flying bike played in GIF at the MSX's pace. Inside: two keyboard cheats (CHARLY for infinite "
+                "lives, EGOS so enemies don't kill), title screens that hand out the lives of the game, colour keys, "
+                "continuing from a checkpoint with BS, part 1 routines left unused inside part 2, and MSX-DOS left "
+                "on the tape.",
+             es="El Mutan Zone de Opera Soft de 1989 para MSX, las dos caras de su cinta rehechas byte a byte con "
+                "cinco listados comentados al 42,0 %, sin un byte sin explicar. Los dos niveles enteros dibujados "
+                "desde sus datos con cada objeto en su sitio, todos los dibujos comprobados con la propia rutina de "
+                "pintar del juego, las cuatro músicas idénticas a openMSX, y la demo que Opera grabó en la cinta, el "
+                "minijuego de tiro, el laberinto en 3D y la aeromoto jugados en GIF al ritmo del MSX. Dentro: dos "
+                "trucos de teclado (CHARLY para vidas infinitas, EGOS para que los enemigos no maten), "
+                "presentaciones que reparten las vidas de la partida, teclas de color, seguir desde un punto de "
+                "control con BS, rutinas de la parte 1 sin usar dentro de la parte 2 y MSX-DOS en la cinta.")),
     dict(id="nyancle-publicado", clave="nyancle",
          clase="nuevo", fecha="2026-12-04T03:00:00+01:00",
          enlace="https://antxiko.github.io/NyancleRacing-disassembly/",
