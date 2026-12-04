@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 123 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 124 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-04T22:00:00+01:00</updated>
+  <updated>2026-12-04T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/crusader-publicado</id>
+    <title>Crusader, taken apart: Pony Canyon's knight, written by Compile</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Crusader-disassembly/"/>
+    <published>2026-12-04T23:30:00+01:00</published>
+    <updated>2026-12-04T23:30:00+01:00</updated>
+    <summary type="text">Pony Canyon's 1985 cartridge for MSX, its 32 KB rebuilt byte for byte and commented to 43.6%. The seven kinds of scene played by the cartridge in GIF and decoded whole from the ROM, each enemy in its own GIF, an unused eighth scene map, the 11 tunes from its own engine identical to openMSX, all 122 sprite drawings with who loads them (two unused), and the secrets from the code: a TEST MODE opened with A, O, W and SELECT, the initials of its programmer Wao Ishimaru, with eight switches and a sound test; choosing the scene with SELECT and INS; a good ending that never returns; and three bugs checked on the running cartridge.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tetrisbps-disquete</id>
     <title>Tetris by BPS: the disk too, with a photo for the end of every round</title>
@@ -159,13 +167,5 @@
     <published>2026-12-01T23:30:00+01:00</published>
     <updated>2026-12-01T23:30:00+01:00</updated>
     <summary type="text">At power-on the first word typed on the title only works if it has 8 letters (the RAM starts at zero and the words are padded with spaces), and the letter counter is also the password pointer. Three hints are read only in the random-hint house, a hidden entrance that needs exactly 30 sword swings, and the two caves without a boss say ANOTHER CAVE.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/golvellius-publicado</id>
-    <title>Golvellius, taken apart: the first Compile game in the series</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Golvellius-disassembly/"/>
-    <published>2026-12-01T21:00:00+01:00</published>
-    <updated>2026-12-01T21:00:00+01:00</updated>
-    <summary type="text">Compile's 1987 action adventure for the MSX, its 128 KB MegaROM rebuilt byte for byte and commented to 45.4%. The 144-screen world and the 11 caves painted from the ROM, the enemies and the eight bosses played in GIF, the 35 tunes from its own engine checked against openMSX, every text translated, and the secrets from the code: ten words on the title that change Kelesis's face, a sound test hidden on the first screen and the 73 hidden entrances.</summary>
   </entry>
 </feed>

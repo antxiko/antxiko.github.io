@@ -3357,6 +3357,49 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="crusader",
+        grupo="pony-canyon",
+        titulo="Crusader",
+        anio=1985,
+        repo="https://github.com/antxiko/Crusader-disassembly",
+        web="https://antxiko.github.io/Crusader-disassembly/",
+        meta=dict(
+            en="Pony Canyon (written by Compile) &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon (escrito por Compile) &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A knight with a sword crosses seven four-floor scenes to rescue a princess carried off by a demon. "
+               "Every scene played by the cartridge in GIF and decoded whole from the ROM, each enemy in its own GIF, "
+               "its 11 tunes identical to openMSX, all 122 sprite drawings with who loads them, an unused eighth "
+               "scene map, and the secrets: a <b>TEST MODE</b> opened with <b>A, O and W</b>, "
+               "the programmer&rsquo;s initials, a sound test, a scene selector and a good ending that never "
+               "returns.",
+            es="Un caballero con espada cruza siete escenas de cuatro pisos para rescatar a una princesa que se ha "
+               "llevado un demonio. Cada escena jugada por el cartucho en GIF y descodificada entera de la ROM, cada "
+               "enemigo en su GIF, sus 11 m&uacute;sicas id&eacute;nticas a openMSX, los 122 dibujos de sprite con "
+               "qui&eacute;n los carga, un octavo mapa de escena sin uso, y los secretos: un <b>TEST MODE</b> "
+               "que se abre con <b>A, O y W</b>, las iniciales del programador, una prueba de sonido, un selector de "
+               "escena y un final bueno que no vuelve.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(18519, i)} of code, {cif(14249, i)} of data "
+                          f"&middot; {cif(977, i)} routines &middot; commented "
+                          f"to <b>43.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(18519, i)} de c&oacute;digo, {cif(14249, i)} de datos "
+                          f"&middot; {cif(977, i)} rutinas &middot; comentado "
+                          f"al <b>43,6 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its title, prologue and 11 tunes match openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; su t&iacute;tulo, su pr&oacute;logo y sus 11 "
+               "m&uacute;sicas coinciden con openMSX.",
+        ),
+    ),
+    dict(
         clave="cagliostro",
         grupo="toho",
         titulo="Lupin III - Cagliostro no Shiro",
@@ -5962,6 +6005,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="crusader-publicado", clave="crusader",
+         clase="nuevo", fecha="2026-12-04T23:30:00+01:00",
+         enlace="https://antxiko.github.io/Crusader-disassembly/",
+         titulo=dict(en="Crusader, taken apart: Pony Canyon's knight, written by Compile",
+                     es="Crusader, desmontado: el caballero de Pony Canyon, escrito por Compile"),
+         resumen=dict(
+             en="Pony Canyon's 1985 cartridge for MSX, its 32 KB rebuilt byte for byte and commented to 43.6%. The "
+                "seven kinds of scene played by the cartridge in GIF and decoded whole from the ROM, each enemy in its own GIF, an unused eighth scene map, the 11 tunes from its own engine identical to "
+                "openMSX, all 122 sprite drawings with who loads them (two unused), and the secrets from the code: a "
+                "TEST MODE opened with A, O, W and SELECT, the initials of its programmer Wao Ishimaru, with eight "
+                "switches and a sound test; choosing the scene with SELECT and INS; a good ending that never returns; "
+                "and three bugs checked on the running cartridge.",
+             es="El cartucho de Pony Canyon de 1985 para MSX, sus 32 KB rehechos byte a byte y comentados al 43,6 %. "
+                "Los siete tipos de escena jugados por el cartucho en GIF y descodificados enteros de la ROM, cada enemigo en su GIF, un octavo mapa de escena sin uso, las 11 músicas de su propio motor idénticas "
+                "a openMSX, los 122 dibujos de sprite con quién los carga (dos sin uso), y los secretos sacados del "
+                "código: un TEST MODE que se abre con A, O, W y SELECT, las iniciales de su programador Wao Ishimaru, "
+                "con ocho interruptores y prueba de sonido; elegir escena con SELECT e INS; un final bueno que no "
+                "vuelve; y tres fallos comprobados en el cartucho ejecutado.")),
     dict(id="tetrisbps-disquete", clave="tetrisbps",
          clase="actualiza", fecha="2026-12-04T22:00:00+01:00",
          enlace="https://antxiko.github.io/TetrisBPS-disassembly/CARTRIDGE-AND-DISK.html",

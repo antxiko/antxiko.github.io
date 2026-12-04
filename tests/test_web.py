@@ -259,7 +259,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(por_grupo["capcom"], capcom)
         self.assertIn("higemaru", capcom)
         pony = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "pony-canyon"}
-        self.assertEqual(pony, {"malaya"})
+        self.assertEqual(pony, {"malaya", "crusader"})
         toho = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toho"}
         self.assertEqual(toho, {"cagliostro", "babylon"})
         namcot = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "namcot"}
