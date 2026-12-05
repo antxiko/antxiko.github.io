@@ -3726,6 +3726,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="choroq",
+        grupo="msx-exclusive",
+        titulo="Choro Q",
+        anio=1984,
+        repo="https://github.com/antxiko/ChoroQ-disassembly",
+        web="https://antxiko.github.io/ChoroQ-disassembly/",
+        meta=dict(
+            en="Taito (licensed by Takara) &middot; MSX &middot; 16 KB cartridge",
+            es="Taito (con licencia de Takara) &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A Choro Q toy car on four floors, pushing another car&rsquo;s parts off the edges so they fall and get "
+               "built in order. Every round drawn whole by the cartridge, every sprite with who puts it, the tunes "
+               "through its own engine, a car built in GIF, the round select (<b>C + Q + digit</b>) and a "
+               "<code>ret</code> that runs through the sprite drawings and comes back unharmed.",
+            es="Un cochecito Choro Q por cuatro pisos, empujando desde los bordes las piezas de otro coche para que "
+               "caigan y se monten en orden. Todas las rondas pintadas enteras por el cartucho, todos los dibujos con "
+               "qui&eacute;n los pone, las m&uacute;sicas por su propio motor, un coche montado en GIF, la "
+               "elecci&oacute;n de ronda (<b>C + Q + cifra</b>) y un <code>ret</code> que pasa por los dibujos de los "
+               "sprites y vuelve sin da&ntilde;o.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(10386, i)} of code, {cif(5998, i)} of data "
+                          f"&middot; {cif(627, i)} routines and labels &middot; commented to <b>55.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(10386, i)} de c&oacute;digo, {cif(5998, i)} de datos "
+                          f"&middot; {cif(627, i)} rutinas y etiquetas &middot; comentado al <b>55,3 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator: the title and round 1 VRAM match openMSX&rsquo;s byte for byte "
+               "on screen, and the in-game tune&rsquo;s PSG writes match openMSX&rsquo;s burst for burst.",
+            es="El cartucho ejecutado por nuestro propio emulador: la VRAM del t&iacute;tulo y de la ronda 1 es byte a "
+               "byte la de openMSX en lo que se ve, y las escrituras al PSG de la m&uacute;sica de la partida "
+               "coinciden r&aacute;faga a r&aacute;faga con las de openMSX.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -6050,6 +6088,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="choroq-publicado", clave="choroq",
+         clase="nuevo", fecha="2026-12-05T13:00:00+01:00",
+         enlace="https://antxiko.github.io/ChoroQ-disassembly/",
+         titulo=dict(en="Choro Q, taken apart: Taito's toy car that builds cars",
+                     es="Choro Q, desmontado: el cochecito de Taito que monta coches"),
+         resumen=dict(
+             en="Taito's 1984 Choro Q for the MSX, licensed by Takara: the 16 KB cartridge rebuilt byte for byte and "
+                "commented to 55.3%, not a byte unexplained. The eight rounds drawn whole by the cartridge, every "
+                "sprite with who puts it, the five tunes through its own engine (checked against openMSX's PSG) and a "
+                "car built from its three parts in GIF. Inside: the floor tables that only let you climb while "
+                "moving, the C + Q + digit round select, a return that runs through the sprite drawings and comes "
+                "back unharmed, and a VDP call with its registers swapped.",
+             es="Choro Q de Taito de 1984 para MSX, con licencia de Takara: el cartucho de 16 KB rehecho byte a byte y "
+                "comentado al 55,3 %, sin un byte sin explicar. Las ocho rondas pintadas enteras por el cartucho, todos "
+                "los dibujos con quién los pone, las cinco músicas por su propio motor (cotejadas con el PSG de "
+                "openMSX) y un coche montado con sus tres piezas en GIF. Dentro: las tablas de suelos que solo dejan "
+                "subir en marcha, la elección de ronda con C + Q + cifra, una vuelta que pasa por los dibujos de los "
+                "sprites y vuelve sin daño, y una llamada al VDP con los registros al revés.")),
     dict(id="trueno-publicado", clave="trueno",
          clase="nuevo", fecha="2026-12-05T00:18:42+01:00",
          enlace="https://antxiko.github.io/CapitanTrueno-disassembly/",

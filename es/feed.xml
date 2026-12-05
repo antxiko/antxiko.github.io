@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 125 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 126 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-05T00:18:42+01:00</updated>
+  <updated>2026-12-05T13:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/choroq-publicado</id>
+    <title>Choro Q, desmontado: el cochecito de Taito que monta coches</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChoroQ-disassembly/"/>
+    <published>2026-12-05T13:00:00+01:00</published>
+    <updated>2026-12-05T13:00:00+01:00</updated>
+    <summary type="text">Choro Q de Taito de 1984 para MSX, con licencia de Takara: el cartucho de 16 KB rehecho byte a byte y comentado al 55,3 %, sin un byte sin explicar. Las ocho rondas pintadas enteras por el cartucho, todos los dibujos con quién los pone, las cinco músicas por su propio motor (cotejadas con el PSG de openMSX) y un coche montado con sus tres piezas en GIF. Dentro: las tablas de suelos que solo dejan subir en marcha, la elección de ronda con C + Q + cifra, una vuelta que pasa por los dibujos de los sprites y vuelve sin daño, y una llamada al VDP con los registros al revés.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/trueno-publicado</id>
     <title>El Capitán Trueno, desmontado: el caballero del tebeo de Dinamic en una cinta de dos caras</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T14:39:55+01:00</published>
     <updated>2026-12-02T14:39:55+01:00</updated>
     <summary type="text">El cartucho de Activision de 1985, reensamblado byte a byte y comentado al 40,1 %. No llama nunca a la BIOS, juega entero dentro de la interrupción y traduce al AY órdenes de sonido del SN76489. Cuatro reinos, siete demonios, cada sprite con quién lo pone y un nivel sin balsa.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/higemaru-publicado</id>
-    <title>Higemaru Makaijima, desmontado: el primer Capcom de la serie</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HigemaruMakaijima-disassembly/"/>
-    <published>2026-12-02T12:00:00+01:00</published>
-    <updated>2026-12-02T12:00:00+01:00</updated>
-    <summary type="text">La aventura marinera de Capcom de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 44,8 %. El mar, las siete islas, la isla escondida y los barcos piratas pintados desde la ROM, los diez jefes, los enemigos y Higemaru jugados en GIF, las 17 músicas de su propio motor cotejadas con openMSX, los 25 mensajes traducidos y los secretos sacados del código: el temblor que hace salir una isla nueva, el reinicio de STOP + SELECT y los dos finales.</summary>
   </entry>
 </feed>
