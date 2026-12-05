@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-05T13:00:00+01:00</updated>
+  <updated>2026-12-05T13:45:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/choroq-gif</id>
+    <title>Choro Q: los enemigos y las ocho rondas en marcha</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChoroQ-disassembly/THE-CARS.html"/>
+    <published>2026-12-05T13:45:00+01:00</published>
+    <updated>2026-12-05T13:45:00+01:00</updated>
+    <summary type="text">GIF nuevos del cartucho en marcha: cada uno de los tres tipos de enemigo seguido por el mundo entero (el blanco tirando su bola), un choque, un aplastamiento, el coche rojo tras montar un coche y las ocho rondas en marcha con todos los enemigos moviéndose.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/choroq-publicado</id>
     <title>Choro Q, desmontado: el cochecito de Taito que monta coches</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T14:57:12+01:00</published>
     <updated>2026-12-02T14:57:12+01:00</updated>
     <summary type="text">El mapa del reino y el trono, tocadas por el propio cartucho y cotejadas con openMSX escritura a escritura: 0 cuadros distintos. La del mapa sube un escalón en cada vuelta y tarda ocho en repetirse.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/alcazar-publicado</id>
-    <title>Alcazar - The Forgotten Fortress: el desensamblado comentado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/"/>
-    <published>2026-12-02T14:39:55+01:00</published>
-    <updated>2026-12-02T14:39:55+01:00</updated>
-    <summary type="text">El cartucho de Activision de 1985, reensamblado byte a byte y comentado al 40,1 %. No llama nunca a la BIOS, juega entero dentro de la interrupción y traduce al AY órdenes de sonido del SN76489. Cuatro reinos, siete demonios, cada sprite con quién lo pone y un nivel sin balsa.</summary>
   </entry>
 </feed>

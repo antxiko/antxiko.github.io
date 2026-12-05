@@ -6088,6 +6088,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="choroq-gif", clave="choroq",
+         clase="actualiza", fecha="2026-12-05T13:45:00+01:00",
+         enlace="https://antxiko.github.io/ChoroQ-disassembly/THE-CARS.html",
+         titulo=dict(en="Choro Q: the enemies and the eight rounds in motion",
+                     es="Choro Q: los enemigos y las ocho rondas en marcha"),
+         resumen=dict(
+             en="New GIFs from the cartridge running: each of the three enemy types followed across the whole world "
+                "(the white one throwing its ball), a crash, a squash, the red car after building a car, and the eight "
+                "rounds in motion with every enemy moving.",
+             es="GIF nuevos del cartucho en marcha: cada uno de los tres tipos de enemigo seguido por el mundo entero "
+                "(el blanco tirando su bola), un choque, un aplastamiento, el coche rojo tras montar un coche y las ocho "
+                "rondas en marcha con todos los enemigos moviéndose.")),
     dict(id="choroq-publicado", clave="choroq",
          clase="nuevo", fecha="2026-12-05T13:00:00+01:00",
          enlace="https://antxiko.github.io/ChoroQ-disassembly/",
