@@ -14,7 +14,7 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/Vaxol-disassembly/"/>
     <published>2026-12-08T15:00:00+01:00</published>
     <updated>2026-12-08T15:00:00+01:00</updated>
-    <summary type="text">El Vaxol de Heart Soft de 1987 para MSX: el MegaROM de 128 KB rehecho byte a byte y comentado al 32,4 %, sin un byte sin explicar. Cómo se dibuja en SCREEN 2, las cinco fases jugadas en un emulador propio, la música de su motor y los textos de fase con su tabla de letras. Dentro: un truco de energía llena cotejado en openMSX, el continuar con Y + A + S, una salida con CTRL+STOP que nadie llama y la firma del programador escrita sobre la cabecera.</summary>
+    <summary type="text">El Vaxol de Heart Soft de 1987 para MSX: el MegaROM de 128 KB rehecho byte a byte y comentado al 40,1 %, sin un byte sin explicar. Cómo se dibuja en SCREEN 2 (cada objeto pregrabado en 8 tamaños, cotejado con openMSX), las cinco fases jugadas en un emulador propio, sus 8 canciones idénticas a openMSX y los textos de fase con su tabla de letras. Dentro: un truco de energía llena cotejado en openMSX, el continuar con Y + A + S, una salida con CTRL+STOP que nadie llama y la firma del programador escrita sobre la cabecera.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/choroq-gif</id>
