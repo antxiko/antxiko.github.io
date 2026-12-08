@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-08T21:00:00+01:00</updated>
+  <updated>2026-12-08T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/eggerlandmystery-desde-la-rom</id>
+    <title>Eggerland Mystery: every round and screen drawn from the ROM</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/THE-ROUNDS.html"/>
+    <published>2026-12-08T23:30:00+01:00</published>
+    <updated>2026-12-08T23:30:00+01:00</updated>
+    <summary type="text">The 105 rounds, the 10 BONUS rooms and the eleven fixed screens (title, menu, passwords, GAME OVER, the editor) are no longer captures: our own code draws them from the ROM following the game's routines, and the running cartridge only checks them, with 0 different pixels.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/eggerlandmystery-publicado</id>
     <title>Eggerland Mystery, taken apart: HAL's 105 rounds and the special word</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T18:39:57+01:00</published>
     <updated>2026-12-02T18:39:57+01:00</updated>
     <summary type="text">The font picture was a strip with no codes the page shrank until it could not be read. Now it is a grid with each character's code, and the text is fixed: D and B are small capitals, not big ones, and 0x11, 0x12 and 0x25 are the comma and two full stops.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/malaya-el-mapa</id>
-    <title>Malaya no Hihou: the map redone, in 5 stages, with its areas and doors</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
-    <published>2026-12-02T18:28:23+01:00</published>
-    <updated>2026-12-02T18:28:23+01:00</updated>
-    <summary type="text">The old map was the world list ten by ten. Now it is walked as the game walks it: 605 positions, 484 screens, edges crossed by their tiles' collision (walls, ladders, the jump with and without boots), doors to their labels, and the 5 stages each great door closes (STAGE n CLEAR). One diagram per stage, each area drawn in its shape and named from what its villagers say. On the way, a correction: the 29 'screens with broken objects' in Curiosities were gaps in the list that also serve as door labels; the game never enters them.</summary>
   </entry>
 </feed>

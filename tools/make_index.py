@@ -6175,6 +6175,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eggerlandmystery-desde-la-rom", clave="eggerlandmystery",
+         clase="actualiza", fecha="2026-12-08T23:30:00+01:00",
+         enlace="https://antxiko.github.io/EggerlandMystery-disassembly/THE-ROUNDS.html",
+         titulo=dict(en="Eggerland Mystery: every round and screen drawn from the ROM",
+                     es="Eggerland Mystery: todas las rondas y pantallas dibujadas desde la ROM"),
+         resumen=dict(
+             en="The 105 rounds, the 10 BONUS rooms and the eleven fixed screens (title, menu, passwords, GAME OVER, "
+                "the editor) are no longer captures: our own code draws them from the ROM following the game's "
+                "routines, and the running cartridge only checks them, with 0 different pixels.",
+             es="Las 105 rondas, las 10 salas BONUS y las once pantallas fijas (título, menú, claves, GAME OVER, el "
+                "editor) ya no son capturas: las dibuja nuestro propio código desde la ROM siguiendo las rutinas del "
+                "juego, y el cartucho en marcha solo las coteja, con 0 píxeles distintos.")),
     dict(id="eggerlandmystery-publicado", clave="eggerlandmystery",
          clase="nuevo", fecha="2026-12-08T21:00:00+01:00",
          enlace="https://antxiko.github.io/EggerlandMystery-disassembly/",

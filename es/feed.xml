@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-08T21:00:00+01:00</updated>
+  <updated>2026-12-08T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/eggerlandmystery-desde-la-rom</id>
+    <title>Eggerland Mystery: todas las rondas y pantallas dibujadas desde la ROM</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/THE-ROUNDS.html"/>
+    <published>2026-12-08T23:30:00+01:00</published>
+    <updated>2026-12-08T23:30:00+01:00</updated>
+    <summary type="text">Las 105 rondas, las 10 salas BONUS y las once pantallas fijas (título, menú, claves, GAME OVER, el editor) ya no son capturas: las dibuja nuestro propio código desde la ROM siguiendo las rutinas del juego, y el cartucho en marcha solo las coteja, con 0 píxeles distintos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/eggerlandmystery-publicado</id>
     <title>Eggerland Mystery, desmontado: las 105 rondas de HAL y la palabra especial</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T18:39:57+01:00</published>
     <updated>2026-12-02T18:39:57+01:00</updated>
     <summary type="text">La imagen de la fuente era una tira sin códigos que la página encogía hasta no leerse. Ahora es una rejilla con el código de cada carácter, y el texto está corregido: la D y la B son versalitas, no mayúsculas grandes, y el 0x11, el 0x12 y el 0x25 son la coma y dos puntos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/malaya-el-mapa</id>
-    <title>Malaya no Hihou: el mapa rehecho, en 5 fases, con sus zonas y puertas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
-    <published>2026-12-02T18:28:23+01:00</published>
-    <updated>2026-12-02T18:28:23+01:00</updated>
-    <summary type="text">El mapa de antes era la lista del mundo de diez en diez. Ahora se recorre como lo recorre el juego: 605 posiciones, 484 pantallas, bordes que se cruzan según el choque de sus casillas (paredes, escaleras, el salto con y sin botas), puertas a su etiqueta y las 5 fases que cierra cada puerta grande (STAGE n CLEAR). Un esquema por fase, cada zona dibujada a su forma y con el nombre que le dan sus vecinos. De paso, una corrección: las 29 «pantallas con objetos rotos» de Curiosidades eran huecos de la lista que hacen también de etiqueta de las puertas; el juego no entra nunca.</summary>
   </entry>
 </feed>
