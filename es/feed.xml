@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 127 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 128 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-08T15:00:00+01:00</updated>
+  <updated>2026-12-08T21:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/eggerlandmystery-publicado</id>
+    <title>Eggerland Mystery, desmontado: las 105 rondas de HAL y la palabra especial</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/"/>
+    <published>2026-12-08T21:00:00+01:00</published>
+    <updated>2026-12-08T21:00:00+01:00</updated>
+    <summary type="text">El Eggerland Mystery de HAL Laboratory de 1985 para MSX: el cartucho de 32 KB rehecho byte a byte y comentado al 40,5 %, sin un byte sin explicar. Las 105 rondas y las 10 salas BONUS dibujadas 1:1, las 20 claves y la palabra especial de las rondas 101-105, el editor de rondas, los personajes con sus colores y las seis músicas cotejadas con openMSX. Y los secretos: una demostración que repite tu última partida, la música que se acelera sin corazones, STOP y CTRL.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/vaxol-publicado</id>
     <title>Vaxol, desmontado: cómo se dibuja el robot de Heart Soft</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T18:28:23+01:00</published>
     <updated>2026-12-02T18:28:23+01:00</updated>
     <summary type="text">El mapa de antes era la lista del mundo de diez en diez. Ahora se recorre como lo recorre el juego: 605 posiciones, 484 pantallas, bordes que se cruzan según el choque de sus casillas (paredes, escaleras, el salto con y sin botas), puertas a su etiqueta y las 5 fases que cierra cada puerta grande (STAGE n CLEAR). Un esquema por fase, cada zona dibujada a su forma y con el nombre que le dan sus vecinos. De paso, una corrección: las 29 «pantallas con objetos rotos» de Curiosidades eran huecos de la lista que hacen también de etiqueta de las puertas; el juego no entra nunca.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/sdsnatcher-cinco-caras</id>
-    <title>SD Snatcher: los cinco cuadros que faltaban, jugando la escena entera</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SDSnatcher-disassembly/THE-FACES.html"/>
-    <published>2026-12-02T18:00:00+01:00</published>
-    <updated>2026-12-02T18:00:00+01:00</updated>
-    <summary type="text">El cadáver de Gibson, Harry y Mika heridos, Random Hajile y el mapa de Sid Garden sobre el de Moscú dependen de lo que el juego ha cargado antes, así que ahora se pintan jugando la escena como el juego: las banderas del guion, la entrada en el área, los guiones que van antes (la puerta carga el cadáver de Gibson) y el evento lanzado por el propio intérprete. Las 25 caras, en la página.</summary>
   </entry>
 </feed>

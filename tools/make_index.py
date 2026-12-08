@@ -3764,6 +3764,48 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="eggerlandmystery",
+        grupo="hal",
+        titulo="Eggerland Mystery",
+        anio=1985,
+        repo="https://github.com/antxiko/EggerlandMystery-disassembly",
+        web="https://antxiko.github.io/EggerlandMystery-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 32 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="HAL&rsquo;s puzzle game: push blocks, pick up every heart, turn enemies into eggs and reach the "
+               "chest. All <b>105 rounds and 10 BONUS rooms</b> drawn 1:1 by the cartridge itself, the 20 passwords "
+               "and the <b>special word</b> that opens rounds 101-105, the CONSTRUCTION editor (tape and disk), "
+               "the characters put together in their colours with the routine that draws each one, and the six "
+               "tunes. And the secrets: the demo that replays <b>your last game</b>, music that doubles its speed "
+               "when the last heart goes, STOP to give up and CTRL to end the game at once.",
+            es="El rompecabezas de HAL: empujar bloques, coger todos los corazones, convertir a los enemigos en "
+               "huevos y llegar al cofre. Las <b>105 rondas y las 10 salas BONUS</b> dibujadas 1:1 por el propio "
+               "cartucho, las 20 claves y la <b>palabra especial</b> que abre las rondas 101-105, el editor "
+               "CONSTRUCTION (cinta y disco), los personajes montados con sus colores y la rutina que pinta cada "
+               "uno, y las seis m&uacute;sicas. Y los secretos: la demostraci&oacute;n que repite <b>tu &uacute;ltima "
+               "partida</b>, la m&uacute;sica que dobla su velocidad al coger el &uacute;ltimo coraz&oacute;n, STOP "
+               "para rendirse y CTRL para acabar la partida en el acto.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(17215, i)} of code, {cif(15553, i)} of data "
+                          f"&middot; {cif(1087, i)} routines &middot; commented to <b>40.5%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(17215, i)} de c&oacute;digo, {cif(15553, i)} de datos "
+                          f"&middot; {cif(1087, i)} rutinas &middot; comentado al <b>40,5 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator: its nine screens are openMSX&rsquo;s VRAM, the demo matches "
+               "it turn for turn and the six tunes give the same PSG registers in every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador: sus nueve pantallas son la VRAM de openMSX, la "
+               "demostraci&oacute;n coincide vuelta a vuelta y las seis m&uacute;sicas dan los mismos registros "
+               "del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -5208,6 +5250,7 @@ GRUPOS = [
     dict(id="zigurat", titulo=dict(en="Zigurat", es="Zigurat")),
     dict(id="dinamic", titulo=dict(en="Dinamic", es="Dinamic")),
     dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
+    dict(id="hal", titulo=dict(en="HAL Laboratory", es="HAL Laboratory")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -6132,6 +6175,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eggerlandmystery-publicado", clave="eggerlandmystery",
+         clase="nuevo", fecha="2026-12-08T21:00:00+01:00",
+         enlace="https://antxiko.github.io/EggerlandMystery-disassembly/",
+         titulo=dict(en="Eggerland Mystery, taken apart: HAL's 105 rounds and the special word",
+                     es="Eggerland Mystery, desmontado: las 105 rondas de HAL y la palabra especial"),
+         resumen=dict(
+             en="HAL Laboratory's 1985 Eggerland Mystery for the MSX: the 32 KB cartridge rebuilt byte for byte and "
+                "commented to 40.5%, not a byte unexplained. All 105 rounds and 10 BONUS rooms drawn 1:1, the 20 "
+                "passwords and the special word for rounds 101-105, the round editor, the characters in their "
+                "colours and the six tunes checked against openMSX. And the secrets: a demo that replays your last "
+                "game, music that speeds up without hearts, STOP and CTRL.",
+             es="El Eggerland Mystery de HAL Laboratory de 1985 para MSX: el cartucho de 32 KB rehecho byte a byte "
+                "y comentado al 40,5 %, sin un byte sin explicar. Las 105 rondas y las 10 salas BONUS dibujadas 1:1, "
+                "las 20 claves y la palabra especial de las rondas 101-105, el editor de rondas, los personajes con "
+                "sus colores y las seis músicas cotejadas con openMSX. Y los secretos: una demostración que repite "
+                "tu última partida, la música que se acelera sin corazones, STOP y CTRL.")),
     dict(id="vaxol-publicado", clave="vaxol",
          clase="nuevo", fecha="2026-12-08T15:00:00+01:00",
          enlace="https://antxiko.github.io/Vaxol-disassembly/",
