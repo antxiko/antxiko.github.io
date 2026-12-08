@@ -246,7 +246,7 @@ class TestPortada(unittest.TestCase):
                   if p["meta"]["en"].startswith("Konami")} - otros - discos
         exclusivos = {"3dgolf", "holeinone", "holeinonepro",
                       "alehop", "temptations", "colt36", "demonia",
-                      "descubrimiento", "bomberman", "dunkshot", "choroq"}
+                      "descubrimiento", "bomberman", "dunkshot", "choroq", "vaxol"}
         self.assertEqual(por_grupo["konami"], konami)
         self.assertEqual(por_grupo["konami-disco"], discos)
         self.assertEqual(discos, {"uranaisensation", "snatcher", "sdsnatcher", "f1spirit3d", "kgc2", "kgc1", "kgc3", "kgc4", "kgcex"})

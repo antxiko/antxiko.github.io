@@ -3764,6 +3764,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="vaxol",
+        grupo="msx-exclusive",
+        titulo="Vaxol",
+        anio=1987,
+        repo="https://github.com/antxiko/Vaxol-disassembly",
+        web="https://antxiko.github.io/Vaxol-disassembly/",
+        meta=dict(
+            en="Heart Soft &middot; MSX &middot; 128 KB MegaROM (16 KB ASCII mapper)",
+            es="Heart Soft &middot; MSX &middot; MegaROM de 128 KB (mapper ASCII de 16 KB)",
+        ),
+        claim=dict(
+            en="A robot, the VAXOL-STOMER, against ZOLGA through five stages. <b>How it is drawn</b> in SCREEN 2: the "
+               "screen in layers, the ground, the sprites and the scaling of what comes closer. The five stages "
+               "played in our own emulator, the music of its engine, the stage texts with their letter table, a "
+               "full energy cheat (<b>right left right left right right right left</b> in the demo, then "
+               "<b>Y + A + S</b>), the continue keys and the programmer&rsquo;s signature hidden in the header.",
+            es="Un robot, el VAXOL-STOMER, contra ZOLGA en cinco fases. <b>C&oacute;mo se dibuja</b> en SCREEN 2: la "
+               "pantalla en capas, el suelo, los sprites y el escalado de lo que se acerca. Las cinco fases jugadas "
+               "en un emulador propio, la m&uacute;sica de su motor, los textos de fase con su tabla de letras, un "
+               "truco de energ&iacute;a llena (<b>derecha izquierda derecha izquierda derecha derecha derecha "
+               "izquierda</b> en la demostraci&oacute;n, y luego <b>Y + A + S</b>), las teclas de continuar y la "
+               "firma del programador escondida en la cabecera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(40989, i)} of code, {cif(90083, i)} of data "
+                          f"&middot; {cif(2038, i)} routines and labels &middot; commented to <b>32.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(40989, i)} de c&oacute;digo, {cif(90083, i)} de datos "
+                          f"&middot; {cif(2038, i)} rutinas y etiquetas &middot; comentado al <b>32,4 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator, with the ASCII16 mapper; the energy cheat is checked in "
+               "openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador, con el mapper ASCII16; el truco de la "
+               "energ&iacute;a est&aacute; cotejado en openMSX.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -6088,6 +6127,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="vaxol-publicado", clave="vaxol",
+         clase="nuevo", fecha="2026-12-08T15:00:00+01:00",
+         enlace="https://antxiko.github.io/Vaxol-disassembly/",
+         titulo=dict(en="Vaxol, taken apart: how Heart Soft's robot is drawn",
+                     es="Vaxol, desmontado: cómo se dibuja el robot de Heart Soft"),
+         resumen=dict(
+             en="Heart Soft's 1987 Vaxol for the MSX: the 128 KB MegaROM rebuilt byte for byte and commented to "
+                "32.4%, not a byte unexplained. How it is drawn in SCREEN 2, the five stages played in our own "
+                "emulator, the music of its engine and the stage texts with their letter table. Inside: a full "
+                "energy cheat checked in openMSX, the Y + A + S continue, a CTRL+STOP exit nobody calls and the "
+                "programmer's signature written over the header.",
+             es="El Vaxol de Heart Soft de 1987 para MSX: el MegaROM de 128 KB rehecho byte a byte y comentado al "
+                "32,4 %, sin un byte sin explicar. Cómo se dibuja en SCREEN 2, las cinco fases jugadas en un "
+                "emulador propio, la música de su motor y los textos de fase con su tabla de letras. Dentro: un "
+                "truco de energía llena cotejado en openMSX, el continuar con Y + A + S, una salida con "
+                "CTRL+STOP que nadie llama y la firma del programador escrita sobre la cabecera.")),
     dict(id="choroq-gif", clave="choroq",
          clase="actualiza", fecha="2026-12-05T13:45:00+01:00",
          enlace="https://antxiko.github.io/ChoroQ-disassembly/THE-CARS.html",
