@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-08T23:30:00+01:00</updated>
+  <updated>2026-12-09T20:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/eggerlandmystery-demo-desde-la-rom</id>
+    <title>Eggerland Mystery: the demo and the sprites, from the ROM too</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/THE-GAME.html"/>
+    <published>2026-12-09T20:00:00+01:00</published>
+    <updated>2026-12-09T20:00:00+01:00</updated>
+    <summary type="text">The demo GIF is now played by the game's own routines turned into Python, and checked against the running cartridge: same RAM, VRAM and VDP at all 627 waiting points. The characters' sprite pairs and colours are read from the code, which also shows the cracked egg (0x74) that was listed as unused.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/eggerlandmystery-desde-la-rom</id>
     <title>Eggerland Mystery: every round and screen drawn from the ROM</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T18:46:05+01:00</published>
     <updated>2026-12-02T18:46:05+01:00</updated>
     <summary type="text">Every picture on the map page now comes in two: a scaled-down one to look at and, by clicking it, the real one at 1:1, each screen at 256 x 144, with no filter blurring the pixels.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/alcazar-fuente</id>
-    <title>Alcazar: the font, character by character, with its codes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Alcazar-disassembly/THE-TEXTS.html"/>
-    <published>2026-12-02T18:39:57+01:00</published>
-    <updated>2026-12-02T18:39:57+01:00</updated>
-    <summary type="text">The font picture was a strip with no codes the page shrank until it could not be read. Now it is a grid with each character's code, and the text is fixed: D and B are small capitals, not big ones, and 0x11, 0x12 and 0x25 are the comma and two full stops.</summary>
   </entry>
 </feed>

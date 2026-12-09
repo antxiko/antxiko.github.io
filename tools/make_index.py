@@ -6175,6 +6175,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eggerlandmystery-demo-desde-la-rom", clave="eggerlandmystery",
+         clase="actualiza", fecha="2026-12-09T20:00:00+01:00",
+         enlace="https://antxiko.github.io/EggerlandMystery-disassembly/THE-GAME.html",
+         titulo=dict(en="Eggerland Mystery: the demo and the sprites, from the ROM too",
+                     es="Eggerland Mystery: la demostración y los dibujos, también desde la ROM"),
+         resumen=dict(
+             en="The demo GIF is now played by the game's own routines turned into Python, and checked against the "
+                "running cartridge: same RAM, VRAM and VDP at all 627 waiting points. The characters' sprite pairs and "
+                "colours are read from the code, which also shows the cracked egg (0x74) that was listed as unused.",
+             es="El GIF de la demostración lo juegan ahora las rutinas del propio juego pasadas a Python, cotejadas "
+                "con el cartucho en marcha: la misma RAM, VRAM y VDP en los 627 puntos de espera. Las parejas y "
+                "colores de los personajes se leen del código, que enseña además el huevo resquebrajado (0x74) que "
+                "figuraba como sin uso.")),
     dict(id="eggerlandmystery-desde-la-rom", clave="eggerlandmystery",
          clase="actualiza", fecha="2026-12-08T23:30:00+01:00",
          enlace="https://antxiko.github.io/EggerlandMystery-disassembly/THE-ROUNDS.html",
