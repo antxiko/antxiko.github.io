@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 128 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 129 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-09T20:00:00+01:00</updated>
+  <updated>2026-12-09T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/eggerland2-publicado</id>
+    <title>Eggerland 2, desmontado: el laberinto de 100 salas de HAL</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Eggerland2-disassembly/"/>
+    <published>2026-12-09T23:30:00+01:00</published>
+    <updated>2026-12-09T23:30:00+01:00</updated>
+    <summary type="text">El Eggerland 2 (Meikyuu Shinwa) de HAL Laboratory de 1986 para MSX: la MegaROM de 128 KB rehecha byte a byte y comentada al 40,1 %, sin un byte sin explicar. Las 100 salas y las 22 de la zona especial dibujadas 1:1 desde la ROM y el laberinto entero montado, los acertijos y sus premios, la clave, la demostración jugada por las rutinas del juego en Python y las once músicas cotejadas con openMSX. Y los secretos: HAL y un número de sala en la pantalla de la clave, dos voces mudas, una clave que cuelga.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/eggerlandmystery-demo-desde-la-rom</id>
     <title>Eggerland Mystery: la demostración y los dibujos, también desde la ROM</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T18:48:02+01:00</published>
     <updated>2026-12-02T18:48:02+01:00</updated>
     <summary type="text">Las islas y el mar se siguen viendo a un cuarto en la página, ahora sin difuminar, y pinchando en cualquiera se abre a 1:1 (una pantalla, 256 x 240) en vez de a la mitad. El mar, antes y después del temblor, también tiene ya su versión a tamaño real.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/malaya-mapa-real</id>
-    <title>Malaya no Hihou: el mapa a resolución real</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/THE-MAP.html"/>
-    <published>2026-12-02T18:46:05+01:00</published>
-    <updated>2026-12-02T18:46:05+01:00</updated>
-    <summary type="text">Cada imagen de la página del mapa va ahora en dos: una reducida para verla y, pinchando, la real a 1:1, cada pantalla a 256 x 144, sin filtros que difuminen el píxel.</summary>
   </entry>
 </feed>

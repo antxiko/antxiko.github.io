@@ -3806,6 +3806,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="eggerland2",
+        grupo="hal",
+        titulo="Eggerland 2",
+        anio=1986,
+        repo="https://github.com/antxiko/Eggerland2-disassembly",
+        web="https://antxiko.github.io/Eggerland2-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 128 KB MegaROM",
+            es="HAL Laboratory &middot; MSX &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="<i>Meikyuu Shinwa</i>: a maze of <b>100 rooms</b> in ten columns of ten, joined by their doors, and a "
+               "special zone of 22 more. Every room drawn 1:1 from the ROM and the <b>whole maze</b> put together, the "
+               "puzzle rooms with their conditions and prizes, the powers, the five keys against the clock, the "
+               "ten-letter password, the characters read from the code, the eleven tunes and the sampled voices. "
+               "And what the code hides: typing <b>HAL and a room number</b> on the password screen, two voices that "
+               "never sound, a password that hangs and zones that come back shifted.",
+            es="<i>Meikyuu Shinwa</i>: un laberinto de <b>100 salas</b> en diez columnas de diez, unidas por sus "
+               "puertas, y una zona especial de 22 m&aacute;s. Cada sala dibujada 1:1 desde la ROM y el "
+               "<b>laberinto entero</b> montado, las salas con acertijo con sus condiciones y premios, los poderes, "
+               "las cinco llaves contrarreloj, la clave de diez letras, los personajes le&iacute;dos del c&oacute;digo, "
+               "las once m&uacute;sicas y las voces digitalizadas. Y lo que esconde el c&oacute;digo: teclear <b>HAL "
+               "y un n&uacute;mero de sala</b> en la pantalla de la clave, dos voces que no suenan nunca, una clave que "
+               "cuelga y zonas que vuelven corridas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(26308, i)} of code, {cif(104764, i)} of data "
+                          f"&middot; {cif(1466, i)} routines &middot; commented to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(26308, i)} de c&oacute;digo, {cif(104764, i)} de datos "
+                          f"&middot; {cif(1466, i)} rutinas &middot; comentado al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Everything drawn from the ROM by our own code: the 122 rooms and the screens are the same as the "
+               "cartridge&rsquo;s and openMSX&rsquo;s, the demo is played by the game&rsquo;s routines turned into "
+               "Python (289,070 events the same as the cartridge), the passwords were typed into openMSX and the "
+               "eleven tunes give the same PSG registers in every frame.",
+            es="Todo dibujado desde la ROM por nuestro propio c&oacute;digo: las 122 salas y las pantallas son las del "
+               "cartucho y las de openMSX, la demostraci&oacute;n la juegan las rutinas del juego pasadas a Python "
+               "(289.070 sucesos iguales al cartucho), las claves se han tecleado en openMSX y las once m&uacute;sicas "
+               "dan los mismos registros del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -6175,6 +6220,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eggerland2-publicado", clave="eggerland2",
+         clase="nuevo", fecha="2026-12-09T23:30:00+01:00",
+         enlace="https://antxiko.github.io/Eggerland2-disassembly/",
+         titulo=dict(en="Eggerland 2, taken apart: HAL's maze of 100 rooms",
+                     es="Eggerland 2, desmontado: el laberinto de 100 salas de HAL"),
+         resumen=dict(
+             en="HAL Laboratory's 1986 Eggerland 2 (Meikyuu Shinwa) for the MSX: the 128 KB MegaROM rebuilt byte for "
+                "byte and commented to 40.1%, not a byte unexplained. The 100 rooms and the 22 of the special zone "
+                "drawn 1:1 from the ROM and the whole maze put together, the puzzles and their prizes, the password, "
+                "the demo played by the game's routines in Python and the eleven tunes checked against openMSX. And "
+                "the secrets: HAL and a room number on the password screen, two silent voices, a password that hangs.",
+             es="El Eggerland 2 (Meikyuu Shinwa) de HAL Laboratory de 1986 para MSX: la MegaROM de 128 KB rehecha "
+                "byte a byte y comentada al 40,1 %, sin un byte sin explicar. Las 100 salas y las 22 de la zona "
+                "especial dibujadas 1:1 desde la ROM y el laberinto entero montado, los acertijos y sus premios, la "
+                "clave, la demostración jugada por las rutinas del juego en Python y las once músicas cotejadas con "
+                "openMSX. Y los secretos: HAL y un número de sala en la pantalla de la clave, dos voces mudas, una "
+                "clave que cuelga.")),
     dict(id="eggerlandmystery-demo-desde-la-rom", clave="eggerlandmystery",
          clase="actualiza", fecha="2026-12-09T20:00:00+01:00",
          enlace="https://antxiko.github.io/EggerlandMystery-disassembly/THE-GAME.html",
