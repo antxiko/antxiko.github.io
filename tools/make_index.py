@@ -6220,6 +6220,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eggerland2-voces", clave="eggerland2",
+         clase="actualiza", fecha="2026-12-10T01:00:00+01:00",
+         enlace="https://antxiko.github.io/Eggerland2-disassembly/THE-MUSIC.html",
+         titulo=dict(en="Eggerland 2: the 15 sampled voices, the two silent ones too",
+                     es="Eggerland 2: las 15 voces digitalizadas, también las dos mudas"),
+         resumen=dict(
+             en="The cartridge's 15 voices in MP3, said by its own code on our Z80 and checked against openMSX "
+                "change for change, on the same cycle (17,870 changes). Voices 3 and 4, which the game asks for when "
+                "a timed room is won but never plays, can be heard on the secrets page. Also: why some rooms look "
+                "like nothing but water (the currents are drawn as still water), and the audio players in the "
+                "tables of both Eggerlands, which showed up as a thin strip, are fixed.",
+             es="Las 15 voces del cartucho en MP3, dichas por su propio código en nuestro Z80 y cotejadas con "
+                "openMSX cambio a cambio, en el mismo ciclo (17.870 cambios). La 3 y la 4, que el juego pide al "
+                "ganar una sala contrarreloj pero no toca nunca, se oyen en los secretos. Además: por qué "
+                "algunas salas parecen solo agua (las corrientes se pintan como agua quieta), y arreglados los "
+                "reproductores de las tablas de los dos Eggerland, que salían como una tira.")),
     dict(id="eggerland2-publicado", clave="eggerland2",
          clase="nuevo", fecha="2026-12-09T23:30:00+01:00",
          enlace="https://antxiko.github.io/Eggerland2-disassembly/",
