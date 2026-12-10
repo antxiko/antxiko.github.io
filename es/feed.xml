@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 129 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 130 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-10T01:00:00+01:00</updated>
+  <updated>2026-12-10T10:15:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/puyopuyo-publicado</id>
+    <title>Puyo Puyo, desmontado: el puzle de Compile en disquete, jugado con código nuestro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PuyoPuyo-disassembly/"/>
+    <published>2026-12-10T10:15:00+01:00</published>
+    <updated>2026-12-10T10:15:00+01:00</updated>
+    <summary type="text">El puzle de Compile de 1991 para MSX2, su disquete rehecho byte a byte desde 28 módulos y comentado al 53,3 %. El juego transcrito a Python y cada imagen dibujada desde el disco: las parejas que caen, las cadenas y los puntos, los cinco niveles del ENDLESS, Carbuncle y el puyo grande, las 52 misiones, dos jugadores con su basura y el final, todo jugado en GIF. Las 11 músicas en PSG, MSX-MUSIC y MSX-AUDIO desde el motor del propio juego, y los secretos: la I o la T al empezar para otras piezas, los créditos escondidos y la lista de ficheros del disco de desarrollo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/eggerland2-voces</id>
     <title>Eggerland 2: las 15 voces digitalizadas, también las dos mudas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T23:30:00+01:00</published>
     <updated>2026-12-02T23:30:00+01:00</updated>
     <summary type="text">El Lupin III de Toho de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 44,2 %. Las 7 fases montadas habitación a habitación por las propias rutinas del juego, los enemigos, el Conde y Clarisse jugados en GIF, las 8 músicas de su propio motor idénticas a openMSX cuadro a cuadro, los textos y el final en francés traducidos, todos los gráficos de la ROM y los secretos sacados del código: dos contraseñas que reinician el ordenador, una que hace invencible a Lupin y cómo se fabrica cada contraseña.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/malaya-publicado</id>
-    <title>Malaya no Hihou, desmontado: el primer Pony Canyon de la serie</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MalayaNoHihou-disassembly/"/>
-    <published>2026-12-02T23:00:00+01:00</published>
-    <updated>2026-12-02T23:00:00+01:00</updated>
-    <summary type="text">La aventura de Pony Canyon de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 40,7 %. Las 508 pantallas del mundo montadas por las propias rutinas del juego, los enemigos y jefes jugados en GIF, las 10 canciones de su propio motor idénticas a openMSX cuadro a cuadro, los 92 mensajes y el final traducidos, y los secretos sacados del código: la contraseña DEBUG, la prueba de músicas y un selector de pantallas escondido. Y una firma en la ROM que no está en los créditos.</summary>
   </entry>
 </feed>

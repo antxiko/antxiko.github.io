@@ -4027,6 +4027,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="puyopuyo",
+        grupo="compile",
+        titulo="Puyo Puyo",
+        anio=1991,
+        repo="https://github.com/antxiko/PuyoPuyo-disassembly",
+        web="https://antxiko.github.io/PuyoPuyo-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; one 720 KB disk",
+            es="Compile &middot; MSX2 &middot; un disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Pairs of puyos fall, four of a colour together pop, and the ones above fall into "
+               "<b>chains</b>. The whole game <b>transcribed and drawn by our own code</b> from the disk: "
+               "ENDLESS with its five levels, Carbuncle and the big puyo, the <b>52 missions</b> played "
+               "one by one, two players with the garbage they send each other, and the ending. Every tune "
+               "in its <b>three versions</b> (PSG, MSX-MUSIC, MSX-AUDIO), and the secrets from the code: "
+               "<b>I or T</b> at the start changes the pieces, ESC shows the credits, HOME forces the PSG, "
+               "and the file list of Compile&rsquo;s development disk, where the game was called DOMINOS.",
+            es="Caen parejas de puyos, cuatro del mismo color juntos revientan y los de encima caen en "
+               "<b>cadena</b>. El juego entero <b>transcrito y dibujado con c&oacute;digo nuestro</b> desde "
+               "el disco: el ENDLESS con sus cinco niveles, Carbuncle y el puyo grande, las <b>52 "
+               "misiones</b> jugadas una a una, dos jugadores con la basura que se mandan, y el final. Cada "
+               "m&uacute;sica en sus <b>tres versiones</b> (PSG, MSX-MUSIC, MSX-AUDIO) y los secretos del "
+               "c&oacute;digo: <b>la I o la T</b> al empezar cambian las piezas, ESC ense&ntilde;a los "
+               "cr&eacute;ditos, HOME obliga al PSG, y la lista de ficheros del disco de desarrollo de "
+               "Compile, donde el juego se llamaba DOMINOS.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk "
+                          f"<b>byte for byte</b> &middot; 28 modules, {cif(25611, i)} of code &middot; "
+                          f"{cif(1481, i)} routines &middot; commented to <b>53.3%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco "
+                          f"<b>byte a byte</b> &middot; 28 m&oacute;dulos, {cif(25611, i)} de "
+                          f"c&oacute;digo &middot; {cif(1481, i)} rutinas &middot; comentado al "
+                          f"<b>53,3 %</b>"),
+        ),
+        nota=dict(
+            en="The game transcribed into Python from the listing and checked frame by frame against "
+               "the disk run by our own Z80 and V9938; the music from the disk&rsquo;s own sound engine.",
+            es="El juego transcrito a Python desde el listado y cotejado cuadro a cuadro con el disco "
+               "ejecutado por nuestro propio Z80 y V9938; la m&uacute;sica, del motor de sonido del "
+               "propio disco.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -6220,6 +6265,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="puyopuyo-publicado", clave="puyopuyo",
+         clase="nuevo", fecha="2026-12-10T10:15:00+01:00",
+         enlace="https://antxiko.github.io/PuyoPuyo-disassembly/",
+         titulo=dict(en="Puyo Puyo, taken apart: Compile's puzzle game on disk, played by our own code",
+                     es="Puyo Puyo, desmontado: el puzle de Compile en disquete, jugado con código nuestro"),
+         resumen=dict(
+             en="Compile's 1991 puzzle game for the MSX2, its disk rebuilt byte for byte from 28 modules and "
+                "commented to 53.3%. The game transcribed into Python and every picture drawn from the disk: the "
+                "falling pairs, chains and scoring, the five ENDLESS levels, Carbuncle and the big puyo, the 52 "
+                "missions, two players with their garbage, and the ending, all played in GIF. The 11 tunes in PSG, "
+                "MSX-MUSIC and MSX-AUDIO from the game's own engine, and the secrets: I or T at the start for other "
+                "pieces, the hidden credits, and the file list of the development disk.",
+             es="El puzle de Compile de 1991 para MSX2, su disquete rehecho byte a byte desde 28 módulos y comentado "
+                "al 53,3 %. El juego transcrito a Python y cada imagen dibujada desde el disco: las parejas que caen, "
+                "las cadenas y los puntos, los cinco niveles del ENDLESS, Carbuncle y el puyo grande, las 52 "
+                "misiones, dos jugadores con su basura y el final, todo jugado en GIF. Las 11 músicas en PSG, "
+                "MSX-MUSIC y MSX-AUDIO desde el motor del propio juego, y los secretos: la I o la T al empezar para "
+                "otras piezas, los créditos escondidos y la lista de ficheros del disco de desarrollo.")),
     dict(id="eggerland2-voces", clave="eggerland2",
          clase="actualiza", fecha="2026-12-10T01:00:00+01:00",
          enlace="https://antxiko.github.io/Eggerland2-disassembly/THE-MUSIC.html",
