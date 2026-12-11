@@ -4072,6 +4072,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gorbyspipeline",
+        grupo="compile",
+        titulo="Gorby no Pipeline Daisakusen",
+        anio=1991,
+        repo="https://github.com/antxiko/GorbysPipeline-disassembly",
+        web="https://antxiko.github.io/GorbysPipeline-disassembly/",
+        meta=dict(
+            en="Compile / Tokuma Shoten &middot; MSX2 &middot; one 720 KB disk",
+            es="Compile / Tokuma Shoten &middot; MSX2 &middot; un disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Pairs of pipe pieces fall into a well and the water has to find its way across, to take "
+               "the pipeline <b>from Japan to Moscow</b>. Every picture <b>drawn by our own code</b> from "
+               "the disk and every stage <b>played by our bot</b> in our own emulator, with the visitors "
+               "that come at each score. The <b>14 tunes</b> in PSG, MSX-MUSIC and MSX-AUDIO, checked "
+               "frame by frame against the game, and the bugs measured: the water tip that vanishes going "
+               "down, the levels past 9 that read code as data, the Z that cannot be typed, and the file "
+               "list of Compile&rsquo;s development disk, dated <b>February and March 1991</b>.",
+            es="Caen parejas de tuber&iacute;as a un pozo y el agua tiene que encontrar camino para "
+               "llevar el oleoducto <b>de Jap&oacute;n a Mosc&uacute;</b>. Cada imagen <b>dibujada con "
+               "c&oacute;digo nuestro</b> desde el disco y cada fase <b>jugada por nuestro bot</b> en "
+               "nuestro propio emulador, con las visitas que llegan con los puntos. Las <b>14 "
+               "m&uacute;sicas</b> en PSG, MSX-MUSIC y MSX-AUDIO, cotejadas cuadro a cuadro con el juego, "
+               "y los fallos medidos: la punta del agua que desaparece al bajar, los niveles despu&eacute;s "
+               "del 9 que leen c&oacute;digo como datos, la Z que no se puede escribir, y la lista de "
+               "ficheros del disco de desarrollo de Compile, con fechas de <b>febrero y marzo de 1991</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk "
+                          f"<b>byte for byte</b> &middot; 14 modules, {cif(13683, i)} of code &middot; "
+                          f"{cif(763, i)} routines &middot; commented to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco "
+                          f"<b>byte a byte</b> &middot; 14 m&oacute;dulos, {cif(13683, i)} de "
+                          f"c&oacute;digo &middot; {cif(763, i)} rutinas &middot; comentado al "
+                          f"<b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="Same loader as Puyo Puyo; the music from the disk&rsquo;s own sound engine, the GIFs "
+               "from games played in our own Z80 and V9938.",
+            es="El mismo cargador que Puyo Puyo; la m&uacute;sica, del motor de sonido del propio disco, "
+               "y los GIF, de partidas jugadas en nuestro propio Z80 y V9938.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -6265,6 +6309,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gorbyspipeline-publicado", clave="gorbyspipeline",
+         clase="nuevo", fecha="2026-12-11T23:30:00+01:00",
+         enlace="https://antxiko.github.io/GorbysPipeline-disassembly/",
+         titulo=dict(en="Gorby no Pipeline Daisakusen, taken apart: Compile's pipe puzzle on disk",
+                     es="Gorby no Pipeline Daisakusen, desmontado: el puzle de tuberías de Compile en disquete"),
+         resumen=dict(
+             en="Compile and Tokuma Shoten's 1991 puzzle game for the MSX2, its disk rebuilt byte for byte from 14 "
+                "modules and commented to 51.3%. Every picture drawn from the disk and every stage played by our bot "
+                "in GIF, with the visitors, the map from Japan to Moscow and the special pieces. The 14 tunes in PSG, "
+                "MSX-MUSIC and MSX-AUDIO checked frame by frame against the game, and the bugs measured: the water "
+                "that vanishes going down, levels 10 and 11, the missing Z, and the development disk's file list.",
+             es="El puzle de Compile y Tokuma Shoten de 1991 para MSX2, su disquete rehecho byte a byte desde 14 "
+                "módulos y comentado al 51,3 %. Cada imagen dibujada desde el disco y cada fase jugada por nuestro bot "
+                "en GIF, con las visitas, el mapa de Japón a Moscú y las piezas especiales. Las 14 músicas en PSG, "
+                "MSX-MUSIC y MSX-AUDIO cotejadas cuadro a cuadro con el juego, y los fallos medidos: el agua que "
+                "desaparece al bajar, los niveles 10 y 11, la Z que falta y la lista de ficheros del disco de "
+                "desarrollo.")),
     dict(id="puyopuyo-bailes-misiones", clave="puyopuyo",
          clase="actualiza", fecha="2026-12-11T09:00:00+01:00",
          enlace="https://antxiko.github.io/PuyoPuyo-disassembly/THE-PICTURES.html",

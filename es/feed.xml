@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 130 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 131 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-11T09:00:00+01:00</updated>
+  <updated>2026-12-11T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gorbyspipeline-publicado</id>
+    <title>Gorby no Pipeline Daisakusen, desmontado: el puzle de tuberías de Compile en disquete</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GorbysPipeline-disassembly/"/>
+    <published>2026-12-11T23:30:00+01:00</published>
+    <updated>2026-12-11T23:30:00+01:00</updated>
+    <summary type="text">El puzle de Compile y Tokuma Shoten de 1991 para MSX2, su disquete rehecho byte a byte desde 14 módulos y comentado al 51,3 %. Cada imagen dibujada desde el disco y cada fase jugada por nuestro bot en GIF, con las visitas, el mapa de Japón a Moscú y las piezas especiales. Las 14 músicas en PSG, MSX-MUSIC y MSX-AUDIO cotejadas cuadro a cuadro con el juego, y los fallos medidos: el agua que desaparece al bajar, los niveles 10 y 11, la Z que falta y la lista de ficheros del disco de desarrollo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/puyopuyo-bailes-misiones</id>
     <title>Puyo Puyo: los bailes con brazos del final, y las 52 misiones en grande</title>
@@ -159,13 +167,5 @@
     <published>2026-12-03T12:00:00+01:00</published>
     <updated>2026-12-03T12:00:00+01:00</updated>
     <summary type="text">El Bosconian de Namcot de 1984 para MSX, su cartucho de 16 KB rehecho byte a byte (el volcado de 32 KB ve cada mitad dos veces) y comentado al 40,6 %. Todo el juego corre dentro de la interrupción del VDP repartido en tareas. Los ocho mapas a tamaño real, partidas jugadas en GIF por un piloto automático en nuestro emulador, las cuatro músicas de su propio motor y la voz digitalizada de BLAST OFF, idénticas a openMSX (3.504 muestras por segundo), las cinco condiciones y los secretos, comprobados en el juego ejecutado: una bonificación de ronda desconectada por un salto sin condición, el cuadro a cuadro de la pausa y el RED!! por tardar.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/babylon-publicado</id>
-    <title>Lupin III - Babylon no Ougon Densetsu, desmontado: el segundo Lupin de Toho</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LupinBabylon-disassembly/"/>
-    <published>2026-12-02T23:55:00+01:00</published>
-    <updated>2026-12-02T23:55:00+01:00</updated>
-    <summary type="text">El Lupin III de Toho de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 55,1 %. Las 7 fases dibujadas habitación a habitación desde la ROM con sus enemigos y tesoros, los enemigos jugados en GIF con nuestro emulador, las 14 músicas de su propio motor idénticas a openMSX cuadro a cuadro, todos los textos de la mujer de Babilonia traducidos, todos los gráficos de la ROM y los secretos sacados del código y comprobados en el juego ejecutado: la clave SETDMODE de la pausa (vidas sin fin) y la fase que se elige con el teclado al continuar.</summary>
   </entry>
 </feed>

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 130 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 131 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-11T09:00:00+01:00</updated>
+  <updated>2026-12-11T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gorbyspipeline-publicado</id>
+    <title>Gorby no Pipeline Daisakusen, taken apart: Compile's pipe puzzle on disk</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GorbysPipeline-disassembly/"/>
+    <published>2026-12-11T23:30:00+01:00</published>
+    <updated>2026-12-11T23:30:00+01:00</updated>
+    <summary type="text">Compile and Tokuma Shoten's 1991 puzzle game for the MSX2, its disk rebuilt byte for byte from 14 modules and commented to 51.3%. Every picture drawn from the disk and every stage played by our bot in GIF, with the visitors, the map from Japan to Moscow and the special pieces. The 14 tunes in PSG, MSX-MUSIC and MSX-AUDIO checked frame by frame against the game, and the bugs measured: the water that vanishes going down, levels 10 and 11, the missing Z, and the development disk's file list.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/puyopuyo-bailes-misiones</id>
     <title>Puyo Puyo: the ending's dances with arms, and the 52 missions in large</title>
@@ -159,13 +167,5 @@
     <published>2026-12-03T12:00:00+01:00</published>
     <updated>2026-12-03T12:00:00+01:00</updated>
     <summary type="text">Namcot's 1984 Bosconian for the MSX, its 16 KB cartridge rebuilt byte for byte (the 32 KB dump sees each half twice) and commented to 40.6%. The whole game runs inside the VDP interrupt as cooperative tasks. The eight maps at full size, games played in GIF by an automatic pilot on our own emulator, the four tunes from its own engine and the digitised BLAST OFF voice, all identical to openMSX (3,504 samples a second), the five conditions, and the secrets, checked in the running game: a round bonus cut off by an unconditional jump, frame-by-frame play in the pause and RED!! for taking too long.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/babylon-publicado</id>
-    <title>Lupin III - Babylon no Ougon Densetsu, taken apart: the second Toho Lupin</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LupinBabylon-disassembly/"/>
-    <published>2026-12-02T23:55:00+01:00</published>
-    <updated>2026-12-02T23:55:00+01:00</updated>
-    <summary type="text">Toho's 1988 Lupin III game for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to 55.1%. The 7 stages drawn room by room from the ROM with their enemies and treasures, the enemies played in GIF with our own emulator, the 14 songs from its own engine identical to openMSX frame by frame, every text of the woman from Babylon translated, every graphic in the ROM, and the secrets from the code, checked in the running game: the SETDMODE pause code for endless lives and the stage you choose on the keyboard when continuing.</summary>
   </entry>
 </feed>
