@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-10T10:15:00+01:00</updated>
+  <updated>2026-12-11T09:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/puyopuyo-bailes-misiones</id>
+    <title>Puyo Puyo: los bailes con brazos del final, y las 52 misiones en grande</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PuyoPuyo-disassembly/THE-PICTURES.html"/>
+    <published>2026-12-11T09:00:00+01:00</published>
+    <updated>2026-12-11T09:00:00+01:00</updated>
+    <summary type="text">Los cuatro puyos que bailan con los brazos en el final, en un GIF de cerca y sin las esperas, dibujados por nuestro código desde el bloque 19 del disco. Y cada uno de los 52 tableros de las misiones se abre ahora en grande, con los píxeles nítidos, al pulsarlo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/puyopuyo-publicado</id>
     <title>Puyo Puyo, desmontado: el puzle de Compile en disquete, jugado con código nuestro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T23:55:00+01:00</published>
     <updated>2026-12-02T23:55:00+01:00</updated>
     <summary type="text">El Lupin III de Toho de 1988 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 55,1 %. Las 7 fases dibujadas habitación a habitación desde la ROM con sus enemigos y tesoros, los enemigos jugados en GIF con nuestro emulador, las 14 músicas de su propio motor idénticas a openMSX cuadro a cuadro, todos los textos de la mujer de Babilonia traducidos, todos los gráficos de la ROM y los secretos sacados del código y comprobados en el juego ejecutado: la clave SETDMODE de la pausa (vidas sin fin) y la fase que se elige con el teclado al continuar.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cagliostro-publicado</id>
-    <title>Lupin III - Cagliostro no Shiro, desmontado: el primer Toho de la serie</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LupinCagliostro-disassembly/"/>
-    <published>2026-12-02T23:30:00+01:00</published>
-    <updated>2026-12-02T23:30:00+01:00</updated>
-    <summary type="text">El Lupin III de Toho de 1987 para MSX2, su MegaROM de 128 KB rehecho byte a byte y comentado al 44,2 %. Las 7 fases montadas habitación a habitación por las propias rutinas del juego, los enemigos, el Conde y Clarisse jugados en GIF, las 8 músicas de su propio motor idénticas a openMSX cuadro a cuadro, los textos y el final en francés traducidos, todos los gráficos de la ROM y los secretos sacados del código: dos contraseñas que reinician el ordenador, una que hace invencible a Lupin y cómo se fabrica cada contraseña.</summary>
   </entry>
 </feed>

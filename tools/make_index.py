@@ -6265,6 +6265,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="puyopuyo-bailes-misiones", clave="puyopuyo",
+         clase="actualiza", fecha="2026-12-11T09:00:00+01:00",
+         enlace="https://antxiko.github.io/PuyoPuyo-disassembly/THE-PICTURES.html",
+         titulo=dict(en="Puyo Puyo: the ending's dances with arms, and the 52 missions in large",
+                     es="Puyo Puyo: los bailes con brazos del final, y las 52 misiones en grande"),
+         resumen=dict(
+             en="The four puyos that dance with their arms in the ending, in a close-up GIF with the waits cut "
+                "short, drawn by our code from block 19 of the disk. And every one of the 52 mission boards "
+                "now opens in large, with sharp pixels, when clicked.",
+             es="Los cuatro puyos que bailan con los brazos en el final, en un GIF de cerca y sin las esperas, "
+                "dibujados por nuestro código desde el bloque 19 del disco. Y cada uno de los 52 tableros de "
+                "las misiones se abre ahora en grande, con los píxeles nítidos, al pulsarlo.")),
     dict(id="puyopuyo-publicado", clave="puyopuyo",
          clase="nuevo", fecha="2026-12-10T10:15:00+01:00",
          enlace="https://antxiko.github.io/PuyoPuyo-disassembly/",

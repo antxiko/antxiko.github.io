@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-10T10:15:00+01:00</updated>
+  <updated>2026-12-11T09:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/puyopuyo-bailes-misiones</id>
+    <title>Puyo Puyo: the ending's dances with arms, and the 52 missions in large</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PuyoPuyo-disassembly/THE-PICTURES.html"/>
+    <published>2026-12-11T09:00:00+01:00</published>
+    <updated>2026-12-11T09:00:00+01:00</updated>
+    <summary type="text">The four puyos that dance with their arms in the ending, in a close-up GIF with the waits cut short, drawn by our code from block 19 of the disk. And every one of the 52 mission boards now opens in large, with sharp pixels, when clicked.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/puyopuyo-publicado</id>
     <title>Puyo Puyo, taken apart: Compile's puzzle game on disk, played by our own code</title>
@@ -159,13 +167,5 @@
     <published>2026-12-02T23:55:00+01:00</published>
     <updated>2026-12-02T23:55:00+01:00</updated>
     <summary type="text">Toho's 1988 Lupin III game for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to 55.1%. The 7 stages drawn room by room from the ROM with their enemies and treasures, the enemies played in GIF with our own emulator, the 14 songs from its own engine identical to openMSX frame by frame, every text of the woman from Babylon translated, every graphic in the ROM, and the secrets from the code, checked in the running game: the SETDMODE pause code for endless lives and the stage you choose on the keyboard when continuing.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/cagliostro-publicado</id>
-    <title>Lupin III - Cagliostro no Shiro, taken apart: the first Toho game in the series</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LupinCagliostro-disassembly/"/>
-    <published>2026-12-02T23:30:00+01:00</published>
-    <updated>2026-12-02T23:30:00+01:00</updated>
-    <summary type="text">Toho's 1987 Lupin III game for the MSX2, its 128 KB MegaROM rebuilt byte for byte and commented to 44.2%. The 7 stages built room by room by the game's own routines, the enemies, the Count and Clarisse played in GIF, the 8 songs from its own engine identical to openMSX frame by frame, the texts and the French ending translated, every graphic in the ROM, and the secrets from the code: two passwords that reboot the computer, one that makes Lupin invincible, and how every password is made.</summary>
   </entry>
 </feed>
