@@ -4116,6 +4116,49 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="magicalkidwiz",
+        grupo="sony",
+        titulo="Magical Kid Wiz",
+        anio=1986,
+        repo="https://github.com/antxiko/MagicalKidWiz-disassembly",
+        web="https://antxiko.github.io/MagicalKidWiz-disassembly/",
+        meta=dict(
+            en="Sony / Seibu Kaihatsu &middot; MSX &middot; 32 KB cartridge",
+            es="Sony / Seibu Kaihatsu &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A boy wizard crosses three rounds of scrolling outdoors, ten rooms whose doors lead somewhere "
+               "else in each round and a climbing tower, to beat three dragons and lay the bridge to the "
+               "princess, who in the first two rounds <b>is not one</b>. The rounds as <b>1:1 maps</b> drawn "
+               "from the ROM, every enemy and dragon <b>played by the cartridge</b> in our own emulator, the nine "
+               "tunes checked against openMSX, and what the code hides: dragons that are <b>invisible</b> if "
+               "beaten out of order, a joystick cheat, a test joystick left inside and a game with no enemies "
+               "after the ending.",
+            es="Un ni&ntilde;o mago cruza tres rondas de exterior que se desplaza, diez salas cuyas puertas "
+               "llevan a otro sitio en cada ronda y una torre que sube, para vencer a tres dragones y tender el "
+               "puente hasta la princesa, que en las dos primeras rondas <b>no lo es</b>. Las rondas en "
+               "<b>mapas 1:1</b> dibujados desde la ROM, cada enemigo y dragón <b>jugado por el cartucho</b> en "
+               "nuestro propio emulador, las nueve m&uacute;sicas cotejadas con openMSX, y lo que esconde el "
+               "c&oacute;digo: dragones <b>invisibles</b> si no se vencen en orden, un truco de palanca, una "
+               "palanca de pruebas que se qued&oacute; dentro y una partida sin enemigos despu&eacute;s del "
+               "final.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; rebuilds the ROM <b>byte for byte</b> &middot; "
+                          f"{cif(14650, i)} of code &middot; {cif(812, i)} routines &middot; commented to "
+                          f"<b>40.7%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; rehace la ROM <b>byte a byte</b> &middot; "
+                          f"{cif(14650, i)} de c&oacute;digo &middot; {cif(812, i)} rutinas &middot; comentado "
+                          f"al <b>40,7 %</b>"),
+        ),
+        nota=dict(
+            en="Every picture drawn from the ROM by our own code; the GIFs, games played by the cartridge on "
+               "our own Z80; the music from its own sound engine.",
+            es="Cada imagen dibujada desde la ROM con c&oacute;digo nuestro; los GIF, partidas jugadas por el "
+               "cartucho en nuestro propio Z80; la m&uacute;sica, de su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -5385,6 +5428,7 @@ GRUPOS = [
     dict(id="dinamic", titulo=dict(en="Dinamic", es="Dinamic")),
     dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
     dict(id="hal", titulo=dict(en="HAL Laboratory", es="HAL Laboratory")),
+    dict(id="sony", titulo=dict(en="Sony", es="Sony")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -6309,6 +6353,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="magicalkidwiz-publicado", clave="magicalkidwiz",
+         clase="nuevo", fecha="2026-12-11T23:45:00+01:00",
+         enlace="https://antxiko.github.io/MagicalKidWiz-disassembly/",
+         titulo=dict(en="Magical Kid Wiz, taken apart: Sony's boy wizard and his three dragons",
+                     es="Magical Kid Wiz, desmontado: el niño mago de Sony y sus tres dragones"),
+         resumen=dict(
+             en="Sony's 1986 cartridge made by Seibu Kaihatsu, its 32 KB rebuilt byte for byte and commented to "
+                "40.7%. The three rounds as 1:1 maps drawn from the ROM, with each round's doors; every sprite with "
+                "the routine that places it; the eight enemy types, the big enemy and the three dragons in GIFs "
+                "played by the cartridge; nine tunes checked against openMSX; and the secrets: invisible dragons, "
+                "fake princesses, the joystick cheat, 1-5-0 and the test joystick.",
+             es="El cartucho de Sony de 1986 hecho por Seibu Kaihatsu, sus 32 KB rehechos byte a byte y comentados "
+                "al 40,7 %. Las tres rondas en mapas 1:1 dibujados desde la ROM, con las puertas de cada ronda; cada "
+                "sprite con la rutina que lo coloca; los ocho tipos de enemigo, el enemigo grande y los tres "
+                "dragones en GIF jugados por el cartucho; nueve músicas cotejadas con openMSX; y los secretos: "
+                "dragones invisibles, princesas de mentira, el truco de la palanca, el 1-5-0 y la palanca de "
+                "pruebas.")),
     dict(id="gorbyspipeline-publicado", clave="gorbyspipeline",
          clase="nuevo", fecha="2026-12-11T23:30:00+01:00",
          enlace="https://antxiko.github.io/GorbysPipeline-disassembly/",
