@@ -4203,6 +4203,47 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rambo",
+        grupo="packinvideo",
+        titulo="Rambo",
+        anio=1985,
+        repo="https://github.com/antxiko/Rambo-disassembly",
+        web="https://antxiko.github.io/Rambo-disassembly/",
+        meta=dict(
+            en="Pack-In-Video &middot; MSX &middot; 32 KB cartridge",
+            es="Pack-In-Video &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Rambo crosses a single map of 68 by 100 cells with 63 enemies, frees the prisoner, finds the GAS "
+               "and escapes by helicopter. The whole map at <b>1:1</b> drawn from the ROM, with every enemy and "
+               "special point; the demo and the three endings <b>played by the cartridge</b> in our own Z80 and "
+               "matching openMSX turn by turn; four tunes checked against its PSG; and what the code hides: a "
+               "test mode, a <b>third launcher it forgets to check</b>, a protection that turns every game into "
+               "the demo if the cartridge is copied to RAM, and a message for RYUU-chan.",
+            es="Rambo cruza un solo mapa de 68 por 100 casillas con 63 enemigos, libera al prisionero, busca el "
+               "GAS y escapa en helic&oacute;ptero. El mapa entero a <b>1:1</b> dibujado desde la ROM, con cada "
+               "enemigo y cada punto especial; la demostraci&oacute;n y los tres finales <b>jugados por el "
+               "cartucho</b> en nuestro propio Z80 e iguales a openMSX vuelta a vuelta; cuatro m&uacute;sicas "
+               "cotejadas con su PSG; y lo que esconde el c&oacute;digo: un modo de pruebas, una <b>tercera "
+               "lanzadera que no mira</b>, una protecci&oacute;n que convierte toda partida en la "
+               "demostraci&oacute;n si el cartucho se copia a RAM, y un mensaje para RYUU-chan.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; rebuilds the ROM <b>byte for byte</b> &middot; "
+                          f"{cif(12411, i)} of code &middot; {cif(742, i)} routines &middot; commented to "
+                          f"<b>40.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; rehace la ROM <b>byte a byte</b> &middot; "
+                          f"{cif(12411, i)} de c&oacute;digo &middot; {cif(742, i)} rutinas &middot; comentado "
+                          f"al <b>40,2 %</b>"),
+        ),
+        nota=dict(
+            en="Every picture drawn from the ROM by our own code; the GIFs, played by the cartridge on our own "
+               "Z80; the music from its own sound engine.",
+            es="Cada imagen dibujada desde la ROM con c&oacute;digo nuestro; los GIF, jugados por el cartucho en "
+               "nuestro propio Z80; la m&uacute;sica, de su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -5474,6 +5515,7 @@ GRUPOS = [
     dict(id="hal", titulo=dict(en="HAL Laboratory", es="HAL Laboratory")),
     dict(id="sony", titulo=dict(en="Sony", es="Sony")),
     dict(id="hertz", titulo=dict(en="Hertz", es="Hertz")),
+    dict(id="packinvideo", titulo=dict(en="Pack-In-Video", es="Pack-In-Video")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -6398,6 +6440,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rambo-publicado", clave="rambo",
+         clase="nuevo", fecha="2026-12-12T23:45:00+01:00",
+         enlace="https://antxiko.github.io/Rambo-disassembly/",
+         titulo=dict(en="Rambo, taken apart: Pack-In-Video's 1985 cartridge",
+                     es="Rambo, desmontado: el cartucho de Pack-In-Video de 1985"),
+         resumen=dict(
+             en="Pack-In-Video's 1985 cartridge, its 32 KB rebuilt byte for byte and commented to 40.2%. The whole "
+                "map at 1:1 drawn from the ROM, with its 63 enemies and 23 special points; every sprite and how a "
+                "figure is a black sprite over two coloured characters; the demo and the three endings played by "
+                "the cartridge and matching openMSX; four tunes checked against its PSG; and the secrets: the test "
+                "mode, the forgotten third launcher, the protection against copying to RAM and a message for "
+                "RYUU-chan.",
+             es="El cartucho de Pack-In-Video de 1985, sus 32 KB rehechos byte a byte y comentados al 40,2 %. El "
+                "mapa entero a 1:1 dibujado desde la ROM, con sus 63 enemigos y 23 puntos especiales; cada sprite "
+                "y cómo una figura es un sprite negro sobre dos caracteres de color; la demostración y los tres "
+                "finales jugados por el cartucho e iguales a openMSX; cuatro músicas cotejadas con su PSG; y los "
+                "secretos: el modo de pruebas, la tercera lanzadera olvidada, la protección contra la copia en RAM "
+                "y un mensaje para RYUU-chan.")),
     dict(id="psychoworld-publicado", clave="psychoworld",
          clase="nuevo", fecha="2026-12-12T23:30:00+01:00",
          enlace="https://antxiko.github.io/PsychoWorld-disassembly/",

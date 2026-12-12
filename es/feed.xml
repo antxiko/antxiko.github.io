@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 133 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 134 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-12T23:30:00+01:00</updated>
+  <updated>2026-12-12T23:45:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rambo-publicado</id>
+    <title>Rambo, desmontado: el cartucho de Pack-In-Video de 1985</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Rambo-disassembly/"/>
+    <published>2026-12-12T23:45:00+01:00</published>
+    <updated>2026-12-12T23:45:00+01:00</updated>
+    <summary type="text">El cartucho de Pack-In-Video de 1985, sus 32 KB rehechos byte a byte y comentados al 40,2 %. El mapa entero a 1:1 dibujado desde la ROM, con sus 63 enemigos y 23 puntos especiales; cada sprite y cómo una figura es un sprite negro sobre dos caracteres de color; la demostración y los tres finales jugados por el cartucho e iguales a openMSX; cuatro músicas cotejadas con su PSG; y los secretos: el modo de pruebas, la tercera lanzadera olvidada, la protección contra la copia en RAM y un mensaje para RYUU-chan.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/psychoworld-publicado</id>
     <title>Psycho World, desmontado: la chica ESP de Hertz y el disco que es un juego</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T04:00:00+01:00</published>
     <updated>2026-12-04T04:00:00+01:00</updated>
     <summary type="text">El Mutan Zone de Opera Soft de 1989 para MSX, las dos caras de su cinta rehechas byte a byte con cinco listados comentados al 42,0 %, sin un byte sin explicar. Los dos niveles enteros dibujados desde sus datos con cada objeto en su sitio, todos los dibujos comprobados con la propia rutina de pintar del juego, las cuatro músicas idénticas a openMSX, y la demo que Opera grabó en la cinta, el minijuego de tiro, el laberinto en 3D y la aeromoto jugados en GIF al ritmo del MSX. Dentro: dos trucos de teclado (CHARLY para vidas infinitas, EGOS para que los enemigos no maten), presentaciones que reparten las vidas de la partida, teclas de color, seguir desde un punto de control con BS, rutinas de la parte 1 sin usar dentro de la parte 2 y MSX-DOS en la cinta.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/nyancle-publicado</id>
-    <title>Nyancle Racing, desmontado: la carrera de aerodeslizadores de Bit2 en disquete</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NyancleRacing-disassembly/"/>
-    <published>2026-12-04T03:00:00+01:00</published>
-    <updated>2026-12-04T03:00:00+01:00</updated>
-    <summary type="text">El Nyancle Racing de Bit2 y Matsushita de 1988 para MSX2, su disquete de 720 KB rehecho byte a byte con nueve módulos comentados al 41,4 %, cada uno de sus 1.440 sectores con dueño. Los 15 circuitos dibujados por la propia rutina del juego, el título, la salida, un tramo, los caminos, los boxes y el final jugados en GIF, las canciones en PSG y MSX-MUSIC idénticas a openMSX en 56 grabaciones, todos los textos traducidos con la tabla de letras del propio juego, y todas las imágenes con su paleta. Dentro: la protección del sector 0x0E, una hoja de letras sin usar, un contador de depuración que salta un jr, un fallo por el que nunca se roza por la izquierda, una pausa que enseña 10 vidas como una bola, un disco de MSX-DOS debajo, y el código que comparte con Quinpl, cuyo disco guarda la imagen de MSX2+ de Nyancle byte a byte.</summary>
   </entry>
 </feed>
