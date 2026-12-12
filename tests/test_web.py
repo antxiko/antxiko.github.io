@@ -263,7 +263,7 @@ class TestPortada(unittest.TestCase):
         toho = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toho"}
         self.assertEqual(toho, {"cagliostro", "babylon"})
         namcot = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "namcot"}
-        self.assertEqual(namcot, {"bosconian"})
+        self.assertEqual(namcot, {"bosconian", "barunba"})
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
         opera = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "opera"}
         self.assertEqual(bit2, {"quinpl", "nyancle"})

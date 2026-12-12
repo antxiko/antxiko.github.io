@@ -3492,6 +3492,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="barunba",
+        grupo="namcot",
+        titulo="Barunba",
+        anio=1990,
+        repo="https://github.com/antxiko/Barunba-disassembly",
+        web="https://antxiko.github.io/Barunba-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; one 720 KB disk",
+            es="Namcot &middot; MSX2 &middot; un disquete de 720 KB",
+        ),
+        claim=dict(
+            en="A ship with a turret that turns, across five stages and their bosses, on a disk with no MSX-DOS "
+               "that boots with its own loader and still carries <b>Namco&rsquo;s own source files</b>, EN.MAC "
+               "and EM.EXT, with which the stage scripts are read. The maps of every stage and the ending "
+               "<b>drawn by our own code</b> from the disk; stages, bosses and ending <b>played by the game</b> "
+               "in our own emulator; the tunes from its own PSG engine, checked against the game; and what the "
+               "disk hides: a tune and a file nobody plays, the directory of a development disk, test keys, and "
+               "an ending that <b>breaks on an MSX2 with 64 KB of VRAM</b>.",
+            es="Una nave con una torreta que gira, por cinco fases y sus jefes, en un disco sin MSX-DOS que "
+               "arranca con su propio cargador y a&uacute;n lleva <b>los ficheros fuente de Namco</b>, EN.MAC y "
+               "EM.EXT, con los que se leen los guiones de las fases. Los mapas de cada fase y el final "
+               "<b>dibujados con c&oacute;digo nuestro</b> desde el disco; fases, jefes y final <b>jugados por "
+               "el juego</b> en nuestro propio emulador; las m&uacute;sicas de su propio motor de PSG, cotejadas "
+               "con el juego; y lo que esconde el disco: una m&uacute;sica y un fichero que nadie toca, el "
+               "directorio de un disco de desarrollo, teclas de prueba y un final que <b>se rompe en un MSX2 "
+               "con 64 KB de VRAM</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk "
+                          f"<b>byte for byte</b> &middot; 109 modules, {cif(18945, i)} of code &middot; "
+                          f"{cif(1033, i)} routines &middot; commented to <b>42.7%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco "
+                          f"<b>byte a byte</b> &middot; 109 m&oacute;dulos, {cif(18945, i)} de "
+                          f"c&oacute;digo &middot; {cif(1033, i)} rutinas &middot; comentado al "
+                          f"<b>42,7 %</b>"),
+        ),
+        nota=dict(
+            en="Every picture drawn from the disk by our own code; the GIFs, games running in our own Z80 and "
+               "V9938; the music from the disk&rsquo;s own sound engine.",
+            es="Cada imagen dibujada desde el disco con c&oacute;digo nuestro; los GIF, partidas en nuestro "
+               "propio Z80 y V9938; la m&uacute;sica, del motor de sonido del propio disco.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6440,6 +6484,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="barunba-publicado", clave="barunba",
+         clase="nuevo", fecha="2026-12-12T23:55:00+01:00",
+         enlace="https://antxiko.github.io/Barunba-disassembly/",
+         titulo=dict(en="Barunba, taken apart: Namcot's 1990 disk and the source it forgot",
+                     es="Barunba, desmontado: el disco de Namcot de 1990 y la fuente que se olvidó"),
+         resumen=dict(
+             en="Namcot's 1990 MSX2 disk, its 109 modules rebuilt byte for byte and commented to 42.7%. The stage "
+                "scripts read with Namco's own EN.MAC and EM.EXT, left on the disk and translated; the maps of the "
+                "five stages and the ending drawn from the disk; stages, bosses and ending in GIFs played in our "
+                "own emulator; the tunes from its PSG engine, checked against the game; and the secrets: a tune and "
+                "a file nobody plays, a development disk's directory, the test keys and an ending that needs "
+                "128 KB of VRAM.",
+             es="El disco de Namcot de 1990 para MSX2, sus 109 módulos rehechos byte a byte y comentados al "
+                "42,7 %. Los guiones de las fases leídos con EN.MAC y EM.EXT, la fuente de Namco que se quedó en "
+                "el disco, traducida; los mapas de las cinco fases y el final dibujados desde el disco; fases, "
+                "jefes y final en GIF jugados en nuestro propio emulador; las músicas de su motor de PSG, cotejadas "
+                "con el juego; y los secretos: una música y un fichero que nadie toca, el directorio de un disco "
+                "de desarrollo, las teclas de prueba y un final que necesita 128 KB de VRAM.")),
     dict(id="rambo-publicado", clave="rambo",
          clase="nuevo", fecha="2026-12-12T23:45:00+01:00",
          enlace="https://antxiko.github.io/Rambo-disassembly/",
