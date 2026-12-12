@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 132 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 133 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-11T23:45:00+01:00</updated>
+  <updated>2026-12-12T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/psychoworld-publicado</id>
+    <title>Psycho World, desmontado: la chica ESP de Hertz y el disco que es un juego</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PsychoWorld-disassembly/"/>
+    <published>2026-12-12T23:30:00+01:00</published>
+    <updated>2026-12-12T23:30:00+01:00</updated>
+    <summary type="text">El disco de Hertz de 1988 para MSX2, sus 76 módulos rehechos byte a byte y comentados al 79,7 %. Las escenas de la historia, el rótulo y el mapa de cada mundo dibujados desde el disco con sus enemigos; jefes y escenas en GIF jugados en nuestro propio emulador; las 19 músicas en MSX-MUSIC y PSG, de sus propios motores; y los secretos: la protección que exige un sector estropeado, el modo de desarrollo escondido, la tecla que cambia los botones y el poder que cita a Dragon Quest.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/magicalkidwiz-publicado</id>
     <title>Magical Kid Wiz, desmontado: el niño mago de Sony y sus tres dragones</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T03:00:00+01:00</published>
     <updated>2026-12-04T03:00:00+01:00</updated>
     <summary type="text">El Nyancle Racing de Bit2 y Matsushita de 1988 para MSX2, su disquete de 720 KB rehecho byte a byte con nueve módulos comentados al 41,4 %, cada uno de sus 1.440 sectores con dueño. Los 15 circuitos dibujados por la propia rutina del juego, el título, la salida, un tramo, los caminos, los boxes y el final jugados en GIF, las canciones en PSG y MSX-MUSIC idénticas a openMSX en 56 grabaciones, todos los textos traducidos con la tabla de letras del propio juego, y todas las imágenes con su paleta. Dentro: la protección del sector 0x0E, una hoja de letras sin usar, un contador de depuración que salta un jr, un fallo por el que nunca se roza por la izquierda, una pausa que enseña 10 vidas como una bola, un disco de MSX-DOS debajo, y el código que comparte con Quinpl, cuyo disco guarda la imagen de MSX2+ de Nyancle byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/quinpl-publicado</id>
-    <title>Quinpl, desmontado: el cartucho de Bit2 y su disco para MSX2+</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Quinpl-disassembly/"/>
-    <published>2026-12-03T23:30:00+01:00</published>
-    <updated>2026-12-03T23:30:00+01:00</updated>
-    <summary type="text">El Quinpl de Bit2 de 1988 para MSX2, su MegaROM de 256 KB rehecho byte a byte y comentado al 40,0 %, y su disco para MSX2+, 24 módulos rehechos byte a byte también. Las 52 fases montadas por el juego, las demos y los seis jefes en GIF, las 13 canciones en PSG y MSX-MUSIC y las nuevas del disco idénticas a openMSX, las imágenes de SCREEN 12, todos los textos traducidos y una tabla rutina a rutina entre las dos versiones. Dentro: los letreros y una imagen entera de Nyancle, el otro juego de Bit2; demos que leen código Z80 como pulsaciones; una errata en el final; un fallo del disco que deja mudo el segundo final; y el código que comparte con el Gryzor de Konami, que descubrió Manuel Pazos.</summary>
   </entry>
 </feed>

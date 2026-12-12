@@ -4159,6 +4159,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="psychoworld",
+        grupo="hertz",
+        titulo="Psycho World",
+        anio=1988,
+        repo="https://github.com/antxiko/PsychoWorld-disassembly",
+        web="https://antxiko.github.io/PsychoWorld-disassembly/",
+        meta=dict(
+            en="Hertz &middot; MSX2 &middot; one 720 KB disk",
+            es="Hertz &middot; MSX2 &middot; un disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Lucia, a girl with ESP powers, crosses nine worlds to rescue her twin sister Cecil, on a disk "
+               "whose COMMAND.COM is <b>not the command interpreter but the game</b>. The story scenes and the "
+               "maps of every world <b>drawn by our own code</b> from the disk, with their enemies; bosses and "
+               "scenes <b>played by the game</b> in our own emulator; the <b>19 tunes</b> in MSX-MUSIC and PSG "
+               "from its own sound engines; and what the code hides: a protection that <b>demands a disk "
+               "error</b>, a development mode left inside, a power that quotes Dragon Quest and a part written "
+               "in C.",
+            es="Lucia, una chica con poderes ESP, cruza nueve mundos para rescatar a su gemela Cecil, en un "
+               "disco cuyo COMMAND.COM <b>no es el int&eacute;rprete de &oacute;rdenes sino el juego</b>. Las "
+               "escenas de la historia y los mapas de cada mundo <b>dibujados con c&oacute;digo nuestro</b> "
+               "desde el disco, con sus enemigos; jefes y escenas <b>jugados por el juego</b> en nuestro propio "
+               "emulador; las <b>19 m&uacute;sicas</b> en MSX-MUSIC y PSG, de sus propios motores de sonido; y "
+               "lo que esconde el c&oacute;digo: una protecci&oacute;n que <b>exige un error de disco</b>, un "
+               "modo de desarrollo que se qued&oacute; dentro, un poder que cita a Dragon Quest y una parte "
+               "escrita en C.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1440, i)} sectors &middot; rebuilds the disk "
+                          f"<b>byte for byte</b> &middot; 76 modules, {cif(95058, i)} of code &middot; "
+                          f"{cif(5408, i)} routines &middot; commented to <b>79.7%</b>"),
+            es=lambda i: (f"{cif(1440, i)} sectores &middot; rehace el disco "
+                          f"<b>byte a byte</b> &middot; 76 m&oacute;dulos, {cif(95058, i)} de "
+                          f"c&oacute;digo &middot; {cif(5408, i)} rutinas &middot; comentado al "
+                          f"<b>79,7 %</b>"),
+        ),
+        nota=dict(
+            en="Every picture unpacked from the disk by our own code; the GIFs, games running in our own Z80 "
+               "and V9938; the music from the disk&rsquo;s own sound engines.",
+            es="Cada imagen desempaquetada del disco con c&oacute;digo nuestro; los GIF, partidas en nuestro "
+               "propio Z80 y V9938; la m&uacute;sica, de los motores de sonido del propio disco.",
+        ),
+    ),
+    dict(
         clave="elevatoraction",
         grupo="ports",
         titulo="Elevator Action",
@@ -5429,6 +5473,7 @@ GRUPOS = [
     dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
     dict(id="hal", titulo=dict(en="HAL Laboratory", es="HAL Laboratory")),
     dict(id="sony", titulo=dict(en="Sony", es="Sony")),
+    dict(id="hertz", titulo=dict(en="Hertz", es="Hertz")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
@@ -6353,6 +6398,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="psychoworld-publicado", clave="psychoworld",
+         clase="nuevo", fecha="2026-12-12T23:30:00+01:00",
+         enlace="https://antxiko.github.io/PsychoWorld-disassembly/",
+         titulo=dict(en="Psycho World, taken apart: Hertz's ESP girl and the disk that is a game",
+                     es="Psycho World, desmontado: la chica ESP de Hertz y el disco que es un juego"),
+         resumen=dict(
+             en="Hertz's 1988 MSX2 disk, its 76 modules rebuilt byte for byte and commented to 79.7%. The story "
+                "scenes, the logo and every world's map drawn from the disk with its enemies; bosses and scenes in "
+                "GIFs played in our own emulator; the 19 tunes in MSX-MUSIC and PSG from its own sound engines; "
+                "and the secrets: the protection that demands a bad sector, the hidden development mode, the key "
+                "that swaps the buttons and the power that quotes Dragon Quest.",
+             es="El disco de Hertz de 1988 para MSX2, sus 76 módulos rehechos byte a byte y comentados al 79,7 %. "
+                "Las escenas de la historia, el rótulo y el mapa de cada mundo dibujados desde el disco con sus "
+                "enemigos; jefes y escenas en GIF jugados en nuestro propio emulador; las 19 músicas en MSX-MUSIC "
+                "y PSG, de sus propios motores; y los secretos: la protección que exige un sector estropeado, el "
+                "modo de desarrollo escondido, la tecla que cambia los botones y el poder que cita a Dragon "
+                "Quest.")),
     dict(id="magicalkidwiz-publicado", clave="magicalkidwiz",
          clase="nuevo", fecha="2026-12-11T23:45:00+01:00",
          enlace="https://antxiko.github.io/MagicalKidWiz-disassembly/",

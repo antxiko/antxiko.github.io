@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 132 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 133 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-11T23:45:00+01:00</updated>
+  <updated>2026-12-12T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/psychoworld-publicado</id>
+    <title>Psycho World, taken apart: Hertz's ESP girl and the disk that is a game</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PsychoWorld-disassembly/"/>
+    <published>2026-12-12T23:30:00+01:00</published>
+    <updated>2026-12-12T23:30:00+01:00</updated>
+    <summary type="text">Hertz's 1988 MSX2 disk, its 76 modules rebuilt byte for byte and commented to 79.7%. The story scenes, the logo and every world's map drawn from the disk with its enemies; bosses and scenes in GIFs played in our own emulator; the 19 tunes in MSX-MUSIC and PSG from its own sound engines; and the secrets: the protection that demands a bad sector, the hidden development mode, the key that swaps the buttons and the power that quotes Dragon Quest.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/magicalkidwiz-publicado</id>
     <title>Magical Kid Wiz, taken apart: Sony's boy wizard and his three dragons</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T03:00:00+01:00</published>
     <updated>2026-12-04T03:00:00+01:00</updated>
     <summary type="text">Bit2 and Matsushita's 1988 Nyancle Racing for the MSX2, its 720 KB disk rebuilt byte for byte from nine modules commented to 41.4%, every one of its 1,440 sectors with an owner. The 15 courses drawn by the game's own routine, the title, the start, a leg, the routes, the pits and the ending played in GIF, the songs in PSG and MSX-MUSIC identical to openMSX in 56 recordings, every text translated with the game's own letter table, and every picture with its palette. Inside: the copy protection of sector 0x0E, an unused letter sheet, a debug counter skipped by a jump, a bug that never lets you brush the left side, a pause that shows 10 lives as a ball, an old MSX-DOS disk underneath, and the code it shares with Quinpl, whose disk keeps Nyancle's MSX2+ picture byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/quinpl-publicado</id>
-    <title>Quinpl, taken apart: Bit2's cartridge and its MSX2+ disk</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Quinpl-disassembly/"/>
-    <published>2026-12-03T23:30:00+01:00</published>
-    <updated>2026-12-03T23:30:00+01:00</updated>
-    <summary type="text">Bit2's 1988 Quinpl for the MSX2, its 256 KB MegaROM rebuilt byte for byte and commented to 40.0%, and its MSX2+ disk, 24 modules rebuilt byte for byte too. The 52 stages built by the game, the demos and the six bosses in GIF, the 13 songs in PSG and MSX-MUSIC and the disk's new ones identical to openMSX, the SCREEN 12 pictures, every text translated and a routine by routine table between both versions. Inside: the titles and a whole picture of Nyancle, Bit2's other game; demos that read Z80 code as input; a typo in the ending; a bug of the disk that leaves the second ending silent; and the code it shares with Konami's Gryzor, discovered by Manuel Pazos.</summary>
   </entry>
 </feed>
