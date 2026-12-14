@@ -6484,6 +6484,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="barunba-graficos", clave="barunba",
+         clase="actualiza", fecha="2026-12-14T21:29:17+01:00",
+         enlace="https://antxiko.github.io/Barunba-disassembly/",
+         titulo=dict(en="Barunba: the pictures redone, with every enemy animated",
+                     es="Barunba: los dibujos rehechos, con cada enemigo animado"),
+         resumen=dict(
+             en="The Barunba pictures have been drawn again from the disk. The logo and the maps, which had mistakes, "
+                "are now right, with the game's own colours; there are 71 animations, one per kind of enemy; and the "
+                "bosses of stages 1, 2, 3 and 5 and the final one are put together whole.",
+             es="Los dibujos de Barunba se han vuelto a hacer desde el disco. El logotipo y los mapas, que tenían "
+                "fallos, ya están bien y con los colores del juego; hay 71 animaciones, una por cada clase de enemigo; "
+                "y los jefes de las fases 1, 2, 3 y 5 y el final están montados enteros.")),
     dict(id="barunba-publicado", clave="barunba",
          clase="nuevo", fecha="2026-12-12T23:55:00+01:00",
          enlace="https://antxiko.github.io/Barunba-disassembly/",

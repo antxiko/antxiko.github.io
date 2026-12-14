@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-12T23:55:00+01:00</updated>
+  <updated>2026-12-14T21:29:17+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/barunba-graficos</id>
+    <title>Barunba: the pictures redone, with every enemy animated</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Barunba-disassembly/"/>
+    <published>2026-12-14T21:29:17+01:00</published>
+    <updated>2026-12-14T21:29:17+01:00</updated>
+    <summary type="text">The Barunba pictures have been drawn again from the disk. The logo and the maps, which had mistakes, are now right, with the game's own colours; there are 71 animations, one per kind of enemy; and the bosses of stages 1, 2, 3 and 5 and the final one are put together whole.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/barunba-publicado</id>
     <title>Barunba, taken apart: Namcot's 1990 disk and the source it forgot</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T12:00:00+01:00</published>
     <updated>2026-12-04T12:00:00+01:00</updated>
     <summary type="text">Bullet-Proof Software's 1988 Tetris for the MSX2: its 128 KB ROM rebuilt byte for byte from 15 listings, not a byte unexplained. A program written in C (the compiler's library is still there) that runs entirely in RAM, with Goblin Sound's music engine in page 0 RAM. The 7 songs in their MSX-MUSIC and PSG arrangements, identical to openMSX register by register; the four screens, the pieces, blocks and letters drawn from the ROM; games in GIF at the MSX's pace. Inside: a hidden sound test (hold space while switching on), a demo that records your last game, a sleeping bug in the music engine and the factory high scores, headed by one of the programmers.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/nuclearbowls-publicado</id>
-    <title>Nuclear Bowls, taken apart: Diabolic's first game, on tape</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NuclearBowls-disassembly/"/>
-    <published>2026-12-04T05:00:00+01:00</published>
-    <updated>2026-12-04T05:00:00+01:00</updated>
-    <summary type="text">Diabolic's 1986 Nuclear Bowls for the MSX, published by Zigurat: its tape rebuilt byte for byte from a BASIC loader and eight listings, not a byte unexplained. The map of the 45 rooms built by the game's own code, every sprite and the 143 room drawings checked against the game's routine, the music identical to openMSX, the voice of the loading, and a game in GIF at the MSX's pace. Inside: the way to the end (the lift that needs an object, the reactor's two parts, the eight switches with a random combination that end the game if the reactor is not mended), a hidden room drawn over another, bytes the loader never copies, and 1986 on the menu but 1987 at the end.</summary>
   </entry>
 </feed>
