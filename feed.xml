@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 135 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 136 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-14T21:29:17+01:00</updated>
+  <updated>2026-12-19T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/koronisrift-publicado</id>
+    <title>Koronis Rift, taken apart: a fractal landscape on a cartridge</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KoronisRift-disassembly/"/>
+    <published>2026-12-19T23:30:00+01:00</published>
+    <updated>2026-12-19T23:30:00+01:00</updated>
+    <summary type="text">The Lucasfilm Games classic as Pony Canyon published it for the MSX2 in 1987, its 256 KB MegaROM rebuilt byte for byte and commented to 41.3%. Inside is a CP/M program ported from the Amstrad CPC, served by a fake BDOS. The 3D fractal landscape transcribed routine by routine and checked against the game, the view of every rift drawn from the ROM, the 20 rock maps with their hidden messages, the 41 hulk shapes, the 3 songs identical to openMSX, and a HiSoft debugger left in the ROM.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/barunba-graficos</id>
     <title>Barunba: the pictures redone, with every enemy animated</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T22:00:00+01:00</published>
     <updated>2026-12-04T22:00:00+01:00</updated>
     <summary type="text">The disk version taken apart and rebuilt byte for byte, all 1440 sectors explained. Where the cartridge shows one picture at the end of a round, the disk shows six SCREEN 8 photos, one per round, identical to openMSX; its title and map are other drawings, the credits come in pages, and the sector 41 protection is checked at start-up and before every game. The music is the same, byte for byte. And what the other two disks change: the joystick, the protection and one instrument of TECHNOTRIS.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/tetrisbps-publicado</id>
-    <title>Tetris by BPS, taken apart: a game in C with two arrangements of every song</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TetrisBPS-disassembly/"/>
-    <published>2026-12-04T12:00:00+01:00</published>
-    <updated>2026-12-04T12:00:00+01:00</updated>
-    <summary type="text">Bullet-Proof Software's 1988 Tetris for the MSX2: its 128 KB ROM rebuilt byte for byte from 15 listings, not a byte unexplained. A program written in C (the compiler's library is still there) that runs entirely in RAM, with Goblin Sound's music engine in page 0 RAM. The 7 songs in their MSX-MUSIC and PSG arrangements, identical to openMSX register by register; the four screens, the pieces, blocks and letters drawn from the ROM; games in GIF at the MSX's pace. Inside: a hidden sound test (hold space while switching on), a demo that records your last game, a sleeping bug in the music engine and the factory high scores, headed by one of the programmers.</summary>
   </entry>
 </feed>

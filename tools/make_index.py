@@ -3400,6 +3400,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="koronisrift",
+        grupo="pony-canyon",
+        titulo="Koronis Rift",
+        anio=1987,
+        repo="https://github.com/antxiko/KoronisRift-disassembly",
+        web="https://antxiko.github.io/KoronisRift-disassembly/",
+        meta=dict(
+            en="Pony Canyon (Lucasfilm Games / Activision, converted by Mr Micro) &middot; MSX2 &middot; 256 KB "
+               "MegaROM (ASCII 16 KB)",
+            es="Pony Canyon (Lucasfilm Games / Activision, conversi&oacute;n de Mr Micro) &middot; MSX2 &middot; "
+               "MegaROM de 256 KB (ASCII de 16 KB)",
+        ),
+        claim=dict(
+            en="An explorer in the rifts of Koronis loots the modules of abandoned hulks while the guardian saucers "
+               "shoot at him. A CP/M program ported from the Amstrad CPC, served by a fake BDOS on the cartridge. The "
+               "<b>3D fractal landscape</b> transcribed routine by routine and drawn from the ROM exactly as the game "
+               "draws it, the 20 rifts with the messages hidden in their rock (<b>SEE LABYRINTH</b>), the 41 hulk "
+               "shapes, the music identical to openMSX and a <b>HiSoft debugger</b> forgotten inside the ROM.",
+            es="Un explorador en los rifts de Koronis saquea los m&oacute;dulos de los cascos abandonados mientras "
+               "los platillos guardianes le disparan. Un programa de CP/M tra&iacute;do del Amstrad CPC, servido por "
+               "un BDOS de pega desde el cartucho. El <b>paisaje fractal en 3D</b> transcrito rutina a rutina y "
+               "dibujado desde la ROM igual que en el juego, los 20 rifts con los mensajes escondidos en su roca "
+               "(<b>SEE LABYRINTH</b>), las 41 formas de los cascos, la m&uacute;sica id&eacute;ntica a openMSX y "
+               "un <b>depurador de HiSoft</b> olvidado dentro de la ROM.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(24068, i)} of code, {cif(238076, i)} of data "
+                          f"&middot; {cif(1281, i)} routines &middot; commented "
+                          f"to <b>41.3%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(24068, i)} de c&oacute;digo, {cif(238076, i)} de datos "
+                          f"&middot; {cif(1281, i)} rutinas &middot; comentado "
+                          f"al <b>41,3 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its landscape gives 0 different bytes and its 3 songs match "
+               "openMSX.",
+            es="El cartucho ejecutado por nuestro propio emulador; su paisaje da 0 bytes distintos y sus 3 canciones "
+               "coinciden con openMSX.",
+        ),
+    ),
+    dict(
         clave="cagliostro",
         grupo="toho",
         titulo="Lupin III - Cagliostro no Shiro",
@@ -6484,6 +6529,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="koronisrift-publicado", clave="koronisrift",
+         clase="nuevo", fecha="2026-12-19T23:30:00+01:00",
+         enlace="https://antxiko.github.io/KoronisRift-disassembly/",
+         titulo=dict(en="Koronis Rift, taken apart: a fractal landscape on a cartridge",
+                     es="Koronis Rift, desmontado: un paisaje fractal en un cartucho"),
+         resumen=dict(
+             en="The Lucasfilm Games classic as Pony Canyon published it for the MSX2 in 1987, its 256 KB MegaROM "
+                "rebuilt byte for byte and commented to 41.3%. Inside is a CP/M program ported from the Amstrad CPC, "
+                "served by a fake BDOS. The 3D fractal landscape transcribed routine by routine and checked against "
+                "the game, the view of every rift drawn from the ROM, the 20 rock maps with their hidden messages, "
+                "the 41 hulk shapes, the 3 songs identical to openMSX, and a HiSoft debugger left in the ROM.",
+             es="El clásico de Lucasfilm Games tal como lo publicó Pony Canyon para MSX2 en 1987, su MegaROM de "
+                "256 KB rehecho byte a byte y comentado al 41,3 %. Dentro hay un programa de CP/M traído del Amstrad "
+                "CPC, servido por un BDOS de pega. El paisaje fractal en 3D transcrito rutina a rutina y cotejado con "
+                "el juego, la vista de cada rift dibujada desde la ROM, los 20 mapas de roca con sus mensajes "
+                "escondidos, las 41 formas de los cascos, las 3 canciones idénticas a openMSX y un depurador de "
+                "HiSoft olvidado en la ROM.")),
     dict(id="barunba-graficos", clave="barunba",
          clase="actualiza", fecha="2026-12-14T21:29:17+01:00",
          enlace="https://antxiko.github.io/Barunba-disassembly/",

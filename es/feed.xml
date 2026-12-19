@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 135 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 136 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-14T21:29:17+01:00</updated>
+  <updated>2026-12-19T23:30:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/koronisrift-publicado</id>
+    <title>Koronis Rift, desmontado: un paisaje fractal en un cartucho</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KoronisRift-disassembly/"/>
+    <published>2026-12-19T23:30:00+01:00</published>
+    <updated>2026-12-19T23:30:00+01:00</updated>
+    <summary type="text">El clásico de Lucasfilm Games tal como lo publicó Pony Canyon para MSX2 en 1987, su MegaROM de 256 KB rehecho byte a byte y comentado al 41,3 %. Dentro hay un programa de CP/M traído del Amstrad CPC, servido por un BDOS de pega. El paisaje fractal en 3D transcrito rutina a rutina y cotejado con el juego, la vista de cada rift dibujada desde la ROM, los 20 mapas de roca con sus mensajes escondidos, las 41 formas de los cascos, las 3 canciones idénticas a openMSX y un depurador de HiSoft olvidado en la ROM.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/barunba-graficos</id>
     <title>Barunba: los dibujos rehechos, con cada enemigo animado</title>
@@ -159,13 +167,5 @@
     <published>2026-12-04T22:00:00+01:00</published>
     <updated>2026-12-04T22:00:00+01:00</updated>
     <summary type="text">La versión en disquete desmontada y rehecha byte a byte, con sus 1440 sectores explicados. Donde el cartucho enseña una imagen al acabar cada ronda, el disco enseña seis fotos de SCREEN 8, una por ronda, idénticas a openMSX; su título y su mapa son otros dibujos, los créditos van por páginas, y la protección del sector 41 se mira al arrancar y antes de cada partida. La música es la misma, byte a byte. Y lo que cambian los otros dos disquetes: el mando, la protección y un instrumento de TECHNOTRIS.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tetrisbps-publicado</id>
-    <title>El Tetris de BPS, desmontado: un juego en C con dos arreglos de cada canción</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TetrisBPS-disassembly/"/>
-    <published>2026-12-04T12:00:00+01:00</published>
-    <updated>2026-12-04T12:00:00+01:00</updated>
-    <summary type="text">El Tetris de Bullet-Proof Software de 1988 para MSX2: su ROM de 128 KB rehecha byte a byte con 15 listados, sin un byte sin explicar. Un programa escrito en C (sigue dentro la biblioteca del compilador) que corre entero en la RAM, con el motor de música de Goblin Sound en la RAM de la página 0. Las 7 canciones en sus arreglos de MSX-MUSIC y de PSG, idénticas a openMSX registro a registro; las cuatro pantallas, las piezas, los bloques y las letras sacados de la ROM; partidas en GIF al ritmo del MSX. Dentro: una prueba de sonido escondida (el espacio pulsado al encender), una demostración que se graba con la última partida, un fallo dormido en el motor de música y los records de fábrica, encabezados por uno de los programadores.</summary>
   </entry>
 </feed>
