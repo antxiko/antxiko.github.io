@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 137 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 138 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-20T16:00:00+01:00</updated>
+  <updated>2026-12-20T20:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zukkoke-publicado</id>
+    <title>Zukkoke Yajikita Onmitsudoutyuu, taken apart: a town that is a maze</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zukkoke-disassembly/"/>
+    <published>2026-12-20T20:00:00+01:00</published>
+    <updated>2026-12-20T20:00:00+01:00</updated>
+    <summary type="text">HAL Laboratory's secret mission for the MSX2 (1987), its 128 KB MegaROM rebuilt byte for byte and commented to 54.1%. The whole town of 120 screens and the 44 squares of the road and the insides drawn from the ROM, Yaji, Kita, the people and the enemies with their colours, the 267 texts, the ten songs and the road's tunes identical to openMSX, and four game-over endings the game has written and never shows.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ninjakun-publicado</id>
     <title>Ninja Kun - Ashura no Sho, taken apart: a ninja written in C</title>
@@ -159,13 +167,5 @@
     <published>2026-12-05T00:18:42+01:00</published>
     <updated>2026-12-05T00:18:42+01:00</updated>
     <summary type="text">Dinamic and Gamesoft's 1989 El Capitán Trueno for the MSX, both sides of its tape rebuilt byte for byte from ten listings commented to 42.6%, not a byte unexplained. The 57-screen castle of part 1 drawn from its data and identical to what the game paints, the four scrolling stretches of part 2 assembled whole, every sprite and scenery piece with who uses it, and games played in GIF at the MSX's pace. Inside: the password 625138 that opens part 2, the testing values the BASIC loader erases, a remote debugging monitor left by Gamesoft, MS-DOS messages on the tape, two different sets of credits and no music at all.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/crusader-publicado</id>
-    <title>Crusader, taken apart: Pony Canyon's knight, written by Compile</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Crusader-disassembly/"/>
-    <published>2026-12-04T23:30:00+01:00</published>
-    <updated>2026-12-04T23:30:00+01:00</updated>
-    <summary type="text">Pony Canyon's 1985 cartridge for MSX, its 32 KB rebuilt byte for byte and commented to 43.6%. The seven kinds of scene played by the cartridge in GIF and decoded whole from the ROM, each enemy in its own GIF, an unused eighth scene map, the 11 tunes from its own engine identical to openMSX, all 122 sprite drawings with who loads them (two unused), and the secrets from the code: a TEST MODE opened with A, O, W and SELECT, the initials of its programmer Wao Ishimaru, with eight switches and a sound test; choosing the scene with SELECT and INS; a good ending that never returns; and three bugs checked on the running cartridge.</summary>
   </entry>
 </feed>

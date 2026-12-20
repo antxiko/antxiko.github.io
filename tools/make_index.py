@@ -3980,6 +3980,48 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zukkoke",
+        grupo="hal",
+        titulo="Zukkoke Yajikita Onmitsudoutyuu",
+        anio=1987,
+        repo="https://github.com/antxiko/Zukkoke-disassembly",
+        web="https://antxiko.github.io/Zukkoke-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX2 &middot; 128 KB MegaROM (ASCII 8 KB)",
+            es="HAL Laboratory &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 8 KB)",
+        ),
+        claim=dict(
+            en="Yaji and Kita on a secret mission through a town of <b>120 screens</b> that is a maze: errands, "
+               "shops, an omikuji, a jizo, dogs and guards that drag you to the road, and five secret documents to "
+               "gather. The whole town drawn from the ROM, the sprites with their colours, the 267 texts, the ten "
+               "songs and the road&rsquo;s tunes identical to openMSX, and <b>four game-over endings</b> the game "
+               "has written and never shows.",
+            es="Yaji y Kita, de misi&oacute;n secreta por una ciudad de <b>120 pantallas</b> que es un laberinto: "
+               "recados, tiendas, una omikuji, un jizo, perros y guardias que te llevan al camino, y cinco "
+               "documentos secretos que juntar. La ciudad entera dibujada desde la ROM, los sprites con sus "
+               "colores, los 267 textos, las diez m&uacute;sicas y las del camino id&eacute;nticas a openMSX, y "
+               "<b>cuatro finales de partida</b> que el juego tiene escritos y nunca ense&ntilde;a.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(12519, i)} of code, {cif(118553, i)} of data "
+                          f"&middot; {cif(719, i)} routines &middot; commented to <b>54.1%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(12519, i)} de c&oacute;digo, {cif(118553, i)} de datos "
+                          f"&middot; {cif(719, i)} rutinas &middot; comentado al <b>54,1 %</b>"),
+        ),
+        nota=dict(
+            en="Everything drawn and played from the ROM by our own code: the 164 screens of the map give 0 "
+               "different dots against the cartridge running, the title and the first screen also against "
+               "openMSX&rsquo;s VRAM, and the ten songs and three road tunes give the same PSG registers in every "
+               "frame.",
+            es="Todo dibujado y tocado desde la ROM por nuestro propio c&oacute;digo: las 164 pantallas del mapa dan "
+               "0 puntos distintos con el cartucho ejecutado, el t&iacute;tulo y la primera pantalla tambi&eacute;n "
+               "con la VRAM de openMSX, y las diez m&uacute;sicas y los tres fondos del camino dan los mismos "
+               "registros del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -6569,6 +6611,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zukkoke-publicado", clave="zukkoke",
+         clase="nuevo", fecha="2026-12-20T20:00:00+01:00",
+         enlace="https://antxiko.github.io/Zukkoke-disassembly/",
+         titulo=dict(en="Zukkoke Yajikita Onmitsudoutyuu, taken apart: a town that is a maze",
+                     es="Zukkoke Yajikita Onmitsudoutyuu, desmontado: una ciudad que es un laberinto"),
+         resumen=dict(
+             en="HAL Laboratory's secret mission for the MSX2 (1987), its 128 KB MegaROM rebuilt byte for byte and "
+                "commented to 54.1%. The whole town of 120 screens and the 44 squares of the road and the insides "
+                "drawn from the ROM, Yaji, Kita, the people and the enemies with their colours, the 267 texts, the "
+                "ten songs and the road's tunes identical to openMSX, and four game-over endings the game has "
+                "written and never shows.",
+             es="La misión secreta de HAL Laboratory para MSX2 (1987), su MegaROM de 128 KB rehecho byte a byte y "
+                "comentado al 54,1 %. La ciudad entera de 120 pantallas y las 44 casillas del camino y de dentro "
+                "dibujadas desde la ROM, Yaji, Kita, la gente y los enemigos con sus colores, los 267 textos, las "
+                "diez músicas y las del camino idénticas a openMSX, y cuatro finales de partida que el juego tiene "
+                "escritos y nunca enseña.")),
     dict(id="ninjakun-publicado", clave="ninjakun",
          clase="nuevo", fecha="2026-12-20T16:00:00+01:00",
          enlace="https://antxiko.github.io/NinjaKun-disassembly/",
