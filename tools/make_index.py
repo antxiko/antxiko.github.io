@@ -3940,6 +3940,46 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ninjakun",
+        grupo="hal",
+        titulo="Ninja Kun - Ashura no Sho",
+        anio=1987,
+        repo="https://github.com/antxiko/NinjaKun-disassembly",
+        web="https://antxiko.github.io/NinjaKun-disassembly/",
+        meta=dict(
+            en="HAL Laboratory (UPL) &middot; MSX2 &middot; 128 KB MegaROM (ASCII 8 KB)",
+            es="HAL Laboratory (UPL) &middot; MSX2 &middot; MegaROM de 128 KB (ASCII de 8 KB)",
+        ),
+        claim=dict(
+            en="A red ninja crosses <b>thirty scenes</b> jumping and throwing stars, with the sword skeleton waiting "
+               "in scene 21. A game <b>written in C</b> (MSX-C 1.1) with the compiler&rsquo;s library inside three "
+               "times. The 30 scenes drawn from the ROM and identical to openMSX, the 19 enemies with their frames, "
+               "the skeleton put together piece by piece, the seven songs identical to openMSX and the <b>four "
+               "keyboard tricks</b> read during the pause.",
+            es="Un ninja rojo cruza <b>treinta escenas</b> saltando y lanzando estrellas, con el esqueleto de la "
+               "espada esperando en la 21. Un juego <b>escrito en C</b> (MSX-C 1.1) con la biblioteca del "
+               "compilador dentro tres veces. Las 30 escenas dibujadas desde la ROM e iguales a openMSX, los 19 "
+               "enemigos con sus cuadros, el esqueleto montado pieza a pieza, las siete canciones id&eacute;nticas "
+               "a openMSX y los <b>cuatro trucos del teclado</b> que se leen en la pausa.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained &middot; rebuilds the ROM "
+                          f"<b>byte for byte</b> &middot; {cif(34249, i)} of code, {cif(96823, i)} of data "
+                          f"&middot; {cif(1538, i)} routines &middot; commented to <b>42.6%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar &middot; rehace la ROM "
+                          f"<b>byte a byte</b> &middot; {cif(34249, i)} de c&oacute;digo, {cif(96823, i)} de datos "
+                          f"&middot; {cif(1538, i)} rutinas &middot; comentado al <b>42,6 %</b>"),
+        ),
+        nota=dict(
+            en="Everything drawn and played from the ROM by our own code: the 30 scenes and the title give 0 "
+               "different bytes against openMSX, its 408 visible sprites all come from the ROM, and the seven songs "
+               "give the same PSG registers in every frame.",
+            es="Todo dibujado y tocado desde la ROM por nuestro propio c&oacute;digo: las 30 escenas y el t&iacute;tulo "
+               "dan 0 bytes distintos con openMSX, sus 408 sprites visibles salen todos de la ROM y las siete "
+               "canciones dan los mismos registros del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -6529,6 +6569,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ninjakun-publicado", clave="ninjakun",
+         clase="nuevo", fecha="2026-12-20T16:00:00+01:00",
+         enlace="https://antxiko.github.io/NinjaKun-disassembly/",
+         titulo=dict(en="Ninja Kun - Ashura no Sho, taken apart: a ninja written in C",
+                     es="Ninja Kun - Ashura no Sho, desmontado: un ninja escrito en C"),
+         resumen=dict(
+             en="UPL's ninja as HAL Laboratory published it for the MSX2 in 1987, its 128 KB MegaROM rebuilt byte "
+                "for byte and commented to 42.6%. The game is written in MSX-C 1.1, with the compiler's library inside "
+                "three times. The 30 scenes drawn from the ROM and identical to openMSX, the 19 enemies with their "
+                "frames, the sword skeleton put together piece by piece, the seven songs identical to openMSX and "
+                "four keyboard tricks read during the pause.",
+             es="El ninja de UPL tal como lo publicó HAL Laboratory para MSX2 en 1987, su MegaROM de 128 KB rehecho "
+                "byte a byte y comentado al 42,6 %. El juego está escrito en MSX-C 1.1, con la biblioteca del "
+                "compilador dentro tres veces. Las 30 escenas dibujadas desde la ROM e iguales a openMSX, los 19 "
+                "enemigos con sus cuadros, el esqueleto de la espada montado pieza a pieza, las siete canciones "
+                "idénticas a openMSX y cuatro trucos del teclado que se leen en la pausa.")),
     dict(id="koronisrift-publicado", clave="koronisrift",
          clase="nuevo", fecha="2026-12-19T23:30:00+01:00",
          enlace="https://antxiko.github.io/KoronisRift-disassembly/",
