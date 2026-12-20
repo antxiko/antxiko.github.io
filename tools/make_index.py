@@ -3625,6 +3625,49 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="digdug",
+        grupo="namcot",
+        titulo="Dig Dug",
+        anio=1984,
+        repo="https://github.com/antxiko/DigDug-disassembly",
+        web="https://antxiko.github.io/DigDug-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1982 arcade on the MSX: a pump, four layers of earth, falling rocks, Pookas and "
+               "fire-breathing Fygars. The 16 rounds, the earth, the sprites and the vegetables drawn from the ROM and "
+               "checked against the running cartridge, games, ghosts, fire and falling rocks played in GIF on our own "
+               "emulator, the sounds from its own engine, and how the monsters chase you and when they turn into "
+               "ghosts. Plus a bug measured frame by frame: <b>the fourth Fygar of each round never breathes fire</b>.",
+            es="La recreativa de Namco de 1982 en MSX: una bomba de inflar, cuatro capas de tierra, rocas que caen, "
+               "Pookas y Fygars que escupen fuego. Las 16 rondas, la tierra, los sprites y las verduras dibujados desde "
+               "la ROM y cotejados con el cartucho ejecutado, partidas, fantasmas, fuego y rocas jugados en GIF en "
+               "nuestro emulador, los sonidos de su propio motor, y c&oacute;mo persiguen los enemigos y cu&aacute;ndo "
+               "se vuelven fantasmas. Y un fallo medido cuadro a cuadro: <b>el cuarto Fygar de cada ronda no echa "
+               "fuego nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9348, i)} of code, {cif(7036, i)} of data "
+                          f"&middot; {cif(514, i)} routines &middot; commented "
+                          f"to <b>55.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9348, i)} de c&oacute;digo, {cif(7036, i)} de datos "
+                          f"&middot; {cif(514, i)} rutinas &middot; comentado "
+                          f"al <b>55,9 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; its title screen is byte for byte openMSX&rsquo;s VRAM "
+               "and the start tune gives the same PSG registers in every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador; su t&iacute;tulo es byte a byte la VRAM de "
+               "openMSX y la m&uacute;sica de salida da los mismos registros del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6655,6 +6698,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="digdug-publicado", clave="digdug",
+         clase="nuevo", fecha="2026-12-21T01:00:00+01:00",
+         enlace="https://antxiko.github.io/DigDug-disassembly/",
+         titulo=dict(en="Dig Dug, taken apart: the Fygar that never breathes fire",
+                     es="Dig Dug, desmontado: el Fygar que nunca escupe fuego"),
+         resumen=dict(
+             en="Namcot's 1984 Dig Dug for the MSX, rebuilt byte for byte and commented to 55.9%. The 16 rounds, "
+                "the earth and the sprites drawn from the ROM and checked against the running cartridge, games, "
+                "ghosts and fire in GIF, the sounds in MP3, how the monsters chase you, and why the fourth Fygar "
+                "of every round never breathes fire.",
+             es="El Dig Dug de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 55,9 %. Las 16 rondas, "
+                "la tierra y los sprites dibujados desde la ROM y cotejados con el cartucho ejecutado, partidas, "
+                "fantasmas y fuego en GIF, los sonidos en MP3, cómo persiguen los enemigos y por qué el cuarto "
+                "Fygar de cada ronda no echa fuego nunca.")),
     dict(id="pacman-publicado", clave="pacman",
          clase="nuevo", fecha="2026-12-20T23:00:00+01:00",
          enlace="https://antxiko.github.io/PacMan-disassembly/",

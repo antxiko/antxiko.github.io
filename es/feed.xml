@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 139 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 140 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-20T23:00:00+01:00</updated>
+  <updated>2026-12-21T01:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/digdug-publicado</id>
+    <title>Dig Dug, desmontado: el Fygar que nunca escupe fuego</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DigDug-disassembly/"/>
+    <published>2026-12-21T01:00:00+01:00</published>
+    <updated>2026-12-21T01:00:00+01:00</updated>
+    <summary type="text">El Dig Dug de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 55,9 %. Las 16 rondas, la tierra y los sprites dibujados desde la ROM y cotejados con el cartucho ejecutado, partidas, fantasmas y fuego en GIF, los sonidos en MP3, cómo persiguen los enemigos y por qué el cuarto Fygar de cada ronda no echa fuego nunca.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/pacman-publicado</id>
     <title>Pac-Man, desmontado: las dos versiones del cartucho de Namcot</title>
@@ -159,13 +167,5 @@
     <published>2026-12-05T13:45:00+01:00</published>
     <updated>2026-12-05T13:45:00+01:00</updated>
     <summary type="text">GIF nuevos del cartucho en marcha: cada uno de los tres tipos de enemigo seguido por el mundo entero (el blanco tirando su bola), un choque, un aplastamiento, el coche rojo tras montar un coche y las ocho rondas en marcha con todos los enemigos moviéndose.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/choroq-publicado</id>
-    <title>Choro Q, desmontado: el cochecito de Taito que monta coches</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChoroQ-disassembly/"/>
-    <published>2026-12-05T13:00:00+01:00</published>
-    <updated>2026-12-05T13:00:00+01:00</updated>
-    <summary type="text">Choro Q de Taito de 1984 para MSX, con licencia de Takara: el cartucho de 16 KB rehecho byte a byte y comentado al 55,3 %, sin un byte sin explicar. Las ocho rondas pintadas enteras por el cartucho, todos los dibujos con quién los pone, las cinco músicas por su propio motor (cotejadas con el PSG de openMSX) y un coche montado con sus tres piezas en GIF. Dentro: las tablas de suelos que solo dejan subir en marcha, la elección de ronda con C + Q + cifra, una vuelta que pasa por los dibujos de los sprites y vuelve sin daño, y una llamada al VDP con los registros al revés.</summary>
   </entry>
 </feed>
