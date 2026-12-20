@@ -3581,6 +3581,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pacman",
+        grupo="namcot",
+        titulo="Pac-Man",
+        anio=1984,
+        repo="https://github.com/antxiko/PacMan-disassembly",
+        web="https://antxiko.github.io/PacMan-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge, two versions",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB, dos versiones",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1980 arcade on the MSX, in <b>both versions</b> of the cartridge: the second is the "
+               "first laid out again, with one bug fixed. The maze, the sprites and the fruit drawn from the ROM, games "
+               "and the three cut-scenes played in GIF on our own emulator, the sounds from its own engine, and "
+               "<b>how each ghost really chases</b>, compared with the arcade: a pink ghost that aims at the edge "
+               "when Pac-Man looks left or up, frightened ghosts that flee instead of wandering, and in V1 "
+               "<b>three ghosts frozen for a whole life</b>.",
+            es="La recreativa de Namco de 1980 en MSX, en <b>las dos versiones</b> del cartucho: la segunda es la "
+               "primera recolocada, con un fallo arreglado. El laberinto, los sprites y las frutas dibujados desde la "
+               "ROM, partidas y los tres intermedios jugados en GIF en nuestro emulador, los sonidos de su propio "
+               "motor y <b>c&oacute;mo persigue de verdad cada fantasma</b>, comparado con la recreativa: un "
+               "fantasma rosa que apunta al borde cuando Pac-Man mira a la izquierda o arriba, fantasmas asustados "
+               "que huyen en vez de vagar y, en la V1, <b>tres fantasmas quietos toda una vida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; both versions reassemble <b>byte for byte</b> &middot; "
+                          f"{cif(7298, i)} of code, {cif(9086, i)} of data "
+                          f"&middot; {cif(437, i)} routines &middot; commented "
+                          f"to <b>47.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; las dos versiones reensamblan <b>byte a byte</b> &middot; "
+                          f"{cif(7298, i)} de c&oacute;digo, {cif(9086, i)} de datos "
+                          f"&middot; {cif(437, i)} rutinas &middot; comentado "
+                          f"al <b>47,2 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; in both versions its VRAM is byte for byte openMSX&rsquo;s "
+               "and the start tune gives the same PSG registers in every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador; en las dos versiones su VRAM es byte a byte la "
+               "de openMSX y la m&uacute;sica de salida da los mismos registros del PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6611,6 +6655,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pacman-publicado", clave="pacman",
+         clase="nuevo", fecha="2026-12-20T23:00:00+01:00",
+         enlace="https://antxiko.github.io/PacMan-disassembly/",
+         titulo=dict(en="Pac-Man, taken apart: both versions of Namcot's cartridge",
+                     es="Pac-Man, desmontado: las dos versiones del cartucho de Namcot"),
+         resumen=dict(
+             en="Namcot's 1984 Pac-Man for the MSX, both known versions rebuilt byte for byte and commented to 47%. "
+                "The maze, sprites and fruit drawn from the ROM, games and cut-scenes played in GIF, the sounds in "
+                "MP3, what changes from V1 to V2, and how the ghosts behave compared with the arcade.",
+             es="El Pac-Man de Namcot de 1984 para MSX, sus dos versiones conocidas rehechas byte a byte y comentadas "
+                "al 47 %. El laberinto, los sprites y las frutas dibujados desde la ROM, partidas e intermedios en GIF, "
+                "los sonidos en MP3, qué cambia de la V1 a la V2 y cómo se portan los fantasmas frente a la recreativa.")),
     dict(id="zukkoke-publicado", clave="zukkoke",
          clase="nuevo", fecha="2026-12-20T20:00:00+01:00",
          enlace="https://antxiko.github.io/Zukkoke-disassembly/",

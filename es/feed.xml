@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 138 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 139 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-20T20:00:00+01:00</updated>
+  <updated>2026-12-20T23:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/pacman-publicado</id>
+    <title>Pac-Man, desmontado: las dos versiones del cartucho de Namcot</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PacMan-disassembly/"/>
+    <published>2026-12-20T23:00:00+01:00</published>
+    <updated>2026-12-20T23:00:00+01:00</updated>
+    <summary type="text">El Pac-Man de Namcot de 1984 para MSX, sus dos versiones conocidas rehechas byte a byte y comentadas al 47 %. El laberinto, los sprites y las frutas dibujados desde la ROM, partidas e intermedios en GIF, los sonidos en MP3, qué cambia de la V1 a la V2 y cómo se portan los fantasmas frente a la recreativa.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/zukkoke-publicado</id>
     <title>Zukkoke Yajikita Onmitsudoutyuu, desmontado: una ciudad que es un laberinto</title>
@@ -159,13 +167,5 @@
     <published>2026-12-05T13:00:00+01:00</published>
     <updated>2026-12-05T13:00:00+01:00</updated>
     <summary type="text">Choro Q de Taito de 1984 para MSX, con licencia de Takara: el cartucho de 16 KB rehecho byte a byte y comentado al 55,3 %, sin un byte sin explicar. Las ocho rondas pintadas enteras por el cartucho, todos los dibujos con quién los pone, las cinco músicas por su propio motor (cotejadas con el PSG de openMSX) y un coche montado con sus tres piezas en GIF. Dentro: las tablas de suelos que solo dejan subir en marcha, la elección de ronda con C + Q + cifra, una vuelta que pasa por los dibujos de los sprites y vuelve sin daño, y una llamada al VDP con los registros al revés.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/trueno-publicado</id>
-    <title>El Capitán Trueno, desmontado: el caballero del tebeo de Dinamic en una cinta de dos caras</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CapitanTrueno-disassembly/"/>
-    <published>2026-12-05T00:18:42+01:00</published>
-    <updated>2026-12-05T00:18:42+01:00</updated>
-    <summary type="text">El Capitán Trueno de Dinamic y Gamesoft de 1989 para MSX, las dos caras de su cinta rehechas byte a byte con diez listados comentados al 42,6 %, sin un byte sin explicar. El castillo de 57 pantallas de la parte 1 dibujado desde sus datos e idéntico a lo que pinta el juego, los cuatro tramos con desplazamiento de la parte 2 montados enteros, todos los dibujos y piezas del decorado con quién los usa, y partidas en GIF al ritmo del MSX. Dentro: la clave 625138 que abre la parte 2, los valores de prueba que borra el cargador BASIC, un monitor de depuración que dejó Gamesoft, mensajes de MS-DOS en la cinta, dos créditos distintos y ni una música.</summary>
   </entry>
 </feed>
