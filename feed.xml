@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 140 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 141 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-21T01:00:00+01:00</updated>
+  <updated>2026-12-21T13:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/galaga-publicado</id>
+    <title>Galaga, taken apart: the GREAT nobody ever sees</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Galaga-disassembly/"/>
+    <published>2026-12-21T13:00:00+01:00</published>
+    <updated>2026-12-21T13:00:00+01:00</updated>
+    <summary type="text">Namcot's 1984 Galaga for the MSX, rebuilt byte for byte and commented to 77.7%. The formation painted with characters, the flight paths, the tractor beam, the challenging stages and the enemy that splits in three; the graphics, the title and the twenty sounds read from the ROM and checked against the running cartridge, games in GIF, and the GREAT at 7 million points that ends up in the colour table.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/digdug-publicado</id>
     <title>Dig Dug, taken apart: the Fygar that never breathes fire</title>
@@ -159,13 +167,5 @@
     <published>2026-12-08T15:00:00+01:00</published>
     <updated>2026-12-08T15:00:00+01:00</updated>
     <summary type="text">Heart Soft's 1987 Vaxol for the MSX: the 128 KB MegaROM rebuilt byte for byte and commented to 40.1%, not a byte unexplained. How it is drawn in SCREEN 2 (every object pre-drawn in 8 sizes, checked against openMSX), the five stages played in our own emulator, its 8 songs identical to openMSX and the stage texts with their letter table. Inside: a full energy cheat checked in openMSX, the Y + A + S continue, a CTRL+STOP exit nobody calls and the programmer's signature written over the header.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/choroq-gif</id>
-    <title>Choro Q: the enemies and the eight rounds in motion</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChoroQ-disassembly/THE-CARS.html"/>
-    <published>2026-12-05T13:45:00+01:00</published>
-    <updated>2026-12-05T13:45:00+01:00</updated>
-    <summary type="text">New GIFs from the cartridge running: each of the three enemy types followed across the whole world (the white one throwing its ball), a crash, a squash, the red car after building a car, and the eight rounds in motion with every enemy moving.</summary>
   </entry>
 </feed>

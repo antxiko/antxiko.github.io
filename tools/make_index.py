@@ -3668,6 +3668,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="galaga",
+        grupo="namcot",
+        titulo="Galaga",
+        anio=1984,
+        repo="https://github.com/antxiko/Galaga-disassembly",
+        web="https://antxiko.github.io/Galaga-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1981 arcade on the MSX: forty enemies in formation, bosses with a tractor beam, the "
+               "double ship and a challenging stage every fourth. Eleven tasks taking turns inside the interrupt, "
+               "flight paths written as little programs, the graphics script, the title and the twenty sounds read "
+               "from the ROM and checked against the running cartridge, and games, a challenge and the enemy that "
+               "splits in three in GIF. Plus a bug measured by running it: <b>the GREAT at 7 million points is "
+               "written into the colour table and never shows</b>.",
+            es="La recreativa de Namco de 1981 en MSX: cuarenta enemigos en formaci&oacute;n, jefes con rayo "
+               "tractor, la nave doble y una fase de desaf&iacute;o cada cuatro. Once tareas que se turnan dentro de "
+               "la interrupci&oacute;n, rutas de vuelo escritas como peque&ntilde;os programas, el guion de los "
+               "gr&aacute;ficos, el t&iacute;tulo y los veinte sonidos le&iacute;dos de la ROM y cotejados con el "
+               "cartucho ejecutado, y partidas, un desaf&iacute;o y el enemigo que se parte en tres en GIF. Y un "
+               "fallo medido ejecut&aacute;ndolo: <b>el GREAT de los 7 millones de puntos se escribe en la tabla "
+               "de colores y no sale nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10239, i)} of code, {cif(6145, i)} of data "
+                          f"&middot; {cif(666, i)} routines &middot; commented "
+                          f"to <b>77.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10239, i)} de c&oacute;digo, {cif(6145, i)} de datos "
+                          f"&middot; {cif(666, i)} rutinas &middot; comentado "
+                          f"al <b>77,7 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the graphics and the title read from the ROM are byte for "
+               "byte its VRAM, and the twenty sounds give the same PSG writes in every frame.",
+            es="El cartucho ejecutado por nuestro propio emulador; los gr&aacute;ficos y el t&iacute;tulo le&iacute;dos "
+               "de la ROM son byte a byte su VRAM, y los veinte sonidos dan las mismas escrituras al PSG en cada cuadro.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6698,6 +6743,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="galaga-publicado", clave="galaga",
+         clase="nuevo", fecha="2026-12-21T13:00:00+01:00",
+         enlace="https://antxiko.github.io/Galaga-disassembly/",
+         titulo=dict(en="Galaga, taken apart: the GREAT nobody ever sees",
+                     es="Galaga, desmontado: el GREAT que no ve nadie"),
+         resumen=dict(
+             en="Namcot's 1984 Galaga for the MSX, rebuilt byte for byte and commented to 77.7%. The formation "
+                "painted with characters, the flight paths, the tractor beam, the challenging stages and the enemy "
+                "that splits in three; the graphics, the title and the twenty sounds read from the ROM and checked "
+                "against the running cartridge, games in GIF, and the GREAT at 7 million points that ends up in "
+                "the colour table.",
+             es="El Galaga de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 77,7 %. La formación "
+                "pintada con caracteres, las rutas de vuelo, el rayo tractor, los desafíos y el enemigo que se "
+                "parte en tres; los gráficos, el título y los veinte sonidos leídos de la ROM y cotejados con el "
+                "cartucho ejecutado, partidas en GIF, y el GREAT de los 7 millones de puntos que acaba en la "
+                "tabla de colores.")),
     dict(id="digdug-publicado", clave="digdug",
          clase="nuevo", fecha="2026-12-21T01:00:00+01:00",
          enlace="https://antxiko.github.io/DigDug-disassembly/",
