@@ -3759,6 +3759,53 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mappy",
+        grupo="namcot",
+        titulo="Mappy",
+        anio=1984,
+        repo="https://github.com/antxiko/Mappy-disassembly",
+        web="https://antxiko.github.io/Mappy-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1983 arcade on the MSX: a police mouse, a five-storey mansion with trampolines and a "
+               "gang of cats that has stolen eight items. Five tasks with their own stacks handing the frame to one "
+               "another, a mansion twice the width of the screen stored at half a byte per tile, doors that push and "
+               "microwave waves; the eight rounds, the sprites and the texts read from the ROM and checked against "
+               "the running cartridge, a game played in GIF by a pilot that follows the listing&rsquo;s rules, every "
+               "text translated. Plus what nobody calls: <b>a memory viewer behind F1-F5 and CODE, and a lying cat "
+               "that is never loaded</b>.",
+            es="La recreativa de Namco de 1983 en MSX: un rat&oacute;n polic&iacute;a, una mansi&oacute;n de cinco "
+               "pisos con camas el&aacute;sticas y una banda de gatos que ha robado ocho objetos. Cinco tareas con su "
+               "propia pila que se pasan el cuadro, una mansi&oacute;n el doble de ancha que la pantalla guardada a "
+               "medio byte por casilla, puertas que empujan y ondas de microondas; las ocho rondas, los sprites y los "
+               "textos le&iacute;dos de la ROM y cotejados con el cartucho ejecutado, una partida en GIF jugada por "
+               "un piloto que sigue las reglas del listado y todos los textos traducidos. Y lo que nadie llama: "
+               "<b>un visor de memoria tras F1-F5 y CODE, y un gato tumbado que nunca se carga</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10078, i)} of code, {cif(6306, i)} of data "
+                          f"&middot; {cif(616, i)} routines &middot; commented "
+                          f"to <b>46.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10078, i)} de c&oacute;digo, {cif(6306, i)} de datos "
+                          f"&middot; {cif(616, i)} rutinas &middot; comentado "
+                          f"al <b>46,7 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the eight round maps read from the ROM are byte for byte its "
+               "RAM, and the nine pieces of music and sound come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; los mapas de las ocho rondas le&iacute;dos de la "
+               "ROM son byte a byte su RAM, y las nueve piezas de m&uacute;sica y sonido salen de ejecutar su propio "
+               "motor de sonido.",
+        ),
+    ),
+    dict(
         clave="kingballoon",
         grupo="namcot",
         titulo="King &amp; Balloon",
@@ -6836,6 +6883,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mappy-publicado", clave="mappy",
+         clase="nuevo", fecha="2026-12-21T23:21:08+01:00",
+         enlace="https://antxiko.github.io/Mappy-disassembly/",
+         titulo=dict(en="Mappy, taken apart: a memory viewer nobody calls",
+                     es="Mappy, desmontado: un visor de memoria que nadie llama"),
+         resumen=dict(
+             en="Namcot's 1984 Mappy for the MSX, rebuilt byte for byte and commented to 46.7%. Five tasks that hand "
+                "the frame to one another, the eight rounds of the mansion drawn from the ROM, the trampolines that "
+                "wear out, the doors that push and the microwave waves; a game in GIF played by a pilot that follows "
+                "the rules of the listing, every text translated, nine MP3s from its own sound engine, a debugging "
+                "memory viewer behind F1-F5 and a cat sprite that is never loaded.",
+             es="El Mappy de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,7 %. Cinco tareas que se "
+                "pasan el cuadro, las ocho rondas de la mansión dibujadas desde la ROM, las camas elásticas que se "
+                "gastan, las puertas que empujan y las ondas del microondas; una partida en GIF jugada por un piloto "
+                "que sigue las reglas del listado, todos los textos traducidos, nueve MP3 de su propio motor de "
+                "sonido, un visor de memoria para depurar tras F1-F5 y un sprite de gato que nunca se carga.")),
     dict(id="kingballoon-publicado", clave="kingballoon",
          clase="nuevo", fecha="2026-12-21T20:00:00+01:00",
          enlace="https://antxiko.github.io/KingBalloon-disassembly/",

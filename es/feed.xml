@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 143 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 144 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-21T20:00:00+01:00</updated>
+  <updated>2026-12-21T23:21:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/mappy-publicado</id>
+    <title>Mappy, desmontado: un visor de memoria que nadie llama</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mappy-disassembly/"/>
+    <published>2026-12-21T23:21:08+01:00</published>
+    <updated>2026-12-21T23:21:08+01:00</updated>
+    <summary type="text">El Mappy de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,7 %. Cinco tareas que se pasan el cuadro, las ocho rondas de la mansión dibujadas desde la ROM, las camas elásticas que se gastan, las puertas que empujan y las ondas del microondas; una partida en GIF jugada por un piloto que sigue las reglas del listado, todos los textos traducidos, nueve MP3 de su propio motor de sonido, un visor de memoria para depurar tras F1-F5 y un sprite de gato que nunca se carga.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/kingballoon-publicado</id>
     <title>King &amp; Balloon, desmontado: un modo de pruebas que nadie llama</title>
@@ -159,13 +167,5 @@
     <published>2026-12-09T23:30:00+01:00</published>
     <updated>2026-12-09T23:30:00+01:00</updated>
     <summary type="text">El Eggerland 2 (Meikyuu Shinwa) de HAL Laboratory de 1986 para MSX: la MegaROM de 128 KB rehecha byte a byte y comentada al 40,1 %, sin un byte sin explicar. Las 100 salas y las 22 de la zona especial dibujadas 1:1 desde la ROM y el laberinto entero montado, los acertijos y sus premios, la clave, la demostración jugada por las rutinas del juego en Python y las once músicas cotejadas con openMSX. Y los secretos: HAL y un número de sala en la pantalla de la clave, dos voces mudas, una clave que cuelga.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/eggerlandmystery-demo-desde-la-rom</id>
-    <title>Eggerland Mystery: la demostración y los dibujos, también desde la ROM</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/THE-GAME.html"/>
-    <published>2026-12-09T20:00:00+01:00</published>
-    <updated>2026-12-09T20:00:00+01:00</updated>
-    <summary type="text">El GIF de la demostración lo juegan ahora las rutinas del propio juego pasadas a Python, cotejadas con el cartucho en marcha: la misma RAM, VRAM y VDP en los 627 puntos de espera. Las parejas y colores de los personajes se leen del código, que enseña además el huevo resquebrajado (0x74) que figuraba como sin uso.</summary>
   </entry>
 </feed>
