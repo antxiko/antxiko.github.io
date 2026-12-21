@@ -3713,6 +3713,52 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="galaxian",
+        grupo="namcot",
+        titulo="Galaxian",
+        anio=1984,
+        repo="https://github.com/antxiko/Galaxian-disassembly",
+        web="https://antxiko.github.io/Galaxian-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 8 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1979 arcade on the MSX: up to forty-eight enemies in formation, divers that weave "
+               "and a flagship that takes two escorts. The whole game a chain of states yielding every frame, a "
+               "formation made of characters, six drawings rotated into twenty-four postures and a dive that is a "
+               "spring; the title, the formation, the sprites and the tunes read from the ROM and checked against "
+               "the running cartridge, and a game and a flagship sortie in GIF. Plus a bug measured by running "
+               "it: <b>a million points shows as 000000</b>.",
+            es="La recreativa de Namco de 1979 en MSX: hasta cuarenta y ocho enemigos en formaci&oacute;n, picados "
+               "que culebrean y un jefe que se lleva a dos escoltas. Todo el juego una cadena de estados que ceden "
+               "en cada cuadro, una formaci&oacute;n hecha de caracteres, seis dibujos girados que dan veinticuatro "
+               "posturas y un picado que es un muelle; el t&iacute;tulo, la formaci&oacute;n, los sprites y las "
+               "melod&iacute;as le&iacute;dos de la ROM y cotejados con el cartucho ejecutado, y una partida y una "
+               "salida del jefe en GIF. Y un fallo medido ejecut&aacute;ndolo: <b>un mill&oacute;n de puntos sale "
+               "como 000000</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5393, i)} of code, {cif(2799, i)} of data "
+                          f"&middot; {cif(259, i)} routines &middot; commented "
+                          f"to <b>66.4%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5393, i)} de c&oacute;digo, {cif(2799, i)} de datos "
+                          f"&middot; {cif(259, i)} rutinas &middot; comentado "
+                          f"al <b>66,4 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the graphics, the title and the formation read from the ROM "
+               "are byte for byte its VRAM, and the eight sounds come from running its own sound routine.",
+            es="El cartucho ejecutado por nuestro propio emulador; los gr&aacute;ficos, el t&iacute;tulo y la "
+               "formaci&oacute;n le&iacute;dos de la ROM son byte a byte su VRAM, y los ocho sonidos salen de "
+               "ejecutar su propia rutina de sonido.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6743,6 +6789,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="galaxian-publicado", clave="galaxian",
+         clase="nuevo", fecha="2026-12-21T16:00:00+01:00",
+         enlace="https://antxiko.github.io/Galaxian-disassembly/",
+         titulo=dict(en="Galaxian, taken apart: a million points that shows as zero",
+                     es="Galaxian, desmontado: el millón de puntos que sale a cero"),
+         resumen=dict(
+             en="Namcot's 1984 Galaxian for the MSX, rebuilt byte for byte and commented to 66.4%. The formation "
+                "drawn with characters, the stars that are four characters, the dive that works like a spring and "
+                "the flagship worth 800 with its escort shot first; the title, the formation, the sprites and the "
+                "tunes read from the ROM and checked against the running cartridge, a game in GIF, and the million "
+                "points the score column cannot show.",
+             es="El Galaxian de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 66,4 %. La formación "
+                "pintada con caracteres, las estrellas que son cuatro caracteres, el picado que funciona como un "
+                "muelle y el jefe que vale 800 si cazas antes a su escolta; el título, la formación, los sprites y "
+                "las melodías leídos de la ROM y cotejados con el cartucho ejecutado, una partida en GIF, y el "
+                "millón de puntos que el marcador no puede enseñar.")),
     dict(id="galaga-publicado", clave="galaga",
          clase="nuevo", fecha="2026-12-21T13:00:00+01:00",
          enlace="https://antxiko.github.io/Galaga-disassembly/",
