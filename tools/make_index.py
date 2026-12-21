@@ -3759,6 +3759,53 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kingballoon",
+        grupo="namcot",
+        titulo="King &amp; Balloon",
+        anio=1984,
+        repo="https://github.com/antxiko/KingBalloon-disassembly",
+        web="https://antxiko.github.io/KingBalloon-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1980 arcade on the MSX: thirty-two swaying balloons, a cannon and a king who gets "
+               "carried off. Eighteen tasks with their own stacks handing the frame to one another, a sway that is "
+               "a change of character set, a trio that merges into a big balloon and a graphics decompressor with "
+               "eleven commands; the graphics, the title, the sprites and the texts read from the ROM and checked "
+               "against the running cartridge, the king rescued and the big balloon in GIF, every text translated. "
+               "Plus what nobody calls: <b>a test mode with infinite lives and a command that would build the logo "
+               "from nine letters</b>.",
+            es="La recreativa de Namco de 1980 en MSX: treinta y dos globos que se balancean, un ca&ntilde;&oacute;n "
+               "y un rey al que se llevan volando. Dieciocho tareas con su propia pila que se pasan el cuadro, un "
+               "balanceo que es cambiar de juego de caracteres, un tr&iacute;o que se junta en un globo grande y un "
+               "descompresor de gr&aacute;ficos de once &oacute;rdenes; los gr&aacute;ficos, el t&iacute;tulo, los "
+               "sprites y los textos le&iacute;dos de la ROM y cotejados con el cartucho ejecutado, el rey salvado y "
+               "el globo grande en GIF, y todos los textos traducidos. Y lo que nadie llama: <b>un modo de pruebas "
+               "con vidas sin fin y una orden que montar&iacute;a el logotipo con nueve letras</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9887, i)} of code, {cif(6497, i)} of data "
+                          f"&middot; {cif(598, i)} routines &middot; commented "
+                          f"to <b>50.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9887, i)} de c&oacute;digo, {cif(6497, i)} de datos "
+                          f"&middot; {cif(598, i)} rutinas &middot; comentado "
+                          f"al <b>50,9 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the decompressed graphics and the title read from the ROM "
+               "are byte for byte its VRAM, and the eleven sounds come from running its own sound task.",
+            es="El cartucho ejecutado por nuestro propio emulador; los gr&aacute;ficos descomprimidos y el "
+               "t&iacute;tulo le&iacute;dos de la ROM son byte a byte su VRAM, y los once sonidos salen de ejecutar "
+               "su propia tarea de sonido.",
+        ),
+    ),
+    dict(
         clave="quinpl",
         grupo="bit2",
         titulo="Quinpl",
@@ -6789,6 +6836,24 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kingballoon-publicado", clave="kingballoon",
+         clase="nuevo", fecha="2026-12-21T20:00:00+01:00",
+         enlace="https://antxiko.github.io/KingBalloon-disassembly/",
+         titulo=dict(en="King & Balloon, taken apart: a test mode nobody calls",
+                     es="King & Balloon, desmontado: un modo de pruebas que nadie llama"),
+         resumen=dict(
+             en="Namcot's 1984 King & Balloon for the MSX, rebuilt byte for byte and commented to 50.9%. Eighteen "
+                "tasks that hand the frame to one another, a formation that sways by switching character sets, the "
+                "trio that becomes the big balloon and the king saved by his umbrella, in GIF; the graphics "
+                "decompressor, the title and the sprites read from the ROM and checked against the running "
+                "cartridge, every text translated, a sound test behind CTRL+F4 and an infinite-lives mode no key "
+                "turns on.",
+             es="El King & Balloon de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,9 %. Dieciocho "
+                "tareas que se pasan el cuadro, una formación que se balancea cambiando de juego de caracteres, el "
+                "trío que se convierte en el globo grande y el rey salvado por su paraguas, en GIF; el descompresor "
+                "de gráficos, el título y los sprites leídos de la ROM y cotejados con el cartucho ejecutado, todos "
+                "los textos traducidos, una prueba de sonidos tras CTRL+F4 y un modo de vidas sin fin que ninguna "
+                "tecla enciende.")),
     dict(id="zukkoke-textos-traducidos", clave="zukkoke",
          clase="actualiza", fecha="2026-12-21T19:00:00+01:00",
          enlace="https://antxiko.github.io/Zukkoke-disassembly/THE-TEXTS.html",
