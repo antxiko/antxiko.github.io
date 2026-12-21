@@ -6789,6 +6789,16 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zukkoke-textos-traducidos", clave="zukkoke",
+         clase="actualiza", fecha="2026-12-21T19:00:00+01:00",
+         enlace="https://antxiko.github.io/Zukkoke-disassembly/THE-TEXTS.html",
+         titulo=dict(en="Zukkoke Yajikita: the 267 texts, now translated",
+                     es="Zukkoke Yajikita: los 267 textos, ya traducidos"),
+         resumen=dict(
+             en="Every text in the cartridge, from the people in the street to the shop names and the ways "
+                "the journey can end, now sits next to its English translation, in two columns.",
+             es="Todos los textos del cartucho, desde la gente de la calle hasta los nombres de las tiendas y las "
+                "maneras de acabar el viaje, van ahora al lado de su traducción al castellano, a dos columnas.")),
     dict(id="galaxian-publicado", clave="galaxian",
          clase="nuevo", fecha="2026-12-21T16:00:00+01:00",
          enlace="https://antxiko.github.io/Galaxian-disassembly/",

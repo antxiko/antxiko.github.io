@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-21T16:00:00+01:00</updated>
+  <updated>2026-12-21T19:00:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zukkoke-textos-traducidos</id>
+    <title>Zukkoke Yajikita: the 267 texts, now translated</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zukkoke-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-21T19:00:00+01:00</published>
+    <updated>2026-12-21T19:00:00+01:00</updated>
+    <summary type="text">Every text in the cartridge, from the people in the street to the shop names and the ways the journey can end, now sits next to its English translation, in two columns.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/galaxian-publicado</id>
     <title>Galaxian, taken apart: a million points that shows as zero</title>
@@ -159,13 +167,5 @@
     <published>2026-12-08T23:30:00+01:00</published>
     <updated>2026-12-08T23:30:00+01:00</updated>
     <summary type="text">The 105 rounds, the 10 BONUS rooms and the eleven fixed screens (title, menu, passwords, GAME OVER, the editor) are no longer captures: our own code draws them from the ROM following the game's routines, and the running cartridge only checks them, with 0 different pixels.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/eggerlandmystery-publicado</id>
-    <title>Eggerland Mystery, taken apart: HAL's 105 rounds and the special word</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EggerlandMystery-disassembly/"/>
-    <published>2026-12-08T21:00:00+01:00</published>
-    <updated>2026-12-08T21:00:00+01:00</updated>
-    <summary type="text">HAL Laboratory's 1985 Eggerland Mystery for the MSX: the 32 KB cartridge rebuilt byte for byte and commented to 40.5%, not a byte unexplained. All 105 rounds and 10 BONUS rooms drawn 1:1, the 20 passwords and the special word for rounds 101-105, the round editor, the characters in their colours and the six tunes checked against openMSX. And the secrets: a demo that replays your last game, music that speeds up without hearts, STOP and CTRL.</summary>
   </entry>
 </feed>
