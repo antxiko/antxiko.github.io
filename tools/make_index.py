@@ -3759,6 +3759,52 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tankbattalion",
+        grupo="namcot",
+        titulo="Tank Battalion",
+        anio=1984,
+        repo="https://github.com/antxiko/TankBattalion-disassembly",
+        web="https://antxiko.github.io/TankBattalion-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 8 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1980 arcade on the MSX: one tank, an eagle to defend and twenty enemy tanks per round among "
+               "brick walls that crumble piece by piece. Three coroutines with a stack each, a map that sits at the same "
+               "address in RAM and in VRAM, tanks drawn facing one way and rotated at the start; the 16 rounds, the "
+               "difficulty tables and the points read from the ROM and checked against the running cartridge, a whole "
+               "round played in GIF by a script that follows the listing&rsquo;s rules, every text translated. Plus <b>a "
+               "complete map that no round uses, and a cartridge that misspells its own name</b>.",
+            es="La recreativa de Namco de 1980 en MSX: un tanque, un &aacute;guila que defender y veinte tanques enemigos "
+               "por ronda entre paredes de ladrillo que se rompen a trozos. Tres corrutinas con su propia pila, un mapa "
+               "que ocupa la misma direcci&oacute;n en la RAM y en la VRAM, tanques dibujados en un solo rumbo y girados "
+               "al empezar; las 16 rondas, las tablas de dificultad y los puntos le&iacute;dos de la ROM y cotejados con "
+               "el cartucho ejecutado, una ronda entera en GIF jugada por un guion que sigue las reglas del listado y "
+               "todos los textos traducidos. Y <b>un mapa completo que ninguna ronda usa, y un cartucho que escribe mal "
+               "su propio nombre</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5452, i)} of code, {cif(2740, i)} of data "
+                          f"&middot; {cif(341, i)} routines &middot; commented "
+                          f"to <b>50.2%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5452, i)} de c&oacute;digo, {cif(2740, i)} de datos "
+                          f"&middot; {cif(341, i)} rutinas &middot; comentado "
+                          f"al <b>50,2 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the title and the maps of the 16 rounds read from the ROM match "
+               "its VRAM, and the seven sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; el t&iacute;tulo y los mapas de las 16 rondas "
+               "le&iacute;dos de la ROM coinciden con su VRAM, y los siete sonidos salen de ejecutar su propio motor de "
+               "sonido.",
+        ),
+    ),
+    dict(
         clave="rallyx",
         grupo="namcot",
         titulo="Rally-X",
@@ -6933,6 +6979,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tankbattalion-publicado", clave="tankbattalion",
+         clase="nuevo", fecha="2026-12-22T13:19:17+01:00",
+         enlace="https://antxiko.github.io/TankBattalion-disassembly/",
+         titulo=dict(en="Tank Battalion, taken apart: a map no round uses",
+                     es="Tank Battalion, desmontado: un mapa que ninguna ronda usa"),
+         resumen=dict(
+             en="Namcot's 1984 Tank Battalion for the MSX, rebuilt byte for byte and commented to 50.2%. The 16 rounds "
+                "drawn from the ROM and a complete map that none of them uses, how the enemies think, what each hit is "
+                "worth and the rule behind the tank upgrade; a whole round in GIF played by a script that follows the "
+                "listing, the eagle destroyed, both upgrades, every text translated, seven MP3s from its own sound "
+                "engine and a cartridge that calls itself \"Tank Batalion\".",
+             es="El Tank Battalion de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,2 %. Las 16 rondas "
+                "dibujadas desde la ROM y un mapa completo que ninguna usa, cómo piensan los enemigos, cuánto vale cada "
+                "disparo y la regla que da la mejora del tanque; una ronda entera en GIF jugada por un guion que sigue el "
+                "listado, el águila destruida, las dos mejoras, todos los textos traducidos, siete MP3 de su propio motor "
+                "de sonido y un cartucho que se llama a sí mismo \"Tank Batalion\".")),
     dict(id="rallyx-publicado", clave="rallyx",
          clase="nuevo", fecha="2026-12-22T12:40:36+01:00",
          enlace="https://antxiko.github.io/RallyX-disassembly/",
