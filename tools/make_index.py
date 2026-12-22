@@ -3759,6 +3759,51 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="towerofdruaga",
+        grupo="namcot",
+        titulo="The Tower of Druaga",
+        anio=1986,
+        repo="https://github.com/antxiko/TowerOfDruaga-disassembly",
+        web="https://antxiko.github.io/TowerOfDruaga-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 32 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1984 arcade on the MSX: 60 floors, and on each one a chest that only appears if you do "
+               "something the game never explains. What to do on every floor and what every treasure does, read from the "
+               "code; the 60 mazes and all the characters drawn from the ROM, a whole floor and the ending played in GIF "
+               "by a script that follows the listing&rsquo;s rules, seven tunes and eleven effects. Plus <b>a trick that "
+               "keeps anyone from killing Gilgamesh, back stabs that work the wrong way round, and six treasures that do "
+               "nothing at all</b>.",
+            es="La recreativa de Namco de 1984 en MSX: 60 plantas, y en cada una un cofre que solo sale si se hace algo que "
+               "el juego nunca explica. Qu&eacute; hay que hacer en cada planta y qu&eacute; hace cada tesoro, "
+               "le&iacute;do del c&oacute;digo; los 60 laberintos y todos los personajes dibujados desde la ROM, una "
+               "planta entera y el final en GIF jugados por un guion que sigue las reglas del listado, siete "
+               "m&uacute;sicas y once efectos. Y <b>un truco para que nadie mate a Gilgamesh, golpes por la espalda que "
+               "van al rev&eacute;s y seis tesoros que no hacen nada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14642, i)} of code, {cif(18126, i)} of data "
+                          f"&middot; {cif(985, i)} routines &middot; commented "
+                          f"to <b>45.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14642, i)} de c&oacute;digo, {cif(18126, i)} de datos "
+                          f"&middot; {cif(985, i)} rutinas &middot; comentado "
+                          f"al <b>45,2 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the 60 mazes, the graphics and who appears on each floor, read from "
+               "the ROM, match what it does, and the sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; los 60 laberintos, los gr&aacute;ficos y qui&eacute;n "
+               "sale en cada planta, le&iacute;dos de la ROM, coinciden con lo que hace, y los sonidos salen de ejecutar "
+               "su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="tankbattalion",
         grupo="namcot",
         titulo="Tank Battalion",
@@ -6979,6 +7024,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="towerofdruaga-publicado", clave="towerofdruaga",
+         clase="nuevo", fecha="2026-12-22T14:28:28+01:00",
+         enlace="https://antxiko.github.io/TowerOfDruaga-disassembly/",
+         titulo=dict(en="The Tower of Druaga, taken apart: what every floor wants",
+                     es="The Tower of Druaga, desmontado: qué pide cada planta"),
+         resumen=dict(
+             en="Namcot's Tower of Druaga for the MSX, rebuilt byte for byte and commented to 45.2%. How to make the chest "
+                "appear on each of the 60 floors and what its treasure does, straight from the code; the 60 mazes, the "
+                "enemies and their rules, a whole floor and the ending played by a script that follows the listing, 18 "
+                "MP3s from its own sound engine, a power-on trick that keeps anyone from killing Gilgamesh, back stabs that "
+                "work the wrong way round and six treasures that do nothing.",
+             es="El Tower of Druaga de Namcot para MSX, rehecho byte a byte y comentado al 45,2 %. Cómo se saca el cofre de "
+                "cada una de las 60 plantas y qué hace su tesoro, directamente del código; los 60 laberintos, los "
+                "enemigos y sus reglas, una planta entera y el final jugados por un guion que sigue el listado, 18 MP3 de su "
+                "propio motor de sonido, un truco al encender para que nadie mate a Gilgamesh, golpes por la espalda que "
+                "van al revés y seis tesoros que no hacen nada.")),
     dict(id="tankbattalion-publicado", clave="tankbattalion",
          clase="nuevo", fecha="2026-12-22T13:19:17+01:00",
          enlace="https://antxiko.github.io/TankBattalion-disassembly/",
