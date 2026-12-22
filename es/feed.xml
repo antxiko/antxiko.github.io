@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 151 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 152 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-22T18:01:11+01:00</updated>
+  <updated>2026-12-22T19:04:53+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/xevious-publicado</id>
+    <title>Xevious - Fardraut Saga, desmontado: dos juegos, un mapa y un Pac-Man escondido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Xevious-disassembly/"/>
+    <published>2026-12-22T19:04:53+01:00</published>
+    <updated>2026-12-22T19:04:53+01:00</updated>
+    <summary type="text">El Xevious - Fardraut Saga de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 60,1 %. El mapa entero y las 32 zonas que se recortan de él, todos los enemigos en movimiento, las 128 oleadas, los textos escritos en letras de Xevious y 44 sonidos con PSG, MSX-MUSIC y MSX-AUDIO. Y sus secretos: una pantalla escondida con CONTINUE y prueba de sonido, una tabla de naves de mentira y una cabeza de Pac-Man que no sale nunca.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/returnofishtar-publicado</id>
     <title>The Return of Ishtar, desmontado: 128 pisos y lo que esconden</title>
@@ -159,13 +167,5 @@
     <published>2026-12-12T23:55:00+01:00</published>
     <updated>2026-12-12T23:55:00+01:00</updated>
     <summary type="text">El disco de Namcot de 1990 para MSX2, sus 109 módulos rehechos byte a byte y comentados al 42,7 %. Los guiones de las fases leídos con EN.MAC y EM.EXT, la fuente de Namco que se quedó en el disco, traducida; los mapas de las cinco fases y el final dibujados desde el disco; fases, jefes y final en GIF jugados en nuestro propio emulador; las músicas de su motor de PSG, cotejadas con el juego; y los secretos: una música y un fichero que nadie toca, el directorio de un disco de desarrollo, las teclas de prueba y un final que necesita 128 KB de VRAM.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/rambo-publicado</id>
-    <title>Rambo, desmontado: el cartucho de Pack-In-Video de 1985</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Rambo-disassembly/"/>
-    <published>2026-12-12T23:45:00+01:00</published>
-    <updated>2026-12-12T23:45:00+01:00</updated>
-    <summary type="text">El cartucho de Pack-In-Video de 1985, sus 32 KB rehechos byte a byte y comentados al 40,2 %. El mapa entero a 1:1 dibujado desde la ROM, con sus 63 enemigos y 23 puntos especiales; cada sprite y cómo una figura es un sprite negro sobre dos caracteres de color; la demostración y los tres finales jugados por el cartucho e iguales a openMSX; cuatro músicas cotejadas con su PSG; y los secretos: el modo de pruebas, la tercera lanzadera olvidada, la protección contra la copia en RAM y un mensaje para RYUU-chan.</summary>
   </entry>
 </feed>

@@ -3847,6 +3847,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="xevious",
+        grupo="namcot",
+        titulo="Xevious - Fardraut Saga",
+        anio=1988,
+        repo="https://github.com/antxiko/Xevious-disassembly",
+        web="https://antxiko.github.io/Xevious-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 256 KB MegaROM",
+            es="Namcot &middot; MSX2 &middot; MegaROM de 256 KB",
+        ),
+        claim=dict(
+            en="Two games in one: the arcade Xevious and a new one with four ships, a battleship and an ending. The whole map and the "
+               "32 areas cut out of it, every enemy, the 128 waves and 44 sounds on three chips. Plus <b>a secret screen, a mock "
+               "ship table and a head of Pac-Man that never shows up</b>.",
+            es="Dos juegos en uno: el Xevious del recreativo y otro nuevo con cuatro naves, un acorazado y final. El mapa entero y "
+               "las 32 zonas que se recortan de &eacute;l, todos los enemigos, las 128 oleadas y 44 sonidos con tres chips. Y "
+               "<b>una pantalla secreta, una tabla de naves de mentira y una cabeza de Pac-Man que no sale nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22151, i)} of code, {cif(239993, i)} of data "
+                          f"&middot; {cif(1056, i)} routines &middot; commented "
+                          f"to <b>60.1%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22151, i)} de c&oacute;digo, {cif(239993, i)} de datos "
+                          f"&middot; {cif(1056, i)} rutinas &middot; comentado "
+                          f"al <b>60,1 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the 32 areas put together from the ROM are identical, row by row, to the ones "
+               "it reads, and the sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; las 32 zonas montadas desde la ROM son id&eacute;nticas, fila a "
+               "fila, a las que lee, y los sonidos salen de ejecutar su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="returnofishtar",
         grupo="namcot",
         titulo="The Return of Ishtar",
@@ -7193,6 +7231,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="xevious-publicado", clave="xevious",
+         clase="nuevo", fecha="2026-12-22T19:04:53+01:00",
+         enlace="https://antxiko.github.io/Xevious-disassembly/",
+         titulo=dict(en="Xevious - Fardraut Saga, taken apart: two games, one map and a hidden Pac-Man",
+                     es="Xevious - Fardraut Saga, desmontado: dos juegos, un mapa y un Pac-Man escondido"),
+         resumen=dict(
+             en="Namcot's Xevious - Fardraut Saga for the MSX2, 256 KB rebuilt byte for byte and commented to 60.1%. The whole map and "
+                "the 32 areas cut out of it, every enemy moving, the 128 waves, the texts written in the letters of Xevious and 44 "
+                "sounds on PSG, MSX-MUSIC and MSX-AUDIO. And its secrets: a hidden screen with CONTINUE and a sound test, a mock "
+                "ship table and a head of Pac-Man that never shows up.",
+             es="El Xevious - Fardraut Saga de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 60,1 %. El mapa entero y "
+                "las 32 zonas que se recortan de él, todos los enemigos en movimiento, las 128 oleadas, los textos escritos en letras "
+                "de Xevious y 44 sonidos con PSG, MSX-MUSIC y MSX-AUDIO. Y sus secretos: una pantalla escondida con CONTINUE y "
+                "prueba de sonido, una tabla de naves de mentira y una cabeza de Pac-Man que no sale nunca.")),
     dict(id="returnofishtar-publicado", clave="returnofishtar",
          clase="nuevo", fecha="2026-12-22T18:01:11+01:00",
          enlace="https://antxiko.github.io/ReturnOfIshtar-disassembly/",
