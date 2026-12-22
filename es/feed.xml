@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 152 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 153 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-22T19:04:53+01:00</updated>
+  <updated>2026-12-22T20:58:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/pacmania-publicado</id>
+    <title>Pac-Mania, desmontado: un programa en C con su propio MSX-DOS de mentira</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PacMania-disassembly/"/>
+    <published>2026-12-22T20:58:47+01:00</published>
+    <updated>2026-12-22T20:58:47+01:00</updated>
+    <summary type="text">El Pac-Mania de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 58,7 %. Los cuatro mundos enteros con sus tres juegos de colores, cómo persigue cada uno de los nueve fantasmas, las 23 rondas con sus frutas y objetos especiales, los cuentos del teatro y once canciones con PSG y MSX-MUSIC. Y sus secretos: un menú de velocidad con TAB, teclas para elegir el chip de sonido y un trozo de otra versión.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/xevious-publicado</id>
     <title>Xevious - Fardraut Saga, desmontado: dos juegos, un mapa y un Pac-Man escondido</title>
@@ -159,13 +167,5 @@
     <published>2026-12-14T21:29:17+01:00</published>
     <updated>2026-12-14T21:29:17+01:00</updated>
     <summary type="text">Los dibujos de Barunba se han vuelto a hacer desde el disco. El logotipo y los mapas, que tenían fallos, ya están bien y con los colores del juego; hay 71 animaciones, una por cada clase de enemigo; y los jefes de las fases 1, 2, 3 y 5 y el final están montados enteros.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/barunba-publicado</id>
-    <title>Barunba, desmontado: el disco de Namcot de 1990 y la fuente que se olvidó</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Barunba-disassembly/"/>
-    <published>2026-12-12T23:55:00+01:00</published>
-    <updated>2026-12-12T23:55:00+01:00</updated>
-    <summary type="text">El disco de Namcot de 1990 para MSX2, sus 109 módulos rehechos byte a byte y comentados al 42,7 %. Los guiones de las fases leídos con EN.MAC y EM.EXT, la fuente de Namco que se quedó en el disco, traducida; los mapas de las cinco fases y el final dibujados desde el disco; fases, jefes y final en GIF jugados en nuestro propio emulador; las músicas de su motor de PSG, cotejadas con el juego; y los secretos: una música y un fichero que nadie toca, el directorio de un disco de desarrollo, las teclas de prueba y un final que necesita 128 KB de VRAM.</summary>
   </entry>
 </feed>

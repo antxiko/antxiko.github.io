@@ -3847,6 +3847,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pacmania",
+        grupo="namcot",
+        titulo="Pac-Mania",
+        anio=1989,
+        repo="https://github.com/antxiko/PacMania-disassembly",
+        web="https://antxiko.github.io/PacMania-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 256 KB MegaROM",
+            es="Namcot &middot; MSX2 &middot; MegaROM de 256 KB",
+        ),
+        claim=dict(
+            en="Pac-Man in perspective, and jumping. The four whole worlds in all their colours, how each of the nine ghosts hunts, "
+               "the 23 rounds, the theatre shows and eleven songs on two chips. And <b>a cartridge with a make-believe MSX-DOS "
+               "inside, a game written in C and a hidden speed menu</b>.",
+            es="Pac-Man en perspectiva, y saltando. Los cuatro mundos enteros con todos sus colores, c&oacute;mo persigue cada uno "
+               "de los nueve fantasmas, las 23 rondas, los cuentos del teatro y once canciones por dos chips. Y <b>un cartucho con "
+               "un MSX-DOS de mentira dentro, un juego escrito en C y un men&uacute; de velocidad escondido</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(34306, i)} of code, {cif(227838, i)} of data "
+                          f"&middot; {cif(982, i)} routines &middot; commented "
+                          f"to <b>58.7%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(34306, i)} de c&oacute;digo, {cif(227838, i)} de datos "
+                          f"&middot; {cif(982, i)} rutinas &middot; comentado "
+                          f"al <b>58,7 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the twelve mazes put together from the ROM are identical, line by line, to the "
+               "ones it leaves in video memory, and the sounds come from running its own player.",
+            es="El cartucho ejecutado por nuestro propio emulador; los doce laberintos montados desde la ROM son id&eacute;nticos, "
+               "l&iacute;nea a l&iacute;nea, a los que deja en la memoria de v&iacute;deo, y los sonidos salen de ejecutar su propio "
+               "reproductor.",
+        ),
+    ),
+    dict(
         clave="xevious",
         grupo="namcot",
         titulo="Xevious - Fardraut Saga",
@@ -7231,6 +7270,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pacmania-publicado", clave="pacmania",
+         clase="nuevo", fecha="2026-12-22T20:58:47+01:00",
+         enlace="https://antxiko.github.io/PacMania-disassembly/",
+         titulo=dict(en="Pac-Mania, taken apart: a C program with its own make-believe MSX-DOS",
+                     es="Pac-Mania, desmontado: un programa en C con su propio MSX-DOS de mentira"),
+         resumen=dict(
+             en="Namcot's Pac-Mania for the MSX2, 256 KB rebuilt byte for byte and commented to 58.7%. The four whole worlds in their "
+                "three sets of colours, how each of the nine ghosts hunts, the 23 rounds with their fruit and special items, the "
+                "theatre shows and eleven songs on PSG and MSX-MUSIC. And its secrets: a speed menu behind TAB, keys to choose the "
+                "sound chip and a piece of another build.",
+             es="El Pac-Mania de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 58,7 %. Los cuatro mundos enteros con "
+                "sus tres juegos de colores, cómo persigue cada uno de los nueve fantasmas, las 23 rondas con sus frutas y objetos "
+                "especiales, los cuentos del teatro y once canciones con PSG y MSX-MUSIC. Y sus secretos: un menú de velocidad con "
+                "TAB, teclas para elegir el chip de sonido y un trozo de otra versión.")),
     dict(id="xevious-publicado", clave="xevious",
          clase="nuevo", fecha="2026-12-22T19:04:53+01:00",
          enlace="https://antxiko.github.io/Xevious-disassembly/",
