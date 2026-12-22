@@ -3759,6 +3759,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="warpwarp",
+        grupo="namcot",
+        titulo="Warp &amp; Warp",
+        anio=1984,
+        repo="https://github.com/antxiko/WarpWarp-disassembly",
+        web="https://antxiko.github.io/WarpWarp-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 8 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1981 arcade on the MSX: two worlds joined by a gate, one where you shoot and one where you "
+               "drop bombs. Seven coroutines with a stack each, a screen that sits at the same address in RAM and in "
+               "VRAM, the rule that brings out the runaway and what each enemy is worth depending on where it falls; two "
+               "whole rounds played in GIF by a script that follows the listing&rsquo;s rules, and every text "
+               "translated. Plus <b>enemies that ease off after 20 seconds because the program misreads its own table, "
+               "and a gate where nobody dies</b>.",
+            es="La recreativa de Namco de 1981 en MSX: dos mundos unidos por una puerta, uno donde se dispara y otro donde "
+               "se dejan bombas. Siete corrutinas con su propia pila, una pantalla que ocupa la misma direcci&oacute;n "
+               "en la RAM y en la VRAM, la regla que hace salir al fugitivo y lo que vale cada enemigo seg&uacute;n "
+               "d&oacute;nde caiga; dos rondas enteras en GIF jugadas por un guion que sigue las reglas del listado y "
+               "todos los textos traducidos. Y <b>unos enemigos que aflojan a los 20 segundos porque el programa lee mal "
+               "su propia tabla, y una puerta en la que no se muere</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5260, i)} of code, {cif(2932, i)} of data "
+                          f"&middot; {cif(348, i)} routines &middot; commented "
+                          f"to <b>48.9%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5260, i)} de c&oacute;digo, {cif(2932, i)} de datos "
+                          f"&middot; {cif(348, i)} rutinas &middot; comentado "
+                          f"al <b>48,9 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the title, both worlds, the blasts and the fourteen tunes read from "
+               "the ROM match what it draws and plays.",
+            es="El cartucho ejecutado por nuestro propio emulador; el t&iacute;tulo, los dos mundos, las explosiones y las "
+               "catorce melod&iacute;as le&iacute;dos de la ROM coinciden con lo que pinta y toca.",
+        ),
+    ),
+    dict(
         clave="towerofdruaga",
         grupo="namcot",
         titulo="The Tower of Druaga",
@@ -7024,6 +7068,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="warpwarp-publicado", clave="warpwarp",
+         clase="nuevo", fecha="2026-12-22T14:37:23+01:00",
+         enlace="https://antxiko.github.io/WarpWarp-disassembly/",
+         titulo=dict(en="Warp & Warp, taken apart: the enemies that got tired of shooting",
+                     es="Warp & Warp, desmontado: los enemigos que se cansan de disparar"),
+         resumen=dict(
+             en="Namcot's 1984 Warp & Warp for the MSX, rebuilt byte for byte and commented to 48.9%. Space, the maze and "
+                "the gate between them, the runaway that comes out after three of the same colour and a rate of fire that "
+                "should rise and falls, because the program reads a table of words byte by byte; two whole rounds in GIF "
+                "played by a script that follows the listing, every animation, every text translated and sixteen MP3s "
+                "from its own sound engine.",
+             es="El Warp & Warp de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 48,9 %. El espacio, el "
+                "laberinto y la puerta que los une, el fugitivo que sale tras tres del mismo color y una cadencia de tiro "
+                "que tenía que subir y baja, porque el programa lee una tabla de palabras de byte en byte; dos rondas "
+                "enteras en GIF jugadas por un guion que sigue el listado, todas las animaciones, todos los textos "
+                "traducidos y dieciséis MP3 de su propio motor de sonido.")),
     dict(id="towerofdruaga-publicado", clave="towerofdruaga",
          clase="nuevo", fecha="2026-12-22T14:28:28+01:00",
          enlace="https://antxiko.github.io/TowerOfDruaga-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 147 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 148 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-22T14:28:28+01:00</updated>
+  <updated>2026-12-22T14:37:23+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/warpwarp-publicado</id>
+    <title>Warp &amp; Warp, desmontado: los enemigos que se cansan de disparar</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarpWarp-disassembly/"/>
+    <published>2026-12-22T14:37:23+01:00</published>
+    <updated>2026-12-22T14:37:23+01:00</updated>
+    <summary type="text">El Warp &amp; Warp de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 48,9 %. El espacio, el laberinto y la puerta que los une, el fugitivo que sale tras tres del mismo color y una cadencia de tiro que tenía que subir y baja, porque el programa lee una tabla de palabras de byte en byte; dos rondas enteras en GIF jugadas por un guion que sigue el listado, todas las animaciones, todos los textos traducidos y dieciséis MP3 de su propio motor de sonido.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/towerofdruaga-publicado</id>
     <title>The Tower of Druaga, desmontado: qué pide cada planta</title>
@@ -159,13 +167,5 @@
     <published>2026-12-11T23:30:00+01:00</published>
     <updated>2026-12-11T23:30:00+01:00</updated>
     <summary type="text">El puzle de Compile y Tokuma Shoten de 1991 para MSX2, su disquete rehecho byte a byte desde 14 módulos y comentado al 51,3 %. Cada imagen dibujada desde el disco y cada fase jugada por nuestro bot en GIF, con las visitas, el mapa de Japón a Moscú y las piezas especiales. Las 14 músicas en PSG, MSX-MUSIC y MSX-AUDIO cotejadas cuadro a cuadro con el juego, y los fallos medidos: el agua que desaparece al bajar, los niveles 10 y 11, la Z que falta y la lista de ficheros del disco de desarrollo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/puyopuyo-bailes-misiones</id>
-    <title>Puyo Puyo: los bailes con brazos del final, y las 52 misiones en grande</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PuyoPuyo-disassembly/THE-PICTURES.html"/>
-    <published>2026-12-11T09:00:00+01:00</published>
-    <updated>2026-12-11T09:00:00+01:00</updated>
-    <summary type="text">Los cuatro puyos que bailan con los brazos en el final, en un GIF de cerca y sin las esperas, dibujados por nuestro código desde el bloque 19 del disco. Y cada uno de los 52 tableros de las misiones se abre ahora en grande, con los píxeles nítidos, al pulsarlo.</summary>
   </entry>
 </feed>
