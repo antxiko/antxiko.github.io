@@ -3847,6 +3847,48 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dragonbuster",
+        grupo="namcot",
+        titulo="Dragon Buster",
+        anio=1987,
+        repo="https://github.com/antxiko/DragonBuster-disassembly",
+        web="https://antxiko.github.io/DragonBuster-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 128 KB MegaROM",
+            es="Namcot &middot; MSX2 &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="Ten map screens, 62 castles and eight dragons. Where the way out of every castle is and what every guardian "
+               "holds, the 19 complete plans put together from the ROM, nine enemies, four guardians and the weak spot of "
+               "each dragon, a whole dragon fight played by a script that follows the listing, twelve tunes and 23 effects. "
+               "Plus <b>four keys that make you invulnerable for ever, an enemy drawn in full that never appears and a tune "
+               "the game never plays</b>.",
+            es="Diez pantallas de mapa, 62 castillos y ocho dragones. D&oacute;nde est&aacute; la salida de cada castillo y "
+               "qu&eacute; guarda cada guardi&aacute;n, los 19 planos completos montados desde la ROM, nueve enemigos, cuatro "
+               "guardianes y el punto d&eacute;bil de cada drag&oacute;n, una pelea entera jugada por un guion que sigue el "
+               "listado, doce canciones y 23 efectos. Y <b>cuatro teclas que hacen invulnerable para siempre, un enemigo "
+               "dibujado entero que no sale nunca y una canci&oacute;n que el juego no toca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(37369, i)} of code, {cif(93703, i)} of data "
+                          f"&middot; {cif(1456, i)} routines &middot; commented "
+                          f"to <b>58.9%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(37369, i)} de c&oacute;digo, {cif(93703, i)} de datos "
+                          f"&middot; {cif(1456, i)} rutinas &middot; comentado "
+                          f"al <b>58,9 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the title screen, the map, the castle rooms and the dragon, put together "
+               "from the ROM, match what it paints, and the sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; la portada, el mapa, las salas y el drag&oacute;n, montados "
+               "desde la ROM, coinciden con lo que pinta, y los sonidos salen de ejecutar su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="towerofdruaga",
         grupo="namcot",
         titulo="The Tower of Druaga",
@@ -7112,6 +7154,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dragonbuster-publicado", clave="dragonbuster",
+         clase="nuevo", fecha="2026-12-22T15:58:44+01:00",
+         enlace="https://antxiko.github.io/DragonBuster-disassembly/",
+         titulo=dict(en="Dragon Buster, taken apart: 62 castles and what they hide",
+                     es="Dragon Buster, desmontado: 62 castillos y lo que esconden"),
+         resumen=dict(
+             en="Namcot's Dragon Buster for the MSX2, 128 KB rebuilt byte for byte and commented to 58.9%. The way out and the "
+                "prizes of all 62 castles, the complete plans, the weak spot of each dragon, 35 MP3s from its own sound engine "
+                "and scenes played by scripts that follow the listing. And a trick: hold T, A, K and U as you cast the trophy "
+                "and you are invulnerable for good. Inside there is also an enemy that never appears and a tune that never "
+                "plays.",
+             es="El Dragon Buster de Namcot para MSX2, 128 KB rehechos byte a byte y comentados al 58,9 %. La salida y los "
+                "premios de los 62 castillos, los planos completos, el punto débil de cada dragón, 35 MP3 de su propio motor de "
+                "sonido y escenas jugadas por guiones que siguen el listado. Y un truco: con T, A, K y U pulsadas al lanzar el "
+                "trofeo, se es invulnerable para siempre. Dentro hay además un enemigo que no sale nunca y una canción que no "
+                "suena.")),
     dict(id="minigolf-publicado", clave="minigolf",
          clase="nuevo", fecha="2026-12-22T14:46:17+01:00",
          enlace="https://antxiko.github.io/MiniGolf-disassembly/",

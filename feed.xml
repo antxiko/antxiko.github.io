@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 149 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 150 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-22T14:46:17+01:00</updated>
+  <updated>2026-12-22T15:58:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dragonbuster-publicado</id>
+    <title>Dragon Buster, taken apart: 62 castles and what they hide</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DragonBuster-disassembly/"/>
+    <published>2026-12-22T15:58:44+01:00</published>
+    <updated>2026-12-22T15:58:44+01:00</updated>
+    <summary type="text">Namcot's Dragon Buster for the MSX2, 128 KB rebuilt byte for byte and commented to 58.9%. The way out and the prizes of all 62 castles, the complete plans, the weak spot of each dragon, 35 MP3s from its own sound engine and scenes played by scripts that follow the listing. And a trick: hold T, A, K and U as you cast the trophy and you are invulnerable for good. Inside there is also an enemy that never appears and a tune that never plays.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/minigolf-publicado</id>
     <title>Mini Golf, taken apart: the ball that skips on water</title>
@@ -159,13 +167,5 @@
     <published>2026-12-12T23:30:00+01:00</published>
     <updated>2026-12-12T23:30:00+01:00</updated>
     <summary type="text">Hertz's 1988 MSX2 disk, its 76 modules rebuilt byte for byte and commented to 79.7%. The story scenes, the logo and every world's map drawn from the disk with its enemies; bosses and scenes in GIFs played in our own emulator; the 19 tunes in MSX-MUSIC and PSG from its own sound engines; and the secrets: the protection that demands a bad sector, the hidden development mode, the key that swaps the buttons and the power that quotes Dragon Quest.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/magicalkidwiz-publicado</id>
-    <title>Magical Kid Wiz, taken apart: Sony's boy wizard and his three dragons</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MagicalKidWiz-disassembly/"/>
-    <published>2026-12-11T23:45:00+01:00</published>
-    <updated>2026-12-11T23:45:00+01:00</updated>
-    <summary type="text">Sony's 1986 cartridge made by Seibu Kaihatsu, its 32 KB rebuilt byte for byte and commented to 40.7%. The three rounds as 1:1 maps drawn from the ROM, with each round's doors; every sprite with the routine that places it; the eight enemy types, the big enemy and the three dragons in GIFs played by the cartridge; nine tunes checked against openMSX; and the secrets: invisible dragons, fake princesses, the joystick cheat, 1-5-0 and the test joystick.</summary>
   </entry>
 </feed>
