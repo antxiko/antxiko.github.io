@@ -3847,6 +3847,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="returnofishtar",
+        grupo="namcot",
+        titulo="The Return of Ishtar",
+        anio=1988,
+        repo="https://github.com/antxiko/ReturnOfIshtar-disassembly",
+        web="https://antxiko.github.io/ReturnOfIshtar-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 256 KB MegaROM",
+            es="Namcot &middot; MSX2 &middot; MegaROM de 256 KB",
+        ),
+        claim=dict(
+            en="The 128 floors of the tower with their enemies and where every door leads, what each of the 64 spells really "
+               "does, the 65 enemies, twelve tunes, 23 effects and the whole ending. Plus <b>ten hidden chests, 122 fake keys, "
+               "a man asleep at his computer, three spells that do nothing and a password worth 65,535 MP</b>.",
+            es="Los 128 pisos de la torre con sus enemigos y a d&oacute;nde lleva cada puerta, lo que hace de verdad cada uno de "
+               "los 64 hechizos, los 65 enemigos, doce m&uacute;sicas, 23 efectos y el final entero. Y <b>diez cofres "
+               "escondidos, 122 llaves falsas, un hombre dormido ante su ordenador, tres hechizos que no hacen nada y una "
+               "palabra de paso que da 65.535 de MP</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(39876, i)} of code, {cif(222268, i)} of data "
+                          f"&middot; {cif(2336, i)} routines &middot; commented "
+                          f"to <b>52.3%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(39876, i)} de c&oacute;digo, {cif(222268, i)} de datos "
+                          f"&middot; {cif(2336, i)} rutinas &middot; comentado "
+                          f"al <b>52,3 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the 128 maps put together from the ROM are identical, cell by cell, to "
+               "the ones it builds, and the sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; los 128 planos montados desde la ROM son id&eacute;nticos, "
+               "casilla a casilla, a los que monta, y los sonidos salen de ejecutar su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="dragonbuster",
         grupo="namcot",
         titulo="Dragon Buster",
@@ -7154,6 +7193,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="returnofishtar-publicado", clave="returnofishtar",
+         clase="nuevo", fecha="2026-12-22T18:01:11+01:00",
+         enlace="https://antxiko.github.io/ReturnOfIshtar-disassembly/",
+         titulo=dict(en="The Return of Ishtar, taken apart: 128 floors and what they hide",
+                     es="The Return of Ishtar, desmontado: 128 pisos y lo que esconden"),
+         resumen=dict(
+             en="Namcot's The Return of Ishtar for the MSX2, 256 KB rebuilt byte for byte and commented to 52.3%. The maps of all "
+                "128 floors, where every door leads, what the 64 spells really do, 36 MP3s from its own sound engine and scenes "
+                "played on the cartridge. And its secrets: ten hidden chests, 122 fake keys, a man asleep at his computer, "
+                "three spells that do nothing and a password worth 65,535 MP.",
+             es="El The Return of Ishtar de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 52,3 %. Los planos de "
+                "los 128 pisos, a dónde lleva cada puerta, lo que hacen de verdad los 64 hechizos, 36 MP3 de su propio motor de "
+                "sonido y escenas jugadas en el cartucho. Y sus secretos: diez cofres escondidos, 122 llaves falsas, un hombre "
+                "dormido ante su ordenador, tres hechizos que no hacen nada y una palabra de paso que da 65.535 de MP.")),
     dict(id="dragonbuster-publicado", clave="dragonbuster",
          clase="nuevo", fecha="2026-12-22T15:58:44+01:00",
          enlace="https://antxiko.github.io/DragonBuster-disassembly/",

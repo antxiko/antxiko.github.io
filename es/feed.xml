@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 150 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 151 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-22T15:58:44+01:00</updated>
+  <updated>2026-12-22T18:01:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/returnofishtar-publicado</id>
+    <title>The Return of Ishtar, desmontado: 128 pisos y lo que esconden</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ReturnOfIshtar-disassembly/"/>
+    <published>2026-12-22T18:01:11+01:00</published>
+    <updated>2026-12-22T18:01:11+01:00</updated>
+    <summary type="text">El The Return of Ishtar de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 52,3 %. Los planos de los 128 pisos, a dónde lleva cada puerta, lo que hacen de verdad los 64 hechizos, 36 MP3 de su propio motor de sonido y escenas jugadas en el cartucho. Y sus secretos: diez cofres escondidos, 122 llaves falsas, un hombre dormido ante su ordenador, tres hechizos que no hacen nada y una palabra de paso que da 65.535 de MP.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dragonbuster-publicado</id>
     <title>Dragon Buster, desmontado: 62 castillos y lo que esconden</title>
@@ -159,13 +167,5 @@
     <published>2026-12-12T23:45:00+01:00</published>
     <updated>2026-12-12T23:45:00+01:00</updated>
     <summary type="text">El cartucho de Pack-In-Video de 1985, sus 32 KB rehechos byte a byte y comentados al 40,2 %. El mapa entero a 1:1 dibujado desde la ROM, con sus 63 enemigos y 23 puntos especiales; cada sprite y cómo una figura es un sprite negro sobre dos caracteres de color; la demostración y los tres finales jugados por el cartucho e iguales a openMSX; cuatro músicas cotejadas con su PSG; y los secretos: el modo de pruebas, la tercera lanzadera olvidada, la protección contra la copia en RAM y un mensaje para RYUU-chan.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/psychoworld-publicado</id>
-    <title>Psycho World, desmontado: la chica ESP de Hertz y el disco que es un juego</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PsychoWorld-disassembly/"/>
-    <published>2026-12-12T23:30:00+01:00</published>
-    <updated>2026-12-12T23:30:00+01:00</updated>
-    <summary type="text">El disco de Hertz de 1988 para MSX2, sus 76 módulos rehechos byte a byte y comentados al 79,7 %. Las escenas de la historia, el rótulo y el mapa de cada mundo dibujados desde el disco con sus enemigos; jefes y escenas en GIF jugados en nuestro propio emulador; las 19 músicas en MSX-MUSIC y PSG, de sus propios motores; y los secretos: la protección que exige un sector estropeado, el modo de desarrollo escondido, la tecla que cambia los botones y el poder que cita a Dragon Quest.</summary>
   </entry>
 </feed>
