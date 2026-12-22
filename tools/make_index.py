@@ -3803,6 +3803,50 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="minigolf",
+        grupo="namcot",
+        titulo="Mini Golf",
+        anio=1985,
+        repo="https://github.com/antxiko/MiniGolf-disassembly",
+        web="https://antxiko.github.io/MiniGolf-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Eighteen holes, thirteen clubs, wind, bunkers and lakes in 16 KB. The game draws each hole with curves and "
+               "then looks at the colour of the screen to know where the ball landed; the 18 holes and the 18 greens read "
+               "from the ROM match the running cartridge byte for byte, and a script that works out every shot from the "
+               "listing&rsquo;s rules plays whole holes in GIF, hole in one included. Plus <b>a ball that sometimes skips "
+               "on water, a SELECT nobody mentions and a winner message nobody has time to read</b>.",
+            es="Dieciocho hoyos, trece palos, viento, b&uacute;nkers y lagos en 16 KB. El juego dibuja cada hoyo con curvas "
+               "y luego mira el color de la pantalla para saber d&oacute;nde ha ca&iacute;do la bola; los 18 hoyos y los "
+               "18 greens le&iacute;dos de la ROM coinciden byte a byte con el cartucho en marcha, y un guion que calcula "
+               "cada golpe con las reglas del listado juega hoyos enteros en GIF, con hoyo en uno incluido. Y <b>una bola "
+               "que a veces bota en el agua, un SELECT que nadie cuenta y un mensaje de ganador que no da tiempo a "
+               "leer</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11206, i)} of code, {cif(5178, i)} of data "
+                          f"&middot; {cif(620, i)} routines &middot; commented "
+                          f"to <b>47.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11206, i)} de c&oacute;digo, {cif(5178, i)} de datos "
+                          f"&middot; {cif(620, i)} rutinas &middot; comentado "
+                          f"al <b>47,9 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the title, the 18 holes, the 18 greens and the scorecard read from "
+               "the ROM match its VRAM, and the flight worked out in Python matches the ball dot by dot.",
+            es="El cartucho ejecutado por nuestro propio emulador; el t&iacute;tulo, los 18 hoyos, los 18 greens y la "
+               "tarjeta le&iacute;dos de la ROM coinciden con su VRAM, y el vuelo calculado en Python coincide con la bola "
+               "punto por punto.",
+        ),
+    ),
+    dict(
         clave="towerofdruaga",
         grupo="namcot",
         titulo="The Tower of Druaga",
@@ -7068,6 +7112,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="minigolf-publicado", clave="minigolf",
+         clase="nuevo", fecha="2026-12-22T14:46:17+01:00",
+         enlace="https://antxiko.github.io/MiniGolf-disassembly/",
+         titulo=dict(en="Mini Golf, taken apart: the ball that skips on water",
+                     es="Mini Golf, desmontado: la bola que bota en el agua"),
+         resumen=dict(
+             en="Namcot's 1985 Mini Golf for the MSX, rebuilt byte for byte and commented to 47.9%. The 18 holes and the 18 "
+                "greens drawn from the ROM, how clubs, wind, spin and slopes work, holes played in GIF by a script that "
+                "works out every shot from the listing, a hole in one included; every text translated, the seven sounds in "
+                "MP3, a SELECT nobody mentions and two Pac-Men.",
+             es="El Mini Golf de Namcot de 1985 para MSX, rehecho byte a byte y comentado al 47,9 %. Los 18 hoyos y los 18 "
+                "greens dibujados desde la ROM, cómo funcionan los palos, el viento, el efecto y las cuestas, hoyos jugados "
+                "en GIF por un guion que calcula cada golpe con el listado, con un hoyo en uno incluido; todos los textos "
+                "traducidos, los siete sonidos en MP3, un SELECT que nadie cuenta y dos Pac-Man.")),
     dict(id="warpwarp-publicado", clave="warpwarp",
          clase="nuevo", fecha="2026-12-22T14:37:23+01:00",
          enlace="https://antxiko.github.io/WarpWarp-disassembly/",
