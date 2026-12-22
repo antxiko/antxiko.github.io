@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 144 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 145 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-21T23:21:08+01:00</updated>
+  <updated>2026-12-22T12:40:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rallyx-publicado</id>
+    <title>Rally-X, desmontado: un cero un byte más allá</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RallyX-disassembly/"/>
+    <published>2026-12-22T12:40:36+01:00</published>
+    <updated>2026-12-22T12:40:36+01:00</updated>
+    <summary type="text">El Rally-X de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,3 %. Un guion que cede el cuadro a la interrupción, los cuatro laberintos dibujados desde la ROM a un bit por casilla, la carretera deslizada píxel a píxel reescribiendo 16 patrones, el radar y las reglas de los coches rojos; una partida en GIF jugada por un guion que sigue el listado, todos los textos traducidos, doce MP3 de su propio motor de sonido, un cero que cae un byte más allá y un título que carga su propio código como gráficos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/mappy-publicado</id>
     <title>Mappy, desmontado: un visor de memoria que nadie llama</title>
@@ -159,13 +167,5 @@
     <published>2026-12-10T01:00:00+01:00</published>
     <updated>2026-12-10T01:00:00+01:00</updated>
     <summary type="text">Las 15 voces del cartucho en MP3, dichas por su propio código en nuestro Z80 y cotejadas con openMSX cambio a cambio, en el mismo ciclo (17.870 cambios). La 3 y la 4, que el juego pide al ganar una sala contrarreloj pero no toca nunca, se oyen en los secretos. Además: por qué algunas salas parecen solo agua (las corrientes se pintan como agua quieta), y arreglados los reproductores de las tablas de los dos Eggerland, que salían como una tira.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/eggerland2-publicado</id>
-    <title>Eggerland 2, desmontado: el laberinto de 100 salas de HAL</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Eggerland2-disassembly/"/>
-    <published>2026-12-09T23:30:00+01:00</published>
-    <updated>2026-12-09T23:30:00+01:00</updated>
-    <summary type="text">El Eggerland 2 (Meikyuu Shinwa) de HAL Laboratory de 1986 para MSX: la MegaROM de 128 KB rehecha byte a byte y comentada al 40,1 %, sin un byte sin explicar. Las 100 salas y las 22 de la zona especial dibujadas 1:1 desde la ROM y el laberinto entero montado, los acertijos y sus premios, la clave, la demostración jugada por las rutinas del juego en Python y las once músicas cotejadas con openMSX. Y los secretos: HAL y un número de sala en la pantalla de la clave, dos voces mudas, una clave que cuelga.</summary>
   </entry>
 </feed>

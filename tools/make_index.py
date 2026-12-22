@@ -3759,6 +3759,56 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rallyx",
+        grupo="namcot",
+        titulo="Rally-X",
+        anio=1984,
+        repo="https://github.com/antxiko/RallyX-disassembly",
+        web="https://antxiko.github.io/RallyX-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 16 KB cartridge",
+            es="Namcot &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Namco&rsquo;s 1980 arcade on the MSX: a blue car, ten flags hidden in a maze seven times as tall as "
+               "the screen, red cars chasing it and a smoke screen to shake them off. A script that yields the frame "
+               "to the interrupt, two VRAM pages taking turns, four mazes stored at one bit per tile and drawn with 16 "
+               "shapes, a road that scrolls pixel by pixel by rewriting 16 patterns; the mazes, the sprites and the "
+               "texts read from the ROM and checked against the running cartridge, a game played in GIF by a script "
+               "that follows the listing&rsquo;s rules, every text translated. Plus <b>a zero written one byte off in "
+               "the sound engine, and a title that loads its own code as graphics</b>.",
+            es="La recreativa de Namco de 1980 en MSX: un coche azul, diez banderas escondidas en un laberinto siete "
+               "veces m&aacute;s alto que la pantalla, coches rojos que lo persiguen y una nube de humo para "
+               "quit&aacute;rselos de encima. Un guion que cede el cuadro a la interrupci&oacute;n, dos p&aacute;ginas "
+               "de VRAM que se turnan, cuatro laberintos guardados a un bit por casilla y dibujados con 16 formas, una "
+               "carretera que se desliza p&iacute;xel a p&iacute;xel reescribiendo 16 patrones; los laberintos, los "
+               "sprites y los textos le&iacute;dos de la ROM y cotejados con el cartucho ejecutado, una partida en GIF "
+               "jugada por un guion que sigue las reglas del listado y todos los textos traducidos. Y <b>un cero "
+               "escrito un byte m&aacute;s all&aacute; en el motor de sonido, y un t&iacute;tulo que carga su propio "
+               "c&oacute;digo como gr&aacute;ficos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7362, i)} of code, {cif(9022, i)} of data "
+                          f"&middot; {cif(362, i)} routines &middot; commented "
+                          f"to <b>46.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7362, i)} de c&oacute;digo, {cif(9022, i)} de datos "
+                          f"&middot; {cif(362, i)} rutinas &middot; comentado "
+                          f"al <b>46,3 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; the screens and the four maze maps read from the ROM are byte "
+               "for byte its VRAM and RAM, and the twelve pieces of music and sound come from running its own sound "
+               "engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; las pantallas y los mapas de los cuatro laberintos "
+               "le&iacute;dos de la ROM son byte a byte su VRAM y su RAM, y las doce piezas de m&uacute;sica y sonido "
+               "salen de ejecutar su propio motor de sonido.",
+        ),
+    ),
+    dict(
         clave="mappy",
         grupo="namcot",
         titulo="Mappy",
@@ -6883,6 +6933,23 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rallyx-publicado", clave="rallyx",
+         clase="nuevo", fecha="2026-12-22T12:40:36+01:00",
+         enlace="https://antxiko.github.io/RallyX-disassembly/",
+         titulo=dict(en="Rally-X, taken apart: a zero one byte off",
+                     es="Rally-X, desmontado: un cero un byte más allá"),
+         resumen=dict(
+             en="Namcot's 1984 Rally-X for the MSX, rebuilt byte for byte and commented to 46.3%. A script that "
+                "yields the frame to the interrupt, the four mazes drawn from the ROM at one bit per tile, the road "
+                "scrolled pixel by pixel by rewriting 16 patterns, the radar and the red cars' rules; a game in GIF "
+                "played by a script that follows the listing, every text translated, twelve MP3s from its own sound "
+                "engine, a zero that lands one byte off and a title that loads its own code as graphics.",
+             es="El Rally-X de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,3 %. Un guion que cede "
+                "el cuadro a la interrupción, los cuatro laberintos dibujados desde la ROM a un bit por casilla, la "
+                "carretera deslizada píxel a píxel reescribiendo 16 patrones, el radar y las reglas de los coches "
+                "rojos; una partida en GIF jugada por un guion que sigue el listado, todos los textos traducidos, doce "
+                "MP3 de su propio motor de sonido, un cero que cae un byte más allá y un título que carga su propio "
+                "código como gráficos.")),
     dict(id="mappy-publicado", clave="mappy",
          clase="nuevo", fecha="2026-12-21T23:21:08+01:00",
          enlace="https://antxiko.github.io/Mappy-disassembly/",
