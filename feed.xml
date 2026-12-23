@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 153 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 154 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-22T20:58:47+01:00</updated>
+  <updated>2026-12-22T22:22:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/familystadium-publicado</id>
+    <title>Family Stadium Pro Baseball, taken apart: 21 rosters, three hidden teams and a metro line</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FamilyStadium-disassembly/"/>
+    <published>2026-12-22T22:22:43+01:00</published>
+    <updated>2026-12-22T22:22:43+01:00</updated>
+    <summary type="text">Namcot's 1989 baseball for the MSX2, 256 KB rebuilt byte for byte and commented to 54.0%. How pitches and hits are worked out, every player with his Japanese name and figures, both ballparks in full, the pennant race and its password, 13 tunes on three chips and 17 voices. And its secrets: three hidden teams, a sound test, the companion disk and a couple of bugs.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/pacmania-publicado</id>
     <title>Pac-Mania, taken apart: a C program with its own make-believe MSX-DOS</title>
@@ -159,13 +167,5 @@
     <published>2026-12-19T23:30:00+01:00</published>
     <updated>2026-12-19T23:30:00+01:00</updated>
     <summary type="text">The Lucasfilm Games classic as Pony Canyon published it for the MSX2 in 1987, its 256 KB MegaROM rebuilt byte for byte and commented to 41.3%. Inside is a CP/M program ported from the Amstrad CPC, served by a fake BDOS. The 3D fractal landscape transcribed routine by routine and checked against the game, the view of every rift drawn from the ROM, the 20 rock maps with their hidden messages, the 41 hulk shapes, the 3 songs identical to openMSX, and a HiSoft debugger left in the ROM.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/barunba-graficos</id>
-    <title>Barunba: the pictures redone, with every enemy animated</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Barunba-disassembly/"/>
-    <published>2026-12-14T21:29:17+01:00</published>
-    <updated>2026-12-14T21:29:17+01:00</updated>
-    <summary type="text">The Barunba pictures have been drawn again from the disk. The logo and the maps, which had mistakes, are now right, with the game's own colours; there are 71 animations, one per kind of enemy; and the bosses of stages 1, 2, 3 and 5 and the final one are put together whole.</summary>
   </entry>
 </feed>

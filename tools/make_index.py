@@ -3847,6 +3847,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="familystadium",
+        grupo="namcot",
+        titulo="Family Stadium Pro Baseball",
+        anio=1989,
+        repo="https://github.com/antxiko/FamilyStadium-disassembly",
+        web="https://antxiko.github.io/FamilyStadium-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 256 KB MegaROM",
+            es="Namcot &middot; MSX2 &middot; MegaROM de 256 KB",
+        ),
+        claim=dict(
+            en="Baseball by the numbers: how a pitch and a hit are worked out, the 21 rosters player by player, both ballparks in "
+               "full, the pennant race and its password, 13 tunes and 17 voices. Plus <b>three hidden teams, one of them made of MSX "
+               "magazines, and a metro line posing as a team</b>.",
+            es="El b&eacute;isbol con todas sus cuentas: c&oacute;mo se calcula un lanzamiento y un golpe, las 21 plantillas jugador "
+               "a jugador, los dos estadios enteros, la liga y su clave, 13 m&uacute;sicas y 17 voces. Y <b>tres equipos escondidos, "
+               "uno de revistas del MSX, y una l&iacute;nea de metro que hace de equipo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(35469, i)} of code, {cif(226675, i)} of data "
+                          f"&middot; {cif(1899, i)} routines &middot; commented "
+                          f"to <b>54.0%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(35469, i)} de c&oacute;digo, {cif(226675, i)} de datos "
+                          f"&middot; {cif(1899, i)} rutinas &middot; comentado "
+                          f"al <b>54,0 %</b>"),
+        ),
+        nota=dict(
+            en="The cartridge run by our own emulator; tiles, fields, poses and palettes put together from the ROM are identical to "
+               "what it leaves in VRAM, and the sounds come from running its own sound engine.",
+            es="El cartucho ejecutado por nuestro propio emulador; las casillas, los campos, las posturas y las paletas montadas desde "
+               "la ROM son id&eacute;nticas a lo que deja en la VRAM, y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="pacmania",
         grupo="namcot",
         titulo="Pac-Mania",
@@ -7270,6 +7308,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="familystadium-publicado", clave="familystadium",
+         clase="nuevo", fecha="2026-12-22T22:22:43+01:00",
+         enlace="https://antxiko.github.io/FamilyStadium-disassembly/",
+         titulo=dict(en="Family Stadium Pro Baseball, taken apart: 21 rosters, three hidden teams and a metro line",
+                     es="Family Stadium Pro Baseball, desmontado: 21 plantillas, tres equipos escondidos y una línea de metro"),
+         resumen=dict(
+             en="Namcot's 1989 baseball for the MSX2, 256 KB rebuilt byte for byte and commented to 54.0%. How pitches and hits are "
+                "worked out, every player with his Japanese name and figures, both ballparks in full, the pennant race and its "
+                "password, 13 tunes on three chips and 17 voices. And its secrets: three hidden teams, a sound test, the companion "
+                "disk and a couple of bugs.",
+             es="El béisbol de Namcot de 1989 para MSX2, 256 KB rehechos byte a byte y comentados al 54,0 %. Cómo se calculan los "
+                "lanzamientos y los golpes, cada jugador con su nombre en japonés y sus cifras, los dos estadios enteros, la liga y "
+                "su clave, 13 músicas con tres chips y 17 voces. Y sus secretos: tres equipos escondidos, una prueba de sonido, el "
+                "disquete compañero y un par de fallos.")),
     dict(id="pacmania-publicado", clave="pacmania",
          clase="nuevo", fecha="2026-12-22T20:58:47+01:00",
          enlace="https://antxiko.github.io/PacMania-disassembly/",
