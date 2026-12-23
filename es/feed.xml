@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 159 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 160 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T13:25:03+01:00</updated>
+  <updated>2026-12-23T16:08:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/f1douchuuki-publicado</id>
+    <title>F1 Douchuuki, desmontado: hay un shogi escondido en el disquete</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Douchuuki-disassembly/"/>
+    <published>2026-12-23T16:08:31+01:00</published>
+    <updated>2026-12-23T16:08:31+01:00</updated>
+    <summary type="text">El juego de carreras de Namcot de 1990 para MSX2, 720 KB rehechos byte a byte y comentados al 47,9 %. Dieciséis circuitos por todo Japón, enteros, y veinticuatro pilotos con nombres en broma. En los sectores que no lee nadie hay dos pantallas de un shogi de otra compañía, una con un caballo que fuma un puro. A dos jugadores, la mejora del nitro se anuncia con la frase que no es. Además, todos los textos japoneses traducidos, un motor de sonido más nuevo que no se carga nunca y su música.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/diskng2-publicado</id>
     <title>Disk NG 2, desmontado: mantén pulsada la N y cambia la música</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T19:00:00+01:00</published>
     <updated>2026-12-21T19:00:00+01:00</updated>
     <summary type="text">Todos los textos del cartucho, desde la gente de la calle hasta los nombres de las tiendas y las maneras de acabar el viaje, van ahora al lado de su traducción al castellano, a dos columnas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/galaxian-publicado</id>
-    <title>Galaxian, desmontado: el millón de puntos que sale a cero</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Galaxian-disassembly/"/>
-    <published>2026-12-21T16:00:00+01:00</published>
-    <updated>2026-12-21T16:00:00+01:00</updated>
-    <summary type="text">El Galaxian de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 66,4 %. La formación pintada con caracteres, las estrellas que son cuatro caracteres, el picado que funciona como un muelle y el jefe que vale 800 si cazas antes a su escolta; el título, la formación, los sprites y las melodías leídos de la ROM y cotejados con el cartucho ejecutado, una partida en GIF, y el millón de puntos que el marcador no puede enseñar.</summary>
   </entry>
 </feed>

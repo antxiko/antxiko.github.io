@@ -3847,6 +3847,41 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="f1douchuuki",
+        grupo="namcot",
+        titulo="F1 Douchuuki",
+        anio=1990,
+        repo="https://github.com/antxiko/F1Douchuuki-disassembly",
+        web="https://antxiko.github.io/F1Douchuuki-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 720 KB floppy disk",
+            es="Namcot &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="The 1990 Formula 1 season on the motorways of Japan, with lorries in the way. All 16 circuits in full, every text "
+               "translated, and <b>the screens of a shogi game left on the disk and a sentence the game says twice</b>.",
+            es="El Mundial de F&oacute;rmula 1 de 1990 por las autopistas de Jap&oacute;n, con camiones de por medio. Los 16 circuitos "
+               "enteros, cada texto traducido, y <b>las pantallas de un shogi que se quedaron en el disquete y una frase que el juego "
+               "dice dos veces</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(34148, i)} of code and {cif(359580, i)} of data "
+                          f"&middot; {cif(2177, i)} routines &middot; commented "
+                          f"to <b>47.9%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(34148, i)} de c&oacute;digo y {cif(359580, i)} de datos "
+                          f"&middot; {cif(2177, i)} rutinas &middot; comentado "
+                          f"al <b>47,9 %</b>"),
+        ),
+        nota=dict(
+            en="The circuits are drawn by the game's own routine, from end to end. The tunes come from running its own sound engine.",
+            es="Los circuitos los pinta la rutina del propio juego, de punta a punta. Las m&uacute;sicas salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="diskng2",
         grupo="namcot",
         titulo="Disk NG 2",
@@ -7494,6 +7529,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="f1douchuuki-publicado", clave="f1douchuuki",
+         clase="nuevo", fecha="2026-12-23T16:08:31+01:00",
+         enlace="https://antxiko.github.io/F1Douchuuki-disassembly/",
+         titulo=dict(en="F1 Douchuuki, taken apart: there is a shogi game hidden on the disk",
+                     es="F1 Douchuuki, desmontado: hay un shogi escondido en el disquete"),
+         resumen=dict(
+             en="Namcot's 1990 racing game for the MSX2, 720 KB rebuilt byte for byte and commented to 47.9%. Sixteen circuits across "
+                "Japan, all shown in full, and twenty-four drivers with joke names. On sectors nobody reads there are two screens of "
+                "another company's shogi program, one of them with a horse smoking a cigar. With two players, the nitro upgrade "
+                "announces itself with the wrong sentence. Also, every Japanese text translated, a newer sound engine that is never "
+                "loaded, and its version of one tune.",
+             es="El juego de carreras de Namcot de 1990 para MSX2, 720 KB rehechos byte a byte y comentados al 47,9 %. Dieciséis "
+                "circuitos por todo Japón, enteros, y veinticuatro pilotos con nombres en broma. En los sectores que no lee nadie hay "
+                "dos pantallas de un shogi de otra compañía, una con un caballo que fuma un puro. A dos jugadores, la mejora del nitro "
+                "se anuncia con la frase que no es. Además, todos los textos japoneses traducidos, un motor de sonido más nuevo que no "
+                "se carga nunca y su música.")),
     dict(id="diskng2-publicado", clave="diskng2",
          clase="nuevo", fecha="2026-12-23T13:25:03+01:00",
          enlace="https://antxiko.github.io/DiskNG2-disassembly/",
