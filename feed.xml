@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 169 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 170 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T21:32:30+01:00</updated>
+  <updated>2026-12-23T22:02:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/cuestar-publicado</id>
+    <title>Cue Star, taken apart: why it does not work on an MSX2</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CueStar-disassembly/"/>
+    <published>2026-12-23T22:02:48+01:00</published>
+    <updated>2026-12-23T22:02:48+01:00</updated>
+    <summary type="text">HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.4%. A game of pairs with 40 kanji and their readings, all of them translated, and nine sounds. It calls a BIOS routine by its address instead of by its official entry, and that address moved on the MSX2; and it takes its hiragana from the computer, so it needs a Japanese one.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/stepup-publicado</id>
     <title>Step Up, taken apart: a ten-storey building in 13 bytes</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T19:04:53+01:00</published>
     <updated>2026-12-22T19:04:53+01:00</updated>
     <summary type="text">Namcot's Xevious - Fardraut Saga for the MSX2, 256 KB rebuilt byte for byte and commented to 60.1%. The whole map and the 32 areas cut out of it, every enemy moving, the 128 waves, the texts written in the letters of Xevious and 44 sounds on PSG, MSX-MUSIC and MSX-AUDIO. And its secrets: a hidden screen with CONTINUE and a sound test, a mock ship table and a head of Pac-Man that never shows up.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/returnofishtar-publicado</id>
-    <title>The Return of Ishtar, taken apart: 128 floors and what they hide</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ReturnOfIshtar-disassembly/"/>
-    <published>2026-12-22T18:01:11+01:00</published>
-    <updated>2026-12-22T18:01:11+01:00</updated>
-    <summary type="text">Namcot's The Return of Ishtar for the MSX2, 256 KB rebuilt byte for byte and commented to 52.3%. The maps of all 128 floors, where every door leads, what the 64 spells really do, 36 MP3s from its own sound engine and scenes played on the cartridge. And its secrets: ten hidden chests, 122 fake keys, a man asleep at his computer, three spells that do nothing and a password worth 65,535 MP.</summary>
   </entry>
 </feed>

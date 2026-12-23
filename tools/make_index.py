@@ -5116,6 +5116,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cuestar",
+        grupo="hal",
+        titulo="Cue Star",
+        anio=1984,
+        repo="https://github.com/antxiko/CueStar-disassembly",
+        web="https://antxiko.github.io/CueStar-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A game of pairs for learning to read kanji, on the four sides of a block floating in space: the exact rules, the 40 "
+               "kanji with their reading and meaning, and how the computer plays. Plus <b>the one instruction that stops it working "
+               "on an MSX2</b>.",
+            es="Un juego de parejas para aprender a leer kanji, en las cuatro caras de un bloque que flota en el espacio: las reglas "
+               "exactas, los 40 kanji con su lectura y su traducci&oacute;n, y c&oacute;mo juega el ordenador. Y <b>la "
+               "&uacute;nica instrucci&oacute;n que hace que no funcione en un MSX2</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4434, i)} of code and {cif(3758, i)} of data "
+                          f"&middot; {cif(309, i)} routines &middot; commented "
+                          f"to <b>54.4%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4434, i)} de c&oacute;digo y {cif(3758, i)} de datos "
+                          f"&middot; {cif(309, i)} rutinas &middot; comentado "
+                          f"al <b>54,4 %</b>"),
+        ),
+        nota=dict(
+            en="The drawings decompressed from the ROM match the video memory of the cartridge running in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine.",
+            es="Los dibujos descomprimidos desde la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro propio "
+               "emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7874,6 +7912,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cuestar-publicado", clave="cuestar",
+         clase="nuevo", fecha="2026-12-23T22:02:48+01:00",
+         enlace="https://antxiko.github.io/CueStar-disassembly/",
+         titulo=dict(en="Cue Star, taken apart: why it does not work on an MSX2",
+                     es="Cue Star, desmontado: por qué no funciona en un MSX2"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.4%. A game of pairs with 40 "
+                "kanji and their readings, all of them translated, and nine sounds. It calls a BIOS routine by its address instead of "
+                "by its official entry, and that address moved on the MSX2; and it takes its hiragana from the computer, so it needs a "
+                "Japanese one.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 54,4 %. Un juego de parejas con "
+                "40 kanji y sus lecturas, todos traducidos, y nueve sonidos. Llama a una rutina de la BIOS por su dirección y no por su "
+                "entrada oficial, y en el MSX2 esa dirección cambió; y saca el hiragana del ordenador, así que hace falta uno japonés.")),
     dict(id="stepup-publicado", clave="stepup",
          clase="nuevo", fecha="2026-12-23T21:32:30+01:00",
          enlace="https://antxiko.github.io/StepUp-disassembly/",
