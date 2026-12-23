@@ -4771,6 +4771,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="butamaru",
+        grupo="hal",
+        titulo="Butamaru Pants",
+        anio=1983,
+        repo="https://github.com/antxiko/ButamaruPants-disassembly",
+        web="https://antxiko.github.io/ButamaruPants-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A little pig with a dustpan catches the eggs some imps drop from the clouds: the exact rules, the nine rounds and "
+               "every character moving. Plus <b>a secret two-letter code at 500,000 points, and an enemy that grows until it can "
+               "no longer be jumped</b>.",
+            es="Un cerdito con un recogedor coge los huevos que unos diablillos tiran desde las nubes: las reglas exactas, las nueve "
+               "rondas y todos los personajes en movimiento. Y <b>un c&oacute;digo secreto de dos letras a los 500.000 puntos, y un "
+               "enemigo que crece hasta que ya no se puede saltar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5442, i)} of code and {cif(2750, i)} of data "
+                          f"&middot; {cif(387, i)} routines &middot; commented "
+                          f"to <b>51.9%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5442, i)} de c&oacute;digo y {cif(2750, i)} de datos "
+                          f"&middot; {cif(387, i)} rutinas &middot; comentado "
+                          f"al <b>51,9 %</b>"),
+        ),
+        nota=dict(
+            en="The graphics decompressed from the ROM match the video memory of the cartridge running in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine.",
+            es="Los gr&aacute;ficos descomprimidos desde la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro "
+               "propio emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7529,6 +7567,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="butamaru-publicado", clave="butamaru",
+         clase="nuevo", fecha="2026-12-23T18:38:18+01:00",
+         enlace="https://antxiko.github.io/ButamaruPants-disassembly/",
+         titulo=dict(en="Butamaru Pants, taken apart: a secret code at 500,000 points",
+                     es="Butamaru Pants, desmontado: un código secreto a los 500.000 puntos"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.9%. The exact rules, the nine "
+                "rounds, every character moving and its eleven sounds. And its secrets: a two-letter code at 500,000 points that can "
+                "be checked with the cartridge itself, a sweeper that grows until it cannot be jumped and ends up drawn as the hero, "
+                "and imps that always turn to the right.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,9 %. Las reglas exactas, "
+                "las nueve rondas, todos los personajes en movimiento y sus once sonidos. Y sus secretos: un código de dos letras a "
+                "los 500.000 puntos que se puede comprobar con el propio cartucho, un barrendero que crece hasta que no se puede "
+                "saltar y acaba dibujado como el protagonista, y unos diablillos que siempre tiran hacia la derecha.")),
     dict(id="f1douchuuki-publicado", clave="f1douchuuki",
          clase="nuevo", fecha="2026-12-23T16:08:31+01:00",
          enlace="https://antxiko.github.io/F1Douchuuki-disassembly/",

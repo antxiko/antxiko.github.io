@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 160 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 161 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T16:08:31+01:00</updated>
+  <updated>2026-12-23T18:38:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/butamaru-publicado</id>
+    <title>Butamaru Pants, desmontado: un código secreto a los 500.000 puntos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ButamaruPants-disassembly/"/>
+    <published>2026-12-23T18:38:18+01:00</published>
+    <updated>2026-12-23T18:38:18+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,9 %. Las reglas exactas, las nueve rondas, todos los personajes en movimiento y sus once sonidos. Y sus secretos: un código de dos letras a los 500.000 puntos que se puede comprobar con el propio cartucho, un barrendero que crece hasta que no se puede saltar y acaba dibujado como el protagonista, y unos diablillos que siempre tiran hacia la derecha.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/f1douchuuki-publicado</id>
     <title>F1 Douchuuki, desmontado: hay un shogi escondido en el disquete</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T20:00:00+01:00</published>
     <updated>2026-12-21T20:00:00+01:00</updated>
     <summary type="text">El King &amp; Balloon de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,9 %. Dieciocho tareas que se pasan el cuadro, una formación que se balancea cambiando de juego de caracteres, el trío que se convierte en el globo grande y el rey salvado por su paraguas, en GIF; el descompresor de gráficos, el título y los sprites leídos de la ROM y cotejados con el cartucho ejecutado, todos los textos traducidos, una prueba de sonidos tras CTRL+F4 y un modo de vidas sin fin que ninguna tecla enciende.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/zukkoke-textos-traducidos</id>
-    <title>Zukkoke Yajikita: los 267 textos, ya traducidos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zukkoke-disassembly/THE-TEXTS.html"/>
-    <published>2026-12-21T19:00:00+01:00</published>
-    <updated>2026-12-21T19:00:00+01:00</updated>
-    <summary type="text">Todos los textos del cartucho, desde la gente de la calle hasta los nombres de las tiendas y las maneras de acabar el viaje, van ahora al lado de su traducción al castellano, a dos columnas.</summary>
   </entry>
 </feed>
