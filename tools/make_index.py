@@ -3847,6 +3847,42 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="diskng2",
+        grupo="namcot",
+        titulo="Disk NG 2",
+        anio=1990,
+        repo="https://github.com/antxiko/DiskNG2-disassembly",
+        web="https://antxiko.github.io/DiskNG2-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 720 KB floppy disk",
+            es="Namcot &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Five Namco classics and SHM on one disk, with their menu. The Japanese title screen translated, and <b>a secret key that "
+               "changes the music, a Mappy that never goes quiet and a piece of a PC-98</b>.",
+            es="Cinco cl&aacute;sicos de Namco y SHM en un disquete, con su men&uacute;. La portada en japon&eacute;s, traducida, y <b>una "
+               "tecla secreta que cambia la m&uacute;sica, un Mappy que no se calla nunca y un trozo de un PC-98</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4300, i)} of code and {cif(40244, i)} of data, besides the six games already taken apart "
+                          f"&middot; {cif(235, i)} routines &middot; commented "
+                          f"to <b>71.8%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4300, i)} de c&oacute;digo y {cif(40244, i)} de datos, aparte de los seis juegos ya desmontados "
+                          f"&middot; {cif(235, i)} rutinas &middot; comentado "
+                          f"al <b>71,8 %</b>"),
+        ),
+        nota=dict(
+            en="The disk run by our own emulator, with each altered game measured against its cartridge. The tunes come from running its "
+               "own sound engine.",
+            es="El disquete ejecutado por nuestro propio emulador, y cada juego retocado, medido frente a su cartucho. Las "
+               "m&uacute;sicas salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="shm",
         grupo="namcot",
         titulo="SHM",
@@ -7458,6 +7494,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="diskng2-publicado", clave="diskng2",
+         clase="nuevo", fecha="2026-12-23T13:25:03+01:00",
+         enlace="https://antxiko.github.io/DiskNG2-disassembly/",
+         titulo=dict(en="Disk NG 2, taken apart: hold down N and the music changes",
+                     es="Disk NG 2, desmontado: mantén pulsada la N y cambia la música"),
+         resumen=dict(
+             en="Namcot's 1990 disk with six MSX games, 720 KB rebuilt byte for byte and commented to 71.8%. Holding down N while it "
+                "starts brings back a tune for each game. Its Mappy plays louder than the cartridge, but a slip leaves it humming when "
+                "it should be silent, and its Galaxian no longer writes over an MSX register. Also, the whole Japanese text of the title "
+                "screen, translated, and a piece of the PC-98 program that formatted the disk.",
+             es="El disquete de Namcot de 1990 con seis juegos de MSX, 720 KB rehechos byte a byte y comentados al 71,8 %. Con la N "
+                "pulsada al arrancar, cada juego recupera su música. Su Mappy suena más fuerte que el cartucho, pero por un descuido se "
+                "queda zumbando cuando debería callarse, y su Galaxian ya no escribe encima de un registro del MSX. Además, todo el "
+                "texto japonés de la portada, traducido, y un trozo del programa de PC-98 que formateó el disco.")),
     dict(id="shm-publicado", clave="shm",
          clase="nuevo", fecha="2026-12-23T12:16:57+01:00",
          enlace="https://antxiko.github.io/SHM-disassembly/",

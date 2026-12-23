@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 158 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 159 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T12:16:57+01:00</updated>
+  <updated>2026-12-23T13:25:03+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/diskng2-publicado</id>
+    <title>Disk NG 2, taken apart: hold down N and the music changes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DiskNG2-disassembly/"/>
+    <published>2026-12-23T13:25:03+01:00</published>
+    <updated>2026-12-23T13:25:03+01:00</updated>
+    <summary type="text">Namcot's 1990 disk with six MSX games, 720 KB rebuilt byte for byte and commented to 71.8%. Holding down N while it starts brings back a tune for each game. Its Mappy plays louder than the cartridge, but a slip leaves it humming when it should be silent, and its Galaxian no longer writes over an MSX register. Also, the whole Japanese text of the title screen, translated, and a piece of the PC-98 program that formatted the disk.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/shm-publicado</id>
     <title>SHM, taken apart: free hits on the bosses</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T16:00:00+01:00</published>
     <updated>2026-12-21T16:00:00+01:00</updated>
     <summary type="text">Namcot's 1984 Galaxian for the MSX, rebuilt byte for byte and commented to 66.4%. The formation drawn with characters, the stars that are four characters, the dive that works like a spring and the flagship worth 800 with its escort shot first; the title, the formation, the sprites and the tunes read from the ROM and checked against the running cartridge, a game in GIF, and the million points the score column cannot show.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/galaga-publicado</id>
-    <title>Galaga, taken apart: the GREAT nobody ever sees</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Galaga-disassembly/"/>
-    <published>2026-12-21T13:00:00+01:00</published>
-    <updated>2026-12-21T13:00:00+01:00</updated>
-    <summary type="text">Namcot's 1984 Galaga for the MSX, rebuilt byte for byte and commented to 77.7%. The formation painted with characters, the flight paths, the tractor beam, the challenging stages and the enemy that splits in three; the graphics, the title and the twenty sounds read from the ROM and checked against the running cartridge, games in GIF, and the GREAT at 7 million points that ends up in the colour table.</summary>
   </entry>
 </feed>
