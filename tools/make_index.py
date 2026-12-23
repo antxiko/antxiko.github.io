@@ -3847,6 +3847,43 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="diskng1",
+        grupo="namcot",
+        titulo="Disk NG 1",
+        anio=1989,
+        repo="https://github.com/antxiko/DiskNG1-disassembly",
+        web="https://antxiko.github.io/DiskNG1-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 720 KB floppy disk",
+            es="Namcot &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Six Namco games on one disk, with a menu and a tune for each. The Japanese title screen translated, and <b>a copy "
+               "protection with a hole in it, and a King &amp; Balloon that was assembled again with a hidden signature</b>.",
+            es="Seis juegos de Namco en un disquete, con un men&uacute; y una m&uacute;sica para cada uno. La portada en japon&eacute;s, "
+               "traducida, y <b>una protecci&oacute;n anticopia con un agujero, y un King &amp; Balloon vuelto a ensamblar con una firma "
+               "escondida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14201, i)} of code and {cif(45703, i)} of data, besides the five games already taken apart "
+                          f"&middot; {cif(831, i)} routines &middot; commented "
+                          f"to <b>66.4%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14201, i)} de c&oacute;digo y {cif(45703, i)} de datos, aparte de los cinco juegos ya desmontados "
+                          f"&middot; {cif(831, i)} rutinas &middot; comentado "
+                          f"al <b>66,4 %</b>"),
+        ),
+        nota=dict(
+            en="The disk run by our own emulator, bad sector included: every case of the protection was tried. The tunes come from "
+               "running its own sound engine.",
+            es="El disquete ejecutado por nuestro propio emulador, con su sector malo: todos los casos de la protecci&oacute;n "
+               "est&aacute;n probados. Las m&uacute;sicas salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="xvm",
         grupo="namcot",
         titulo="XVM",
@@ -7383,6 +7420,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="diskng1-publicado", clave="diskng1",
+         clase="nuevo", fecha="2026-12-23T11:15:18+01:00",
+         enlace="https://antxiko.github.io/DiskNG1-disassembly/",
+         titulo=dict(en="Disk NG 1, taken apart: a copy protection with a hole in it",
+                     es="Disk NG 1, desmontado: una protección anticopia con un agujero"),
+         resumen=dict(
+             en="Namcot's 1989 disk with six MSX games, 720 KB rebuilt byte for byte and commented to 66.4%. The menu and its six tunes "
+                "for PSG and MSX-MUSIC, and the whole Japanese text of the title screen, translated. The protection looks for a sector "
+                "cut short on the track, but lets through any copy where that sector reads fine. And its King & Balloon is not the "
+                "cartridge: it was assembled again, with a rounder balloon and a signature nobody reads.",
+             es="El disquete de Namcot de 1989 con seis juegos de MSX, 720 KB rehechos byte a byte y comentados al 66,4 %. El menú y sus "
+                "seis músicas para PSG y MSX-MUSIC, y todo el texto japonés de la portada, traducido. La protección busca un sector "
+                "cortado en la pista, pero deja pasar cualquier copia en la que ese sector se lea bien. Y su King & Balloon no es el del "
+                "cartucho: está vuelto a ensamblar, con un globo más redondo y una firma que no lee nadie.")),
     dict(id="xvm-publicado", clave="xvm",
          clase="nuevo", fecha="2026-12-23T09:56:20+01:00",
          enlace="https://antxiko.github.io/XVM-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 156 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 157 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T09:56:20+01:00</updated>
+  <updated>2026-12-23T11:15:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/diskng1-publicado</id>
+    <title>Disk NG 1, desmontado: una protección anticopia con un agujero</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DiskNG1-disassembly/"/>
+    <published>2026-12-23T11:15:18+01:00</published>
+    <updated>2026-12-23T11:15:18+01:00</updated>
+    <summary type="text">El disquete de Namcot de 1989 con seis juegos de MSX, 720 KB rehechos byte a byte y comentados al 66,4 %. El menú y sus seis músicas para PSG y MSX-MUSIC, y todo el texto japonés de la portada, traducido. La protección busca un sector cortado en la pista, pero deja pasar cualquier copia en la que ese sector se lea bien. Y su King &amp; Balloon no es el del cartucho: está vuelto a ensamblar, con un globo más redondo y una firma que no lee nadie.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/xvm-publicado</id>
     <title>XVM, desmontado: la demo es tu última partida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T01:00:00+01:00</published>
     <updated>2026-12-21T01:00:00+01:00</updated>
     <summary type="text">El Dig Dug de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 55,9 %. Las 16 rondas, la tierra y los sprites dibujados desde la ROM y cotejados con el cartucho ejecutado, partidas, fantasmas y fuego en GIF, los sonidos en MP3, cómo persiguen los enemigos y por qué el cuarto Fygar de cada ronda no echa fuego nunca.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pacman-publicado</id>
-    <title>Pac-Man, desmontado: las dos versiones del cartucho de Namcot</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PacMan-disassembly/"/>
-    <published>2026-12-20T23:00:00+01:00</published>
-    <updated>2026-12-20T23:00:00+01:00</updated>
-    <summary type="text">El Pac-Man de Namcot de 1984 para MSX, sus dos versiones conocidas rehechas byte a byte y comentadas al 47 %. El laberinto, los sprites y las frutas dibujados desde la ROM, partidas e intermedios en GIF, los sonidos en MP3, qué cambia de la V1 a la V2 y cómo se portan los fantasmas frente a la recreativa.</summary>
   </entry>
 </feed>
