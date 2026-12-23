@@ -5038,6 +5038,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="supersnake",
+        grupo="hal",
+        titulo="Super Snake",
+        anio=1983,
+        repo="https://github.com/antxiko/SuperSnake-disassembly",
+        web="https://antxiko.github.io/SuperSnake-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A snake that never stops growing, boxes of points that run away and sixty seconds: the exact rules and everything you "
+               "can eat. Plus <b>a skull you can see coming if you keep count, and a luck that comes from reading the MSX's own "
+               "ROM</b>.",
+            es="Una serpiente que no para de crecer, cajas de puntos que huyen y sesenta segundos: las reglas exactas y todo lo que se "
+               "come. Y <b>una calavera que se puede ver venir si se lleva la cuenta, y una suerte que sale de leer la ROM del "
+               "propio MSX</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5827, i)} of code and {cif(2365, i)} of data "
+                          f"&middot; {cif(322, i)} routines &middot; commented "
+                          f"to <b>55.2%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5827, i)} de c&oacute;digo y {cif(2365, i)} de datos "
+                          f"&middot; {cif(322, i)} rutinas &middot; comentado "
+                          f"al <b>55,2 %</b>"),
+        ),
+        nota=dict(
+            en="The graphics read from the ROM match the video memory of the cartridge running in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine.",
+            es="Los gr&aacute;ficos le&iacute;dos de la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro "
+               "propio emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7796,6 +7834,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="supersnake-publicado", clave="supersnake",
+         clase="nuevo", fecha="2026-12-23T21:26:14+01:00",
+         enlace="https://antxiko.github.io/SuperSnake-disassembly/",
+         titulo=dict(en="Super Snake, taken apart: the skull can be seen coming",
+                     es="Super Snake, desmontado: la calavera se puede ver venir"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 55.2%. The exact rules, everything "
+                "the snake can eat and its nine sounds. And its secrets: the skull always comes at the same count, the boxes move aside "
+                "when you head for them, and the random numbers are bytes of the MSX's own ROM.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 55,2 %. Las reglas exactas, todo lo "
+                "que se come la serpiente y sus nueve sonidos. Y sus secretos: la calavera sale siempre a la misma cuenta, las cajas se "
+                "apartan cuando se va derecho a por ellas, y los números al azar son bytes de la ROM del propio MSX.")),
     dict(id="superbilliards-publicado", clave="superbilliards",
          clase="nuevo", fecha="2026-12-23T21:11:33+01:00",
          enlace="https://antxiko.github.io/SuperBilliards-disassembly/",
