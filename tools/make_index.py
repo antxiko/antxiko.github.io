@@ -5154,6 +5154,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="balance",
+        grupo="hal",
+        titulo="Balance",
+        anio=1984,
+        repo="https://github.com/antxiko/Balance-disassembly",
+        web="https://antxiko.github.io/Balance-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge, two versions",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB, dos versiones",
+        ),
+        claim=dict(
+            en="Ten scales with a missing digit and a train about to drive over them: the whole rules, the ten rounds, and both versions "
+               "of the cartridge compared instruction by instruction. Plus <b>the one that beeps ten times when switched on because it "
+               "fails its own test, and the digit that is always there</b>.",
+            es="Diez balanzas a las que les falta una cifra y un tren que va a pasar por encima: las reglas enteras, las diez rondas y las "
+               "dos versiones del cartucho comparadas instrucci&oacute;n a instrucci&oacute;n. Y <b>la que pita diez veces al encenderla "
+               "porque no pasa su propia prueba, y la cifra que siempre est&aacute; ah&iacute;</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5601, i)} of code and {cif(2591, i)} of data "
+                          f"&middot; {cif(393, i)} routines &middot; commented "
+                          f"to <b>52.1%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5601, i)} de c&oacute;digo y {cif(2591, i)} de datos "
+                          f"&middot; {cif(393, i)} rutinas &middot; comentado "
+                          f"al <b>52,1 %</b>"),
+        ),
+        nota=dict(
+            en="The title, the whole world of each round, its colours and the 51 sprites drawn from the ROM match what the cartridge paints "
+               "in our own emulator; the GIFs are played with the keys by a program that follows the rules in the listing.",
+            es="El t&iacute;tulo, el mundo entero de cada ronda, sus colores y los 51 sprites dibujados desde la ROM coinciden con lo que "
+               "pinta el cartucho en nuestro propio emulador; los GIF los juega con las teclas un programa que sigue las reglas del "
+               "listado.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7912,6 +7951,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="balance-publicado", clave="balance",
+         clase="nuevo", fecha="2026-12-23T22:41:37+01:00",
+         enlace="https://antxiko.github.io/Balance-disassembly/",
+         titulo=dict(en="Balance, taken apart: two versions, and one fails its own test",
+                     es="Balance, desmontado: dos versiones, y una no pasa su propia prueba"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 52.1%. Both known versions are "
+                "here, compared instruction by instruction: one adds itself up when switched on, gets it wrong and beeps ten times; the "
+                "other drops the train straight through the scale. And the ten rounds drawn whole, the sums, and the digit that is "
+                "always there.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,1 %. Están las dos "
+                "versiones que se conocen, comparadas instrucción a instrucción: una se suma a sí misma al encenderla, no le sale y pita "
+                "diez veces; la otra deja caer el tren atravesando la balanza. Y las diez rondas enteras, las cuentas, y la cifra que "
+                "siempre está ahí.")),
     dict(id="cuestar-publicado", clave="cuestar",
          clase="nuevo", fecha="2026-12-23T22:02:48+01:00",
          enlace="https://antxiko.github.io/CueStar-disassembly/",

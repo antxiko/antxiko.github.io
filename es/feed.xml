@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 170 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 171 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T22:02:48+01:00</updated>
+  <updated>2026-12-23T22:41:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/balance-publicado</id>
+    <title>Balance, desmontado: dos versiones, y una no pasa su propia prueba</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Balance-disassembly/"/>
+    <published>2026-12-23T22:41:37+01:00</published>
+    <updated>2026-12-23T22:41:37+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,1 %. Están las dos versiones que se conocen, comparadas instrucción a instrucción: una se suma a sí misma al encenderla, no le sale y pita diez veces; la otra deja caer el tren atravesando la balanza. Y las diez rondas enteras, las cuentas, y la cifra que siempre está ahí.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/cuestar-publicado</id>
     <title>Cue Star, desmontado: por qué no funciona en un MSX2</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T20:58:47+01:00</published>
     <updated>2026-12-22T20:58:47+01:00</updated>
     <summary type="text">El Pac-Mania de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 58,7 %. Los cuatro mundos enteros con sus tres juegos de colores, cómo persigue cada uno de los nueve fantasmas, las 23 rondas con sus frutas y objetos especiales, los cuentos del teatro y once canciones con PSG y MSX-MUSIC. Y sus secretos: un menú de velocidad con TAB, teclas para elegir el chip de sonido y un trozo de otra versión.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/xevious-publicado</id>
-    <title>Xevious - Fardraut Saga, desmontado: dos juegos, un mapa y un Pac-Man escondido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Xevious-disassembly/"/>
-    <published>2026-12-22T19:04:53+01:00</published>
-    <updated>2026-12-22T19:04:53+01:00</updated>
-    <summary type="text">El Xevious - Fardraut Saga de Namcot para MSX2, 256 KB rehechos byte a byte y comentados al 60,1 %. El mapa entero y las 32 zonas que se recortan de él, todos los enemigos en movimiento, las 128 oleadas, los textos escritos en letras de Xevious y 44 sonidos con PSG, MSX-MUSIC y MSX-AUDIO. Y sus secretos: una pantalla escondida con CONTINUE y prueba de sonido, una tabla de naves de mentira y una cabeza de Pac-Man que no sale nunca.</summary>
   </entry>
 </feed>
