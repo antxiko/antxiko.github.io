@@ -5308,6 +5308,43 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mrchin",
+        grupo="hal",
+        titulo="Mr. Chin",
+        anio=1984,
+        repo="https://github.com/antxiko/MrChin-disassembly",
+        web="https://antxiko.github.io/MrChin-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Nineteen plates to keep spinning at once, on three floors, while somebody throws wheels and knives from the sides: how "
+               "long each plate lasts, the nine rounds and the colour bonuses. Plus <b>why it pays to let a plate fall</b>.",
+            es="Diecinueve platos que hay que tener girando a la vez, en tres pisos, mientras alguien tira ruedas y cuchillos desde los "
+               "lados: cu&aacute;nto aguanta cada plato, las nueve rondas y los premios por color. Y <b>por qu&eacute; compensa dejar "
+               "caer un plato</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4960, i)} of code and {cif(3232, i)} of data "
+                          f"&middot; {cif(351, i)} routines &middot; commented "
+                          f"to <b>53.9%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4960, i)} de c&oacute;digo y {cif(3232, i)} de datos "
+                          f"&middot; {cif(351, i)} rutinas &middot; comentado "
+                          f"al <b>53,9 %</b>"),
+        ),
+        nota=dict(
+            en="The screens and drawings read from the ROM match the video memory of the cartridge running in our own emulator; the "
+               "GIFs are played with the keys and the sounds come from running its own sound engine.",
+            es="Las pantallas y los dibujos le&iacute;dos de la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro "
+               "propio emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8066,6 +8103,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mrchin-publicado", clave="mrchin",
+         clase="nuevo", fecha="2026-12-23T23:55:03+01:00",
+         enlace="https://antxiko.github.io/MrChin-disassembly/",
+         titulo=dict(en="Mr. Chin, taken apart: why it pays to let a plate fall",
+                     es="Mr. Chin, desmontado: por qué compensa dejar caer un plato"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 53.9%. How long each plate lasts, "
+                "how a pole grows up to the next floor, the nine rounds and eleven sounds. A plate that falls and is caught is worth "
+                "300 points, and with two players the controls depend on what the first button press came from.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 53,9 %. Cuánto aguanta cada "
+                "plato, cómo crece un poste hasta el piso siguiente, las nueve rondas y once sonidos. Un plato que se cae y se caza vale "
+                "300 puntos, y con dos jugadores los mandos dependen de con qué se dio el primer disparo.")),
     dict(id="spacetrouble-publicado", clave="spacetrouble",
          clase="nuevo", fecha="2026-12-23T23:50:48+01:00",
          enlace="https://antxiko.github.io/SpaceTrouble-disassembly/",
