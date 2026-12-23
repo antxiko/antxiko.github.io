@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 162 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 163 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T19:34:06+01:00</updated>
+  <updated>2026-12-23T19:39:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/fruitsearch-publicado</id>
+    <title>Fruit Search, desmontado: una bola de la que no dice nada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FruitSearch-disassembly/"/>
+    <published>2026-12-23T19:39:12+01:00</published>
+    <updated>2026-12-23T19:39:12+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,8 %. Un Mastermind con frutas, con partidas enteras grabadas, todas las figuras, la presentación completa y sus cinco sonidos. Y sus secretos: se puede jugar con una bola en el puerto 2, la primera partida tras encender solo tiene 127 repartos, y con cinco chicas hay menos oportunidades que con cuatro.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dragonattack-publicado</id>
     <title>Dragon Attack, desmontado: una muerte sin que nada toque la nave</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T12:40:36+01:00</published>
     <updated>2026-12-22T12:40:36+01:00</updated>
     <summary type="text">El Rally-X de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,3 %. Un guion que cede el cuadro a la interrupción, los cuatro laberintos dibujados desde la ROM a un bit por casilla, la carretera deslizada píxel a píxel reescribiendo 16 patrones, el radar y las reglas de los coches rojos; una partida en GIF jugada por un guion que sigue el listado, todos los textos traducidos, doce MP3 de su propio motor de sonido, un cero que cae un byte más allá y un título que carga su propio código como gráficos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/mappy-publicado</id>
-    <title>Mappy, desmontado: un visor de memoria que nadie llama</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mappy-disassembly/"/>
-    <published>2026-12-21T23:21:08+01:00</published>
-    <updated>2026-12-21T23:21:08+01:00</updated>
-    <summary type="text">El Mappy de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,7 %. Cinco tareas que se pasan el cuadro, las ocho rondas de la mansión dibujadas desde la ROM, las camas elásticas que se gastan, las puertas que empujan y las ondas del microondas; una partida en GIF jugada por un piloto que sigue las reglas del listado, todos los textos traducidos, nueve MP3 de su propio motor de sonido, un visor de memoria para depurar tras F1-F5 y un sprite de gato que nunca se carga.</summary>
   </entry>
 </feed>

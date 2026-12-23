@@ -4847,6 +4847,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fruitsearch",
+        grupo="hal",
+        titulo="Fruit Search",
+        anio=1983,
+        repo="https://github.com/antxiko/FruitSearch-disassembly",
+        web="https://antxiko.github.io/FruitSearch-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Mastermind with fruit: guess which one each girl brought back from the hotel. Whole games played, every figure and "
+               "the full demo. Plus <b>a trackball it never mentions, and a first game with only 127 deals</b>.",
+            es="Un Mastermind con frutas: hay que adivinar cu&aacute;l ha tra&iacute;do cada chica del hotel. Partidas enteras, todas "
+               "las figuras y la presentaci&oacute;n completa. Y <b>una bola de la que no dice nada, y una primera partida con solo "
+               "127 repartos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5196, i)} of code and {cif(2996, i)} of data "
+                          f"&middot; {cif(367, i)} routines &middot; commented "
+                          f"to <b>51.8%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5196, i)} de c&oacute;digo y {cif(2996, i)} de datos "
+                          f"&middot; {cif(367, i)} rutinas &middot; comentado "
+                          f"al <b>51,8 %</b>"),
+        ),
+        nota=dict(
+            en="The title and the boards drawn from the ROM match, tile by tile, the ones the cartridge paints in our own emulator; "
+               "the GIFs are played with the keys or the trackball, and the sounds come from running its own sound engine.",
+            es="El t&iacute;tulo y los tableros dibujados desde la ROM coinciden, casilla a casilla, con los que pinta el cartucho en "
+               "nuestro propio emulador; los GIF est&aacute;n jugados con las teclas o con la bola, y los sonidos salen de ejecutar "
+               "su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7605,6 +7643,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fruitsearch-publicado", clave="fruitsearch",
+         clase="nuevo", fecha="2026-12-23T19:39:12+01:00",
+         enlace="https://antxiko.github.io/FruitSearch-disassembly/",
+         titulo=dict(en="Fruit Search, taken apart: a trackball it never mentions",
+                     es="Fruit Search, desmontado: una bola de la que no dice nada"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.8%. A game of Mastermind with "
+                "fruit, with whole games recorded, every figure, the full demo and its five sounds. And its secrets: it can be "
+                "played with a trackball in port 2, the first game after switching on has only 127 deals, and with five girls "
+                "there are fewer chances than with four.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,8 %. Un Mastermind con "
+                "frutas, con partidas enteras grabadas, todas las figuras, la presentación completa y sus cinco sonidos. Y sus "
+                "secretos: se puede jugar con una bola en el puerto 2, la primera partida tras encender solo tiene 127 repartos, y "
+                "con cinco chicas hay menos oportunidades que con cuatro.")),
     dict(id="dragonattack-publicado", clave="dragonattack",
          clase="nuevo", fecha="2026-12-23T19:34:06+01:00",
          enlace="https://antxiko.github.io/DragonAttack-disassembly/",
