@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 171 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 172 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T22:41:37+01:00</updated>
+  <updated>2026-12-23T23:03:40+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/karamaru-publicado</id>
+    <title>Karamaru Chindou-chuu, taken apart: 47 prefectures by crow</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KaramaruChindouchuu-disassembly/"/>
+    <published>2026-12-23T23:03:40+01:00</published>
+    <updated>2026-12-23T23:03:40+01:00</updated>
+    <summary type="text">HAL Laboratory's 1984 game for the MSX, 16 KB rebuilt byte for byte and commented to 53.7%. A crow visits the 47 prefectures of Japan, and you have to know where they are. All 47 landing screens are here, with their Japanese texts read and translated, and the BASIC program that draws the map. And its secrets: a visit that counts twice, a voice that does not know how to end, and a line that makes no sense on a European MSX.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/balance-publicado</id>
     <title>Balance, taken apart: two versions, and one fails its own test</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T22:22:43+01:00</published>
     <updated>2026-12-22T22:22:43+01:00</updated>
     <summary type="text">Namcot's 1989 baseball for the MSX2, 256 KB rebuilt byte for byte and commented to 54.0%. How pitches and hits are worked out, every player with his Japanese name and figures, both ballparks in full, the pennant race and its password, 13 tunes on three chips and 17 voices. And its secrets: three hidden teams, a sound test, the companion disk and a couple of bugs.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/pacmania-publicado</id>
-    <title>Pac-Mania, taken apart: a C program with its own make-believe MSX-DOS</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PacMania-disassembly/"/>
-    <published>2026-12-22T20:58:47+01:00</published>
-    <updated>2026-12-22T20:58:47+01:00</updated>
-    <summary type="text">Namcot's Pac-Mania for the MSX2, 256 KB rebuilt byte for byte and commented to 58.7%. The four whole worlds in their three sets of colours, how each of the nine ghosts hunts, the 23 rounds with their fruit and special items, the theatre shows and eleven songs on PSG and MSX-MUSIC. And its secrets: a speed menu behind TAB, keys to choose the sound chip and a piece of another build.</summary>
   </entry>
 </feed>

@@ -5193,6 +5193,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="karamaru",
+        grupo="hal",
+        titulo="Karamaru Chindou-chuu",
+        anio=1984,
+        repo="https://github.com/antxiko/KaramaruChindouchuu-disassembly",
+        web="https://antxiko.github.io/KaramaruChindouchuu-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 16 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A crow goes all the way around Japan, prefecture by prefecture, and the game does not say where they are. All 47 are "
+               "here, with their screen, their capital and what they are famous for, translated. Plus <b>a visit that counts twice and "
+               "a tune with a voice that does not know how to end</b>.",
+            es="Un cuervo da la vuelta a Jap&oacute;n, provincia a provincia, y el juego no dice d&oacute;nde est&aacute;n. Aqu&iacute; "
+               "van las 47, con su pantalla, su capital y lo que las hace famosas, traducido. Y <b>una visita que cuenta dos veces y "
+               "una m&uacute;sica con una voz que no sabe acabar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5564, i)} of code and {cif(10820, i)} of data "
+                          f"&middot; {cif(336, i)} routines &middot; commented "
+                          f"to <b>53.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5564, i)} de c&oacute;digo y {cif(10820, i)} de datos "
+                          f"&middot; {cif(336, i)} rutinas &middot; comentado "
+                          f"al <b>53,7 %</b>"),
+        ),
+        nota=dict(
+            en="The title screen, the map and the landing pages drawn from the ROM match the ones the cartridge paints in our own "
+               "emulator, and the full round of 47 was played in a single game, with the keys.",
+            es="La portada, el mapa y las p&aacute;ginas de llegada dibujados desde la ROM coinciden con los que pinta el cartucho en "
+               "nuestro propio emulador, y la vuelta entera a las 47 est&aacute; jugada de una vez, con las teclas.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7951,6 +7989,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="karamaru-publicado", clave="karamaru",
+         clase="nuevo", fecha="2026-12-23T23:03:40+01:00",
+         enlace="https://antxiko.github.io/KaramaruChindouchuu-disassembly/",
+         titulo=dict(en="Karamaru Chindou-chuu, taken apart: 47 prefectures by crow",
+                     es="Karamaru Chindou-chuu, desmontado: 47 provincias a vuelo de cuervo"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 16 KB rebuilt byte for byte and commented to 53.7%. A crow visits the "
+                "47 prefectures of Japan, and you have to know where they are. All 47 landing screens are here, with their Japanese "
+                "texts read and translated, and the BASIC program that draws the map. And its secrets: a visit that counts twice, a "
+                "voice that does not know how to end, and a line that makes no sense on a European MSX.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 53,7 %. Un cuervo visita las "
+                "47 provincias de Japón, y hay que saber dónde están. Aquí van las 47 pantallas de llegada, con sus textos en japonés "
+                "leídos y traducidos, y el programa en BASIC que dibuja el mapa. Y sus secretos: una visita que cuenta dos veces, una "
+                "voz que no sabe acabar, y una línea que en un MSX europeo no se entiende.")),
     dict(id="balance-publicado", clave="balance",
          clase="nuevo", fecha="2026-12-23T22:41:37+01:00",
          enlace="https://antxiko.github.io/Balance-disassembly/",
