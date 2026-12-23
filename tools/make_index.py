@@ -5076,6 +5076,46 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="stepup",
+        grupo="hal",
+        titulo="Step Up",
+        anio=1983,
+        repo="https://github.com/antxiko/StepUp-disassembly",
+        web="https://antxiko.github.io/StepUp-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A robot climbs ten floors of ladders to the saucer waiting at the top: how a building goes up from 13 bytes, the "
+               "eleven rounds and everything that moves. Plus <b>a secret two-letter code at 500,000 points, and the jump nobody "
+               "tells you about</b>.",
+            es="Un robot sube diez pisos de escaleras hasta la nave que lo espera arriba: c&oacute;mo se levanta un edificio con 13 "
+               "bytes, las once rondas y todo lo que se mueve. Y <b>un c&oacute;digo secreto de dos letras a los 500.000 puntos, y "
+               "el salto que nadie explica</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5980, i)} of code and {cif(2212, i)} of data "
+                          f"&middot; {cif(451, i)} routines &middot; commented "
+                          f"to <b>51.7%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5980, i)} de c&oacute;digo y {cif(2212, i)} de datos "
+                          f"&middot; {cif(451, i)} rutinas &middot; comentado "
+                          f"al <b>51,7 %</b>"),
+        ),
+        nota=dict(
+            en="The buildings drawn from the ROM match, byte for byte, the ones the cartridge puts up in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine. The cartridge says MARVEL SOFT/TAKARA "
+               "and never mentions HAL.",
+            es="Los edificios dibujados desde la ROM coinciden, byte a byte, con los que levanta el cartucho en nuestro propio "
+               "emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor. El cartucho dice "
+               "MARVEL SOFT/TAKARA y no nombra a HAL.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7834,6 +7874,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="stepup-publicado", clave="stepup",
+         clase="nuevo", fecha="2026-12-23T21:32:30+01:00",
+         enlace="https://antxiko.github.io/StepUp-disassembly/",
+         titulo=dict(en="Step Up, taken apart: a ten-storey building in 13 bytes",
+                     es="Step Up, desmontado: un edificio de diez pisos en 13 bytes"),
+         resumen=dict(
+             en="The 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.7%. The eleven buildings drawn whole from the "
+                "ROM, every enemy moving and its twelve sounds. And what nobody tells you: you have to jump to the saucer, being "
+                "invincible is no use against cobwebs or holes, and at 500,000 points a two-letter code comes up.",
+             es="El juego de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,7 %. Los once edificios dibujados enteros desde "
+                "la ROM, todos los enemigos en movimiento y sus doce sonidos. Y lo que no dice nadie: a la nave hay que saltar, ser "
+                "invencible no sirve contra las telarañas ni los agujeros, y a los 500.000 puntos sale un código de dos letras.")),
     dict(id="supersnake-publicado", clave="supersnake",
          clase="nuevo", fecha="2026-12-23T21:26:14+01:00",
          enlace="https://antxiko.github.io/SuperSnake-disassembly/",
