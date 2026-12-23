@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 173 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 174 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T23:50:29+01:00</updated>
+  <updated>2026-12-23T23:50:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/spacetrouble-publicado</id>
+    <title>Space Trouble, desmontado: una nave con la energía justa</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpaceTrouble-disassembly/"/>
+    <published>2026-12-23T23:50:48+01:00</published>
+    <updated>2026-12-23T23:50:48+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 56,5 %. Los cinco tramos, los ocho enemigos con sus caminos dibujados desde la ROM, los doce sonidos y una ronda entera jugada. Y sus secretos: perder la nave en la estación te pasa de ronda, lo volado se cobra varias veces, y el programa empieza en medio de la cabecera del cartucho.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/oyoidetango-publicado</id>
     <title>Oyoide Tango, desmontado: un cocodrilo que come palabras en inglés</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T08:45:32+01:00</published>
     <updated>2026-12-23T08:45:32+01:00</updated>
     <summary type="text">La lanzadora del banco que el juego no lee nunca, ampliada y animada: diestra y zurda, por arriba y de lado, con la secuencia de posturas que el juego usa con los demás.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/homeruncontest-publicado</id>
-    <title>Family Stadium - Homerun Contest, desmontado: la lanzadora que nadie ha visto</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HomerunContest-disassembly/"/>
-    <published>2026-12-23T08:34:37+01:00</published>
-    <updated>2026-12-23T08:34:37+01:00</updated>
-    <summary type="text">El concurso de jonrones de Namcot de 1989 para MSX2, un disquete de 720 KB entero rehecho byte a byte y comentado al 53,0 %. Cómo se calculan los lanzamientos y los golpes, los 60 jugadores con sus nombres en japonés, los dos estadios enteros y cinco músicas con tres chips. Y sus secretos: una lanzadora dibujada que nunca sale, cómo seguir donde perdiste, el fallo que dice que pierdes al ganar a los 30 y un regalo para el cartucho de Family Stadium.</summary>
   </entry>
 </feed>

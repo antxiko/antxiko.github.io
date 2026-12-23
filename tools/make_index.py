@@ -5270,6 +5270,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="spacetrouble",
+        grupo="hal",
+        titulo="Space Trouble",
+        anio=1984,
+        repo="https://github.com/antxiko/SpaceTrouble-disassembly",
+        web="https://antxiko.github.io/SpaceTrouble-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="From one space station to the next, with barely enough energy. The five stages, the paths of the eight enemies drawn "
+               "from the ROM and a whole round played. Plus <b>a bug that gives you a round for free and a program that starts in the "
+               "middle of the header</b>.",
+            es="De una estaci&oacute;n espacial a la siguiente, con la energ&iacute;a justa. Los cinco tramos, los caminos de los ocho "
+               "enemigos dibujados desde la ROM y una ronda entera jugada. Y <b>un fallo que regala una ronda y un programa que "
+               "empieza en medio de la cabecera</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5600, i)} of code and {cif(2592, i)} of data "
+                          f"&middot; {cif(353, i)} routines &middot; commented "
+                          f"to <b>56.5%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5600, i)} de c&oacute;digo y {cif(2592, i)} de datos "
+                          f"&middot; {cif(353, i)} rutinas &middot; comentado "
+                          f"al <b>56,5 %</b>"),
+        ),
+        nota=dict(
+            en="The title screen drawn from the ROM matches the one the cartridge paints in our own emulator, and the station's way in "
+               "was tried spot by spot. The round is played with the keys.",
+            es="La portada dibujada desde la ROM coincide con la que pinta el cartucho en nuestro propio emulador, y la entrada de la "
+               "estaci&oacute;n est&aacute; probada sitio a sitio. La ronda est&aacute; jugada con las teclas.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8028,6 +8066,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="spacetrouble-publicado", clave="spacetrouble",
+         clase="nuevo", fecha="2026-12-23T23:50:48+01:00",
+         enlace="https://antxiko.github.io/SpaceTrouble-disassembly/",
+         titulo=dict(en="Space Trouble, taken apart: a ship with barely enough energy",
+                     es="Space Trouble, desmontado: una nave con la energía justa"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 56.5%. The five stages, the "
+                "eight enemies with their paths drawn from the ROM, the twelve sounds and a whole round played. And its secrets: "
+                "losing the ship at the station takes you to the next round, the distance flown is paid several times, and the "
+                "program starts in the middle of the cartridge header.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 56,5 %. Los cinco tramos, los "
+                "ocho enemigos con sus caminos dibujados desde la ROM, los doce sonidos y una ronda entera jugada. Y sus secretos: "
+                "perder la nave en la estación te pasa de ronda, lo volado se cobra varias veces, y el programa empieza en medio de "
+                "la cabecera del cartucho.")),
     dict(id="oyoidetango-publicado", clave="oyoidetango",
          clase="nuevo", fecha="2026-12-23T23:50:29+01:00",
          enlace="https://antxiko.github.io/OyoideTango-disassembly/",
