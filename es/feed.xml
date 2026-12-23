@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 161 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 162 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T18:38:18+01:00</updated>
+  <updated>2026-12-23T19:34:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/dragonattack-publicado</id>
+    <title>Dragon Attack, desmontado: una muerte sin que nada toque la nave</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DragonAttack-disassembly/"/>
+    <published>2026-12-23T19:34:06+01:00</published>
+    <updated>2026-12-23T19:34:06+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,6 %. Cómo se parten los dragones, las ocho rondas, todo lo que se mueve y sus siete sonidos. Y lo escondido: un código de dos letras a los 500.000 puntos, la firma ISAT 3RD-SEP 1983, una serpiente a la que hay que disparar donde no está, una nave extra que solo se lleva uno de los dos jugadores y una cuenta pisada que mata a la nave sin que nada la toque.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/butamaru-publicado</id>
     <title>Butamaru Pants, desmontado: un código secreto a los 500.000 puntos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T23:21:08+01:00</published>
     <updated>2026-12-21T23:21:08+01:00</updated>
     <summary type="text">El Mappy de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,7 %. Cinco tareas que se pasan el cuadro, las ocho rondas de la mansión dibujadas desde la ROM, las camas elásticas que se gastan, las puertas que empujan y las ondas del microondas; una partida en GIF jugada por un piloto que sigue las reglas del listado, todos los textos traducidos, nueve MP3 de su propio motor de sonido, un visor de memoria para depurar tras F1-F5 y un sprite de gato que nunca se carga.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kingballoon-publicado</id>
-    <title>King &amp; Balloon, desmontado: un modo de pruebas que nadie llama</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KingBalloon-disassembly/"/>
-    <published>2026-12-21T20:00:00+01:00</published>
-    <updated>2026-12-21T20:00:00+01:00</updated>
-    <summary type="text">El King &amp; Balloon de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,9 %. Dieciocho tareas que se pasan el cuadro, una formación que se balancea cambiando de juego de caracteres, el trío que se convierte en el globo grande y el rey salvado por su paraguas, en GIF; el descompresor de gráficos, el título y los sprites leídos de la ROM y cotejados con el cartucho ejecutado, todos los textos traducidos, una prueba de sonidos tras CTRL+F4 y un modo de vidas sin fin que ninguna tecla enciende.</summary>
   </entry>
 </feed>

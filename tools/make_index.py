@@ -4809,6 +4809,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dragonattack",
+        grupo="hal",
+        titulo="Dragon Attack",
+        anio=1983,
+        repo="https://github.com/antxiko/DragonAttack-disassembly",
+        web="https://antxiko.github.io/DragonAttack-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Rows of dragons wind down towards a ship, and split where they are hit: the exact rules and the eight rounds. Plus "
+               "<b>a secret two-letter code at 500,000 points, a hidden signature and a way to die with nothing touching the "
+               "ship</b>.",
+            es="Filas de dragones bajan serpenteando hacia una nave, y se parten por donde se les da: las reglas exactas y las ocho "
+               "rondas. Y <b>un c&oacute;digo secreto de dos letras a los 500.000 puntos, una firma escondida y una forma de morir "
+               "sin que nada toque la nave</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5916, i)} of code and {cif(2276, i)} of data "
+                          f"&middot; {cif(419, i)} routines &middot; commented "
+                          f"to <b>50.6%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5916, i)} de c&oacute;digo y {cif(2276, i)} de datos "
+                          f"&middot; {cif(419, i)} rutinas &middot; comentado "
+                          f"al <b>50,6 %</b>"),
+        ),
+        nota=dict(
+            en="The graphics read from the ROM match the video memory of the cartridge running in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine.",
+            es="Los gr&aacute;ficos le&iacute;dos de la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro "
+               "propio emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7567,6 +7605,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dragonattack-publicado", clave="dragonattack",
+         clase="nuevo", fecha="2026-12-23T19:34:06+01:00",
+         enlace="https://antxiko.github.io/DragonAttack-disassembly/",
+         titulo=dict(en="Dragon Attack, taken apart: a death with nothing touching the ship",
+                     es="Dragon Attack, desmontado: una muerte sin que nada toque la nave"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 50.6%. How the dragons split, the "
+                "eight rounds, everything that moves and its seven sounds. And what is hidden: a two-letter code at 500,000 points, the "
+                "signature ISAT 3RD-SEP 1983, a snake that has to be shot where it is not, an extra ship that only one of the two "
+                "players can get, and a loop counter that kills the ship with nothing touching it.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,6 %. Cómo se parten los "
+                "dragones, las ocho rondas, todo lo que se mueve y sus siete sonidos. Y lo escondido: un código de dos letras a los "
+                "500.000 puntos, la firma ISAT 3RD-SEP 1983, una serpiente a la que hay que disparar donde no está, una nave extra que "
+                "solo se lleva uno de los dos jugadores y una cuenta pisada que mata a la nave sin que nada la toque.")),
     dict(id="butamaru-publicado", clave="butamaru",
          clase="nuevo", fecha="2026-12-23T18:38:18+01:00",
          enlace="https://antxiko.github.io/ButamaruPants-disassembly/",
