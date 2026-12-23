@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 172 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 173 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T23:03:40+01:00</updated>
+  <updated>2026-12-23T23:50:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/oyoidetango-publicado</id>
+    <title>Oyoide Tango, desmontado: un cocodrilo que come palabras en inglés</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OyoideTango-disassembly/"/>
+    <published>2026-12-23T23:50:29+01:00</published>
+    <updated>2026-12-23T23:50:29+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,8 %. Está todo su vocabulario, 161 palabras en trece temas, en inglés, japonés y castellano, con las reglas exactas. Y sus secretos: coge las letras de la BIOS, así que solo se puede jugar en un MSX japonés; admite una bola sin decirlo; y esconde al cocodrilo con un truco del chip de vídeo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/karamaru-publicado</id>
     <title>Karamaru Chindou-chuu, desmontado: 47 provincias a vuelo de cuervo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T08:34:37+01:00</published>
     <updated>2026-12-23T08:34:37+01:00</updated>
     <summary type="text">El concurso de jonrones de Namcot de 1989 para MSX2, un disquete de 720 KB entero rehecho byte a byte y comentado al 53,0 %. Cómo se calculan los lanzamientos y los golpes, los 60 jugadores con sus nombres en japonés, los dos estadios enteros y cinco músicas con tres chips. Y sus secretos: una lanzadora dibujada que nunca sale, cómo seguir donde perdiste, el fallo que dice que pierdes al ganar a los 30 y un regalo para el cartucho de Family Stadium.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/familystadium-publicado</id>
-    <title>Family Stadium Pro Baseball, desmontado: 21 plantillas, tres equipos escondidos y una línea de metro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FamilyStadium-disassembly/"/>
-    <published>2026-12-22T22:22:43+01:00</published>
-    <updated>2026-12-22T22:22:43+01:00</updated>
-    <summary type="text">El béisbol de Namcot de 1989 para MSX2, 256 KB rehechos byte a byte y comentados al 54,0 %. Cómo se calculan los lanzamientos y los golpes, cada jugador con su nombre en japonés y sus cifras, los dos estadios enteros, la liga y su clave, 13 músicas con tres chips y 17 voces. Y sus secretos: tres equipos escondidos, una prueba de sonido, el disquete compañero y un par de fallos.</summary>
   </entry>
 </feed>

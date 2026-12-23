@@ -5231,6 +5231,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="oyoidetango",
+        grupo="hal",
+        titulo="Oyoide Tango",
+        anio=1984,
+        repo="https://github.com/antxiko/OyoideTango-disassembly",
+        web="https://antxiko.github.io/OyoideTango-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A crocodile that learns English by biting it: the whole rules and <b>the 161 words it carries, in English and "
+               "Japanese</b>, subject by subject. Plus <b>why it can only be played on a Japanese MSX, and the trackball it does not "
+               "mention</b>.",
+            es="Un cocodrilo que aprende ingl&eacute;s a mordiscos: las reglas enteras y <b>las 161 palabras que lleva dentro, en "
+               "ingl&eacute;s, japon&eacute;s y castellano</b>, tema a tema. Y <b>por qu&eacute; solo se puede jugar en un MSX "
+               "japon&eacute;s, y la bola que no anuncia</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5430, i)} of code and {cif(2762, i)} of data "
+                          f"&middot; {cif(400, i)} routines &middot; commented "
+                          f"to <b>52.8%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5430, i)} de c&oacute;digo y {cif(2762, i)} de datos "
+                          f"&middot; {cif(400, i)} rutinas &middot; comentado "
+                          f"al <b>52,8 %</b>"),
+        ),
+        nota=dict(
+            en="The words, extracted from the ROM, match the ones the cartridge unpacks in our own emulator, and so do the title, the "
+               "logs, the colours and the sprites; the GIFs are played with the keys by a program that follows the rules in the listing.",
+            es="Las palabras sacadas de la ROM coinciden con las que descomprime el cartucho en nuestro propio emulador, y lo mismo el "
+               "t&iacute;tulo, los troncos, los colores y los sprites; los GIF los juega con las teclas un programa que sigue las "
+               "reglas del listado.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7989,6 +8028,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="oyoidetango-publicado", clave="oyoidetango",
+         clase="nuevo", fecha="2026-12-23T23:50:29+01:00",
+         enlace="https://antxiko.github.io/OyoideTango-disassembly/",
+         titulo=dict(en="Oyoide Tango, taken apart: a crocodile that eats English words",
+                     es="Oyoide Tango, desmontado: un cocodrilo que come palabras en inglés"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 52.8%. Its whole "
+                "vocabulary is here, 161 words in thirteen subjects, in English and Japanese, with the exact rules. And its secrets: "
+                "it takes its letters from the BIOS, so it can only be played on a Japanese MSX; it accepts a trackball without saying "
+                "so; and it hides the crocodile with a trick of the video chip.",
+             es="El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,8 %. Está todo su "
+                "vocabulario, 161 palabras en trece temas, en inglés, japonés y castellano, con las reglas exactas. Y sus secretos: "
+                "coge las letras de la BIOS, así que solo se puede jugar en un MSX japonés; admite una bola sin decirlo; y esconde al "
+                "cocodrilo con un truco del chip de vídeo.")),
     dict(id="karamaru-publicado", clave="karamaru",
          clase="nuevo", fecha="2026-12-23T23:03:40+01:00",
          enlace="https://antxiko.github.io/KaramaruChindouchuu-disassembly/",
