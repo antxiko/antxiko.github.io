@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 157 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 158 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T11:15:18+01:00</updated>
+  <updated>2026-12-23T12:16:57+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/shm-publicado</id>
+    <title>SHM, taken apart: free hits on the bosses</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SHM-disassembly/"/>
+    <published>2026-12-23T12:16:57+01:00</published>
+    <updated>2026-12-23T12:16:57+01:00</updated>
+    <summary type="text">Namcot's 1989 into-the-screen shooter from Disk NG 2 for the MSX, 34 KB rebuilt byte for byte and commented to 47.2%. The six stages drawn from their scripts, the 17 enemies on the move, three bosses, ten weapons and fifteen sounds. And its secrets: a byte that makes the ship untouchable, a loop that runs away and hits the boss for free, a weapon that improves by opening a window and an enemy that was drawn and never used.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/diskng1-publicado</id>
     <title>Disk NG 1, taken apart: a copy protection with a hole in it</title>
@@ -159,13 +167,5 @@
     <published>2026-12-21T13:00:00+01:00</published>
     <updated>2026-12-21T13:00:00+01:00</updated>
     <summary type="text">Namcot's 1984 Galaga for the MSX, rebuilt byte for byte and commented to 77.7%. The formation painted with characters, the flight paths, the tractor beam, the challenging stages and the enemy that splits in three; the graphics, the title and the twenty sounds read from the ROM and checked against the running cartridge, games in GIF, and the GREAT at 7 million points that ends up in the colour table.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/digdug-publicado</id>
-    <title>Dig Dug, taken apart: the Fygar that never breathes fire</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DigDug-disassembly/"/>
-    <published>2026-12-21T01:00:00+01:00</published>
-    <updated>2026-12-21T01:00:00+01:00</updated>
-    <summary type="text">Namcot's 1984 Dig Dug for the MSX, rebuilt byte for byte and commented to 55.9%. The 16 rounds, the earth and the sprites drawn from the ROM and checked against the running cartridge, games, ghosts and fire in GIF, the sounds in MP3, how the monsters chase you, and why the fourth Fygar of every round never breathes fire.</summary>
   </entry>
 </feed>

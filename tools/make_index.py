@@ -3847,6 +3847,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="shm",
+        grupo="namcot",
+        titulo="SHM",
+        anio=1989,
+        repo="https://github.com/antxiko/SHM-disassembly",
+        web="https://antxiko.github.io/SHM-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 34 KB, from Disk NG 2",
+            es="Namcot &middot; MSX &middot; 34 KB, del Disk NG 2",
+        ),
+        claim=dict(
+            en="An into-the-screen shooter: its six stages in full, the 17 enemies on the move, and how to beat the three bosses. Plus "
+               "<b>a switch for not dying, free hits on the bosses, and an enemy that never comes out</b>.",
+            es="Un juego de naves hacia el fondo de la pantalla: sus seis fases enteras, los 17 enemigos en movimiento y c&oacute;mo se "
+               "vence a los tres jefes. Y <b>un interruptor para no morir, golpes de regalo contra los jefes y un enemigo que nunca "
+               "sale</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(34816, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(15402, i)} of code and {cif(19414, i)} of data "
+                          f"&middot; {cif(1157, i)} routines &middot; commented "
+                          f"to <b>47.2%</b>"),
+            es=lambda i: (f"{cif(34816, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(15402, i)} de c&oacute;digo y {cif(19414, i)} de datos "
+                          f"&middot; {cif(1157, i)} rutinas &middot; comentado "
+                          f"al <b>47,2 %</b>"),
+        ),
+        nota=dict(
+            en="Every enemy routine was run on our own emulator to check which way it goes; the videos are played by a pilot that "
+               "follows the rules read in the listing, and the sounds come from running its own sound engine.",
+            es="Las rutinas de los enemigos est&aacute;n ejecutadas en nuestro propio emulador para comprobar hacia d&oacute;nde van; en "
+               "los v&iacute;deos juega un piloto con las reglas le&iacute;das en el listado, y los sonidos salen de ejecutar su propio "
+               "motor.",
+        ),
+    ),
+    dict(
         clave="diskng1",
         grupo="namcot",
         titulo="Disk NG 1",
@@ -7420,6 +7458,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="shm-publicado", clave="shm",
+         clase="nuevo", fecha="2026-12-23T12:16:57+01:00",
+         enlace="https://antxiko.github.io/SHM-disassembly/",
+         titulo=dict(en="SHM, taken apart: free hits on the bosses",
+                     es="SHM, desmontado: golpes de regalo contra los jefes"),
+         resumen=dict(
+             en="Namcot's 1989 into-the-screen shooter from Disk NG 2 for the MSX, 34 KB rebuilt byte for byte and commented to 47.2%. "
+                "The six stages drawn from their scripts, the 17 enemies on the move, three bosses, ten weapons and fifteen sounds. And "
+                "its secrets: a byte that makes the ship untouchable, a loop that runs away and hits the boss for free, a weapon that "
+                "improves by opening a window and an enemy that was drawn and never used.",
+             es="El juego de naves en perspectiva de Namcot de 1989 que viene en el Disk NG 2 para MSX, 34 KB rehechos byte a byte y "
+                "comentados al 47,2 %. Las seis fases dibujadas desde sus guiones, los 17 enemigos en movimiento, tres jefes, diez armas "
+                "y quince sonidos. Y sus secretos: un byte que hace intocable a la nave, un bucle que se desboca y da golpes de regalo "
+                "al jefe, un arma que mejora con solo abrir una ventana y un enemigo dibujado que nunca se usó.")),
     dict(id="diskng1-publicado", clave="diskng1",
          clase="nuevo", fecha="2026-12-23T11:15:18+01:00",
          enlace="https://antxiko.github.io/DiskNG1-disassembly/",
