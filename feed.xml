@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 155 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 156 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T08:45:32+01:00</updated>
+  <updated>2026-12-23T09:56:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/xvm-publicado</id>
+    <title>XVM, taken apart: the demo is your last game</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/XVM-disassembly/"/>
+    <published>2026-12-23T09:56:20+01:00</published>
+    <updated>2026-12-23T09:56:20+01:00</updated>
+    <summary type="text">Namcot's 1989 shooter from Disk NG 1 for the MSX, 32 KB rebuilt byte for byte and commented to 45.5%. The three stages in full, every enemy moving, which item comes out and when, and its fifteen sounds. And its secrets: the demo repeats your last game, one enemy never manages to shoot, five more never appear and the second round is the same as the first.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/homeruncontest-lanzadora</id>
     <title>Homerun Contest: the hidden woman pitcher, now pitching</title>
@@ -159,13 +167,5 @@
     <published>2026-12-20T23:00:00+01:00</published>
     <updated>2026-12-20T23:00:00+01:00</updated>
     <summary type="text">Namcot's 1984 Pac-Man for the MSX, both known versions rebuilt byte for byte and commented to 47%. The maze, sprites and fruit drawn from the ROM, games and cut-scenes played in GIF, the sounds in MP3, what changes from V1 to V2, and how the ghosts behave compared with the arcade.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zukkoke-publicado</id>
-    <title>Zukkoke Yajikita Onmitsudoutyuu, taken apart: a town that is a maze</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zukkoke-disassembly/"/>
-    <published>2026-12-20T20:00:00+01:00</published>
-    <updated>2026-12-20T20:00:00+01:00</updated>
-    <summary type="text">HAL Laboratory's secret mission for the MSX2 (1987), its 128 KB MegaROM rebuilt byte for byte and commented to 54.1%. The whole town of 120 screens and the 44 squares of the road and the insides drawn from the ROM, Yaji, Kita, the people and the enemies with their colours, the 267 texts, the ten songs and the road's tunes identical to openMSX, and four game-over endings the game has written and never shows.</summary>
   </entry>
 </feed>

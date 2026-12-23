@@ -3847,6 +3847,43 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="xvm",
+        grupo="namcot",
+        titulo="XVM",
+        anio=1989,
+        repo="https://github.com/antxiko/XVM-disassembly",
+        web="https://antxiko.github.io/XVM-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX &middot; 32 KB, from Disk NG 1",
+            es="Namcot &middot; MSX &middot; 32 KB, del Disk NG 1",
+        ),
+        claim=dict(
+            en="A shooter with shots for the sky and bombs for the ground: its three stages in full, every enemy moving and when each "
+               "item comes out. Plus <b>a demo that is your own last game, and an enemy that never manages to shoot</b>.",
+            es="Un juego de naves con disparos para el cielo y bombas para el suelo: sus tres fases enteras, todos los enemigos en "
+               "movimiento y cu&aacute;ndo sale cada premio. Y <b>una demo que es tu propia &uacute;ltima partida, y un enemigo que "
+               "nunca llega a disparar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10537, i)} of code and {cif(22231, i)} of data "
+                          f"&middot; {cif(757, i)} routines &middot; commented "
+                          f"to <b>45.5%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10537, i)} de c&oacute;digo y {cif(22231, i)} de datos "
+                          f"&middot; {cif(757, i)} rutinas &middot; comentado "
+                          f"al <b>45,5 %</b>"),
+        ),
+        nota=dict(
+            en="The three stages drawn from the ROM match, tile by tile and to the end, what the program draws when run by our own "
+               "emulator; the sounds come from running its own sound engine.",
+            es="Las tres fases dibujadas desde la ROM coinciden, casilla a casilla y hasta el final, con lo que pinta el programa en "
+               "nuestro propio emulador; los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="homeruncontest",
         grupo="namcot",
         titulo="Family Stadium - Homerun Contest",
@@ -7346,6 +7383,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="xvm-publicado", clave="xvm",
+         clase="nuevo", fecha="2026-12-23T09:56:20+01:00",
+         enlace="https://antxiko.github.io/XVM-disassembly/",
+         titulo=dict(en="XVM, taken apart: the demo is your last game",
+                     es="XVM, desmontado: la demo es tu última partida"),
+         resumen=dict(
+             en="Namcot's 1989 shooter from Disk NG 1 for the MSX, 32 KB rebuilt byte for byte and commented to 45.5%. The three stages "
+                "in full, every enemy moving, which item comes out and when, and its fifteen sounds. And its secrets: the demo repeats "
+                "your last game, one enemy never manages to shoot, five more never appear and the second round is the same as the first.",
+             es="El juego de naves de Namcot de 1989 que viene en el Disk NG 1 para MSX, 32 KB rehechos byte a byte y comentados al "
+                "45,5 %. Las tres fases enteras, todos los enemigos en movimiento, qué premio sale y cuándo, y sus quince sonidos. Y sus "
+                "secretos: la demo repite tu última partida, un enemigo nunca llega a disparar, otros cinco no salen y la segunda ronda "
+                "es igual que la primera.")),
     dict(id="homeruncontest-lanzadora", clave="homeruncontest",
          clase="actualiza", fecha="2026-12-23T08:45:32+01:00",
          enlace="https://antxiko.github.io/HomerunContest-disassembly/SECRETS.html",
