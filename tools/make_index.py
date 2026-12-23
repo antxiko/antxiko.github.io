@@ -4885,6 +4885,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="spacemazeattack",
+        grupo="hal",
+        titulo="Space Maze Attack",
+        anio=1983,
+        repo="https://github.com/antxiko/SpaceMazeAttack-disassembly",
+        web="https://antxiko.github.io/SpaceMazeAttack-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A ship looks for the way out of sixteen mazes with no edges: the whole maps with their shortest route, every figure "
+               "and how an MSX scrolls four pixels at a time. Plus <b>a signature hidden in the header, and an extra ship that "
+               "goes missing at 100,000 points</b>.",
+            es="Una nave busca la salida de diecis&eacute;is laberintos sin bordes: los mapas enteros con su camino m&aacute;s corto, "
+               "todas las figuras y c&oacute;mo un MSX mueve la pantalla de cuatro en cuatro puntos. Y <b>una firma escondida en la "
+               "cabecera, y una nave extra que falta a los 100.000 puntos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4485, i)} of code and {cif(3707, i)} of data "
+                          f"&middot; {cif(202, i)} routines &middot; commented "
+                          f"to <b>50.2%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4485, i)} de c&oacute;digo y {cif(3707, i)} de datos "
+                          f"&middot; {cif(202, i)} rutinas &middot; comentado "
+                          f"al <b>50,2 %</b>"),
+        ),
+        nota=dict(
+            en="The title and the sixteen rounds drawn from the ROM match, tile by tile, the ones the cartridge paints in our own emulator; "
+               "the GIFs are played with the keys or the trackball, and the sounds come from running its own sound engine.",
+            es="El t&iacute;tulo y las diecis&eacute;is rondas dibujados desde la ROM coinciden, casilla a casilla, con lo que pinta el cartucho en "
+               "nuestro propio emulador; los GIF est&aacute;n jugados con las teclas o con la bola, y los sonidos salen de ejecutar "
+               "su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7643,6 +7682,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="spacemazeattack-publicado", clave="spacemazeattack",
+         clase="nuevo", fecha="2026-12-23T20:18:07+01:00",
+         enlace="https://antxiko.github.io/SpaceMazeAttack-disassembly/",
+         titulo=dict(en="Space Maze Attack, taken apart: sixteen maps and a hidden signature",
+                     es="Space Maze Attack, desmontado: dieciséis mapas y una firma escondida"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 50.2%. The sixteen "
+                "mazes with their shortest route, every figure, its sounds and how it scrolls four pixels at a time on an MSX. And "
+                "its secrets: the author's signature with the date in the cartridge header, a shield that can be picked up with a "
+                "shot, an extra ship that never comes at 100,000 points, and a trackball it never mentions.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,2 %. Los dieciséis "
+                "laberintos con su camino más corto, todas las figuras, sus sonidos y cómo mueve la pantalla de cuatro en cuatro "
+                "puntos en un MSX. Y sus secretos: la firma del autor con la fecha en la cabecera del cartucho, un escudo que se "
+                "coge de un disparo, una nave extra que no llega a los 100.000 puntos y una bola de la que no dice nada.")),
     dict(id="fruitsearch-publicado", clave="fruitsearch",
          clase="nuevo", fecha="2026-12-23T19:39:12+01:00",
          enlace="https://antxiko.github.io/FruitSearch-disassembly/",

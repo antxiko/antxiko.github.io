@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 163 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 164 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T19:39:12+01:00</updated>
+  <updated>2026-12-23T20:18:07+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/spacemazeattack-publicado</id>
+    <title>Space Maze Attack, desmontado: dieciséis mapas y una firma escondida</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpaceMazeAttack-disassembly/"/>
+    <published>2026-12-23T20:18:07+01:00</published>
+    <updated>2026-12-23T20:18:07+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,2 %. Los dieciséis laberintos con su camino más corto, todas las figuras, sus sonidos y cómo mueve la pantalla de cuatro en cuatro puntos en un MSX. Y sus secretos: la firma del autor con la fecha en la cabecera del cartucho, un escudo que se coge de un disparo, una nave extra que no llega a los 100.000 puntos y una bola de la que no dice nada.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/fruitsearch-publicado</id>
     <title>Fruit Search, desmontado: una bola de la que no dice nada</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T13:19:17+01:00</published>
     <updated>2026-12-22T13:19:17+01:00</updated>
     <summary type="text">El Tank Battalion de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,2 %. Las 16 rondas dibujadas desde la ROM y un mapa completo que ninguna usa, cómo piensan los enemigos, cuánto vale cada disparo y la regla que da la mejora del tanque; una ronda entera en GIF jugada por un guion que sigue el listado, el águila destruida, las dos mejoras, todos los textos traducidos, siete MP3 de su propio motor de sonido y un cartucho que se llama a sí mismo "Tank Batalion".</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/rallyx-publicado</id>
-    <title>Rally-X, desmontado: un cero un byte más allá</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RallyX-disassembly/"/>
-    <published>2026-12-22T12:40:36+01:00</published>
-    <updated>2026-12-22T12:40:36+01:00</updated>
-    <summary type="text">El Rally-X de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 46,3 %. Un guion que cede el cuadro a la interrupción, los cuatro laberintos dibujados desde la ROM a un bit por casilla, la carretera deslizada píxel a píxel reescribiendo 16 patrones, el radar y las reglas de los coches rojos; una partida en GIF jugada por un guion que sigue el listado, todos los textos traducidos, doce MP3 de su propio motor de sonido, un cero que cae un byte más allá y un título que carga su propio código como gráficos.</summary>
   </entry>
 </feed>
