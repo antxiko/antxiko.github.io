@@ -4999,6 +4999,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="superbilliards",
+        grupo="hal",
+        titulo="Super Billiards",
+        anio=1983,
+        repo="https://github.com/antxiko/SuperBilliards-disassembly",
+        web="https://antxiko.github.io/SuperBilliards-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A cartridge that holds a BASIC program with fourteen new commands in machine code: the whole of it, line by line, and "
+               "the physics of the balls reproduced frame by frame. Plus <b>a number that restarts the computer, and the name of "
+               "S.Iwata in the credits</b>.",
+            es="Un cartucho que lleva un programa en BASIC con catorce &oacute;rdenes nuevas en c&oacute;digo m&aacute;quina: entero, "
+               "l&iacute;nea a l&iacute;nea, y la f&iacute;sica de las bolas reproducida cuadro a cuadro. Y <b>un n&uacute;mero que "
+               "reinicia el ordenador, y el nombre de S.Iwata entre los autores</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4207, i)} of code and {cif(3985, i)} of data "
+                          f"&middot; {cif(276, i)} routines &middot; commented "
+                          f"to <b>54.2%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4207, i)} de c&oacute;digo y {cif(3985, i)} de datos "
+                          f"&middot; {cif(276, i)} rutinas &middot; comentado "
+                          f"al <b>54,2 %</b>"),
+        ),
+        nota=dict(
+            en="The table drawn from the ROM matches the one the cartridge paints in our own emulator, which boots the MSX's own BASIC, "
+               "and three whole shots match our rewritten physics frame by frame; the GIFs are played with the keys or the trackball.",
+            es="La mesa dibujada desde la ROM coincide con la que pinta el cartucho en nuestro propio emulador, que arranca con el BASIC "
+               "del MSX, y tres tiros enteros coinciden cuadro a cuadro con la f&iacute;sica reescrita; los GIF est&aacute;n jugados "
+               "con las teclas o con un trackball.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7757,6 +7796,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="superbilliards-publicado", clave="superbilliards",
+         clase="nuevo", fecha="2026-12-23T21:11:33+01:00",
+         enlace="https://antxiko.github.io/SuperBilliards-disassembly/",
+         titulo=dict(en="Super Billiards, taken apart: a cartridge written in BASIC",
+                     es="Super Billiards, desmontado: un cartucho escrito en BASIC"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.2%. It is a "
+                "BASIC program with fourteen new commands in machine code: here it is whole, line by line, with the physics of the "
+                "balls reproduced frame by frame. And its secrets: a number that restarts the computer, a bonus that falls short, a "
+                "trackball it never mentions, and S.Iwata among the three names in the demo.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 54,2 %. Es un "
+                "programa en BASIC con catorce órdenes nuevas en código máquina: aquí está entero, línea a línea, con la física de "
+                "las bolas reproducida cuadro a cuadro. Y sus secretos: un número que reinicia el ordenador, un premio que se queda a "
+                "medias, un trackball del que no dice nada, y S.Iwata entre los tres nombres de la demostración.")),
     dict(id="heavyboxing-publicado", clave="heavyboxing",
          clase="nuevo", fecha="2026-12-23T20:29:21+01:00",
          enlace="https://antxiko.github.io/HeavyBoxing-disassembly/",

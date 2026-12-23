@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 166 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 167 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T20:29:21+01:00</updated>
+  <updated>2026-12-23T21:11:33+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/superbilliards-publicado</id>
+    <title>Super Billiards, taken apart: a cartridge written in BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperBilliards-disassembly/"/>
+    <published>2026-12-23T21:11:33+01:00</published>
+    <updated>2026-12-23T21:11:33+01:00</updated>
+    <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.2%. It is a BASIC program with fourteen new commands in machine code: here it is whole, line by line, with the physics of the balls reproduced frame by frame. And its secrets: a number that restarts the computer, a bonus that falls short, a trackball it never mentions, and S.Iwata among the three names in the demo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/heavyboxing-publicado</id>
     <title>Heavy Boxing, taken apart: the difficulty is in the menu arrow</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T14:46:17+01:00</published>
     <updated>2026-12-22T14:46:17+01:00</updated>
     <summary type="text">Namcot's 1985 Mini Golf for the MSX, rebuilt byte for byte and commented to 47.9%. The 18 holes and the 18 greens drawn from the ROM, how clubs, wind, spin and slopes work, holes played in GIF by a script that works out every shot from the listing, a hole in one included; every text translated, the seven sounds in MP3, a SELECT nobody mentions and two Pac-Men.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/warpwarp-publicado</id>
-    <title>Warp &amp; Warp, taken apart: the enemies that got tired of shooting</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarpWarp-disassembly/"/>
-    <published>2026-12-22T14:37:23+01:00</published>
-    <updated>2026-12-22T14:37:23+01:00</updated>
-    <summary type="text">Namcot's 1984 Warp &amp; Warp for the MSX, rebuilt byte for byte and commented to 48.9%. Space, the maze and the gate between them, the runaway that comes out after three of the same colour and a rate of fire that should rise and falls, because the program reads a table of words byte by byte; two whole rounds in GIF played by a script that follows the listing, every animation, every text translated and sixteen MP3s from its own sound engine.</summary>
   </entry>
 </feed>
