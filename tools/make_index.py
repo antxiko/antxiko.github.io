@@ -3847,6 +3847,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="homeruncontest",
+        grupo="namcot",
+        titulo="Family Stadium - Homerun Contest",
+        anio=1989,
+        repo="https://github.com/antxiko/HomerunContest-disassembly",
+        web="https://antxiko.github.io/HomerunContest-disassembly/",
+        meta=dict(
+            en="Namcot &middot; MSX2 &middot; 720 KB floppy disk",
+            es="Namcot &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="One pitcher against one batter: how every hit is worked out, the 60 players with their Japanese names, both ballparks "
+               "in full and five tunes. Plus <b>a woman pitcher who was drawn and never shown, and the bug that calls you a loser when "
+               "you beat everyone</b>.",
+            es="Un lanzador contra un bateador: c&oacute;mo se calcula cada golpe, los 60 jugadores con sus nombres en japon&eacute;s, "
+               "los dos estadios enteros y cinco m&uacute;sicas. Y <b>una lanzadora dibujada que el juego nunca ense&ntilde;a, y el "
+               "fallo que te da por perdedor cuando ganas a todos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(19900, i)} of code, {cif(250436, i)} of data, the rest empty sectors "
+                          f"&middot; {cif(1205, i)} routines &middot; commented "
+                          f"to <b>53.0%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(19900, i)} de c&oacute;digo, {cif(250436, i)} de datos y el resto, sectores vac&iacute;os "
+                          f"&middot; {cif(1205, i)} rutinas &middot; comentado "
+                          f"al <b>53,0 %</b>"),
+        ),
+        nota=dict(
+            en="The disk run by our own emulator; tiles, fields and palettes put together from its data are identical to what the game "
+               "leaves in VRAM, and the sounds come from running its own sound engine.",
+            es="El disquete ejecutado por nuestro propio emulador; las casillas, los campos y las paletas montados desde sus datos son "
+               "id&eacute;nticos a lo que el juego deja en la VRAM, y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="familystadium",
         grupo="namcot",
         titulo="Family Stadium Pro Baseball",
@@ -7308,6 +7346,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="homeruncontest-publicado", clave="homeruncontest",
+         clase="nuevo", fecha="2026-12-23T08:34:37+01:00",
+         enlace="https://antxiko.github.io/HomerunContest-disassembly/",
+         titulo=dict(en="Family Stadium - Homerun Contest, taken apart: the pitcher nobody has seen",
+                     es="Family Stadium - Homerun Contest, desmontado: la lanzadora que nadie ha visto"),
+         resumen=dict(
+             en="Namcot's 1989 home run contest for the MSX2, a whole 720 KB disk rebuilt byte for byte and commented to 53.0%. How "
+                "pitches and hits are worked out, the 60 players with their Japanese names, both ballparks in full and five tunes on "
+                "three chips. And its secrets: a woman pitcher who was drawn and never shown, how to carry on where you lost, the bug "
+                "that says you lost when you beat all 30, and a gift for the Family Stadium cartridge.",
+             es="El concurso de jonrones de Namcot de 1989 para MSX2, un disquete de 720 KB entero rehecho byte a byte y comentado al "
+                "53,0 %. Cómo se calculan los lanzamientos y los golpes, los 60 jugadores con sus nombres en japonés, los dos estadios "
+                "enteros y cinco músicas con tres chips. Y sus secretos: una lanzadora dibujada que nunca sale, cómo seguir donde "
+                "perdiste, el fallo que dice que pierdes al ganar a los 30 y un regalo para el cartucho de Family Stadium.")),
     dict(id="familystadium-publicado", clave="familystadium",
          clase="nuevo", fecha="2026-12-22T22:22:43+01:00",
          enlace="https://antxiko.github.io/FamilyStadium-disassembly/",
