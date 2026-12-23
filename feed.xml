@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-23T08:34:37+01:00</updated>
+  <updated>2026-12-23T08:45:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/homeruncontest-lanzadora</id>
+    <title>Homerun Contest: the hidden woman pitcher, now pitching</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HomerunContest-disassembly/SECRETS.html"/>
+    <published>2026-12-23T08:45:32+01:00</published>
+    <updated>2026-12-23T08:45:32+01:00</updated>
+    <summary type="text">The woman pitcher in the bank the game never reads is now enlarged and animated, right and left-handed, overarm and sidearm, with the sequence of poses the game uses for the others.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/homeruncontest-publicado</id>
     <title>Family Stadium - Homerun Contest, taken apart: the pitcher nobody has seen</title>
@@ -159,13 +167,5 @@
     <published>2026-12-20T20:00:00+01:00</published>
     <updated>2026-12-20T20:00:00+01:00</updated>
     <summary type="text">HAL Laboratory's secret mission for the MSX2 (1987), its 128 KB MegaROM rebuilt byte for byte and commented to 54.1%. The whole town of 120 screens and the 44 squares of the road and the insides drawn from the ROM, Yaji, Kita, the people and the enemies with their colours, the 267 texts, the ten songs and the road's tunes identical to openMSX, and four game-over endings the game has written and never shows.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ninjakun-publicado</id>
-    <title>Ninja Kun - Ashura no Sho, taken apart: a ninja written in C</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NinjaKun-disassembly/"/>
-    <published>2026-12-20T16:00:00+01:00</published>
-    <updated>2026-12-20T16:00:00+01:00</updated>
-    <summary type="text">UPL's ninja as HAL Laboratory published it for the MSX2 in 1987, its 128 KB MegaROM rebuilt byte for byte and commented to 42.6%. The game is written in MSX-C 1.1, with the compiler's library inside three times. The 30 scenes drawn from the ROM and identical to openMSX, the 19 enemies with their frames, the sword skeleton put together piece by piece, the seven songs identical to openMSX and four keyboard tricks read during the pause.</summary>
   </entry>
 </feed>

@@ -7346,6 +7346,16 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="homeruncontest-lanzadora", clave="homeruncontest",
+         clase="actualiza", fecha="2026-12-23T08:45:32+01:00",
+         enlace="https://antxiko.github.io/HomerunContest-disassembly/SECRETS.html",
+         titulo=dict(en="Homerun Contest: the hidden woman pitcher, now pitching",
+                     es="Homerun Contest: la lanzadora escondida, ahora lanzando"),
+         resumen=dict(
+             en="The woman pitcher in the bank the game never reads is now enlarged and animated, right and left-handed, overarm and "
+                "sidearm, with the sequence of poses the game uses for the others.",
+             es="La lanzadora del banco que el juego no lee nunca, ampliada y animada: diestra y zurda, por arriba y de lado, con la "
+                "secuencia de posturas que el juego usa con los demás.")),
     dict(id="homeruncontest-publicado", clave="homeruncontest",
          clase="nuevo", fecha="2026-12-23T08:34:37+01:00",
          enlace="https://antxiko.github.io/HomerunContest-disassembly/",
