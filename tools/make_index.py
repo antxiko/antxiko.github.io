@@ -4924,6 +4924,43 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="picturepuzzle",
+        grupo="hal",
+        titulo="Picture Puzzle",
+        anio=1983,
+        repo="https://github.com/antxiko/PicturePuzzle-disassembly",
+        web="https://antxiko.github.io/PicturePuzzle-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A sliding puzzle with six pictures: how it scrambles, how it knows it is solved and how the drawings fit in. Plus "
+               "<b>the way to solve it in one move, and the hour that ends the game without warning</b>.",
+            es="Un rompecabezas de piezas que se deslizan, con seis cuadros: c&oacute;mo se desordena, c&oacute;mo sabe que est&aacute; "
+               "resuelto y c&oacute;mo caben los dibujos. Y <b>la manera de resolverlo en un movimiento, y la hora que acaba la "
+               "partida sin avisar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4225, i)} of code and {cif(3967, i)} of data "
+                          f"&middot; {cif(306, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4225, i)} de c&oacute;digo y {cif(3967, i)} de datos "
+                          f"&middot; {cif(306, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="The pictures unpacked from the ROM match the video memory of the cartridge running in our own emulator; the GIFs are "
+               "played with the keys and the sounds come from running its own sound engine.",
+            es="Los cuadros desempaquetados desde la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro propio "
+               "emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7682,6 +7719,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="picturepuzzle-publicado", clave="picturepuzzle",
+         clase="nuevo", fecha="2026-12-23T20:23:38+01:00",
+         enlace="https://antxiko.github.io/PicturePuzzle-disassembly/",
+         titulo=dict(en="Picture Puzzle, taken apart: how to solve it in one move",
+                     es="Picture Puzzle, desmontado: cómo resolverlo en un movimiento"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 50.3%. The six pictures, drawn "
+                "from the ROM, its three tunes and how a sliding puzzle works when the only record of the board is the screen "
+                "itself. And its secrets: hold the button and only one piece gets out of place, a game that ends on the hour "
+                "without a word, and a horse with blue dots.",
+             es="El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,3 %. Los seis cuadros, "
+                "dibujados desde la ROM, sus tres músicas y cómo funciona un rompecabezas que no apunta el tablero en ningún sitio "
+                "más que en la pantalla. Y sus secretos: con el botón apretado solo se descoloca una pieza, la partida se acaba a "
+                "la hora justa sin decir nada, y hay un caballo con puntos azules.")),
     dict(id="spacemazeattack-publicado", clave="spacemazeattack",
          clase="nuevo", fecha="2026-12-23T20:18:07+01:00",
          enlace="https://antxiko.github.io/SpaceMazeAttack-disassembly/",

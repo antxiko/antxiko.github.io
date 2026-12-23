@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 164 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 165 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T20:18:07+01:00</updated>
+  <updated>2026-12-23T20:23:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/picturepuzzle-publicado</id>
+    <title>Picture Puzzle, desmontado: cómo resolverlo en un movimiento</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PicturePuzzle-disassembly/"/>
+    <published>2026-12-23T20:23:38+01:00</published>
+    <updated>2026-12-23T20:23:38+01:00</updated>
+    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,3 %. Los seis cuadros, dibujados desde la ROM, sus tres músicas y cómo funciona un rompecabezas que no apunta el tablero en ningún sitio más que en la pantalla. Y sus secretos: con el botón apretado solo se descoloca una pieza, la partida se acaba a la hora justa sin decir nada, y hay un caballo con puntos azules.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/spacemazeattack-publicado</id>
     <title>Space Maze Attack, desmontado: dieciséis mapas y una firma escondida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T14:28:28+01:00</published>
     <updated>2026-12-22T14:28:28+01:00</updated>
     <summary type="text">El Tower of Druaga de Namcot para MSX, rehecho byte a byte y comentado al 45,2 %. Cómo se saca el cofre de cada una de las 60 plantas y qué hace su tesoro, directamente del código; los 60 laberintos, los enemigos y sus reglas, una planta entera y el final jugados por un guion que sigue el listado, 18 MP3 de su propio motor de sonido, un truco al encender para que nadie mate a Gilgamesh, golpes por la espalda que van al revés y seis tesoros que no hacen nada.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tankbattalion-publicado</id>
-    <title>Tank Battalion, desmontado: un mapa que ninguna ronda usa</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TankBattalion-disassembly/"/>
-    <published>2026-12-22T13:19:17+01:00</published>
-    <updated>2026-12-22T13:19:17+01:00</updated>
-    <summary type="text">El Tank Battalion de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 50,2 %. Las 16 rondas dibujadas desde la ROM y un mapa completo que ninguna usa, cómo piensan los enemigos, cuánto vale cada disparo y la regla que da la mejora del tanque; una ronda entera en GIF jugada por un guion que sigue el listado, el águila destruida, las dos mejoras, todos los textos traducidos, siete MP3 de su propio motor de sonido y un cartucho que se llama a sí mismo "Tank Batalion".</summary>
   </entry>
 </feed>

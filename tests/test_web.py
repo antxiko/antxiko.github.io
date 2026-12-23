@@ -274,7 +274,7 @@ class TestPortada(unittest.TestCase):
         bps = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bps"}
         self.assertEqual(bps, {"tetrisbps"})
         hal = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "hal"}
-        self.assertEqual(hal, {"spacemazeattack", "fruitsearch", "dragonattack", "butamaru", "eggerlandmystery", "eggerland2", "ninjakun", "zukkoke"})
+        self.assertEqual(hal, {"picturepuzzle", "spacemazeattack", "fruitsearch", "dragonattack", "butamaru", "eggerlandmystery", "eggerland2", "ninjakun", "zukkoke"})
         sony = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "sony"}
         self.assertEqual(sony, {"magicalkidwiz"})
         hertz = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "hertz"}
