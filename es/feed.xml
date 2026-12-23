@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 165 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 166 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T20:23:38+01:00</updated>
+  <updated>2026-12-23T20:29:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/heavyboxing-publicado</id>
+    <title>Heavy Boxing, desmontado: la dificultad está en la flecha del menú</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeavyBoxing-disassembly/"/>
+    <published>2026-12-23T20:29:21+01:00</published>
+    <updated>2026-12-23T20:29:21+01:00</updated>
+    <summary type="text">El juego de boxeo de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 55,6 %. Las reglas exactas, todas las posturas de los dos boxeadores y sus cinco sonidos. Y sus secretos: mover la flecha del menú sortea uno de tres rivales, cuanto más cansado está uno más acierta, y sacar 80 golpes o más puede hacer perder el combate.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/picturepuzzle-publicado</id>
     <title>Picture Puzzle, desmontado: cómo resolverlo en un movimiento</title>
@@ -159,13 +167,5 @@
     <published>2026-12-22T14:37:23+01:00</published>
     <updated>2026-12-22T14:37:23+01:00</updated>
     <summary type="text">El Warp &amp; Warp de Namcot de 1984 para MSX, rehecho byte a byte y comentado al 48,9 %. El espacio, el laberinto y la puerta que los une, el fugitivo que sale tras tres del mismo color y una cadencia de tiro que tenía que subir y baja, porque el programa lee una tabla de palabras de byte en byte; dos rondas enteras en GIF jugadas por un guion que sigue el listado, todas las animaciones, todos los textos traducidos y dieciséis MP3 de su propio motor de sonido.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/towerofdruaga-publicado</id>
-    <title>The Tower of Druaga, desmontado: qué pide cada planta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TowerOfDruaga-disassembly/"/>
-    <published>2026-12-22T14:28:28+01:00</published>
-    <updated>2026-12-22T14:28:28+01:00</updated>
-    <summary type="text">El Tower of Druaga de Namcot para MSX, rehecho byte a byte y comentado al 45,2 %. Cómo se saca el cofre de cada una de las 60 plantas y qué hace su tesoro, directamente del código; los 60 laberintos, los enemigos y sus reglas, una planta entera y el final jugados por un guion que sigue el listado, 18 MP3 de su propio motor de sonido, un truco al encender para que nadie mate a Gilgamesh, golpes por la espalda que van al revés y seis tesoros que no hacen nada.</summary>
   </entry>
 </feed>

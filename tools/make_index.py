@@ -4961,6 +4961,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="heavyboxing",
+        grupo="hal",
+        titulo="Heavy Boxing",
+        anio=1983,
+        repo="https://github.com/antxiko/HeavyBoxing-disassembly",
+        web="https://antxiko.github.io/HeavyBoxing-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 8 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="Two boxers, twelve rounds and a ring in perspective: what a punch costs, when a man goes down and how the computer "
+               "decides. Plus <b>a hidden difficulty in the menu arrow, and fights won on points by whoever landed fewer "
+               "punches</b>.",
+            es="Dos boxeadores, doce asaltos y un ring en perspectiva: lo que cuesta pegar, cu&aacute;ndo se cae uno al suelo y "
+               "c&oacute;mo decide el ordenador. Y <b>una dificultad escondida en la flecha del men&uacute;, y combates que gana "
+               "a los puntos el que menos ha pegado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4946, i)} of code and {cif(3246, i)} of data "
+                          f"&middot; {cif(364, i)} routines &middot; commented "
+                          f"to <b>55.6%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4946, i)} de c&oacute;digo y {cif(3246, i)} de datos "
+                          f"&middot; {cif(364, i)} rutinas &middot; comentado "
+                          f"al <b>55,6 %</b>"),
+        ),
+        nota=dict(
+            en="The graphics decompressed from the ROM match the video memory of the cartridge running in our own emulator; the GIFs "
+               "are played with the keys and the sounds come from running its own sound engine.",
+            es="Los gr&aacute;ficos descomprimidos desde la ROM coinciden con la memoria de v&iacute;deo del cartucho en nuestro "
+               "propio emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -7719,6 +7757,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="heavyboxing-publicado", clave="heavyboxing",
+         clase="nuevo", fecha="2026-12-23T20:29:21+01:00",
+         enlace="https://antxiko.github.io/HeavyBoxing-disassembly/",
+         titulo=dict(en="Heavy Boxing, taken apart: the difficulty is in the menu arrow",
+                     es="Heavy Boxing, desmontado: la dificultad está en la flecha del menú"),
+         resumen=dict(
+             en="HAL Laboratory's 1983 boxing game for the MSX, 8 KB rebuilt byte for byte and commented to 55.6%. The exact rules, "
+                "every pose of the two boxers and its five sounds. And its secrets: moving the menu arrow draws one of three "
+                "rivals, the more tired a boxer is the more he lands, and a lead of 80 punches or more can lose the fight.",
+             es="El juego de boxeo de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 55,6 %. Las reglas "
+                "exactas, todas las posturas de los dos boxeadores y sus cinco sonidos. Y sus secretos: mover la flecha del menú "
+                "sortea uno de tres rivales, cuanto más cansado está uno más acierta, y sacar 80 golpes o más puede hacer perder "
+                "el combate.")),
     dict(id="picturepuzzle-publicado", clave="picturepuzzle",
          clase="nuevo", fecha="2026-12-23T20:23:38+01:00",
          enlace="https://antxiko.github.io/PicturePuzzle-disassembly/",
