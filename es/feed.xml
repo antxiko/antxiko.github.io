@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 175 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 176 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-23T23:55:03+01:00</updated>
+  <updated>2026-12-24T00:37:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rollerball-publicado</id>
+    <title>Roller Ball, desmontado: un pinball que se estropea si lo copias</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RollerBall-disassembly/"/>
+    <published>2026-12-24T00:37:22+01:00</published>
+    <updated>2026-12-24T00:37:22+01:00</updated>
+    <summary type="text">El pinball de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 47,8 %. La mesa de cuatro pantallas dibujada desde la ROM, cada diana con sus puntos y su GIF, y la física de la bola reproducida paso a paso. Y sus secretos: una trampa que estropea el programa si se copia a RAM, dos fallos en los rebotes y una tecla que calla la demostración.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/mrchin-publicado</id>
     <title>Mr. Chin, desmontado: por qué compensa dejar caer un plato</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T11:15:18+01:00</published>
     <updated>2026-12-23T11:15:18+01:00</updated>
     <summary type="text">El disquete de Namcot de 1989 con seis juegos de MSX, 720 KB rehechos byte a byte y comentados al 66,4 %. El menú y sus seis músicas para PSG y MSX-MUSIC, y todo el texto japonés de la portada, traducido. La protección busca un sector cortado en la pista, pero deja pasar cualquier copia en la que ese sector se lea bien. Y su King &amp; Balloon no es el del cartucho: está vuelto a ensamblar, con un globo más redondo y una firma que no lee nadie.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/xvm-publicado</id>
-    <title>XVM, desmontado: la demo es tu última partida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/XVM-disassembly/"/>
-    <published>2026-12-23T09:56:20+01:00</published>
-    <updated>2026-12-23T09:56:20+01:00</updated>
-    <summary type="text">El juego de naves de Namcot de 1989 que viene en el Disk NG 1 para MSX, 32 KB rehechos byte a byte y comentados al 45,5 %. Las tres fases enteras, todos los enemigos en movimiento, qué premio sale y cuándo, y sus quince sonidos. Y sus secretos: la demo repite tu última partida, un enemigo nunca llega a disparar, otros cinco no salen y la segunda ronda es igual que la primera.</summary>
   </entry>
 </feed>

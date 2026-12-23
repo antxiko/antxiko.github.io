@@ -5345,6 +5345,46 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rollerball",
+        grupo="hal",
+        titulo="Roller Ball",
+        anio=1984,
+        repo="https://github.com/antxiko/RollerBall-disassembly",
+        web="https://antxiko.github.io/RollerBall-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 16 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A pinball table four screens tall in 16 KB: the whole table drawn from the ROM, what each thing on it does and the "
+               "physics of the ball reproduced step by step. Plus <b>a trap against copies that writes over the program itself, and "
+               "two bugs in the bounces</b>.",
+            es="Un pinball de cuatro pantallas de alto en 16 KB: la mesa entera dibujada desde la ROM, lo que hace cada cosa que hay "
+               "en ella y la f&iacute;sica de la bola reproducida paso a paso. Y <b>una trampa contra las copias que estropea el "
+               "propio programa, y dos fallos en los rebotes</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8083, i)} of code and {cif(8301, i)} of data "
+                          f"&middot; {cif(529, i)} routines &middot; commented "
+                          f"to <b>47.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8083, i)} de c&oacute;digo y {cif(8301, i)} de datos "
+                          f"&middot; {cif(529, i)} rutinas &middot; comentado "
+                          f"al <b>47,8 %</b>"),
+        ),
+        nota=dict(
+            en="The table drawn from the ROM matches the one the cartridge paints in our own emulator, pixel for pixel, and 7,000 "
+               "steps of two played games match our rewritten physics; in the GIFs of each target the ball has been placed by hand, "
+               "and the page says so.",
+            es="La mesa dibujada desde la ROM coincide punto a punto con la que pinta el cartucho en nuestro propio emulador, y 7.000 "
+               "pasos de dos partidas jugadas coinciden con la f&iacute;sica reescrita; en los GIF de cada diana la bola se ha puesto "
+               "a mano, y la p&aacute;gina lo dice.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8103,6 +8143,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rollerball-publicado", clave="rollerball",
+         clase="nuevo", fecha="2026-12-24T00:37:22+01:00",
+         enlace="https://antxiko.github.io/RollerBall-disassembly/",
+         titulo=dict(en="Roller Ball, taken apart: a pinball that breaks itself if you copy it",
+                     es="Roller Ball, desmontado: un pinball que se estropea si lo copias"),
+         resumen=dict(
+             en="HAL Laboratory's 1984 pinball for the MSX, 16 KB rebuilt byte for byte and commented to 47.8%. The four-screen "
+                "table drawn from the ROM, every target with its points and its GIF, and the physics of the ball reproduced step by "
+                "step. And its secrets: a trap that spoils the program if it is copied to RAM, two bugs in the bounces and a key "
+                "that silences the demo.",
+             es="El pinball de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 47,8 %. La mesa de "
+                "cuatro pantallas dibujada desde la ROM, cada diana con sus puntos y su GIF, y la física de la bola reproducida paso "
+                "a paso. Y sus secretos: una trampa que estropea el programa si se copia a RAM, dos fallos en los rebotes y una tecla "
+                "que calla la demostración.")),
     dict(id="mrchin-publicado", clave="mrchin",
          clase="nuevo", fecha="2026-12-23T23:55:03+01:00",
          enlace="https://antxiko.github.io/MrChin-disassembly/",
