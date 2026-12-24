@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 208 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 209 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T16:35:00+01:00</updated>
+  <updated>2026-12-24T17:12:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dizzyballoon-publicado</id>
+    <title>Dizzy Balloon, taken apart: the score sheet that lies</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DizzyBalloon-disassembly/"/>
+    <published>2026-12-24T17:12:44+01:00</published>
+    <updated>2026-12-24T17:12:44+01:00</updated>
+    <summary type="text">Pony's tape for the MSX, 25,806 bytes rebuilt byte for byte, with the machine code commented to 51.3% and its 292 lines of BASIC one by one. The first 25 levels are here, played. And its secrets: the help sheet promises 200 points for the Gyolon and the Fireball, and they give 50; the fireball holds a horned creature seen only when the game ends; and the tape collections call Japanese opens with a presentation by Philips, with the title misspelt.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/xabungle-publicado</id>
     <title>Combat Mecha Xabungle, taken apart: the game that cannot be won</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:41:21+01:00</published>
     <updated>2026-12-24T09:41:21+01:00</updated>
     <summary type="text">Pony's 1984 tape for the 16 KB MSX, rebuilt byte for byte: 178 lines of BASIC explained one by one and the machine code commented to 51.8%. It loads the drawings, sends them to the screen and then loads the game over them. And its secrets: the top row kills even when nothing falls, the demo's points become the high score, and losing a man on the fourth screen makes the following ones harder, a bug that another tape going round has fixed.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/beamrider-publicado</id>
-    <title>Beamrider, taken apart: the cartridge that shoots at itself</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Beamrider-disassembly/"/>
-    <published>2026-12-24T09:26:13+01:00</published>
-    <updated>2026-12-24T09:26:13+01:00</updated>
-    <summary type="text">Dave Rolfe's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.2%. All twelve objects are here with their rules, the 37 flight paths of the saucers and the moving grid. And its secrets: on every frame it writes a random byte over its own program, harmless in the cartridge and fatal in a copy; it does not use the BIOS at all; and after an hour without a key it pauses by itself.</summary>
   </entry>
 </feed>

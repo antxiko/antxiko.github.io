@@ -4071,6 +4071,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dizzyballoon",
+        grupo="pony-canyon",
+        titulo="Dizzy Balloon",
+        anio=1985,
+        repo="https://github.com/antxiko/DizzyBalloon-disassembly",
+        web="https://antxiko.github.io/DizzyBalloon-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A man who has to get out of a room through the ceiling, with bombs: the first 25 levels played, the machine code commented and the BASIC line by line. Plus <b>a score sheet that lies, a creature hidden in the fireball and a \"Japanese\" tape that is the Spanish one</b>.",
+            es="Un hombre que tiene que salir de una habitaci&oacute;n por el techo, a bombazos: los primeros 25 niveles jugados, el c&oacute;digo m&aacute;quina comentado y el BASIC l&iacute;nea a l&iacute;nea. Y <b>una hoja de puntos que miente, un bicho escondido en la bola de fuego y una cinta &laquo;japonesa&raquo; que es la espa&ntilde;ola</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(6240, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5583, i)} of code and {cif(657, i)} of data "
+                          f"&middot; {cif(413, i)} routines &middot; commented "
+                          f"to <b>51.3%</b> &middot; plus 292 lines of BASIC"),
+            es=lambda i: (f"{cif(6240, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5583, i)} de c&oacute;digo y {cif(657, i)} de datos "
+                          f"&middot; {cif(413, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b> &middot; y 292 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="The game has been written again and run alongside the tape through the first 25 levels and the demo, comparing the memory and the screen at every step: not one difference.",
+            es="El juego est&aacute; escrito otra vez y ha ido a la par que la cinta en los 25 primeros niveles y la demostraci&oacute;n, comparando la memoria y la pantalla en cada paso: ni una diferencia.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9186,6 +9218,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dizzyballoon-publicado", clave="dizzyballoon",
+         clase="nuevo", fecha="2026-12-24T17:12:44+01:00",
+         enlace="https://antxiko.github.io/DizzyBalloon-disassembly/",
+         titulo=dict(en="Dizzy Balloon, taken apart: the score sheet that lies",
+                     es="Dizzy Balloon, desmontado: la hoja de los puntos miente"),
+         resumen=dict(
+             en="Pony's tape for the MSX, 25,806 bytes rebuilt byte for byte, with the machine code commented to 51.3% and its 292 lines of BASIC one by one. The first 25 levels are here, played. And its secrets: the help sheet promises 200 points for the Gyolon and the Fireball, and they give 50; the fireball holds a horned creature seen only when the game ends; and the tape collections call Japanese opens with a presentation by Philips, with the title misspelt.",
+             es="La cinta de Pony para MSX, 25.806 bytes rehechos byte a byte, con el código máquina comentado al 51,3 % y sus 292 líneas de BASIC una a una. Están los 25 primeros niveles, jugados. Y sus secretos: la hoja de ayuda promete 200 puntos por el Gyolon y por la Fireball, y dan 50; la bola de fuego lleva dentro un bicho con cuernos que solo se ve al acabar la partida; y la cinta que las colecciones dan por japonesa empieza con una presentación de Philips, con el título mal escrito.")),
     dict(id="xabungle-publicado", clave="xabungle",
          clase="nuevo", fecha="2026-12-24T16:35:00+01:00",
          enlace="https://antxiko.github.io/Xabungle-disassembly/",
