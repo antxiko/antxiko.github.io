@@ -8430,6 +8430,16 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="holeinonepro-bandera", clave="holeinonepro",
+         clase="actualiza", fecha="2026-12-24T07:05:06+01:00",
+         enlace="https://antxiko.github.io/HoleInOnePro-disassembly/CURIOSITIES.html",
+         titulo=dict(en="Hole in One Professional: it is the flag that moves, not the start",
+                     es="Hole in One Professional: lo que se sortea es la bandera, no la salida"),
+         resumen=dict(
+             en="A correction: the tee and the green were swapped here too. The flag is placed in one of nine spots on the green every "
+                "time you play, and the ball always starts from the same place.",
+             es="Una corrección: aquí también estaban cambiados el tee y el green. La bandera cae en uno de nueve sitios del green cada "
+                "vez que se juega, y la bola sale siempre del mismo.")),
     dict(id="rollerball-flippers", clave="rollerball",
          clase="actualiza", fecha="2026-12-24T06:57:51+01:00",
          enlace="https://antxiko.github.io/RollerBall-disassembly/SECRETS-AND-BUGS.html",

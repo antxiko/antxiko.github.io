@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T06:57:51+01:00</updated>
+  <updated>2026-12-24T07:05:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/holeinonepro-bandera</id>
+    <title>Hole in One Professional: it is the flag that moves, not the start</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOnePro-disassembly/CURIOSITIES.html"/>
+    <published>2026-12-24T07:05:06+01:00</published>
+    <updated>2026-12-24T07:05:06+01:00</updated>
+    <summary type="text">A correction: the tee and the green were swapped here too. The flag is placed in one of nine spots on the green every time you play, and the ball always starts from the same place.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/rollerball-flippers</id>
     <title>Roller Ball: the flippers that write over themselves</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T21:26:14+01:00</published>
     <updated>2026-12-23T21:26:14+01:00</updated>
     <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 55.2%. The exact rules, everything the snake can eat and its nine sounds. And its secrets: the skull always comes at the same count, the boxes move aside when you head for them, and the random numbers are bytes of the MSX's own ROM.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/superbilliards-publicado</id>
-    <title>Super Billiards, taken apart: a cartridge written in BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperBilliards-disassembly/"/>
-    <published>2026-12-23T21:11:33+01:00</published>
-    <updated>2026-12-23T21:11:33+01:00</updated>
-    <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.2%. It is a BASIC program with fourteen new commands in machine code: here it is whole, line by line, with the physics of the balls reproduced frame by frame. And its secrets: a number that restarts the computer, a bonus that falls short, a trackball it never mentions, and S.Iwata among the three names in the demo.</summary>
   </entry>
 </feed>
