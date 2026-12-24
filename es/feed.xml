@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 213 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 214 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T19:06:57+01:00</updated>
+  <updated>2026-12-24T19:33:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/swing-publicado</id>
+    <title>Swing, desmontado: las ventanas que esconden algo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Swing-disassembly/"/>
+    <published>2026-12-24T19:33:10+01:00</published>
+    <updated>2026-12-24T19:33:10+01:00</updated>
+    <summary type="text">El limpiacristales de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 50,3 %. Están los 25 edificios, enteros, con las ventanas que esconden algo señaladas, porque en el juego son iguales a las demás: unas dan una vida, otras 5.000 puntos y otro color de fachada, y un sorteo de cada treinta pone a todos al doble de tamaño. Y sus secretos: C, I y N dan 50 vidas; W, A, O y SELECT dejan elegir edificio; y tres trampas destrozan el programa si es una copia en memoria.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/lunarball-publicado</id>
     <title>Lunar Ball, desmontado: 32 mesas, 92 tiros y ningún fallo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T11:33:55+01:00</published>
     <updated>2026-12-24T11:33:55+01:00</updated>
     <summary type="text">El juego de John Van Ryzin para Activision en MSX, adaptado por The Softworks y editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Están los mapas enteros de los 20 niveles, con cada bicho y cada pared. Y sus secretos: en los niveles 11, 13 y 18 hay que volver a subir; la dinamita no te hace nada en el aire; morir ante la pared que se cierra la deja abierta; y las motas del fondo son bytes del programa.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/keystonekapers-publicado</id>
-    <title>Keystone Kapers, desmontado: dos trampas y un ladrón tramposo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KeystoneKapers-disassembly/"/>
-    <published>2026-12-24T11:10:05+01:00</published>
-    <updated>2026-12-24T11:10:05+01:00</updated>
-    <summary type="text">El juego de Garry Kitchen para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 52,2 %. Está el edificio entero, con lo que hay en cada uno de sus 16 niveles, y cada estorbo jugado. Y sus secretos: comprueba dos veces si está corriendo desde RAM, y si es así se cuelga; cuando al ladrón lo van a acorralar en una escalera, lo sube de planta y le regala media pantalla; y a los 999.999 puntos se acaba la partida aunque queden vidas.</summary>
   </entry>
 </feed>

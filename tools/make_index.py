@@ -4231,6 +4231,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="swing",
+        grupo="pony-canyon",
+        titulo="Swing",
+        anio=1985,
+        repo="https://github.com/antxiko/Swing-disassembly",
+        web="https://antxiko.github.io/Swing-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 16 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A window cleaner against the clock: the 25 buildings, whole, and the game that cleans them all. Plus <b>windows hiding lives, points and giants, 50 lives with three keys and a cartridge that wrecks itself if it is a copy</b>.",
+            es="Un limpiacristales contra el reloj: los 25 edificios, enteros, y la partida que los limpia todos. Y <b>ventanas que esconden vidas, puntos y gigantes, 50 vidas con tres teclas y un cartucho que se destroza a s&iacute; mismo si es una copia</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7848, i)} of code and {cif(8536, i)} of data "
+                          f"&middot; {cif(430, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7848, i)} de c&oacute;digo y {cif(8536, i)} de datos "
+                          f"&middot; {cif(430, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="The 25 buildings cleaned with the keys without losing a life: 115,747 frames painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
+            es="Los 25 edificios limpios, con las teclas y sin perder una vida: 115.747 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9346,6 +9378,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="swing-publicado", clave="swing",
+         clase="nuevo", fecha="2026-12-24T19:33:10+01:00",
+         enlace="https://antxiko.github.io/Swing-disassembly/",
+         titulo=dict(en="Swing, taken apart: the windows that hide something",
+                     es="Swing, desmontado: las ventanas que esconden algo"),
+         resumen=dict(
+             en="Compile's window cleaner for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 50.3%. The 25 buildings are here, whole, with the windows that hide something marked, because in the game they look just like the rest: some give a life, some 5,000 points and another colour for the front, and one draw in thirty makes everyone twice the size. And its secrets: C, I and N give you 50 lives; W, A, O and SELECT let you choose the building; and three traps wreck the program if it is a copy in memory.",
+             es="El limpiacristales de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 50,3 %. Están los 25 edificios, enteros, con las ventanas que esconden algo señaladas, porque en el juego son iguales a las demás: unas dan una vida, otras 5.000 puntos y otro color de fachada, y un sorteo de cada treinta pone a todos al doble de tamaño. Y sus secretos: C, I y N dan 50 vidas; W, A, O y SELECT dejan elegir edificio; y tres trampas destrozan el programa si es una copia en memoria.")),
     dict(id="lunarball-publicado", clave="lunarball",
          clase="nuevo", fecha="2026-12-24T19:06:57+01:00",
          enlace="https://antxiko.github.io/LunarBall-disassembly/",
