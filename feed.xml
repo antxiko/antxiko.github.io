@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 178 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 179 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T01:31:08+01:00</updated>
+  <updated>2026-12-24T02:17:17+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/mobileplanet-publicado</id>
+    <title>Mobile Planet Stylus, taken apart: the whole planet, and a boss nobody has seen</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MobilePlanetStylus-disassembly/"/>
+    <published>2026-12-24T02:17:17+01:00</published>
+    <updated>2026-12-24T02:17:17+01:00</updated>
+    <summary type="text">HAL Laboratory's 1986 game for the MSX, 32 KB rebuilt byte for byte and commented to 51.8%. The four areas drawn whole from the ROM, every enemy with its GIF, and what energy and the five devices are for. And its secrets: 99 lives with three keys, a boss that was drawn and never comes out, a demo played from garbage and a bug that sets the sound chip up wrong.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/holeinoneext-publicado</id>
     <title>Hole in One Extension Course, taken apart: draw your own golf course</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T16:08:31+01:00</published>
     <updated>2026-12-23T16:08:31+01:00</updated>
     <summary type="text">Namcot's 1990 racing game for the MSX2, 720 KB rebuilt byte for byte and commented to 47.9%. Sixteen circuits across Japan, all shown in full, and twenty-four drivers with joke names. On sectors nobody reads there are two screens of another company's shogi program, one of them with a horse smoking a cigar. With two players, the nitro upgrade announces itself with the wrong sentence. Also, every Japanese text translated, a newer sound engine that is never loaded, and its version of one tune.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/diskng2-publicado</id>
-    <title>Disk NG 2, taken apart: hold down N and the music changes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DiskNG2-disassembly/"/>
-    <published>2026-12-23T13:25:03+01:00</published>
-    <updated>2026-12-23T13:25:03+01:00</updated>
-    <summary type="text">Namcot's 1990 disk with six MSX games, 720 KB rebuilt byte for byte and commented to 71.8%. Holding down N while it starts brings back a tune for each game. Its Mappy plays louder than the cartridge, but a slip leaves it humming when it should be silent, and its Galaxian no longer writes over an MSX register. Also, the whole Japanese text of the title screen, translated, and a piece of the PC-98 program that formatted the disk.</summary>
   </entry>
 </feed>

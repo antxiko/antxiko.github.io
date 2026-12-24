@@ -5455,6 +5455,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mobileplanet",
+        grupo="hal",
+        titulo="Mobile Planet Stylus",
+        anio=1986,
+        repo="https://github.com/antxiko/MobilePlanetStylus-disassembly",
+        web="https://antxiko.github.io/MobilePlanetStylus-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 32 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="An astronaut on an artificial planet with four areas: all four maps drawn whole from the ROM, the enemies, the "
+               "bosses and what each device does. Plus <b>99 lives with three keys, a boss that was drawn and never comes out, and "
+               "a bug that sets the sound chip up wrong</b>.",
+            es="Un astronauta en un planeta artificial de cuatro fases: los cuatro mapas dibujados enteros desde la ROM, los "
+               "enemigos, los jefes y lo que hace cada aparato. Y <b>99 vidas con tres teclas, un jefe dibujado que no sale nunca y "
+               "un fallo que pone mal el chip de sonido</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9919, i)} of code and {cif(22849, i)} of data "
+                          f"&middot; {cif(589, i)} routines &middot; commented "
+                          f"to <b>51.8%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9919, i)} de c&oacute;digo y {cif(22849, i)} de datos "
+                          f"&middot; {cif(589, i)} rutinas &middot; comentado "
+                          f"al <b>51,8 %</b>"),
+        ),
+        nota=dict(
+            en="The 52 screens you can get to, drawn from the ROM, match pixel for pixel the ones the cartridge paints in our own "
+               "emulator. In many GIFs something has been set by hand to get to the point, and the page says so.",
+            es="Las 52 pantallas a las que se llega, dibujadas desde la ROM, coinciden punto a punto con las que pinta el cartucho en "
+               "nuestro propio emulador. En muchos GIF se ha puesto algo a mano para ir al grano, y la p&aacute;gina lo dice.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8213,6 +8251,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mobileplanet-publicado", clave="mobileplanet",
+         clase="nuevo", fecha="2026-12-24T02:17:17+01:00",
+         enlace="https://antxiko.github.io/MobilePlanetStylus-disassembly/",
+         titulo=dict(en="Mobile Planet Stylus, taken apart: the whole planet, and a boss nobody has seen",
+                     es="Mobile Planet Stylus, desmontado: el planeta entero, y un jefe que no sale nunca"),
+         resumen=dict(
+             en="HAL Laboratory's 1986 game for the MSX, 32 KB rebuilt byte for byte and commented to 51.8%. The four areas drawn "
+                "whole from the ROM, every enemy with its GIF, and what energy and the five devices are for. And its secrets: 99 "
+                "lives with three keys, a boss that was drawn and never comes out, a demo played from garbage and a bug that sets "
+                "the sound chip up wrong.",
+             es="El juego de HAL Laboratory de 1986 para MSX, 32 KB rehechos byte a byte y comentados al 51,8 %. Las cuatro fases "
+                "dibujadas enteras desde la ROM, cada enemigo con su GIF, y para qué sirven la energía y los cinco aparatos. Y sus "
+                "secretos: 99 vidas con tres teclas, un jefe dibujado que no sale nunca, una demostración que se juega con basura y "
+                "un fallo que pone mal el chip de sonido.")),
     dict(id="holeinoneext-publicado", clave="holeinoneext",
          clase="nuevo", fecha="2026-12-24T01:31:08+01:00",
          enlace="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/",
