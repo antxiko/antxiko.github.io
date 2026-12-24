@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 196 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 197 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T11:40:56+01:00</updated>
+  <updated>2026-12-24T11:45:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/pastfinder-publicado</id>
+    <title>Pastfinder, desmontado: seis rangos que nadie puede ver</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pastfinder-disassembly/"/>
+    <published>2026-12-24T11:45:05+01:00</published>
+    <updated>2026-12-24T11:45:05+01:00</updated>
+    <summary type="text">El juego de David Lubar para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,4 %. Está el mapa entero, con las veinte bases que esconde, y los 16 terrenos. Y sus secretos: al entregar 75 artefactos, la pantalla que debería enseñar el rango nuevo se llena de basura; el premio por visitar las bases no se paga nunca; y entre 50.000 y 70.000 puntos los sectores empiezan vacíos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/projecta-publicado</id>
     <title>Project A, desmontado: el jefe que se muere solo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:25:04+01:00</published>
     <updated>2026-12-24T02:25:04+01:00</updated>
     <summary type="text">El golf de HAL Laboratory de 1987 para MSX2, con las dos versiones rehechas byte a byte. Los 36 hoyos dibujados desde la ROM, cómo elige sus golpes el ordenador, cómo puntúan los cien golfistas del torneo y todos los sonidos. Y sus secretos: cuatro teclas al encender que dicen MOMOKO y empiezan en el hoyo 18, otras cuatro que pegan más fuerte, torneos que no empiezan nublados, y una versión en la que el viento fuerte empujaba la bola al revés.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pachiprodensetsu-publicado</id>
-    <title>Pachipro Densetsu, desmontado: las bolas no rebotan</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PachiproDensetsu-disassembly/"/>
-    <published>2026-12-24T02:21:37+01:00</published>
-    <updated>2026-12-24T02:21:37+01:00</updated>
-    <summary type="text">La aventura de pachinko de HAL Laboratory de 1988 para MSX2, 128 KB rehechos byte a byte y comentados al 50,7 %. No hay física: todos los caminos están dibujados de antemano, y los clavos que se ven dicen la probabilidad de verdad. Están las siete salas, las quince máquinas y las 128 frases, con el truco 0 4 7 2 5 3 6 0 y un mensaje escondido que nadie podía leer.</summary>
   </entry>
 </feed>

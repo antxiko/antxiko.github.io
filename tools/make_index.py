@@ -3691,6 +3691,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pastfinder",
+        grupo="pony-canyon",
+        titulo="Pastfinder",
+        anio=1984,
+        repo="https://github.com/antxiko/Pastfinder-disassembly",
+        web="https://antxiko.github.io/Pastfinder-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A machine with legs on a radioactive map: the 208 sectors with their twenty bases, the 16 terrains and a spell of play in each. Plus <b>six ranks nobody can see, and a prize that is never paid</b>.",
+            es="Una m&aacute;quina con patas en un mapa radiactivo: los 208 sectores con sus veinte bases, los 16 terrenos y un rato jugado en cada uno. Y <b>seis rangos que nadie puede ver, y un premio que no se paga nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11734, i)} of code and {cif(4650, i)} of data "
+                          f"&middot; {cif(731, i)} routines &middot; commented "
+                          f"to <b>50.4%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11734, i)} de c&oacute;digo y {cif(4650, i)} de datos "
+                          f"&middot; {cif(731, i)} rutinas &middot; comentado "
+                          f"al <b>50,4 %</b>"),
+        ),
+        nota=dict(
+            en="The screens and the 16 terrains, with 128 rows and 300 animation steps each, match the cartridge running with 0 bytes of difference.",
+            es="Las pantallas y los 16 terrenos, con 128 filas y 300 pasos de animaci&oacute;n cada uno, coinciden con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8806,6 +8838,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pastfinder-publicado", clave="pastfinder",
+         clase="nuevo", fecha="2026-12-24T11:45:05+01:00",
+         enlace="https://antxiko.github.io/Pastfinder-disassembly/",
+         titulo=dict(en="Pastfinder, taken apart: six ranks nobody can see",
+                     es="Pastfinder, desmontado: seis rangos que nadie puede ver"),
+         resumen=dict(
+             en="David Lubar's Activision game on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 50.4%. The whole map is here, with the twenty bases it hides, and the 16 terrains. And its secrets: deliver 75 artifacts and the screen that should show your new rank fills with rubbish; the prize for visiting the bases is never paid; and between 50,000 and 70,000 points every sector starts empty.",
+             es="El juego de David Lubar para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,4 %. Está el mapa entero, con las veinte bases que esconde, y los 16 terrenos. Y sus secretos: al entregar 75 artefactos, la pantalla que debería enseñar el rango nuevo se llena de basura; el premio por visitar las bases no se paga nunca; y entre 50.000 y 70.000 puntos los sectores empiezan vacíos.")),
     dict(id="projecta-publicado", clave="projecta",
          clase="nuevo", fecha="2026-12-24T11:40:56+01:00",
          enlace="https://antxiko.github.io/ProjectA-disassembly/",
