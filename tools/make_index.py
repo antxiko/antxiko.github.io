@@ -3659,6 +3659,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="projecta",
+        grupo="pony-canyon",
+        titulo="Project A",
+        anio=1984,
+        repo="https://github.com/antxiko/ProjectA-disassembly",
+        web="https://antxiko.github.io/ProjectA-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Jackie Chan against a cave of pirates, with what each blow does, how the pirates decide and the whole cave drawn. Plus <b>a boss who dies on his own, and pirates you can push into the water</b>.",
+            es="Jackie Chan contra una cueva de piratas, con lo que hace cada golpe, c&oacute;mo deciden los piratas y la cueva entera dibujada. Y <b>un jefe que se muere solo, y piratas a los que se puede empujar al agua</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(28416, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7535, i)} of code and {cif(20881, i)} of data "
+                          f"&middot; {cif(323, i)} routines &middot; commented "
+                          f"to <b>51.2%</b> &middot; plus 10 lines of BASIC"),
+            es=lambda i: (f"{cif(28416, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7535, i)} de c&oacute;digo y {cif(20881, i)} de datos "
+                          f"&middot; {cif(323, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b> &middot; y 10 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Six fixed screens and 144 screens of play drawn from the tape's data match the tape running, dot by dot.",
+            es="Seis pantallas fijas y 144 de partida dibujadas con los datos de la cinta coinciden punto por punto con la cinta ejecutada.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8774,6 +8806,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="projecta-publicado", clave="projecta",
+         clase="nuevo", fecha="2026-12-24T11:40:56+01:00",
+         enlace="https://antxiko.github.io/ProjectA-disassembly/",
+         titulo=dict(en="Project A, taken apart: the boss who dies on his own",
+                     es="Project A, desmontado: el jefe que se muere solo"),
+         resumen=dict(
+             en="Pony's 1984 Jackie Chan game for the MSX, 28,416 bytes rebuilt byte for byte and commented to 51.2%. Every blow is measured, with what it takes from the pirate and from Jackie, and so is the height of every bat. And its secrets: the energy of the enemies outgrows the byte that holds it, so the boss of stages 5 and 6 dies as soon as he appears, in 7, 8 and 9 he cannot stay on his feet, and in 10 it is the pirates who drop dead.",
+             es="El juego de Jackie Chan de Pony, de 1984, en MSX: 28.416 bytes rehechos byte a byte y comentados al 51,2 %. Está medido cada golpe, con lo que le quita al pirata y lo que cansa a Jackie, y la altura de cada murciélago. Y sus secretos: la energía de los enemigos crece hasta no caber en el byte que la guarda, así que el jefe de las fases 5 y 6 se muere nada más salir, en la 7, la 8 y la 9 no se tiene en pie, y en la 10 son los piratas los que caen muertos.")),
     dict(id="hero-publicado", clave="hero",
          clase="nuevo", fecha="2026-12-24T11:33:55+01:00",
          enlace="https://antxiko.github.io/HERO-disassembly/",

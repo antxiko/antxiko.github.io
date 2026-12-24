@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 195 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 196 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T11:33:55+01:00</updated>
+  <updated>2026-12-24T11:40:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/projecta-publicado</id>
+    <title>Project A, desmontado: el jefe que se muere solo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ProjectA-disassembly/"/>
+    <published>2026-12-24T11:40:56+01:00</published>
+    <updated>2026-12-24T11:40:56+01:00</updated>
+    <summary type="text">El juego de Jackie Chan de Pony, de 1984, en MSX: 28.416 bytes rehechos byte a byte y comentados al 51,2 %. Está medido cada golpe, con lo que le quita al pirata y lo que cansa a Jackie, y la altura de cada murciélago. Y sus secretos: la energía de los enemigos crece hasta no caber en el byte que la guarda, así que el jefe de las fases 5 y 6 se muere nada más salir, en la 7, la 8 y la 9 no se tiene en pie, y en la 10 son los piratas los que caen muertos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hero-publicado</id>
     <title>H.E.R.O., desmontado: 256 salas y un minero</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:21:37+01:00</published>
     <updated>2026-12-24T02:21:37+01:00</updated>
     <summary type="text">La aventura de pachinko de HAL Laboratory de 1988 para MSX2, 128 KB rehechos byte a byte y comentados al 50,7 %. No hay física: todos los caminos están dibujados de antemano, y los clavos que se ven dicen la probabilidad de verdad. Están las siete salas, las quince máquinas y las 128 frases, con el truco 0 4 7 2 5 3 6 0 y un mensaje escondido que nadie podía leer.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/mobileplanet-publicado</id>
-    <title>Mobile Planet Stylus, desmontado: el planeta entero, y un jefe que no sale nunca</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MobilePlanetStylus-disassembly/"/>
-    <published>2026-12-24T02:17:17+01:00</published>
-    <updated>2026-12-24T02:17:17+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1986 para MSX, 32 KB rehechos byte a byte y comentados al 51,8 %. Las cuatro fases dibujadas enteras desde la ROM, cada enemigo con su GIF, y para qué sirven la energía y los cinco aparatos. Y sus secretos: 99 vidas con tres teclas, un jefe dibujado que no sale nunca, una demostración que se juega con basura y un fallo que pone mal el chip de sonido.</summary>
   </entry>
 </feed>
