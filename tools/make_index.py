@@ -3755,6 +3755,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="riverraid",
+        grupo="pony-canyon",
+        titulo="River Raid",
+        anio=1984,
+        repo="https://github.com/antxiko/RiverRaid-disassembly",
+        web="https://antxiko.github.io/RiverRaid-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Carol Shaw's river, drawn in full up to bridge 100: it is not stored, it is calculated, and it is always the same one. Plus <b>bridges that are worth nothing, wings that go through land and a score that hangs the game</b>.",
+            es="El r&iacute;o de Carol Shaw, dibujado entero hasta el puente 100: no est&aacute; guardado, se calcula, y es siempre el mismo. Y <b>puentes que no valen nada, alas que atraviesan la tierra y un marcador que cuelga el juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11193, i)} of code and {cif(5191, i)} of data "
+                          f"&middot; {cif(591, i)} routines &middot; commented "
+                          f"to <b>53.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11193, i)} de c&oacute;digo y {cif(5191, i)} de datos "
+                          f"&middot; {cif(591, i)} rutinas &middot; comentado "
+                          f"al <b>53,6 %</b>"),
+        ),
+        nota=dict(
+            en="The river, with every enemy that appears, matches the cartridge running: 200 stretches from each of the four starts, 0 rows of difference.",
+            es="El r&iacute;o, con cada enemigo que sale, coincide con el cartucho ejecutado: 200 tramos desde cada una de las cuatro salidas, 0 filas distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8870,6 +8902,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="riverraid-publicado", clave="riverraid",
+         clase="nuevo", fecha="2026-12-24T12:59:08+01:00",
+         enlace="https://antxiko.github.io/RiverRaid-disassembly/",
+         titulo=dict(en="River Raid, taken apart: the whole river up to bridge 100",
+                     es="River Raid, desmontado: el río entero hasta el puente 100"),
+         resumen=dict(
+             en="Activision's game by Carol Shaw on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 53.6%. The river is not stored in the cartridge: it comes out of 20 pieces of bank and three bytes of chance, and it is the same in every game. Here it is, in full up to bridge 100. And its secrets: bridges with no tank are worth nothing, only the centre of the plane crashes into the bank, and at 100,000,000 points the program stops for good.",
+             es="El juego de Carol Shaw para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 53,6 %. El río no está guardado en el cartucho: sale de 20 trozos de orilla y tres bytes de azar, y es el mismo en todas las partidas. Aquí está, entero hasta el puente 100. Y sus secretos: los puentes sin tanque no valen nada, contra la orilla solo choca el centro del avión, y a los 100.000.000 de puntos el programa se para para siempre.")),
     dict(id="backtothefuture-publicado", clave="backtothefuture",
          clase="nuevo", fecha="2026-12-24T12:54:52+01:00",
          enlace="https://antxiko.github.io/BackToTheFuture-disassembly/",

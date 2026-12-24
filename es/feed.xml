@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 198 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 199 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T12:54:52+01:00</updated>
+  <updated>2026-12-24T12:59:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/riverraid-publicado</id>
+    <title>River Raid, desmontado: el río entero hasta el puente 100</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiverRaid-disassembly/"/>
+    <published>2026-12-24T12:59:08+01:00</published>
+    <updated>2026-12-24T12:59:08+01:00</updated>
+    <summary type="text">El juego de Carol Shaw para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 53,6 %. El río no está guardado en el cartucho: sale de 20 trozos de orilla y tres bytes de azar, y es el mismo en todas las partidas. Aquí está, entero hasta el puente 100. Y sus secretos: los puentes sin tanque no valen nada, contra la orilla solo choca el centro del avión, y a los 100.000.000 de puntos el programa se para para siempre.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/backtothefuture-publicado</id>
     <title>Back to the Future, desmontado: un estornudo en la cabecera</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:49:16+01:00</published>
     <updated>2026-12-24T02:49:16+01:00</updated>
     <summary type="text">El disquete de HAL Laboratory de 1990 para MSX2, 720 KB rehechos sector a sector. Para meter Roller Ball en la RAM, HAL tuvo que desmontar la trampa que había puesto contra las copias, y parchear un fallo que en una ROM no se veía. En los sectores libres siguen tres arranques, un menú anterior con una quinta opción fantasma y un trozo del directorio del PC de HAL.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bullmighty-publicado</id>
-    <title>Bull and Mighty's Slim Chance, desmontado: una puerta que no se ve</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BullAndMighty-disassembly/"/>
-    <published>2026-12-24T02:37:55+01:00</published>
-    <updated>2026-12-24T02:37:55+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1986 para MSX, 32 KB rehechos byte a byte y comentados al 51,3 %. Los planos de las cinco fases, enteros, y diecinueve sonidos. Cada fase esconde una puerta invisible a una pantalla secreta; subirse a una lámpara del techo lleva a la fase siguiente, y tres teclas a la vez en el título dan 99 vidas.</summary>
   </entry>
 </feed>
