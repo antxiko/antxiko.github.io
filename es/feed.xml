@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 224 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 225 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T23:49:29+01:00</updated>
+  <updated>2026-12-25T00:10:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rocknbolt-publicado</id>
+    <title>Rock n' Bolt, desmontado: el sueldo que vuelve a cero</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RocknBolt-disassembly/"/>
+    <published>2026-12-25T00:10:20+01:00</published>
+    <updated>2026-12-25T00:10:20+01:00</updated>
+    <summary type="text">El juego de Activision de atornillar vigas en movimiento, editado en Japón por Pony Canyon, rehecho byte a byte. No hay niveles guardados: hay 20 plantas, que están todas, y cada edificio se sortea con ellas. Hemos mirado todas las combinaciones hasta el nivel 24 y ninguna deja al obrero sin camino al ascensor. Y sus secretos: el quinto tornillo de premio da una vida, el sueldo solo tiene dos cifras de dólares y da la vuelta en el nivel 79, y el juego sin reloj lleva uno, escondido, solo para cambiar de música.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/zoom909-publicado</id>
     <title>Zoom 909, desmontado: un millón de puntos por loco</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T16:35:00+01:00</published>
     <updated>2026-12-24T16:35:00+01:00</updated>
     <summary type="text">La cinta de Pony de 1984 para MSX, 43.808 bytes rehechos byte a byte, con las 724 líneas de BASIC explicadas y los 112 textos traducidos. Están las reglas exactas, con los datos de cada robot. Y sus secretos: destruimos a los nueve enemigos sin recibir un solo golpe, y a las dos horas el juego dijo «empate, sin rencores»; el mensaje de tu victoria está escrito y no puede salir; y por una letra equivocada los enemigos persiguen siempre al mismo robot, aunque ya esté destruido.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tantantanuki-publicado</id>
-    <title>Checkers in Tan Tan Tanuki, desmontado: las 16 palabras clave</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanTanTanuki-disassembly/"/>
-    <published>2026-12-24T16:01:05+01:00</published>
-    <updated>2026-12-24T16:01:05+01:00</updated>
-    <summary type="text">El cartucho de Pony Canyon de 1985 para MSX, con el título de una película de aquel año, 16 KB rehechos byte a byte y comentados al 50,5 %. Están las 16 fases, jugadas enteras, y sus palabras clave. Y sus secretos: pararse en un punto exacto con el botón apretado da la fase por pasada, a cambio de todos los puntos; en las fases 1 y 2 ese punto está dentro de una pared; y la última palabra, YATTA!, abre una fase 17.</summary>
   </entry>
 </feed>

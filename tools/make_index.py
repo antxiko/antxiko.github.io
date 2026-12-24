@@ -4583,6 +4583,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rocknbolt",
+        grupo="pony-canyon",
+        titulo="Rock n' Bolt",
+        anio=1985,
+        repo="https://github.com/antxiko/RocknBolt-disassembly",
+        web="https://antxiko.github.io/RocknBolt-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A worker who bolts down moving girders and gets paid for every bolt: the 20 floors all the buildings are drawn from. Plus <b>the bolt that gives you a life and the wages that go back to zero</b>.",
+            es="Un obrero que atornilla vigas en movimiento y cobra por cada tornillo: las 20 plantas con que se sortean todos los edificios. Y <b>el tornillo que da una vida y el sueldo que vuelve a cero</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10344, i)} of code and {cif(6040, i)} of data "
+                          f"&middot; {cif(565, i)} routines &middot; commented "
+                          f"to <b>50.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10344, i)} de c&oacute;digo y {cif(6040, i)} de datos "
+                          f"&middot; {cif(565, i)} rutinas &middot; comentado "
+                          f"al <b>50,1 %</b>"),
+        ),
+        nota=dict(
+            en="23 levels in a row played with the keys alone, without losing a life; 79 floors painted from the ROM and compared with the cartridge, 0 bytes of difference.",
+            es="23 niveles seguidos jugados solo con las teclas, sin perder una vida; 79 pisos pintados desde la ROM y comparados con el cartucho, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9698,6 +9730,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rocknbolt-publicado", clave="rocknbolt",
+         clase="nuevo", fecha="2026-12-25T00:10:20+01:00",
+         enlace="https://antxiko.github.io/RocknBolt-disassembly/",
+         titulo=dict(en="Rock n' Bolt, taken apart: the wages that go back to zero",
+                     es="Rock n' Bolt, desmontado: el sueldo que vuelve a cero"),
+         resumen=dict(
+             en="Activision's game about bolting down moving girders, published in Japan by Pony Canyon, rebuilt byte for byte. There are no stored levels: there are 20 floors, all of them here, and each building is drawn from them by lots. We checked every combination up to level 24 and none leaves the worker without a way to the lift. And its secrets: the fifth prize bolt gives you a life, the wages have only two digits of dollars and roll over at level 79, and the game without a clock has one, hidden, just to change the music.",
+             es="El juego de Activision de atornillar vigas en movimiento, editado en Japón por Pony Canyon, rehecho byte a byte. No hay niveles guardados: hay 20 plantas, que están todas, y cada edificio se sortea con ellas. Hemos mirado todas las combinaciones hasta el nivel 24 y ninguna deja al obrero sin camino al ascensor. Y sus secretos: el quinto tornillo de premio da una vida, el sueldo solo tiene dos cifras de dólares y da la vuelta en el nivel 79, y el juego sin reloj lleva uno, escondido, solo para cambiar de música.")),
     dict(id="zoom909-publicado", clave="zoom909",
          clase="nuevo", fecha="2026-12-24T23:49:29+01:00",
          enlace="https://antxiko.github.io/Zoom909-disassembly/",
