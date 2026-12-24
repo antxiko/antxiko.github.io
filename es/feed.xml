@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 191 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 192 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T09:56:54+01:00</updated>
+  <updated>2026-12-24T10:01:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/fruitpanic-publicado</id>
+    <title>Fruit Panic, desmontado: una fruta fantasma y un trozo de MSX-DOS</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FruitPanic-disassembly/"/>
+    <published>2026-12-24T10:01:47+01:00</published>
+    <updated>2026-12-24T10:01:47+01:00</updated>
+    <summary type="text">El juego de Makoto Ichinoseki de 1984 para Pony en MSX, 13.599 bytes rehechos byte a byte y comentados al 47,1 %, con sus dos programas en BASIC línea a línea. Están los diez planos, las fases de premio y las reglas que siguen los Nyanky. Y sus secretos: si se pone una bomba sobre una fruta, la fruta vuelve como fantasma; uno de los tres canales de sonido no se oye nunca; y la cinta de Philips que circula se regrabó con un trozo del MSX-DOS dentro.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/decathlon-publicado</id>
     <title>Decathlon, desmontado: diez pruebas y dos listones imposibles</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T00:37:22+01:00</published>
     <updated>2026-12-24T00:37:22+01:00</updated>
     <summary type="text">El pinball de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 47,8 %. La mesa de cuatro pantallas dibujada desde la ROM, cada diana con sus puntos y su GIF, y la física de la bola reproducida paso a paso. Y sus secretos: una trampa que estropea el programa si se copia a RAM, dos fallos en los rebotes y una tecla que calla la demostración.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/mrchin-publicado</id>
-    <title>Mr. Chin, desmontado: por qué compensa dejar caer un plato</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MrChin-disassembly/"/>
-    <published>2026-12-23T23:55:03+01:00</published>
-    <updated>2026-12-23T23:55:03+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 53,9 %. Cuánto aguanta cada plato, cómo crece un poste hasta el piso siguiente, las nueve rondas y once sonidos. Un plato que se cae y se caza vale 300 puntos, y con dos jugadores los mandos dependen de con qué se dio el primer disparo.</summary>
   </entry>
 </feed>

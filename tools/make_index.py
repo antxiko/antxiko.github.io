@@ -3531,6 +3531,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fruitpanic",
+        grupo="pony-canyon",
+        titulo="Fruit Panic",
+        anio=1984,
+        repo="https://github.com/antxiko/FruitPanic-disassembly",
+        web="https://antxiko.github.io/FruitPanic-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Six floors of fruit, two trampolines and four chasers, with the ten layouts, how the Nyankys think and the first stage played without a slip. Plus <b>a ghost fruit, and a piece of MSX-DOS that slipped onto the tape</b>.",
+            es="Seis pisos de fruta, dos camas el&aacute;sticas y cuatro perseguidores, con los diez planos, c&oacute;mo piensan los Nyanky y la primera fase jugada sin un fallo. Y <b>una fruta fantasma, y un trozo del MSX-DOS que se col&oacute; en la cinta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(13599, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7717, i)} of code and {cif(5882, i)} of data "
+                          f"&middot; {cif(397, i)} routines &middot; commented "
+                          f"to <b>47.1%</b> &middot; plus 123 lines of BASIC"),
+            es=lambda i: (f"{cif(13599, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7717, i)} de c&oacute;digo y {cif(5882, i)} de datos "
+                          f"&middot; {cif(397, i)} rutinas &middot; comentado "
+                          f"al <b>47,1 %</b> &middot; y 123 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="5,350 steps of five games and 18 screens drawn from the tape's data match the tape running, dot by dot; the games are played with the keys.",
+            es="5.350 pasos de cinco partidas y 18 pantallas dibujadas con los datos de la cinta coinciden punto por punto con la cinta ejecutada; las partidas est&aacute;n jugadas con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8646,6 +8678,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fruitpanic-publicado", clave="fruitpanic",
+         clase="nuevo", fecha="2026-12-24T10:01:47+01:00",
+         enlace="https://antxiko.github.io/FruitPanic-disassembly/",
+         titulo=dict(en="Fruit Panic, taken apart: a ghost fruit and a piece of MSX-DOS",
+                     es="Fruit Panic, desmontado: una fruta fantasma y un trozo de MSX-DOS"),
+         resumen=dict(
+             en="Makoto Ichinoseki's 1984 game for Pony on the MSX, 13,599 bytes rebuilt byte for byte and commented to 47.1%, with its two BASIC programs line by line. The ten layouts are here, the bonus stages and the rules the Nyankys follow. And its secrets: put a bomb on a fruit and the fruit comes back as a ghost, one of the three sound channels is never heard, and the Philips tape that goes round was recorded with a piece of MSX-DOS inside.",
+             es="El juego de Makoto Ichinoseki de 1984 para Pony en MSX, 13.599 bytes rehechos byte a byte y comentados al 47,1 %, con sus dos programas en BASIC línea a línea. Están los diez planos, las fases de premio y las reglas que siguen los Nyanky. Y sus secretos: si se pone una bomba sobre una fruta, la fruta vuelve como fantasma; uno de los tres canales de sonido no se oye nunca; y la cinta de Philips que circula se regrabó con un trozo del MSX-DOS dentro.")),
     dict(id="decathlon-publicado", clave="decathlon",
          clase="nuevo", fecha="2026-12-24T09:56:54+01:00",
          enlace="https://antxiko.github.io/Decathlon-disassembly/",
