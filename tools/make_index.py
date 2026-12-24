@@ -4327,6 +4327,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="policestory",
+        grupo="pony-canyon",
+        titulo="The Police Story",
+        anio=1985,
+        repo="https://github.com/antxiko/PoliceStory-disassembly",
+        web="https://antxiko.github.io/PoliceStory-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Jackie Chan, room by room: the six buildings, whole and with their plan, and the eleven enemies. Plus <b>four keyboard cheats, a building you cannot finish without an umbrella and a piece of the original program left inside</b>.",
+            es="Jackie Chan, sala a sala: los seis edificios, enteros y con su plano, y los once enemigos. Y <b>cuatro trampas de teclado, un edificio que no se puede acabar sin paraguas y un trozo del programa original que se qued&oacute; dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6407, i)} of code and {cif(26361, i)} of data "
+                          f"&middot; {cif(333, i)} routines &middot; commented "
+                          f"to <b>53.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6407, i)} de c&oacute;digo y {cif(26361, i)} de datos "
+                          f"&middot; {cif(333, i)} rutinas &middot; comentado "
+                          f"al <b>53,3 %</b>"),
+        ),
+        nota=dict(
+            en="The six buildings cleared with the keys, with every item: 24,654 screens painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
+            es="Los seis edificios pasados con las teclas y con todas las cosas: 24.654 pantallas pintadas desde la ROM y comparadas con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9442,6 +9474,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="policestory-publicado", clave="policestory",
+         clase="nuevo", fecha="2026-12-24T20:31:19+01:00",
+         enlace="https://antxiko.github.io/PoliceStory-disassembly/",
+         titulo=dict(en="The Police Story, taken apart: do not lose the umbrella",
+                     es="The Police Story, desmontado: no pierdas el paraguas"),
+         resumen=dict(
+             en="Pony's Jackie Chan game for the MSX, 32 KB rebuilt byte for byte and commented to 53.3%. The six buildings are here, whole and with a plan of every passage, and a game that clears them with the keys and picks up everything. And its secrets: CTRL with F1, F2 or F3 gives you all the items, more strength or an empty room; the sixth building cannot be finished without the umbrella; one of the enemies only appears one time in seven and runs away until he is alone; and a piece of the author's source code was left in the cartridge.",
+             es="El juego de Jackie Chan de Pony para MSX, 32 KB rehechos byte a byte y comentados al 53,3 %. Están los seis edificios, enteros y con un plano de cada paso, y una partida que los pasa con las teclas y lo coge todo. Y sus secretos: CTRL con F1, F2 o F3 da todas las cosas, más fuerza o una sala vacía; el sexto edificio no se puede acabar sin el paraguas; uno de los enemigos solo sale una de cada siete veces y huye hasta quedarse solo; y un trozo del programa del autor se quedó en el cartucho.")),
     dict(id="pitfall2-publicado", clave="pitfall2",
          clase="nuevo", fecha="2026-12-24T20:20:39+01:00",
          enlace="https://antxiko.github.io/Pitfall2-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 216 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 217 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T20:20:39+01:00</updated>
+  <updated>2026-12-24T20:31:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/policestory-publicado</id>
+    <title>The Police Story, desmontado: no pierdas el paraguas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliceStory-disassembly/"/>
+    <published>2026-12-24T20:31:19+01:00</published>
+    <updated>2026-12-24T20:31:19+01:00</updated>
+    <summary type="text">El juego de Jackie Chan de Pony para MSX, 32 KB rehechos byte a byte y comentados al 53,3 %. Están los seis edificios, enteros y con un plano de cada paso, y una partida que los pasa con las teclas y lo coge todo. Y sus secretos: CTRL con F1, F2 o F3 da todas las cosas, más fuerza o una sala vacía; el sexto edificio no se puede acabar sin el paraguas; uno de los enemigos solo sale una de cada siete veces y huye hasta quedarse solo; y un trozo del programa del autor se quedó en el cartucho.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/pitfall2-publicado</id>
     <title>Pitfall II, desmontado: la partida perfecta, 199.000 puntos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T12:54:52+01:00</published>
     <updated>2026-12-24T12:54:52+01:00</updated>
     <summary type="text">El cartucho de Pony Canyon de 1985 para MSX, 32 KB rehechos byte a byte y comentados al 51,6 %. Están las nueve calles enteras y el final, alcanzado jugando con las teclas. Y sus secretos: la pista del menú de rondas está dibujada en un cartel de la ronda 3; lo que suelta el de la gorra roja depende de cómo se le pise; y justo detrás de la cabecera alguien escribió, en japonés, «¡Achís! ¡Me he resfriado!».</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/pastfinder-publicado</id>
-    <title>Pastfinder, desmontado: seis rangos que nadie puede ver</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pastfinder-disassembly/"/>
-    <published>2026-12-24T11:45:05+01:00</published>
-    <updated>2026-12-24T11:45:05+01:00</updated>
-    <summary type="text">El juego de David Lubar para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,4 %. Está el mapa entero, con las veinte bases que esconde, y los 16 terrenos. Y sus secretos: al entregar 75 artefactos, la pantalla que debería enseñar el rango nuevo se llena de basura; el premio por visitar las bases no se paga nunca; y entre 50.000 y 70.000 puntos los sectores empiezan vacíos.</summary>
   </entry>
 </feed>
