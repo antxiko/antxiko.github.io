@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 204 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 205 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T14:29:30+01:00</updated>
+  <updated>2026-12-24T15:17:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/championsoccer-publicado</id>
+    <title>Champion Soccer, taken apart: the shot that always goes in</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionSoccer-disassembly/"/>
+    <published>2026-12-24T15:17:08+01:00</published>
+    <updated>2026-12-24T15:17:08+01:00</updated>
+    <summary type="text">Sega's football on the MSX, published by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole pitch is here, and a map of what the computer does at each point of it. And its secrets: from four spots on the right, the crossed shot goes in 40 times out of 40 at the hardest level; when the computer's goalkeeper errs in the two top levels it is always to the right; and at half time the teams change ends but the goalkeepers do not.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/championprowrestling-publicado</id>
     <title>Champion Pro Wrestling, taken apart: one hold is enough</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T08:33:17+01:00</published>
     <updated>2026-12-24T08:33:17+01:00</updated>
     <summary type="text">Pony's 1983 tape for the MSX, 18,693 bytes rebuilt byte for byte, with all 427 lines of BASIC explained and the 203 Japanese texts translated. The exact rules of the voyage are here, with the whole map and every ending. And its secrets: the game never changes, because one instruction resets chance on every start, and losing everything scores more than losing only the cargo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/amidakuji-publicado</id>
-    <title>Amida Kuji, taken apart: a chick, some cats and a lottery ladder</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AmidaKuji-disassembly/"/>
-    <published>2026-12-24T08:12:50+01:00</published>
-    <updated>2026-12-24T08:12:50+01:00</updated>
-    <summary type="text">Victor / JVC's early MSX cartridge, listed under Pony Canyon, 16 KB rebuilt byte for byte and commented to 41.5%. The BASIC program is here line by line, with the machine code that plays the game. And its secrets: an item switched off with three instructions that would not have worked anyway, a speed-up the game works out and never uses, and up to three extra cats turning up at once.</summary>
   </entry>
 </feed>

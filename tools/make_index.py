@@ -3947,6 +3947,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="championsoccer",
+        grupo="pony-canyon",
+        titulo="Champion Soccer",
+        anio=1985,
+        repo="https://github.com/antxiko/ChampionSoccer-disassembly",
+        web="https://antxiko.github.io/ChampionSoccer-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Football from above: the whole pitch, what the computer decides at each point of it and a match won at every level. Plus <b>a shot that always goes in at the hardest level, and goalkeepers who do not change ends</b>.",
+            es="F&uacute;tbol desde arriba: el campo entero, lo que decide el ordenador en cada punto y un partido ganado en cada nivel. Y <b>un tiro que entra siempre en el nivel m&aacute;s dif&iacute;cil, y porteros que no cambian de campo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6289, i)} of code and {cif(10095, i)} of data "
+                          f"&middot; {cif(485, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6289, i)} de c&oacute;digo y {cif(10095, i)} de datos "
+                          f"&middot; {cif(485, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="Four whole matches played with the keys, 60,693 frames painted from the ROM and compared with the cartridge running: 0 bytes of difference.",
+            es="Cuatro partidos enteros jugados con las teclas, 60.693 cuadros pintados desde la ROM y comparados con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9062,6 +9094,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="championsoccer-publicado", clave="championsoccer",
+         clase="nuevo", fecha="2026-12-24T15:17:08+01:00",
+         enlace="https://antxiko.github.io/ChampionSoccer-disassembly/",
+         titulo=dict(en="Champion Soccer, taken apart: the shot that always goes in",
+                     es="Champion Soccer, desmontado: el tiro que entra siempre"),
+         resumen=dict(
+             en="Sega's football on the MSX, published by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole pitch is here, and a map of what the computer does at each point of it. And its secrets: from four spots on the right, the crossed shot goes in 40 times out of 40 at the hardest level; when the computer's goalkeeper errs in the two top levels it is always to the right; and at half time the teams change ends but the goalkeepers do not.",
+             es="El fútbol de Sega en MSX, editado por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Está el campo entero, y un mapa de lo que hace el ordenador en cada punto. Y sus secretos: desde cuatro sitios de la derecha, el tiro cruzado entra 40 veces de 40 en el nivel más difícil; cuando el portero del ordenador se equivoca en los dos niveles altos, es siempre hacia la derecha; y en el descanso los equipos cambian de campo, pero los porteros no.")),
     dict(id="championprowrestling-publicado", clave="championprowrestling",
          clase="nuevo", fecha="2026-12-24T14:29:30+01:00",
          enlace="https://antxiko.github.io/ChampionProWrestling-disassembly/",

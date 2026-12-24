@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 204 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 205 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T14:29:30+01:00</updated>
+  <updated>2026-12-24T15:17:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/championsoccer-publicado</id>
+    <title>Champion Soccer, desmontado: el tiro que entra siempre</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionSoccer-disassembly/"/>
+    <published>2026-12-24T15:17:08+01:00</published>
+    <updated>2026-12-24T15:17:08+01:00</updated>
+    <summary type="text">El fútbol de Sega en MSX, editado por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Está el campo entero, y un mapa de lo que hace el ordenador en cada punto. Y sus secretos: desde cuatro sitios de la derecha, el tiro cruzado entra 40 veces de 40 en el nivel más difícil; cuando el portero del ordenador se equivoca en los dos niveles altos, es siempre hacia la derecha; y en el descanso los equipos cambian de campo, pero los porteros no.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/championprowrestling-publicado</id>
     <title>Champion Pro Wrestling, desmontado: con una llave basta</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T08:33:17+01:00</published>
     <updated>2026-12-24T08:33:17+01:00</updated>
     <summary type="text">La cinta de Pony de 1983 para MSX, 18.693 bytes rehechos byte a byte, con las 427 líneas de BASIC explicadas y los 203 textos traducidos del japonés. Están las reglas exactas del viaje, el mapa entero y todos los finales. Y sus secretos: la partida no cambia nunca, porque una instrucción devuelve el azar a su principio cada vez, y perderlo todo puntúa más que perder solo la carga.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/amidakuji-publicado</id>
-    <title>Amida Kuji, desmontado: un pollito, unos gatos y una escalera de sorteo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AmidaKuji-disassembly/"/>
-    <published>2026-12-24T08:12:50+01:00</published>
-    <updated>2026-12-24T08:12:50+01:00</updated>
-    <summary type="text">Un cartucho temprano de Victor / JVC para MSX, catalogado con Pony Canyon, 16 KB rehechos byte a byte y comentados al 41,5 %. El programa en BASIC está línea a línea, con el código máquina que lleva la partida. Y sus secretos: un objeto apagado con tres instrucciones que tampoco habría funcionado, una aceleración que el juego calcula y nunca usa, y hasta tres gatos de más que llegan de golpe.</summary>
   </entry>
 </feed>
