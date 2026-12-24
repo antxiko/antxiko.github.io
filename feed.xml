@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 199 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 200 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T12:59:08+01:00</updated>
+  <updated>2026-12-24T13:04:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zenji-publicado</id>
+    <title>Zenji, taken apart: a piece of Commodore 64 inside an MSX</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zenji-disassembly/"/>
+    <published>2026-12-24T13:04:44+01:00</published>
+    <updated>2026-12-24T13:04:44+01:00</updated>
+    <summary type="text">Matthew Hubbard's Activision game on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.1%. The 84 boards are here, all solvable. And its secrets: its first bytes carry the signature and part of the start-up code of a Commodore 64 cartridge; the game writes over its own program, which does nothing on a cartridge and hangs a copy in memory; and it only uses half of the places for boards 3 and 4, because some of the others could not be finished.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/riverraid-publicado</id>
     <title>River Raid, taken apart: the whole river up to bridge 100</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:53:32+01:00</published>
     <updated>2026-12-24T02:53:32+01:00</updated>
     <summary type="text">HAL Laboratory's 1990 disk for the MSX2, 720 KB rebuilt byte for byte and commented to 69.7%. What had to be changed in Tetsuman, Hole in One, Dunk Shot and Eggerland Mystery to run without the cartridge: 48 bytes, each with its reason. And its secrets: a key that hangs it, a menu shared with a Namcot disk, an earlier version of itself as an MSX-DOS program and why saving two files on it would stop it from starting.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/halgamecollection2-publicado</id>
-    <title>Hal Game Collection Vol. 2, taken apart: HAL against its own copy trap</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HalGameCollection2-disassembly/"/>
-    <published>2026-12-24T02:49:16+01:00</published>
-    <updated>2026-12-24T02:49:16+01:00</updated>
-    <summary type="text">HAL Laboratory's 1990 disk for the MSX2, 720 KB rebuilt sector by sector. To put Roller Ball in RAM, HAL had to take apart the trap it had set against copies, and patch a bug that could not be seen in a ROM. The free sectors still hold three start-up programs, an earlier menu with a phantom fifth option and a piece of the directory of HAL's PC.</summary>
   </entry>
 </feed>

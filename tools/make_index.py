@@ -3787,6 +3787,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zenji",
+        grupo="pony-canyon",
+        titulo="Zenji",
+        anio=1984,
+        repo="https://github.com/antxiko/Zenji-disassembly",
+        web="https://antxiko.github.io/Zenji-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A maze of spinning pieces that has to be turned green: the 84 boards, all solvable, cut from a strip of 132 bytes. Plus <b>a piece of Commodore 64 inside an MSX cartridge, and a trap for copies</b>.",
+            es="Un laberinto de piezas giratorias que hay que poner verde: los 84 tableros, todos con soluci&oacute;n, recortados de una tira de 132 bytes. Y <b>un trozo de Commodore 64 dentro de un cartucho de MSX, y una trampa para las copias</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8741, i)} of code and {cif(7643, i)} of data "
+                          f"&middot; {cif(518, i)} routines &middot; commented "
+                          f"to <b>51.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8741, i)} de c&oacute;digo y {cif(7643, i)} de datos "
+                          f"&middot; {cif(518, i)} rutinas &middot; comentado "
+                          f"al <b>51,1 %</b>"),
+        ),
+        nota=dict(
+            en="The 84 boards, drawn from the ROM, match the cartridge running: 0 cells and 0 bytes of video memory of difference.",
+            es="Los 84 tableros, dibujados desde la ROM, coinciden con el cartucho ejecutado: 0 casillas y 0 bytes de memoria de v&iacute;deo distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8902,6 +8934,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zenji-publicado", clave="zenji",
+         clase="nuevo", fecha="2026-12-24T13:04:44+01:00",
+         enlace="https://antxiko.github.io/Zenji-disassembly/",
+         titulo=dict(en="Zenji, taken apart: a piece of Commodore 64 inside an MSX",
+                     es="Zenji, desmontado: un trozo de Commodore 64 dentro de un MSX"),
+         resumen=dict(
+             en="Matthew Hubbard's Activision game on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.1%. The 84 boards are here, all solvable. And its secrets: its first bytes carry the signature and part of the start-up code of a Commodore 64 cartridge; the game writes over its own program, which does nothing on a cartridge and hangs a copy in memory; and it only uses half of the places for boards 3 and 4, because some of the others could not be finished.",
+             es="El juego de Matthew Hubbard para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,1 %. Están los 84 tableros, todos con solución. Y sus secretos: sus primeros bytes llevan la firma y parte del arranque de un cartucho de Commodore 64; el juego escribe en su propio programa, lo que en un cartucho no hace nada y a una copia en memoria la cuelga; y en los tableros 3 y 4 solo usa la mitad de los sitios, porque algunos de los otros no se podrían acabar.")),
     dict(id="riverraid-publicado", clave="riverraid",
          clase="nuevo", fecha="2026-12-24T12:59:08+01:00",
          enlace="https://antxiko.github.io/RiverRaid-disassembly/",
