@@ -3819,6 +3819,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bankpanic",
+        grupo="pony-canyon",
+        titulo="Bank Panic",
+        anio=1985,
+        repo="https://github.com/antxiko/BankPanic-disassembly",
+        web="https://antxiko.github.io/BankPanic-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Twelve doors with a customer or a robber behind them: everybody who can open, with what they do and are worth. Plus <b>a girl hidden in a wanted poster, two extra lives that do not exist and a customer who never comes</b>.",
+            es="Doce puertas con un cliente o un atracador detr&aacute;s: toda la gente que puede abrir, con lo que hace y lo que vale. Y <b>una chica escondida en un cartel de &laquo;se busca&raquo;, dos vidas extra que no existen y una clienta que no viene nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11841, i)} of code and {cif(20927, i)} of data "
+                          f"&middot; {cif(833, i)} routines &middot; commented "
+                          f"to <b>47.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11841, i)} de c&oacute;digo y {cif(20927, i)} de datos "
+                          f"&middot; {cif(833, i)} rutinas &middot; comentado "
+                          f"al <b>47,3 %</b>"),
+        ),
+        nota=dict(
+            en="138,505 frames of games played with the keys, painted from the ROM and compared with the cartridge running: 0 bytes of difference.",
+            es="138.505 cuadros de partidas jugadas con las teclas, pintados desde la ROM y comparados con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8934,6 +8966,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bankpanic-publicado", clave="bankpanic",
+         clase="nuevo", fecha="2026-12-24T13:45:29+01:00",
+         enlace="https://antxiko.github.io/BankPanic-disassembly/",
+         titulo=dict(en="Bank Panic, taken apart: the girl in the wanted poster",
+                     es="Bank Panic, desmontado: la chica del cartel de «se busca»"),
+         resumen=dict(
+             en="Sega's bank on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 47.3%. Everybody who can open a door is here. And its secrets: if your shooting average equals the number of the door, the poster of the thief shows a girl on the beach; the extra lives at 1,500,000 and 2,000,000 points are announced on screen, but the program never gives them; and one of the customers on the list can never come out.",
+             es="El banco de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 47,3 %. Está toda la gente que puede abrir una puerta. Y sus secretos: si la media de disparo coincide con el número de la puerta, en el cartel del ladrón sale una chica en la playa; las vidas de 1.500.000 y 2.000.000 de puntos se anuncian en pantalla, pero el programa no las da nunca; y una de las clientas de la lista no puede salir jamás.")),
     dict(id="zenji-publicado", clave="zenji",
          clase="nuevo", fecha="2026-12-24T13:04:44+01:00",
          enlace="https://antxiko.github.io/Zenji-disassembly/",

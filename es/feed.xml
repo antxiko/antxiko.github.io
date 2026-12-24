@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 200 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 201 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T13:04:44+01:00</updated>
+  <updated>2026-12-24T13:45:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/bankpanic-publicado</id>
+    <title>Bank Panic, desmontado: la chica del cartel de «se busca»</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BankPanic-disassembly/"/>
+    <published>2026-12-24T13:45:29+01:00</published>
+    <updated>2026-12-24T13:45:29+01:00</updated>
+    <summary type="text">El banco de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 47,3 %. Está toda la gente que puede abrir una puerta. Y sus secretos: si la media de disparo coincide con el número de la puerta, en el cartel del ladrón sale una chica en la playa; las vidas de 1.500.000 y 2.000.000 de puntos se anuncian en pantalla, pero el programa no las da nunca; y una de las clientas de la lista no puede salir jamás.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/zenji-publicado</id>
     <title>Zenji, desmontado: un trozo de Commodore 64 dentro de un MSX</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T06:56:51+01:00</published>
     <updated>2026-12-24T06:56:51+01:00</updated>
     <summary type="text">Una corrección: en los mapas de los hoyos, 0xE9 es el tee, y 0xD9, 0xDD y 0xE3 son el green, que es el que dice el par. Así que cada hoyo se juega de abajo arriba, igual que se recorre el campo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/halcollection1-publicado</id>
-    <title>Hal Game Collection Vol. 1, desmontado: cuatro cartuchos en un disquete, y lo que quedó dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HalGameCollection1-disassembly/"/>
-    <published>2026-12-24T02:53:32+01:00</published>
-    <updated>2026-12-24T02:53:32+01:00</updated>
-    <summary type="text">El disquete de HAL Laboratory de 1990 para MSX2, 720 KB rehechos byte a byte y comentados al 69,7 %. Lo que hubo que cambiar en Tetsuman, Hole in One, Dunk Shot y Eggerland Mystery para que corrieran sin el cartucho: 48 bytes, cada uno con su porqué. Y sus secretos: una tecla que lo cuelga, un menú compartido con un disquete de Namcot, una versión anterior de sí mismo como programa de MSX-DOS y por qué guardar dos ficheros en él haría que dejara de arrancar.</summary>
   </entry>
 </feed>
