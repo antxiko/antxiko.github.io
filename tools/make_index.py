@@ -5417,6 +5417,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="holeinoneext",
+        grupo="hal",
+        titulo="Hole in One Extension Course",
+        anio=1985,
+        repo="https://github.com/antxiko/HoleInOneExtensionCourse-disassembly",
+        web="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; tape, two sides",
+            es="HAL Laboratory &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A tape for the golf cartridge: an editor for drawing your own courses, and three made with it. How it works, the 54 "
+               "holes drawn from the tape and a new one, drawn with its keys and played on the cartridge. Plus <b>HAL spelled out in "
+               "trees, a skull and a bug that resets the MSX</b>.",
+            es="Una cinta para el cartucho de golf: un editor para dibujar tus propios campos y tres hechos con &eacute;l. C&oacute;mo "
+               "se maneja, los 54 hoyos dibujados desde la cinta y uno nuevo, dibujado con sus teclas y jugado en el cartucho. Y "
+               "<b>HAL escrito con &aacute;rboles, una calavera y un fallo que reinicia el MSX</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(29855, i)} bytes in seven files &middot; <b>0</b> unexplained "
+                          f"&middot; both sides come back <b>byte for byte</b> &middot; "
+                          f"{cif(8655, i)} of code and {cif(21200, i)} of data "
+                          f"&middot; {cif(596, i)} routines &middot; the editor commented "
+                          f"to <b>51.0%</b>"),
+            es=lambda i: (f"{cif(29855, i)} bytes en siete ficheros &middot; <b>0</b> sin explicar "
+                          f"&middot; las dos caras salen <b>byte a byte</b> &middot; "
+                          f"{cif(8655, i)} de c&oacute;digo y {cif(21200, i)} de datos "
+                          f"&middot; {cif(596, i)} rutinas &middot; el editor, comentado "
+                          f"al <b>51,0 %</b>"),
+        ),
+        nota=dict(
+            en="The holes drawn from the tape match, pixel by pixel, the ones the editor paints in our own emulator, and the bugs were "
+               "caused on purpose. The disk part has only been read.",
+            es="Los hoyos dibujados desde la cinta coinciden punto por punto con los que pinta el editor en nuestro propio emulador, y "
+               "los fallos est&aacute;n provocados a prop&oacute;sito. La parte del disco solo est&aacute; le&iacute;da.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8175,6 +8213,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="holeinoneext-publicado", clave="holeinoneext",
+         clase="nuevo", fecha="2026-12-24T01:31:08+01:00",
+         enlace="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/",
+         titulo=dict(en="Hole in One Extension Course, taken apart: draw your own golf course",
+                     es="Hole in One Extension Course, desmontado: dibuja tu propio campo de golf"),
+         resumen=dict(
+             en="HAL Laboratory's 1985 tape for the Hole in One cartridge, both sides rebuilt byte for byte. How the course editor "
+                "works, with a hole drawn, tried, saved and played on the cartridge, and the 54 holes of its three courses. And its "
+                "secrets: a hole with HAL spelled out in trees, another shaped like a skull, and an instruction missing from the "
+                "courses you save, which can reset the MSX when you load them.",
+             es="La cinta de HAL Laboratory de 1985 para el cartucho Hole in One, con las dos caras rehechas byte a byte. Cómo se "
+                "maneja el editor de campos, con un hoyo dibujado, probado, grabado y jugado en el cartucho, y los 54 hoyos de sus tres "
+                "campos. Y sus secretos: un hoyo con HAL escrito con árboles, otro con forma de calavera, y una instrucción que "
+                "falta en los campos que grabas y puede reiniciar el MSX al cargarlos.")),
     dict(id="tetsuman-publicado", clave="tetsuman",
          clase="nuevo", fecha="2026-12-24T01:24:28+01:00",
          enlace="https://antxiko.github.io/Tetsuman-disassembly/",

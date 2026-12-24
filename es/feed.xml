@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 177 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 178 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T01:24:28+01:00</updated>
+  <updated>2026-12-24T01:31:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/holeinoneext-publicado</id>
+    <title>Hole in One Extension Course, desmontado: dibuja tu propio campo de golf</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/"/>
+    <published>2026-12-24T01:31:08+01:00</published>
+    <updated>2026-12-24T01:31:08+01:00</updated>
+    <summary type="text">La cinta de HAL Laboratory de 1985 para el cartucho Hole in One, con las dos caras rehechas byte a byte. Cómo se maneja el editor de campos, con un hoyo dibujado, probado, grabado y jugado en el cartucho, y los 54 hoyos de sus tres campos. Y sus secretos: un hoyo con HAL escrito con árboles, otro con forma de calavera, y una instrucción que falta en los campos que grabas y puede reiniciar el MSX al cargarlos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tetsuman-publicado</id>
     <title>Tetsuman, desmontado: cuando falla un contrario, pagas tú</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T13:25:03+01:00</published>
     <updated>2026-12-23T13:25:03+01:00</updated>
     <summary type="text">El disquete de Namcot de 1990 con seis juegos de MSX, 720 KB rehechos byte a byte y comentados al 71,8 %. Con la N pulsada al arrancar, cada juego recupera su música. Su Mappy suena más fuerte que el cartucho, pero por un descuido se queda zumbando cuando debería callarse, y su Galaxian ya no escribe encima de un registro del MSX. Además, todo el texto japonés de la portada, traducido, y un trozo del programa de PC-98 que formateó el disco.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/shm-publicado</id>
-    <title>SHM, desmontado: golpes de regalo contra los jefes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SHM-disassembly/"/>
-    <published>2026-12-23T12:16:57+01:00</published>
-    <updated>2026-12-23T12:16:57+01:00</updated>
-    <summary type="text">El juego de naves en perspectiva de Namcot de 1989 que viene en el Disk NG 2 para MSX, 34 KB rehechos byte a byte y comentados al 47,2 %. Las seis fases dibujadas desde sus guiones, los 17 enemigos en movimiento, tres jefes, diez armas y quince sonidos. Y sus secretos: un byte que hace intocable a la nave, un bucle que se desboca y da golpes de regalo al jefe, un arma que mejora con solo abrir una ventana y un enemigo dibujado que nunca se usó.</summary>
   </entry>
 </feed>
