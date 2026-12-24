@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 217 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 218 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T20:53:03+01:00</updated>
+  <updated>2026-12-24T21:10:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/protector-publicado</id>
+    <title>The Protector, desmontado: el programa original que se quedó dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Protector-disassembly/"/>
+    <published>2026-12-24T21:10:41+01:00</published>
+    <updated>2026-12-24T21:10:41+01:00</updated>
+    <summary type="text">El otro juego de Jackie Chan de Pony para MSX, 16 KB rehechos byte a byte y comentados al 51,0 %. Están las 16 escenas, dibujadas y jugadas. Y un hallazgo: cinco trozos del texto que escribió el autor, uno de 18 líneas, que ensamblado da exactamente los 47 bytes del programa. Gracias a él sabemos cómo llamaba el autor a la energía, a la posición del jugador o a la rutina que pinta una escena. Y sus secretos: la O y la T juntas pasan de escena, un bulto roto en el aire puede esconder 10.000 puntos, y un puñetazo en el borde de la pantalla para a todos los enemigos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/finaljustice-rom-original</id>
     <title>Final Justice, ahora sobre la ROM original</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T13:04:44+01:00</published>
     <updated>2026-12-24T13:04:44+01:00</updated>
     <summary type="text">El juego de Matthew Hubbard para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,1 %. Están los 84 tableros, todos con solución. Y sus secretos: sus primeros bytes llevan la firma y parte del arranque de un cartucho de Commodore 64; el juego escribe en su propio programa, lo que en un cartucho no hace nada y a una copia en memoria la cuelga; y en los tableros 3 y 4 solo usa la mitad de los sitios, porque algunos de los otros no se podrían acabar.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/riverraid-publicado</id>
-    <title>River Raid, desmontado: el río entero hasta el puente 100</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiverRaid-disassembly/"/>
-    <published>2026-12-24T12:59:08+01:00</published>
-    <updated>2026-12-24T12:59:08+01:00</updated>
-    <summary type="text">El juego de Carol Shaw para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 53,6 %. El río no está guardado en el cartucho: sale de 20 trozos de orilla y tres bytes de azar, y es el mismo en todas las partidas. Aquí está, entero hasta el puente 100. Y sus secretos: los puentes sin tanque no valen nada, contra la orilla solo choca el centro del avión, y a los 100.000.000 de puntos el programa se para para siempre.</summary>
   </entry>
 </feed>

@@ -4359,6 +4359,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="protector",
+        grupo="pony-canyon",
+        titulo="The Protector",
+        anio=1985,
+        repo="https://github.com/antxiko/Protector-disassembly",
+        web="https://antxiko.github.io/Protector-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Jackie Chan across three floors: the 16 scenes, played, and <b>18 lines of the original program, just as the author wrote them, found inside the cartridge</b>. Plus <b>two letters that skip a scene and a way to stop every enemy</b>.",
+            es="Jackie Chan en tres pisos: las 16 escenas, jugadas, y <b>18 l&iacute;neas del programa original, tal como las escribi&oacute; el autor, encontradas dentro del cartucho</b>. Y <b>dos letras que pasan de escena y una manera de parar a todos los enemigos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6101, i)} of code and {cif(10283, i)} of data "
+                          f"&middot; {cif(319, i)} routines &middot; commented "
+                          f"to <b>51.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6101, i)} de c&oacute;digo y {cif(10283, i)} de datos "
+                          f"&middot; {cif(319, i)} rutinas &middot; comentado "
+                          f"al <b>51,0 %</b>"),
+        ),
+        nota=dict(
+            en="34 scenes in a row played with the keys without losing a life; in each turn, the 16 KB of video memory the same as those worked out from the ROM.",
+            es="34 escenas seguidas jugadas con las teclas sin perder una vida; en cada vuelta, los 16 KB de memoria de v&iacute;deo iguales a los calculados desde la ROM.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9474,6 +9506,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="protector-publicado", clave="protector",
+         clase="nuevo", fecha="2026-12-24T21:10:41+01:00",
+         enlace="https://antxiko.github.io/Protector-disassembly/",
+         titulo=dict(en="The Protector, taken apart: the source code left inside",
+                     es="The Protector, desmontado: el programa original que se quedó dentro"),
+         resumen=dict(
+             en="Pony's other Jackie Chan game for the MSX, 16 KB rebuilt byte for byte and commented to 51.0%. The 16 scenes are here, drawn and played. And a find: five pieces of the text the author wrote, one of them 18 lines long, which assembled gives exactly the 47 bytes of the program. Thanks to it we know what the author called the strength, the player's position or the routine that paints a scene. And its secrets: O and T together skip to the next scene, a bundle broken in mid-air can hide 10,000 points, and a punch at the edge of the screen stops every enemy.",
+             es="El otro juego de Jackie Chan de Pony para MSX, 16 KB rehechos byte a byte y comentados al 51,0 %. Están las 16 escenas, dibujadas y jugadas. Y un hallazgo: cinco trozos del texto que escribió el autor, uno de 18 líneas, que ensamblado da exactamente los 47 bytes del programa. Gracias a él sabemos cómo llamaba el autor a la energía, a la posición del jugador o a la rutina que pinta una escena. Y sus secretos: la O y la T juntas pasan de escena, un bulto roto en el aire puede esconder 10.000 puntos, y un puñetazo en el borde de la pantalla para a todos los enemigos.")),
     dict(id="finaljustice-rom-original", clave="finaljustice",
          clase="actualiza", fecha="2026-12-24T20:53:03+01:00",
          enlace="https://antxiko.github.io/FinalJustice-disassembly/",
