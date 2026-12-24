@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 201 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 202 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T13:45:29+01:00</updated>
+  <updated>2026-12-24T13:56:01+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/challengederby-publicado</id>
+    <title>Challenge Derby, desmontado: la apuesta que devuelve más del doble</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChallengeDerby-disassembly/"/>
+    <published>2026-12-24T13:56:01+01:00</published>
+    <updated>2026-12-24T13:56:01+01:00</updated>
+    <summary type="text">El juego de carreras de caballos de Pony Canyon para MSX, 32 KB rehechos byte a byte y comentados al 47,3 %. Está todo lo que decide una carrera, medido en miles de ellas. Y sus secretos: apostar siempre a los dos favoritos devuelve 241 yenes por cada 100; los caballos SENKOU ganan más de lo que deberían porque el programa compara dos cosas que no tienen que ver; y de vez en cuando se cobra lo de otra carrera.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/bankpanic-publicado</id>
     <title>Bank Panic, desmontado: la chica del cartel de «se busca»</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T06:57:51+01:00</published>
     <updated>2026-12-24T06:57:51+01:00</updated>
     <summary type="text">Un fallo que el cartucho esconde: al mover los flippers se escribe encima de sus propios dibujos. En la ROM esa escritura se pierde; en la RAM acaban estropeados, y HAL tuvo que poner un parche en su disquete de 1990.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/holeinone-tee-green</id>
-    <title>Hole in One: el tee y el green estaban cambiados</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOne-disassembly/CURIOSITIES.html"/>
-    <published>2026-12-24T06:56:51+01:00</published>
-    <updated>2026-12-24T06:56:51+01:00</updated>
-    <summary type="text">Una corrección: en los mapas de los hoyos, 0xE9 es el tee, y 0xD9, 0xDD y 0xE3 son el green, que es el que dice el par. Así que cada hoyo se juega de abajo arriba, igual que se recorre el campo.</summary>
   </entry>
 </feed>

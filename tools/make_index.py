@@ -3851,6 +3851,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="challengederby",
+        grupo="pony-canyon",
+        titulo="Challenge Derby",
+        anio=1985,
+        repo="https://github.com/antxiko/ChallengeDerby-disassembly",
+        web="https://antxiko.github.io/ChallengeDerby-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Horse races with betting: how each one is decided, with the facts the game does not show, measured in thousands of races. Plus <b>a bet that returns more than double, a style that wins by mistake and payouts that are not the ones announced</b>.",
+            es="Carreras de caballos con apuestas: c&oacute;mo se decide cada una, con los datos que el juego no ense&ntilde;a y medido en miles de carreras. Y <b>una apuesta que devuelve m&aacute;s del doble, un estilo que gana por un error y cobros que no son los anunciados</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10474, i)} of code and {cif(22294, i)} of data "
+                          f"&middot; {cif(572, i)} routines &middot; commented "
+                          f"to <b>47.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10474, i)} de c&oacute;digo y {cif(22294, i)} de datos "
+                          f"&middot; {cif(572, i)} rutinas &middot; comentado "
+                          f"al <b>47,3 %</b>"),
+        ),
+        nota=dict(
+            en="Our program calculates the finish of a race from the cartridge's memory when the gates open: 16 races out of 16 exactly right.",
+            es="Nuestro programa calcula la llegada de una carrera con la memoria del cartucho al abrirse los cajones: 16 carreras de 16, exactas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8966,6 +8998,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="challengederby-publicado", clave="challengederby",
+         clase="nuevo", fecha="2026-12-24T13:56:01+01:00",
+         enlace="https://antxiko.github.io/ChallengeDerby-disassembly/",
+         titulo=dict(en="Challenge Derby, taken apart: the bet that pays more than double",
+                     es="Challenge Derby, desmontado: la apuesta que devuelve más del doble"),
+         resumen=dict(
+             en="Pony Canyon's horse racing game for the MSX, 32 KB rebuilt byte for byte and commented to 47.3%. How each race is decided is all here, measured in thousands of them. And its secrets: always betting on the two favourites returns 241 yen for every 100; the SENKOU horses win more than they should because the program compares two things that have nothing to do with each other; and now and then the payout is that of another race.",
+             es="El juego de carreras de caballos de Pony Canyon para MSX, 32 KB rehechos byte a byte y comentados al 47,3 %. Está todo lo que decide una carrera, medido en miles de ellas. Y sus secretos: apostar siempre a los dos favoritos devuelve 241 yenes por cada 100; los caballos SENKOU ganan más de lo que deberían porque el programa compara dos cosas que no tienen que ver; y de vez en cuando se cobra lo de otra carrera.")),
     dict(id="bankpanic-publicado", clave="bankpanic",
          clase="nuevo", fecha="2026-12-24T13:45:29+01:00",
          enlace="https://antxiko.github.io/BankPanic-disassembly/",

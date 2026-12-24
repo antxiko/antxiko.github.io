@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 201 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 202 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T13:45:29+01:00</updated>
+  <updated>2026-12-24T13:56:01+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/challengederby-publicado</id>
+    <title>Challenge Derby, taken apart: the bet that pays more than double</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChallengeDerby-disassembly/"/>
+    <published>2026-12-24T13:56:01+01:00</published>
+    <updated>2026-12-24T13:56:01+01:00</updated>
+    <summary type="text">Pony Canyon's horse racing game for the MSX, 32 KB rebuilt byte for byte and commented to 47.3%. How each race is decided is all here, measured in thousands of them. And its secrets: always betting on the two favourites returns 241 yen for every 100; the SENKOU horses win more than they should because the program compares two things that have nothing to do with each other; and now and then the payout is that of another race.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/bankpanic-publicado</id>
     <title>Bank Panic, taken apart: the girl in the wanted poster</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T06:57:51+01:00</published>
     <updated>2026-12-24T06:57:51+01:00</updated>
     <summary type="text">A bug the cartridge hides: moving the flippers writes over their own drawings. In ROM the write is lost; in RAM they end up spoiled, and HAL had to patch it for its 1990 disk.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/holeinone-tee-green</id>
-    <title>Hole in One: the tee and the green were swapped</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOne-disassembly/CURIOSITIES.html"/>
-    <published>2026-12-24T06:56:51+01:00</published>
-    <updated>2026-12-24T06:56:51+01:00</updated>
-    <summary type="text">A correction: in the hole maps 0xE9 is the tee, and 0xD9, 0xDD and 0xE3 are the green, which is what states the par. So every hole is played from bottom to top, the same way the course is walked.</summary>
   </entry>
 </feed>
