@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 202 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 203 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T13:56:01+01:00</updated>
+  <updated>2026-12-24T14:15:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/championboxing-publicado</id>
+    <title>Champion Boxing, taken apart: the sure draw</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionBoxing-disassembly/"/>
+    <published>2026-12-24T14:15:44+01:00</published>
+    <updated>2026-12-24T14:15:44+01:00</updated>
+    <summary type="text">Sega's boxing game on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.1%. What each punch takes away is here, and how the rival decides, which learns to guard while it fights. And its secrets: keep your guard at the height of the other's and no punch gets through, 80 points each at any level; the player's routine is missing one instruction, so a punch thrown from the far corner can freeze you; and only a K.O. brings out the penguin.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/challengederby-publicado</id>
     <title>Challenge Derby, taken apart: the bet that pays more than double</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T07:05:06+01:00</published>
     <updated>2026-12-24T07:05:06+01:00</updated>
     <summary type="text">A correction: the tee and the green were swapped here too. The flag is placed in one of nine spots on the green every time you play, and the ball always starts from the same place.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rollerball-flippers</id>
-    <title>Roller Ball: the flippers that write over themselves</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RollerBall-disassembly/SECRETS-AND-BUGS.html"/>
-    <published>2026-12-24T06:57:51+01:00</published>
-    <updated>2026-12-24T06:57:51+01:00</updated>
-    <summary type="text">A bug the cartridge hides: moving the flippers writes over their own drawings. In ROM the write is lost; in RAM they end up spoiled, and HAL had to patch it for its 1990 disk.</summary>
   </entry>
 </feed>

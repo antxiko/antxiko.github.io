@@ -3883,6 +3883,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="championboxing",
+        grupo="pony-canyon",
+        titulo="Champion Boxing",
+        anio=1985,
+        repo="https://github.com/antxiko/ChampionBoxing-disassembly",
+        web="https://antxiko.github.io/ChampionBoxing-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="What each punch takes away, level by level, and how the rival decides, which learns to guard as it fights. Plus <b>a sure draw, a missing instruction and a penguin for whoever wins by K.O.</b>",
+            es="Lo que quita cada golpe, nivel a nivel, y c&oacute;mo decide el rival, que aprende a cubrirse mientras pelea. Y <b>un empate seguro, una instrucci&oacute;n que falta y un ping&uuml;ino para quien gane por K.O.</b>",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9589, i)} of code and {cif(23179, i)} of data "
+                          f"&middot; {cif(494, i)} routines &middot; commented "
+                          f"to <b>50.1%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9589, i)} de c&oacute;digo y {cif(23179, i)} de datos "
+                          f"&middot; {cif(494, i)} rutinas &middot; comentado "
+                          f"al <b>50,1 %</b>"),
+        ),
+        nota=dict(
+            en="14 bouts played with the keys, 231,751 frames painted from the ROM and compared with the cartridge running: 0 bytes of difference.",
+            es="14 combates jugados con las teclas, 231.751 cuadros pintados desde la ROM y comparados con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8998,6 +9030,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="championboxing-publicado", clave="championboxing",
+         clase="nuevo", fecha="2026-12-24T14:15:44+01:00",
+         enlace="https://antxiko.github.io/ChampionBoxing-disassembly/",
+         titulo=dict(en="Champion Boxing, taken apart: the sure draw",
+                     es="Champion Boxing, desmontado: el empate seguro"),
+         resumen=dict(
+             en="Sega's boxing game on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.1%. What each punch takes away is here, and how the rival decides, which learns to guard while it fights. And its secrets: keep your guard at the height of the other's and no punch gets through, 80 points each at any level; the player's routine is missing one instruction, so a punch thrown from the far corner can freeze you; and only a K.O. brings out the penguin.",
+             es="El boxeo de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,1 %. Está lo que quita cada golpe, y cómo decide el rival, que aprende a cubrirse mientras pelea. Y sus secretos: con la guardia a la altura de la del otro no entra ningún golpe, 80 puntos iguales en cualquier nivel; a la rutina del jugador le falta una instrucción, y un golpe lanzado desde la otra punta puede dejarte clavado; y solo el K.O. saca al pingüino.")),
     dict(id="challengederby-publicado", clave="challengederby",
          clase="nuevo", fecha="2026-12-24T13:56:01+01:00",
          enlace="https://antxiko.github.io/ChallengeDerby-disassembly/",
