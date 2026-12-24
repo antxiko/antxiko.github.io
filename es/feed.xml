@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 187 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 188 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T08:57:09+01:00</updated>
+  <updated>2026-12-24T09:10:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/grandnational-publicado</id>
+    <title>Champions - Grand National, desmontado: 30 saltos y un aviso para quien copie</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionsGrandNational-disassembly/"/>
+    <published>2026-12-24T09:10:29+01:00</published>
+    <updated>2026-12-24T09:10:29+01:00</updated>
+    <summary type="text">La carrera de caballos de Pony de 1984 para MSX, 23.264 bytes de juego rehechos byte a byte y comentados al 48,0 %. Está el recorrido entero, desde dónde se salta cada obstáculo, todas las curvas y una carrera sin un solo fallo. Y sus secretos: un mensaje en katakana que dice que no se copie el programa, un obstáculo de 2.000 puntos que se quedó fuera del recorrido, y un caballo caído que puede convertirse en poste.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/chiemihori-publicado</id>
     <title>Chiemi Hori Strawberry Puzzle, desmontado: 16 piezas y una tortuga</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T23:03:40+01:00</published>
     <updated>2026-12-23T23:03:40+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 53,7 %. Un cuervo visita las 47 provincias de Japón, y hay que saber dónde están. Aquí van las 47 pantallas de llegada, con sus textos en japonés leídos y traducidos, y el programa en BASIC que dibuja el mapa. Y sus secretos: una visita que cuenta dos veces, una voz que no sabe acabar, y una línea que en un MSX europeo no se entiende.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/balance-publicado</id>
-    <title>Balance, desmontado: dos versiones, y una no pasa su propia prueba</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Balance-disassembly/"/>
-    <published>2026-12-23T22:41:37+01:00</published>
-    <updated>2026-12-23T22:41:37+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,1 %. Están las dos versiones que se conocen, comparadas instrucción a instrucción: una se suma a sí misma al encenderla, no le sale y pita diez veces; la otra deja caer el tren atravesando la balanza. Y las diez rondas enteras, las cuentas, y la cifra que siempre está ahí.</summary>
   </entry>
 </feed>

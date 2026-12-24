@@ -3403,6 +3403,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="grandnational",
+        grupo="pony-canyon",
+        titulo="Champions - Grand National",
+        anio=1984,
+        repo="https://github.com/antxiko/ChampionsGrandNational-disassembly",
+        web="https://antxiko.github.io/ChampionsGrandNational-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A 7,220-metre steeplechase against 39 rivals, with the whole course, where to jump each obstacle from and a race run without a fault. Plus <b>a hidden message for whoever copies the program, and an obstacle that never appears</b>.",
+            es="Una carrera de obst&aacute;culos de 7.220 metros contra 39 rivales, con el recorrido entero, desde d&oacute;nde se salta cada uno y una carrera sin un solo fallo. Y <b>un mensaje escondido para quien copie el programa, y un obst&aacute;culo que no sale nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(23264, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9968, i)} of code and {cif(13296, i)} of data "
+                          f"&middot; {cif(441, i)} routines &middot; commented "
+                          f"to <b>48.0%</b>"),
+            es=lambda i: (f"{cif(23264, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9968, i)} de c&oacute;digo y {cif(13296, i)} de datos "
+                          f"&middot; {cif(441, i)} rutinas &middot; comentado "
+                          f"al <b>48,0 %</b>"),
+        ),
+        nota=dict(
+            en="864 frames of a whole race drawn from the tape's data match the game running, dot by dot; the races are played with the keys.",
+            es="864 cuadros de una carrera entera dibujados con los datos de la cinta coinciden punto por punto con el juego ejecutado; las carreras est&aacute;n jugadas con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8518,6 +8550,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="grandnational-publicado", clave="grandnational",
+         clase="nuevo", fecha="2026-12-24T09:10:29+01:00",
+         enlace="https://antxiko.github.io/ChampionsGrandNational-disassembly/",
+         titulo=dict(en="Champions - Grand National, taken apart: 30 jumps and a warning for copiers",
+                     es="Champions - Grand National, desmontado: 30 saltos y un aviso para quien copie"),
+         resumen=dict(
+             en="Pony's 1984 horse race for the MSX, 23,264 bytes of game rebuilt byte for byte and commented to 48.0%. The whole course is here, with where to jump each obstacle from, all the bends and a race run without a fault. And its secrets: a message in katakana telling you not to copy the program, a 2,000-point obstacle left out of the course, and a fallen horse that can turn into a post.",
+             es="La carrera de caballos de Pony de 1984 para MSX, 23.264 bytes de juego rehechos byte a byte y comentados al 48,0 %. Está el recorrido entero, desde dónde se salta cada obstáculo, todas las curvas y una carrera sin un solo fallo. Y sus secretos: un mensaje en katakana que dice que no se copie el programa, un obstáculo de 2.000 puntos que se quedó fuera del recorrido, y un caballo caído que puede convertirse en poste.")),
     dict(id="chiemihori-publicado", clave="chiemihori",
          clase="nuevo", fecha="2026-12-24T08:57:09+01:00",
          enlace="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/",
