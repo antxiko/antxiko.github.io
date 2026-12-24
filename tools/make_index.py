@@ -5564,6 +5564,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bullmighty",
+        grupo="hal",
+        titulo="Bull and Mighty's Slim Chance",
+        anio=1986,
+        repo="https://github.com/antxiko/BullAndMighty-disassembly",
+        web="https://antxiko.github.io/BullAndMighty-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 32 KB cartridge",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A dog in a hat with five buildings to blow up: the maps of the five stages, whole, with all their bombs, the sixteen "
+               "results of the slot machine and who comes out of each door. Plus <b>a secret screen behind an invisible door</b>, a "
+               "shortcut over the ceiling and the 99-lives trick.",
+            es="Un perro con sombrero y cinco edificios que volar: los planos de las cinco fases, enteros, con todas sus bombas, los "
+               "diecis&eacute;is resultados de la tragaperras y qui&eacute;n sale de cada puerta. Y <b>una pantalla secreta "
+               "detr&aacute;s de una puerta invisible</b>, un atajo por encima del techo y el truco de las 99 vidas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10003, i)} of code and {cif(22765, i)} of data "
+                          f"&middot; {cif(576, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10003, i)} de c&oacute;digo y {cif(22765, i)} de datos "
+                          f"&middot; {cif(576, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="The 81 screens read from the ROM match, tile by tile, the ones the cartridge builds running in our own emulator; the "
+               "GIFs are played with the keys and the sounds come from running its own sound engine.",
+            es="Las 81 pantallas le&iacute;das de la ROM coinciden, casilla a casilla, con las que monta el cartucho en nuestro propio "
+               "emulador; los GIF est&aacute;n jugados con las teclas y los sonidos salen de ejecutar su propio motor.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8322,6 +8360,18 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bullmighty-publicado", clave="bullmighty",
+         clase="nuevo", fecha="2026-12-24T02:37:55+01:00",
+         enlace="https://antxiko.github.io/BullAndMighty-disassembly/",
+         titulo=dict(en="Bull and Mighty's Slim Chance, taken apart: a door that cannot be seen",
+                     es="Bull and Mighty's Slim Chance, desmontado: una puerta que no se ve"),
+         resumen=dict(
+             en="HAL Laboratory's 1986 game for the MSX, 32 KB rebuilt byte for byte and commented to 51.3%. The maps of the five "
+                "stages, whole, and nineteen sounds. Each stage hides an invisible door to a secret screen; jumping on a ceiling lamp "
+                "leads to the next stage, and holding three keys at the title gives 99 lives.",
+             es="El juego de HAL Laboratory de 1986 para MSX, 32 KB rehechos byte a byte y comentados al 51,3 %. Los planos de las cinco "
+                "fases, enteros, y diecinueve sonidos. Cada fase esconde una puerta invisible a una pantalla secreta; subirse a una "
+                "lámpara del techo lleva a la fase siguiente, y tres teclas a la vez en el título dan 99 vidas.")),
     dict(id="holeinonespecial-publicado", clave="holeinonespecial",
          clase="nuevo", fecha="2026-12-24T02:25:04+01:00",
          enlace="https://antxiko.github.io/HoleInOneSpecial-disassembly/",
