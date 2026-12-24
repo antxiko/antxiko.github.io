@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 211 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 212 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T18:22:05+01:00</updated>
+  <updated>2026-12-24T19:01:14+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ghostbusters-publicado</id>
+    <title>Ghostbusters, taken apart: how to make your own account number</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ghostbusters-disassembly/"/>
+    <published>2026-12-24T19:01:14+01:00</published>
+    <updated>2026-12-24T19:01:14+01:00</updated>
+    <summary type="text">Activision's game in the Pony Canyon cartridge for the MSX, 32 KB rebuilt byte for byte and commented to 48.3%. The whole city is here, and the three endings, played with the keys. And its secrets: the exact sum behind the account number, which lets you start with 999,900 dollars; an arrow combination that fails because of one wrong byte; and a message about your car being full that the game never shows.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/finaljustice-publicado</id>
     <title>Final Justice, taken apart: hold P, A and C and you do not die</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T10:32:55+01:00</published>
     <updated>2026-12-24T10:32:55+01:00</updated>
     <summary type="text">Pony's 1984 tape for the MSX, 7,936 bytes of game rebuilt byte for byte and commented to 58.1%, plus the BASIC that draws the cover stroke by stroke. All twelve acts are here, mapped and played. And its secrets: the walls of the first maze spell Y, A, S, which look like the author's initials; the tape hides a message that reads OOTA TAKAKO LOVE; and when you knock an enemy down, it points to the door.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/fruitpanic-publicado</id>
-    <title>Fruit Panic, taken apart: a ghost fruit and a piece of MSX-DOS</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FruitPanic-disassembly/"/>
-    <published>2026-12-24T10:01:47+01:00</published>
-    <updated>2026-12-24T10:01:47+01:00</updated>
-    <summary type="text">Makoto Ichinoseki's 1984 game for Pony on the MSX, 13,599 bytes rebuilt byte for byte and commented to 47.1%, with its two BASIC programs line by line. The ten layouts are here, the bonus stages and the rules the Nyankys follow. And its secrets: put a bomb on a fruit and the fruit comes back as a ghost, one of the three sound channels is never heard, and the Philips tape that goes round was recorded with a piece of MSX-DOS inside.</summary>
   </entry>
 </feed>

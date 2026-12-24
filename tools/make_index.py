@@ -4167,6 +4167,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ghostbusters",
+        grupo="pony-canyon",
+        titulo="Ghostbusters",
+        anio=1985,
+        repo="https://github.com/antxiko/Ghostbusters-disassembly",
+        web="https://antxiko.github.io/Ghostbusters-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A ghostbusting franchise on borrowed money: the whole city, the hunt and the three endings, played. Plus <b>how the account number is worked out, an arrow key that fails and a message that never appears</b>.",
+            es="Una franquicia de cazafantasmas con dinero prestado: la ciudad entera, la caza y los tres finales, jugados. Y <b>c&oacute;mo se calcula el n&uacute;mero de cuenta, una flecha que falla y un mensaje que no sale nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12957, i)} of code and {cif(19811, i)} of data "
+                          f"&middot; {cif(687, i)} routines &middot; commented "
+                          f"to <b>48.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12957, i)} de c&oacute;digo y {cif(19811, i)} de datos "
+                          f"&middot; {cif(687, i)} rutinas &middot; comentado "
+                          f"al <b>48,3 %</b>"),
+        ),
+        nota=dict(
+            en="The three endings played with the keys, and the screens drawn from the ROM compared with the cartridge running: 0 bytes of difference, apart from the message line and the moving figures.",
+            es="Los tres finales jugados con las teclas, y las pantallas dibujadas desde la ROM comparadas con el cartucho ejecutado: 0 bytes distintos, aparte de la l&iacute;nea de mensajes y las figuras que se mueven.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9282,6 +9314,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ghostbusters-publicado", clave="ghostbusters",
+         clase="nuevo", fecha="2026-12-24T19:01:14+01:00",
+         enlace="https://antxiko.github.io/Ghostbusters-disassembly/",
+         titulo=dict(en="Ghostbusters, taken apart: how to make your own account number",
+                     es="Ghostbusters, desmontado: cómo hacerte tu número de cuenta"),
+         resumen=dict(
+             en="Activision's game in the Pony Canyon cartridge for the MSX, 32 KB rebuilt byte for byte and commented to 48.3%. The whole city is here, and the three endings, played with the keys. And its secrets: the exact sum behind the account number, which lets you start with 999,900 dollars; an arrow combination that fails because of one wrong byte; and a message about your car being full that the game never shows.",
+             es="El juego de Activision en el cartucho de Pony Canyon para MSX, 32 KB rehechos byte a byte y comentados al 48,3 %. Está la ciudad entera, y los tres finales, jugados con las teclas. Y sus secretos: la cuenta exacta que hay detrás del número de cuenta, con la que se puede empezar con 999.900 dólares; una combinación de flechas que falla por un solo byte; y un mensaje sobre el coche lleno que el juego no enseña nunca.")),
     dict(id="finaljustice-publicado", clave="finaljustice",
          clase="nuevo", fecha="2026-12-24T18:22:05+01:00",
          enlace="https://antxiko.github.io/FinalJustice-disassembly/",
