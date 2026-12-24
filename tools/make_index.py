@@ -5525,6 +5525,45 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="holeinonespecial",
+        grupo="hal",
+        titulo="Hole in One Special",
+        anio=1987,
+        repo="https://github.com/antxiko/HoleInOneSpecial-disassembly",
+        web="https://antxiko.github.io/HoleInOneSpecial-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX2 &middot; 128 KB MegaROM, two versions",
+            es="HAL Laboratory &middot; MSX2 &middot; MegaROM de 128 KB, dos versiones",
+        ),
+        claim=dict(
+            en="Golf in 256 colours, with a tournament against a hundred golfers. All 36 holes drawn from the ROM, how the ball flies "
+               "and how the computer plays. Plus <b>MOMOKO, four keys that hit harder and a version where the wind blew the wrong "
+               "way</b>.",
+            es="Golf en 256 colores, con un torneo contra cien golfistas. Los 36 hoyos dibujados desde la ROM, c&oacute;mo vuela la "
+               "bola y c&oacute;mo juega el ordenador. Y <b>MOMOKO, cuatro teclas para pegar m&aacute;s fuerte y una versi&oacute;n "
+               "en la que el viento empujaba al rev&eacute;s</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes in eight banks &middot; <b>0</b> unexplained "
+                          f"&middot; both versions come back <b>byte for byte</b> &middot; "
+                          f"{cif(20620, i)} of code and {cif(110452, i)} of data "
+                          f"&middot; {cif(1264, i)} routines &middot; the listing commented "
+                          f"to <b>48.6%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes en ocho bancos &middot; <b>0</b> sin explicar "
+                          f"&middot; las dos versiones salen <b>byte a byte</b> &middot; "
+                          f"{cif(20620, i)} de c&oacute;digo y {cif(110452, i)} de datos "
+                          f"&middot; {cif(1264, i)} rutinas &middot; el listado, comentado "
+                          f"al <b>48,6 %</b>"),
+        ),
+        nota=dict(
+            en="The 36 holes drawn from the ROM were checked against the ones the game paints in our own emulator, and the secrets and "
+               "bugs were tried on it. Part of what changes between the two versions has only been read.",
+            es="Los 36 hoyos dibujados desde la ROM est&aacute;n cotejados con los que pinta el juego en nuestro propio emulador, y los "
+               "secretos y los fallos, probados en &eacute;l. Parte de lo que cambia entre las dos versiones solo est&aacute; "
+               "le&iacute;da.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8283,6 +8322,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="holeinonespecial-publicado", clave="holeinonespecial",
+         clase="nuevo", fecha="2026-12-24T02:25:04+01:00",
+         enlace="https://antxiko.github.io/HoleInOneSpecial-disassembly/",
+         titulo=dict(en="Hole in One Special, taken apart: MOMOKO and the wind that blew the wrong way",
+                     es="Hole in One Special, desmontado: MOMOKO y el viento al revés"),
+         resumen=dict(
+             en="HAL Laboratory's 1987 golf for the MSX2, both versions rebuilt byte for byte. All 36 holes drawn from the ROM, how the "
+                "computer picks its strokes, how the hundred golfers of the tournament score and every sound. And its secrets: four keys "
+                "at switch-on that say MOMOKO and start on the 18th, four more that hit harder, tournaments that never start cloudy, and "
+                "a version where a strong wind pushed the ball the wrong way.",
+             es="El golf de HAL Laboratory de 1987 para MSX2, con las dos versiones rehechas byte a byte. Los 36 hoyos dibujados desde la "
+                "ROM, cómo elige sus golpes el ordenador, cómo puntúan los cien golfistas del torneo y todos los sonidos. Y sus secretos: "
+                "cuatro teclas al encender que dicen MOMOKO y empiezan en el hoyo 18, otras cuatro que pegan más fuerte, torneos que no "
+                "empiezan nublados, y una versión en la que el viento fuerte empujaba la bola al revés.")),
     dict(id="pachiprodensetsu-publicado", clave="pachiprodensetsu",
          clase="nuevo", fecha="2026-12-24T02:21:37+01:00",
          enlace="https://antxiko.github.io/PachiproDensetsu-disassembly/",

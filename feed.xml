@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 180 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 181 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T02:21:37+01:00</updated>
+  <updated>2026-12-24T02:25:04+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/holeinonespecial-publicado</id>
+    <title>Hole in One Special, taken apart: MOMOKO and the wind that blew the wrong way</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOneSpecial-disassembly/"/>
+    <published>2026-12-24T02:25:04+01:00</published>
+    <updated>2026-12-24T02:25:04+01:00</updated>
+    <summary type="text">HAL Laboratory's 1987 golf for the MSX2, both versions rebuilt byte for byte. All 36 holes drawn from the ROM, how the computer picks its strokes, how the hundred golfers of the tournament score and every sound. And its secrets: four keys at switch-on that say MOMOKO and start on the 18th, four more that hit harder, tournaments that never start cloudy, and a version where a strong wind pushed the ball the wrong way.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/pachiprodensetsu-publicado</id>
     <title>Pachipro Densetsu, taken apart: the balls never bounce</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T19:34:06+01:00</published>
     <updated>2026-12-23T19:34:06+01:00</updated>
     <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 50.6%. How the dragons split, the eight rounds, everything that moves and its seven sounds. And what is hidden: a two-letter code at 500,000 points, the signature ISAT 3RD-SEP 1983, a snake that has to be shot where it is not, an extra ship that only one of the two players can get, and a loop counter that kills the ship with nothing touching it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/butamaru-publicado</id>
-    <title>Butamaru Pants, taken apart: a secret code at 500,000 points</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ButamaruPants-disassembly/"/>
-    <published>2026-12-23T18:38:18+01:00</published>
-    <updated>2026-12-23T18:38:18+01:00</updated>
-    <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.9%. The exact rules, the nine rounds, every character moving and its eleven sounds. And its secrets: a two-letter code at 500,000 points that can be checked with the cartridge itself, a sweeper that grows until it cannot be jumped and ends up drawn as the hero, and imps that always turn to the right.</summary>
   </entry>
 </feed>
