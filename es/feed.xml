@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 203 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 204 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T14:15:44+01:00</updated>
+  <updated>2026-12-24T14:29:30+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/championprowrestling-publicado</id>
+    <title>Champion Pro Wrestling, desmontado: con una llave basta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionProWrestling-disassembly/"/>
+    <published>2026-12-24T14:29:30+01:00</published>
+    <updated>2026-12-24T14:29:30+01:00</updated>
+    <summary type="text">La lucha libre de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 44,4 %. Están todos los golpes, con lo que quita cada uno y a cuáles gana. Y sus secretos: el ordenador no tiene defensa contra el ONE HAND B.B., y con esa sola llave se llega a campeón del mundo en diez caídas de diez; el rótulo TIME OVER está escrito y no sale nunca; y en uno de los volcados que circulan el CHOP no puede tumbar jamás al enmascarado.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/championboxing-publicado</id>
     <title>Champion Boxing, desmontado: el empate seguro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T08:12:50+01:00</published>
     <updated>2026-12-24T08:12:50+01:00</updated>
     <summary type="text">Un cartucho temprano de Victor / JVC para MSX, catalogado con Pony Canyon, 16 KB rehechos byte a byte y comentados al 41,5 %. El programa en BASIC está línea a línea, con el código máquina que lleva la partida. Y sus secretos: un objeto apagado con tres instrucciones que tampoco habría funcionado, una aceleración que el juego calcula y nunca usa, y hasta tres gatos de más que llegan de golpe.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/holeinonepro-bandera</id>
-    <title>Hole in One Professional: lo que se sortea es la bandera, no la salida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOnePro-disassembly/CURIOSITIES.html"/>
-    <published>2026-12-24T07:05:06+01:00</published>
-    <updated>2026-12-24T07:05:06+01:00</updated>
-    <summary type="text">Una corrección: aquí también estaban cambiados el tee y el green. La bandera cae en uno de nueve sitios del green cada vez que se juega, y la bola sale siempre del mismo.</summary>
   </entry>
 </feed>

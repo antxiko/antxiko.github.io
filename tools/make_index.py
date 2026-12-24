@@ -3915,6 +3915,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="championprowrestling",
+        grupo="pony-canyon",
+        titulo="Champion Pro Wrestling",
+        anio=1985,
+        repo="https://github.com/antxiko/ChampionProWrestling-disassembly",
+        web="https://antxiko.github.io/ChampionProWrestling-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="All the moves, with what each takes away and which ones it beats, and the whole game up to the world title. Plus <b>a hold that wins every bout, a sign that never appears and two broken dumps</b>.",
+            es="Todos los golpes, con lo que quita cada uno y a cu&aacute;les gana, y la partida entera hasta el t&iacute;tulo mundial. Y <b>una llave que gana todos los combates, un r&oacute;tulo que no sale nunca y dos volcados rotos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11180, i)} of code and {cif(21588, i)} of data "
+                          f"&middot; {cif(572, i)} routines &middot; commented "
+                          f"to <b>44.4%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11180, i)} de c&oacute;digo y {cif(21588, i)} de datos "
+                          f"&middot; {cif(572, i)} rutinas &middot; comentado "
+                          f"al <b>44,4 %</b>"),
+        ),
+        nota=dict(
+            en="38 bouts and scenes played with the keys, painted from the ROM and compared frame by frame with the cartridge running: 0 bytes of difference.",
+            es="38 escenas jugadas con las teclas, pintadas desde la ROM y comparadas cuadro a cuadro con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9030,6 +9062,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="championprowrestling-publicado", clave="championprowrestling",
+         clase="nuevo", fecha="2026-12-24T14:29:30+01:00",
+         enlace="https://antxiko.github.io/ChampionProWrestling-disassembly/",
+         titulo=dict(en="Champion Pro Wrestling, taken apart: one hold is enough",
+                     es="Champion Pro Wrestling, desmontado: con una llave basta"),
+         resumen=dict(
+             en="Sega's wrestling on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 44.4%. All the moves are here, with what each takes away and which ones it beats. And its secrets: the computer has no defence against ONE HAND B.B., and with that hold alone you become world champion in ten falls out of ten; the TIME OVER sign is written and never appears; and in one of the dumps going around the CHOP can never knock the masked man down.",
+             es="La lucha libre de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 44,4 %. Están todos los golpes, con lo que quita cada uno y a cuáles gana. Y sus secretos: el ordenador no tiene defensa contra el ONE HAND B.B., y con esa sola llave se llega a campeón del mundo en diez caídas de diez; el rótulo TIME OVER está escrito y no sale nunca; y en uno de los volcados que circulan el CHOP no puede tumbar jamás al enmascarado.")),
     dict(id="championboxing-publicado", clave="championboxing",
          clase="nuevo", fecha="2026-12-24T14:15:44+01:00",
          enlace="https://antxiko.github.io/ChampionBoxing-disassembly/",
