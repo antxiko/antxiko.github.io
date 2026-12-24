@@ -4391,6 +4391,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="renju",
+        grupo="pony-canyon",
+        titulo="Renju & Ojama Dogs",
+        anio=1985,
+        repo="https://github.com/antxiko/Renju-disassembly",
+        web="https://antxiko.github.io/Renju-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 16 KB cartridge, in BASIC",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 16 KB, en BASIC",
+        ),
+        claim=dict(
+            en="Five in a row with rules, and dogs that sneak onto the board: how the computer thinks, with its numbers, and the 331 lines of the program, explained. Plus <b>a five in a row that loses and a computer that will not give up if you silence it</b>.",
+            es="Cinco en raya con reglas, y perros que se cuelan en el tablero: c&oacute;mo piensa el ordenador, con sus n&uacute;meros, y las 331 l&iacute;neas del programa, explicadas. Y <b>un cinco en raya que pierde y un ordenador que no se rinde si lo haces callar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(2229, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1841, i)} of code and {cif(388, i)} of data "
+                          f"&middot; {cif(183, i)} routines &middot; commented "
+                          f"to <b>51.0%</b> &middot; plus 331 lines of BASIC"),
+            es=lambda i: (f"{cif(2229, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1841, i)} de c&oacute;digo y {cif(388, i)} de datos "
+                          f"&middot; {cif(183, i)} rutinas &middot; comentado "
+                          f"al <b>51,0 %</b> &middot; y 331 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="4,000 of the computer's moves worked out again with its rules, the same as the cartridge's; and 438 screens painted from the ROM, 0 pixels of difference.",
+            es="4.000 jugadas del ordenador calculadas otra vez con sus reglas, iguales que las del cartucho; y 438 pantallas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9506,6 +9538,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="renju-publicado", clave="renju",
+         clase="nuevo", fecha="2026-12-24T21:43:25+01:00",
+         enlace="https://antxiko.github.io/Renju-disassembly/",
+         titulo=dict(en="Renju & Ojama Dogs, taken apart: the five in a row that loses",
+                     es="Renju & Ojama Dogs, desmontado: el cinco en raya que pierde"),
+         resumen=dict(
+             en="Pony's renju for the MSX, a 16 KB cartridge written in BASIC with a machine code brain, rebuilt byte for byte. The 331 lines are here, explained, and exactly what the computer looks at before each move. And its secrets: if you make five in a row and two threes at once, the game counts it as a loss, while in the same position the computer wins; if you silence its remarks it never gives up; and at the top of everything, the third win running makes it say \"impossible strength!\".",
+             es="El renju de Pony para MSX, un cartucho de 16 KB escrito en BASIC con un cerebro en código máquina, rehecho byte a byte. Están las 331 líneas, explicadas, y qué mira exactamente el ordenador antes de cada jugada. Y sus secretos: si haces cinco en raya y dos treses a la vez, el juego te da por perdido, y en la misma posición el ordenador gana; si le quitas los comentarios no se rinde nunca; y con todo al máximo, a la tercera victoria seguida dice «¡una fuerza imposible!».")),
     dict(id="protector-publicado", clave="protector",
          clase="nuevo", fecha="2026-12-24T21:10:41+01:00",
          enlace="https://antxiko.github.io/Protector-disassembly/",

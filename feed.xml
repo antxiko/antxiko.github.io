@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 218 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 219 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T21:10:41+01:00</updated>
+  <updated>2026-12-24T21:43:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/renju-publicado</id>
+    <title>Renju &amp; Ojama Dogs, taken apart: the five in a row that loses</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Renju-disassembly/"/>
+    <published>2026-12-24T21:43:25+01:00</published>
+    <updated>2026-12-24T21:43:25+01:00</updated>
+    <summary type="text">Pony's renju for the MSX, a 16 KB cartridge written in BASIC with a machine code brain, rebuilt byte for byte. The 331 lines are here, explained, and exactly what the computer looks at before each move. And its secrets: if you make five in a row and two threes at once, the game counts it as a loss, while in the same position the computer wins; if you silence its remarks it never gives up; and at the top of everything, the third win running makes it say "impossible strength!".</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/protector-publicado</id>
     <title>The Protector, taken apart: the source code left inside</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T13:45:29+01:00</published>
     <updated>2026-12-24T13:45:29+01:00</updated>
     <summary type="text">Sega's bank on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 47.3%. Everybody who can open a door is here. And its secrets: if your shooting average equals the number of the door, the poster of the thief shows a girl on the beach; the extra lives at 1,500,000 and 2,000,000 points are announced on screen, but the program never gives them; and one of the customers on the list can never come out.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zenji-publicado</id>
-    <title>Zenji, taken apart: a piece of Commodore 64 inside an MSX</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zenji-disassembly/"/>
-    <published>2026-12-24T13:04:44+01:00</published>
-    <updated>2026-12-24T13:04:44+01:00</updated>
-    <summary type="text">Matthew Hubbard's Activision game on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.1%. The 84 boards are here, all solvable. And its secrets: its first bytes carry the signature and part of the start-up code of a Commodore 64 cartridge; the game writes over its own program, which does nothing on a cartridge and hangs a copy in memory; and it only uses half of the places for boards 3 and 4, because some of the others could not be finished.</summary>
   </entry>
 </feed>
