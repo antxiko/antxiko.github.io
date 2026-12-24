@@ -6,8 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T02:53:32+01:00</updated>
+  <updated>2026-12-24T06:57:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rollerball-flippers</id>
+    <title>Roller Ball: los flippers que se escriben encima</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RollerBall-disassembly/SECRETS-AND-BUGS.html"/>
+    <published>2026-12-24T06:57:51+01:00</published>
+    <updated>2026-12-24T06:57:51+01:00</updated>
+    <summary type="text">Un fallo que el cartucho esconde: al mover los flippers se escribe encima de sus propios dibujos. En la ROM esa escritura se pierde; en la RAM acaban estropeados, y HAL tuvo que poner un parche en su disquete de 1990.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/holeinone-tee-green</id>
+    <title>Hole in One: el tee y el green estaban cambiados</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOne-disassembly/CURIOSITIES.html"/>
+    <published>2026-12-24T06:56:51+01:00</published>
+    <updated>2026-12-24T06:56:51+01:00</updated>
+    <summary type="text">Una corrección: en los mapas de los hoyos, 0xE9 es el tee, y 0xD9, 0xDD y 0xE3 son el green, que es el que dice el par. Así que cada hoyo se juega de abajo arriba, igual que se recorre el campo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/halcollection1-publicado</id>
     <title>Hal Game Collection Vol. 1, desmontado: cuatro cartuchos en un disquete, y lo que quedó dentro</title>
@@ -151,21 +167,5 @@
     <published>2026-12-23T21:11:33+01:00</published>
     <updated>2026-12-23T21:11:33+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 54,2 %. Es un programa en BASIC con catorce órdenes nuevas en código máquina: aquí está entero, línea a línea, con la física de las bolas reproducida cuadro a cuadro. Y sus secretos: un número que reinicia el ordenador, un premio que se queda a medias, un trackball del que no dice nada, y S.Iwata entre los tres nombres de la demostración.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/heavyboxing-publicado</id>
-    <title>Heavy Boxing, desmontado: la dificultad está en la flecha del menú</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeavyBoxing-disassembly/"/>
-    <published>2026-12-23T20:29:21+01:00</published>
-    <updated>2026-12-23T20:29:21+01:00</updated>
-    <summary type="text">El juego de boxeo de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 55,6 %. Las reglas exactas, todas las posturas de los dos boxeadores y sus cinco sonidos. Y sus secretos: mover la flecha del menú sortea uno de tres rivales, cuanto más cansado está uno más acierta, y sacar 80 golpes o más puede hacer perder el combate.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/picturepuzzle-publicado</id>
-    <title>Picture Puzzle, desmontado: cómo resolverlo en un movimiento</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PicturePuzzle-disassembly/"/>
-    <published>2026-12-23T20:23:38+01:00</published>
-    <updated>2026-12-23T20:23:38+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,3 %. Los seis cuadros, dibujados desde la ROM, sus tres músicas y cómo funciona un rompecabezas que no apunta el tablero en ningún sitio más que en la pantalla. Y sus secretos: con el botón apretado solo se descoloca una pieza, la partida se acaba a la hora justa sin decir nada, y hay un caballo con puntos azules.</summary>
   </entry>
 </feed>

@@ -6,8 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T02:53:32+01:00</updated>
+  <updated>2026-12-24T06:57:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/rollerball-flippers</id>
+    <title>Roller Ball: the flippers that write over themselves</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RollerBall-disassembly/SECRETS-AND-BUGS.html"/>
+    <published>2026-12-24T06:57:51+01:00</published>
+    <updated>2026-12-24T06:57:51+01:00</updated>
+    <summary type="text">A bug the cartridge hides: moving the flippers writes over their own drawings. In ROM the write is lost; in RAM they end up spoiled, and HAL had to patch it for its 1990 disk.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/holeinone-tee-green</id>
+    <title>Hole in One: the tee and the green were swapped</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOne-disassembly/CURIOSITIES.html"/>
+    <published>2026-12-24T06:56:51+01:00</published>
+    <updated>2026-12-24T06:56:51+01:00</updated>
+    <summary type="text">A correction: in the hole maps 0xE9 is the tee, and 0xD9, 0xDD and 0xE3 are the green, which is what states the par. So every hole is played from bottom to top, the same way the course is walked.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/halcollection1-publicado</id>
     <title>Hal Game Collection Vol. 1, taken apart: four cartridges on a disk, and what was left inside</title>
@@ -151,21 +167,5 @@
     <published>2026-12-23T21:11:33+01:00</published>
     <updated>2026-12-23T21:11:33+01:00</updated>
     <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 54.2%. It is a BASIC program with fourteen new commands in machine code: here it is whole, line by line, with the physics of the balls reproduced frame by frame. And its secrets: a number that restarts the computer, a bonus that falls short, a trackball it never mentions, and S.Iwata among the three names in the demo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/heavyboxing-publicado</id>
-    <title>Heavy Boxing, taken apart: the difficulty is in the menu arrow</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeavyBoxing-disassembly/"/>
-    <published>2026-12-23T20:29:21+01:00</published>
-    <updated>2026-12-23T20:29:21+01:00</updated>
-    <summary type="text">HAL Laboratory's 1983 boxing game for the MSX, 8 KB rebuilt byte for byte and commented to 55.6%. The exact rules, every pose of the two boxers and its five sounds. And its secrets: moving the menu arrow draws one of three rivals, the more tired a boxer is the more he lands, and a lead of 80 punches or more can lose the fight.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/picturepuzzle-publicado</id>
-    <title>Picture Puzzle, taken apart: how to solve it in one move</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PicturePuzzle-disassembly/"/>
-    <published>2026-12-23T20:23:38+01:00</published>
-    <updated>2026-12-23T20:23:38+01:00</updated>
-    <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 50.3%. The six pictures, drawn from the ROM, its three tunes and how a sliding puzzle works when the only record of the board is the screen itself. And its secrets: hold the button and only one piece gets out of place, a game that ends on the hour without a word, and a horse with blue dots.</summary>
   </entry>
 </feed>

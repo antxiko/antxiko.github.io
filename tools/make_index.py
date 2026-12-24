@@ -8430,6 +8430,26 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rollerball-flippers", clave="rollerball",
+         clase="actualiza", fecha="2026-12-24T06:57:51+01:00",
+         enlace="https://antxiko.github.io/RollerBall-disassembly/SECRETS-AND-BUGS.html",
+         titulo=dict(en="Roller Ball: the flippers that write over themselves",
+                     es="Roller Ball: los flippers que se escriben encima"),
+         resumen=dict(
+             en="A bug the cartridge hides: moving the flippers writes over their own drawings. In ROM the write is lost; in RAM they "
+                "end up spoiled, and HAL had to patch it for its 1990 disk.",
+             es="Un fallo que el cartucho esconde: al mover los flippers se escribe encima de sus propios dibujos. En la ROM esa "
+                "escritura se pierde; en la RAM acaban estropeados, y HAL tuvo que poner un parche en su disquete de 1990.")),
+    dict(id="holeinone-tee-green", clave="holeinone",
+         clase="actualiza", fecha="2026-12-24T06:56:51+01:00",
+         enlace="https://antxiko.github.io/HoleInOne-disassembly/CURIOSITIES.html",
+         titulo=dict(en="Hole in One: the tee and the green were swapped",
+                     es="Hole in One: el tee y el green estaban cambiados"),
+         resumen=dict(
+             en="A correction: in the hole maps 0xE9 is the tee, and 0xD9, 0xDD and 0xE3 are the green, which is what states the par. "
+                "So every hole is played from bottom to top, the same way the course is walked.",
+             es="Una corrección: en los mapas de los hoyos, 0xE9 es el tee, y 0xD9, 0xDD y 0xE3 son el green, que es el que dice el "
+                "par. Así que cada hoyo se juega de abajo arriba, igual que se recorre el campo.")),
     dict(id="halcollection1-publicado", clave="halcollection1",
          clase="nuevo", fecha="2026-12-24T02:53:32+01:00",
          enlace="https://antxiko.github.io/HalGameCollection1-disassembly/",
