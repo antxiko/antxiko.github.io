@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 206 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 207 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T15:42:57+01:00</updated>
+  <updated>2026-12-24T16:01:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/tantantanuki-publicado</id>
+    <title>Checkers in Tan Tan Tanuki, desmontado: las 16 palabras clave</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanTanTanuki-disassembly/"/>
+    <published>2026-12-24T16:01:05+01:00</published>
+    <updated>2026-12-24T16:01:05+01:00</updated>
+    <summary type="text">El cartucho de Pony Canyon de 1985 para MSX, con el título de una película de aquel año, 16 KB rehechos byte a byte y comentados al 50,5 %. Están las 16 fases, jugadas enteras, y sus palabras clave. Y sus secretos: pararse en un punto exacto con el botón apretado da la fase por pasada, a cambio de todos los puntos; en las fases 1 y 2 ese punto está dentro de una pared; y la última palabra, YATTA!, abre una fase 17.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/cso-publicado</id>
     <title>C-So!, desmontado: la firma que hace falta veinte veces</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:10:29+01:00</published>
     <updated>2026-12-24T09:10:29+01:00</updated>
     <summary type="text">La carrera de caballos de Pony de 1984 para MSX, 23.264 bytes de juego rehechos byte a byte y comentados al 48,0 %. Está el recorrido entero, desde dónde se salta cada obstáculo, todas las curvas y una carrera sin un solo fallo. Y sus secretos: un mensaje en katakana que dice que no se copie el programa, un obstáculo de 2.000 puntos que se quedó fuera del recorrido, y un caballo caído que puede convertirse en poste.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/chiemihori-publicado</id>
-    <title>Chiemi Hori Strawberry Puzzle, desmontado: 16 piezas y una tortuga</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/"/>
-    <published>2026-12-24T08:57:09+01:00</published>
-    <updated>2026-12-24T08:57:09+01:00</updated>
-    <summary type="text">La cinta de Pony de 1984 para MSX, 26.078 bytes rehechos byte a byte, con las 417 líneas de BASIC explicadas y los textos traducidos del japonés. Dos retratos, dos clases de rompecabezas y dos melodías. Y sus secretos: ESC resuelve el nivel y cuenta como resuelto, a los 200 movimientos te llama tortuga lenta, y en la cinta sigue la rutina con la que se guardaba un retrato desde la pantalla.</summary>
   </entry>
 </feed>

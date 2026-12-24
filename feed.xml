@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 206 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 207 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T15:42:57+01:00</updated>
+  <updated>2026-12-24T16:01:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tantantanuki-publicado</id>
+    <title>Checkers in Tan Tan Tanuki, taken apart: the 16 keywords</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanTanTanuki-disassembly/"/>
+    <published>2026-12-24T16:01:05+01:00</published>
+    <updated>2026-12-24T16:01:05+01:00</updated>
+    <summary type="text">Pony Canyon's 1985 cartridge for the MSX, with the title of a film from that year, 16 KB rebuilt byte for byte and commented to 50.5%. The 16 stages are here, played in full, and their keywords. And its secrets: stand on an exact spot with the button held and the stage is cleared, at the price of all your points; in stages 1 and 2 that spot is inside a wall; and the last keyword, YATTA!, opens a stage 17.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cso-publicado</id>
     <title>C-So!, taken apart: the signature you need twenty times</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:10:29+01:00</published>
     <updated>2026-12-24T09:10:29+01:00</updated>
     <summary type="text">Pony's 1984 horse race for the MSX, 23,264 bytes of game rebuilt byte for byte and commented to 48.0%. The whole course is here, with where to jump each obstacle from, all the bends and a race run without a fault. And its secrets: a message in katakana telling you not to copy the program, a 2,000-point obstacle left out of the course, and a fallen horse that can turn into a post.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/chiemihori-publicado</id>
-    <title>Chiemi Hori Strawberry Puzzle, taken apart: 16 pieces and a turtle</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/"/>
-    <published>2026-12-24T08:57:09+01:00</published>
-    <updated>2026-12-24T08:57:09+01:00</updated>
-    <summary type="text">Pony's 1984 tape for the MSX, 26,078 bytes rebuilt byte for byte, with all 417 lines of BASIC explained and its Japanese texts translated. Two portraits, two kinds of puzzle and two tunes. And its secrets: ESC solves the level and counts as solved, at 200 moves it calls you a slow turtle, and the tape still carries the routine that was used to save a portrait from the screen.</summary>
   </entry>
 </feed>

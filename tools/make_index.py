@@ -4011,6 +4011,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tantantanuki",
+        grupo="pony-canyon",
+        titulo="Checkers in Tan Tan Tanuki",
+        anio=1985,
+        repo="https://github.com/antxiko/TanTanTanuki-disassembly",
+        web="https://antxiko.github.io/TanTanTanuki-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A trail of musical notes to wake a tanuki, who does the hunting: the 16 stages played in full, and their 16 keywords. Plus <b>a hidden spot that clears each stage, a secret extra life and a stage 17 you cannot reach by playing</b>.",
+            es="Un rastro de notas de m&uacute;sica para despertar a un tanuki, que es quien caza: las 16 fases jugadas enteras, y sus 16 palabras clave. Y <b>un punto escondido que da por pasada cada fase, una vida extra secreta y una fase 17 a la que no se llega jugando</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4799, i)} of code and {cif(11585, i)} of data "
+                          f"&middot; {cif(245, i)} routines &middot; commented "
+                          f"to <b>50.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4799, i)} de c&oacute;digo y {cif(11585, i)} de datos "
+                          f"&middot; {cif(245, i)} rutinas &middot; comentado "
+                          f"al <b>50,5 %</b>"),
+        ),
+        nota=dict(
+            en="The 16 stages and the ending, in a single game played with the keys, painted from the ROM and compared with the cartridge running at every step: 0 bytes of difference.",
+            es="Las 16 fases y el final, en una sola partida jugada con las teclas, pintada desde la ROM y comparada en cada paso con el cartucho ejecutado: 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9126,6 +9158,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tantantanuki-publicado", clave="tantantanuki",
+         clase="nuevo", fecha="2026-12-24T16:01:05+01:00",
+         enlace="https://antxiko.github.io/TanTanTanuki-disassembly/",
+         titulo=dict(en="Checkers in Tan Tan Tanuki, taken apart: the 16 keywords",
+                     es="Checkers in Tan Tan Tanuki, desmontado: las 16 palabras clave"),
+         resumen=dict(
+             en="Pony Canyon's 1985 cartridge for the MSX, with the title of a film from that year, 16 KB rebuilt byte for byte and commented to 50.5%. The 16 stages are here, played in full, and their keywords. And its secrets: stand on an exact spot with the button held and the stage is cleared, at the price of all your points; in stages 1 and 2 that spot is inside a wall; and the last keyword, YATTA!, opens a stage 17.",
+             es="El cartucho de Pony Canyon de 1985 para MSX, con el título de una película de aquel año, 16 KB rehechos byte a byte y comentados al 50,5 %. Están las 16 fases, jugadas enteras, y sus palabras clave. Y sus secretos: pararse en un punto exacto con el botón apretado da la fase por pasada, a cambio de todos los puntos; en las fases 1 y 2 ese punto está dentro de una pared; y la última palabra, YATTA!, abre una fase 17.")),
     dict(id="cso-publicado", clave="cso",
          clase="nuevo", fecha="2026-12-24T15:42:57+01:00",
          enlace="https://antxiko.github.io/CSo-disassembly/",
