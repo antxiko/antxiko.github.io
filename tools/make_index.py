@@ -4263,6 +4263,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dokidoki",
+        grupo="pony-canyon",
+        titulo="Doki Doki Penguin Land",
+        anio=1985,
+        repo="https://github.com/antxiko/DokiDokiPenguinLand-disassembly",
+        web="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A penguin taking an egg down 25 scenes: all of them whole, with their hidden hearts, and how much the egg can take, measured. Plus <b>a face at the window if you dig little, and a whole tune that never plays</b>.",
+            es="Un ping&uuml;ino que baja un huevo por 25 escenas: todas enteras, con sus corazones escondidos, y cu&aacute;nto aguanta el huevo, medido. Y <b>una cara en la ventana si picas poco, y una m&uacute;sica entera que no suena nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13745, i)} of code and {cif(19023, i)} of data "
+                          f"&middot; {cif(847, i)} routines &middot; commented "
+                          f"to <b>50.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13745, i)} de c&oacute;digo y {cif(19023, i)} de datos "
+                          f"&middot; {cif(847, i)} rutinas &middot; comentado "
+                          f"al <b>50,6 %</b>"),
+        ),
+        nota=dict(
+            en="Twelve of the 25 scenes solved with the keys without breaking an egg; 62,162 frames painted from the ROM and compared with the cartridge running, 0 bytes of difference.",
+            es="Doce de las 25 escenas resueltas con las teclas sin romper un huevo; 62.162 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9378,6 +9410,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dokidoki-publicado", clave="dokidoki",
+         clase="nuevo", fecha="2026-12-24T20:06:31+01:00",
+         enlace="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/",
+         titulo=dict(en="Doki Doki Penguin Land, taken apart: three blocks, not four",
+                     es="Doki Doki Penguin Land, desmontado: tres bloques, no cuatro"),
+         resumen=dict(
+             en="Sega's penguin on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.6%. The 25 scenes are here, whole, with the hidden hearts marked. And the measure of the egg: it takes a fall of exactly three blocks and breaks at four, and the little line under it marks that limit. And its secrets: dig ten blocks or fewer and a face looks in at the window; the extra egg comes with six hearts, not with all of them; and there is a whole tune nothing asks for.",
+             es="El pingüino de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,6 %. Están las 25 escenas, enteras, con los corazones escondidos marcados. Y la medida del huevo: aguanta una caída de tres bloques justos y con cuatro se rompe, y la rayita que lleva debajo marca ese límite. Y sus secretos: si picas diez bloques o menos, una cara se asoma a la ventana; el huevo de regalo sale con seis corazones, no con todos; y hay una música entera que nadie pide.")),
     dict(id="swing-publicado", clave="swing",
          clase="nuevo", fecha="2026-12-24T19:33:10+01:00",
          enlace="https://antxiko.github.io/Swing-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 214 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 215 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T19:33:10+01:00</updated>
+  <updated>2026-12-24T20:06:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dokidoki-publicado</id>
+    <title>Doki Doki Penguin Land, taken apart: three blocks, not four</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/"/>
+    <published>2026-12-24T20:06:31+01:00</published>
+    <updated>2026-12-24T20:06:31+01:00</updated>
+    <summary type="text">Sega's penguin on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.6%. The 25 scenes are here, whole, with the hidden hearts marked. And the measure of the egg: it takes a fall of exactly three blocks and breaks at four, and the little line under it marks that limit. And its secrets: dig ten blocks or fewer and a face looks in at the window; the extra egg comes with six hearts, not with all of them; and there is a whole tune nothing asks for.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/swing-publicado</id>
     <title>Swing, taken apart: the windows that hide something</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T11:40:56+01:00</published>
     <updated>2026-12-24T11:40:56+01:00</updated>
     <summary type="text">Pony's 1984 Jackie Chan game for the MSX, 28,416 bytes rebuilt byte for byte and commented to 51.2%. Every blow is measured, with what it takes from the pirate and from Jackie, and so is the height of every bat. And its secrets: the energy of the enemies outgrows the byte that holds it, so the boss of stages 5 and 6 dies as soon as he appears, in 7, 8 and 9 he cannot stay on his feet, and in 10 it is the pirates who drop dead.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hero-publicado</id>
-    <title>H.E.R.O., taken apart: 256 rooms and a miner</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HERO-disassembly/"/>
-    <published>2026-12-24T11:33:55+01:00</published>
-    <updated>2026-12-24T11:33:55+01:00</updated>
-    <summary type="text">John Van Ryzin's Activision game for the MSX, adapted by The Softworks and published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole maps of all 20 levels are here, with every creature and every wall. And its secrets: in levels 11, 13 and 18 you have to go back up; the dynamite does nothing to you in mid-air; dying in front of the closing wall leaves it open; and the specks in the background are bytes of the program.</summary>
   </entry>
 </feed>
