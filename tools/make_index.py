@@ -5385,6 +5385,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tetsuman",
+        grupo="hal",
+        titulo="Tetsuman",
+        anio=1985,
+        repo="https://github.com/antxiko/Tetsuman-disassembly",
+        web="https://antxiko.github.io/Tetsuman-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX &middot; 16 KB cartridge, two versions",
+            es="HAL Laboratory &middot; MSX &middot; cartucho de 16 KB, dos versiones",
+        ),
+        claim=dict(
+            en="Japanese mahjong against three opponents: <b>the 37 hands it knows, each one scored by the cartridge itself</b>, how the other players think, and both versions compared instruction by instruction. Plus <b>the opponent who slips up and makes you pay, the hand that does not exist in one of the versions, and the -0 fu</b>.",
+            es="Mahjong japon&eacute;s contra tres contrarios: <b>las 37 jugadas que conoce, puntuadas por el propio cartucho</b>, c&oacute;mo piensan los otros y las dos versiones comparadas instrucci&oacute;n a instrucci&oacute;n. Y <b>el contrario que falla y te hace pagar a ti, la mano que en una de las versiones no existe, y los -0 fu</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11762, i)} of code and {cif(4622, i)} of data "
+                          f"&middot; {cif(893, i)} routines &middot; commented "
+                          f"to <b>51.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11762, i)} de c&oacute;digo y {cif(4622, i)} de datos "
+                          f"&middot; {cif(893, i)} rutinas &middot; comentado "
+                          f"al <b>51,8 %</b>"),
+        ),
+        nota=dict(
+            en="The title screen, the table, the tiles and their colours drawn from the ROM match what the cartridge paints in our own emulator; the GIFs are played with the keys by a program that knows the rules of mahjong.",
+            es="La portada, la mesa, las fichas y sus colores dibujados desde la ROM coinciden con lo que pinta el cartucho en nuestro propio emulador; los GIF los juega con las teclas un programa que sabe jugar al mahjong.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8143,6 +8175,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tetsuman-publicado", clave="tetsuman",
+         clase="nuevo", fecha="2026-12-24T01:24:28+01:00",
+         enlace="https://antxiko.github.io/Tetsuman-disassembly/",
+         titulo=dict(en="Tetsuman, taken apart: when an opponent slips up, you pay",
+                     es="Tetsuman, desmontado: cuando falla un contrario, pagas tú"),
+         resumen=dict(
+             en="HAL Laboratory's 1985 mahjong for the MSX, 16 KB rebuilt byte for byte and commented to 51.8%, in both of its "
+                "versions. All 37 scoring hands are here, scored by the cartridge itself. And its secrets: the penalty for an "
+                "opponent's false win lands on you, the nine gates open in one suit only, kokushi musou does not exist in one of the "
+                "versions because it reads the wrong address, and a hundred fu show up as -0.",
+             es="El mahjong de HAL Laboratory de 1985 para MSX, 16 KB rehechos byte a byte y comentados al 51,8 %, en sus dos "
+                "versiones. Están las 37 jugadas, puntuadas por el propio cartucho. Y sus secretos: el castigo por la mano en falso de "
+                "un contrario lo pagas tú, las nueve puertas solo se abren en un palo, kokushi musou no existe en una de las versiones "
+                "porque lee la dirección que no es, y cien fu salen como -0.")),
     dict(id="rollerball-publicado", clave="rollerball",
          clase="nuevo", fecha="2026-12-24T00:37:22+01:00",
          enlace="https://antxiko.github.io/RollerBall-disassembly/",
