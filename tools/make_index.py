@@ -3375,6 +3375,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="chiemihori",
+        grupo="pony-canyon",
+        titulo="Chiemi Hori Strawberry Puzzle",
+        anio=1984,
+        repo="https://github.com/antxiko/ChiemiHoriStrawberryPuzzle-disassembly",
+        web="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A portrait of Chiemi Hori in 16 pieces, to put back together in one of two ways. A BASIC game, whole and line by line, with its two portraits and its two tunes. Plus <b>the key that solves the level and gives you the credit, and what it calls you if you are slow</b>.",
+            es="Un retrato de Chiemi Hori en 16 piezas, para recomponer de dos maneras. Un juego en BASIC, entero y l&iacute;nea a l&iacute;nea, con sus dos retratos y sus dos melod&iacute;as. Y <b>la tecla que resuelve el nivel y te lo da por bueno, y lo que te llama si vas despacio</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(26078, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(417, i)}</b> lines of BASIC, all explained &middot; {cif(23, i)} routines"),
+            es=lambda i: (f"{cif(26078, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(417, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(23, i)} rutinas"),
+        ),
+        nota=dict(
+            en="More than 3,000 screens drawn from the tape's data match the tape running, dot by dot, all six levels of both puzzles included; the GIFs are played with the keys.",
+            es="M&aacute;s de 3.000 pantallas dibujadas con los datos de la cinta coinciden punto por punto con la cinta ejecutada, con los seis niveles de los dos rompecabezas; los GIF est&aacute;n jugados con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8490,6 +8518,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="chiemihori-publicado", clave="chiemihori",
+         clase="nuevo", fecha="2026-12-24T08:57:09+01:00",
+         enlace="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/",
+         titulo=dict(en="Chiemi Hori Strawberry Puzzle, taken apart: 16 pieces and a turtle",
+                     es="Chiemi Hori Strawberry Puzzle, desmontado: 16 piezas y una tortuga"),
+         resumen=dict(
+             en="Pony's 1984 tape for the MSX, 26,078 bytes rebuilt byte for byte, with all 417 lines of BASIC explained and its Japanese texts translated. Two portraits, two kinds of puzzle and two tunes. And its secrets: ESC solves the level and counts as solved, at 200 moves it calls you a slow turtle, and the tape still carries the routine that was used to save a portrait from the screen.",
+             es="La cinta de Pony de 1984 para MSX, 26.078 bytes rehechos byte a byte, con las 417 líneas de BASIC explicadas y los textos traducidos del japonés. Dos retratos, dos clases de rompecabezas y dos melodías. Y sus secretos: ESC resuelve el nivel y cuenta como resuelto, a los 200 movimientos te llama tortuga lenta, y en la cinta sigue la rutina con la que se guardaba un retrato desde la pantalla.")),
     dict(id="nankyoku-publicado", clave="nankyoku",
          clase="nuevo", fecha="2026-12-24T08:33:17+01:00",
          enlace="https://antxiko.github.io/NankyokuMonogatari-disassembly/",

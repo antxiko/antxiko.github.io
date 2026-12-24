@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 186 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 187 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T08:33:17+01:00</updated>
+  <updated>2026-12-24T08:57:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/chiemihori-publicado</id>
+    <title>Chiemi Hori Strawberry Puzzle, desmontado: 16 piezas y una tortuga</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChiemiHoriStrawberryPuzzle-disassembly/"/>
+    <published>2026-12-24T08:57:09+01:00</published>
+    <updated>2026-12-24T08:57:09+01:00</updated>
+    <summary type="text">La cinta de Pony de 1984 para MSX, 26.078 bytes rehechos byte a byte, con las 417 líneas de BASIC explicadas y los textos traducidos del japonés. Dos retratos, dos clases de rompecabezas y dos melodías. Y sus secretos: ESC resuelve el nivel y cuenta como resuelto, a los 200 movimientos te llama tortuga lenta, y en la cinta sigue la rutina con la que se guardaba un retrato desde la pantalla.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/nankyoku-publicado</id>
     <title>Nankyoku Monogatari, desmontado: a la Antártida en 427 líneas de BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T22:41:37+01:00</published>
     <updated>2026-12-23T22:41:37+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,1 %. Están las dos versiones que se conocen, comparadas instrucción a instrucción: una se suma a sí misma al encenderla, no le sale y pita diez veces; la otra deja caer el tren atravesando la balanza. Y las diez rondas enteras, las cuentas, y la cifra que siempre está ahí.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cuestar-publicado</id>
-    <title>Cue Star, desmontado: por qué no funciona en un MSX2</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CueStar-disassembly/"/>
-    <published>2026-12-23T22:02:48+01:00</published>
-    <updated>2026-12-23T22:02:48+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 54,4 %. Un juego de parejas con 40 kanji y sus lecturas, todos traducidos, y nueve sonidos. Llama a una rutina de la BIOS por su dirección y no por su entrada oficial, y en el MSX2 esa dirección cambió; y saca el hiragana del ordenador, así que hace falta uno japonés.</summary>
   </entry>
 </feed>
