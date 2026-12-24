@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 222 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 223 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T22:44:13+01:00</updated>
+  <updated>2026-12-24T23:42:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zaxxon-publicado</id>
+    <title>Zaxxon, taken apart: the ground that does not move</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zaxxon-disassembly/"/>
+    <published>2026-12-24T23:42:41+01:00</published>
+    <updated>2026-12-24T23:42:41+01:00</updated>
+    <summary type="text">The Japanese MSX version of Zaxxon, reprogrammed by Sega in 1985 and published by Pony Canyon, rebuilt byte for byte. The four fortresses are here whole, over 2,000 pixels long. The secret of the perspective is that nothing scrolls: 22 straight strips, each painted one row down and two squares to the left of the one before, are painted all over again at every step. And its secrets: the robot can be killed in two ways, but it only counts the first of your four shots, and on the third stage a slip breaks the tips of the roofs.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/warhead-publicado</id>
     <title>War Head, taken apart: SHIFT and GRAPH, and nothing touches you</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T15:42:57+01:00</published>
     <updated>2026-12-24T15:42:57+01:00</updated>
     <summary type="text">Compile's game for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 50.3%. The hundred rooms are here, and the ending, reached by playing. And its secrets: clearing room 99 is not enough, you need to have found twenty hidden signatures or you fall back to room 1; a trap writes over the program itself and wrecks it if it is a copy in memory; and if someone removes it, instead of the signature the game writes NISEMONO, "fake".</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/championsoccer-publicado</id>
-    <title>Champion Soccer, taken apart: the shot that always goes in</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionSoccer-disassembly/"/>
-    <published>2026-12-24T15:17:08+01:00</published>
-    <updated>2026-12-24T15:17:08+01:00</updated>
-    <summary type="text">Sega's football on the MSX, published by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole pitch is here, and a map of what the computer does at each point of it. And its secrets: from four spots on the right, the crossed shot goes in 40 times out of 40 at the hardest level; when the computer's goalkeeper errs in the two top levels it is always to the right; and at half time the teams change ends but the goalkeepers do not.</summary>
   </entry>
 </feed>

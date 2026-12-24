@@ -4519,6 +4519,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zaxxon",
+        grupo="pony-canyon",
+        titulo="Zaxxon",
+        anio=1985,
+        repo="https://github.com/antxiko/Zaxxon-disassembly",
+        web="https://antxiko.github.io/Zaxxon-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The diagonal shooting game: the four fortresses whole, how that perspective is made on an MSX and <b>the two ways to kill the robot</b>. Plus <b>the shots that do not count and the roofs that break by themselves</b>.",
+            es="El juego de naves en diagonal: las cuatro fortalezas enteras, c&oacute;mo se hace esa perspectiva en un MSX y <b>las dos maneras de matar al robot</b>. Y <b>los disparos que no cuentan y los tejados que se rompen solos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11331, i)} of code and {cif(21437, i)} of data "
+                          f"&middot; {cif(683, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11331, i)} de c&oacute;digo y {cif(21437, i)} de datos "
+                          f"&middot; {cif(683, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="Eight whole rounds played with the keys alone without losing a ship; 434,530 screens painted from the ROM, 0 pixels of difference.",
+            es="Ocho rondas enteras jugadas solo con las teclas, sin perder una nave; 434.530 pantallas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9634,6 +9666,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zaxxon-publicado", clave="zaxxon",
+         clase="nuevo", fecha="2026-12-24T23:42:41+01:00",
+         enlace="https://antxiko.github.io/Zaxxon-disassembly/",
+         titulo=dict(en="Zaxxon, taken apart: the ground that does not move",
+                     es="Zaxxon, desmontado: el suelo que no se mueve"),
+         resumen=dict(
+             en="The Japanese MSX version of Zaxxon, reprogrammed by Sega in 1985 and published by Pony Canyon, rebuilt byte for byte. The four fortresses are here whole, over 2,000 pixels long. The secret of the perspective is that nothing scrolls: 22 straight strips, each painted one row down and two squares to the left of the one before, are painted all over again at every step. And its secrets: the robot can be killed in two ways, but it only counts the first of your four shots, and on the third stage a slip breaks the tips of the roofs.",
+             es="La versión japonesa de Zaxxon para MSX, reprogramada por Sega en 1985 y editada por Pony Canyon, rehecha byte a byte. Están las cuatro fortalezas enteras, de unos 2.000 puntos de largo. El secreto de la perspectiva es que nada se desplaza: son 22 tiras rectas, cada una pintada una fila más abajo y dos casillas más a la izquierda que la anterior, y en cada paso se vuelven a pintar todas. Y sus secretos: al robot se le mata de dos maneras, pero solo le cuenta el primero de tus cuatro disparos, y en la tercera fase un descuido rompe la punta de los tejados.")),
     dict(id="warhead-publicado", clave="warhead",
          clase="nuevo", fecha="2026-12-24T22:44:13+01:00",
          enlace="https://antxiko.github.io/WarHead-disassembly/",
