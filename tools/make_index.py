@@ -3347,6 +3347,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="nankyoku",
+        grupo="pony-canyon",
+        titulo="Nankyoku Monogatari",
+        anio=1983,
+        repo="https://github.com/antxiko/NankyokuMonogatari-disassembly",
+        web="https://antxiko.github.io/NankyokuMonogatari-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="An icebreaker from Japan to Antarctica, with 20 dogs and a cargo to keep alive and lashed down. A game of 427 lines of BASIC with its exact rules, its endings and all its Japanese texts translated. Plus <b>the game is always the same, so here is a solution, command by command</b>.",
+            es="Un rompehielos de Jap&oacute;n a la Ant&aacute;rtida, con 20 perros que cuidar y una carga que amarrar. Un juego de 427 l&iacute;neas de BASIC, con sus reglas exactas, sus finales y todos los textos traducidos del japon&eacute;s. Y <b>la partida es siempre la misma, as&iacute; que aqu&iacute; est&aacute; la soluci&oacute;n, orden a orden</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(18693, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(427, i)}</b> lines of BASIC, all explained &middot; {cif(52, i)} routines"),
+            es=lambda i: (f"{cif(18693, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(427, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(52, i)} rutinas"),
+        ),
+        nota=dict(
+            en="The rules rewritten in Python match the tape after every one of 2,299 commands played with the keys, map included, and 261 screens drawn from the tape's data match dot by dot.",
+            es="Las reglas reescritas en Python coinciden con la cinta tras cada una de las 2.299 &oacute;rdenes jugadas con las teclas, mapa incluido, y 261 pantallas dibujadas con los datos de la cinta coinciden punto por punto.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8462,6 +8490,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="nankyoku-publicado", clave="nankyoku",
+         clase="nuevo", fecha="2026-12-24T08:33:17+01:00",
+         enlace="https://antxiko.github.io/NankyokuMonogatari-disassembly/",
+         titulo=dict(en="Nankyoku Monogatari, taken apart: to Antarctica in 427 lines of BASIC",
+                     es="Nankyoku Monogatari, desmontado: a la Antártida en 427 líneas de BASIC"),
+         resumen=dict(
+             en="Pony's 1983 tape for the MSX, 18,693 bytes rebuilt byte for byte, with all 427 lines of BASIC explained and the 203 Japanese texts translated. The exact rules of the voyage are here, with the whole map and every ending. And its secrets: the game never changes, because one instruction resets chance on every start, and losing everything scores more than losing only the cargo.",
+             es="La cinta de Pony de 1983 para MSX, 18.693 bytes rehechos byte a byte, con las 427 líneas de BASIC explicadas y los 203 textos traducidos del japonés. Están las reglas exactas del viaje, el mapa entero y todos los finales. Y sus secretos: la partida no cambia nunca, porque una instrucción devuelve el azar a su principio cada vez, y perderlo todo puntúa más que perder solo la carga.")),
     dict(id="amidakuji-publicado", clave="amidakuji",
          clase="nuevo", fecha="2026-12-24T08:12:50+01:00",
          enlace="https://antxiko.github.io/AmidaKuji-disassembly/",
