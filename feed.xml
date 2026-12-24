@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 219 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 220 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T21:43:25+01:00</updated>
+  <updated>2026-12-24T22:03:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/shougi-publicado</id>
+    <title>Shougi, taken apart: the computer that looks one move ahead</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shougi-disassembly/"/>
+    <published>2026-12-24T22:03:32+01:00</published>
+    <updated>2026-12-24T22:03:32+01:00</updated>
+    <summary type="text">The Japanese chess Pony published for the MSX, signed by System Soft, rebuilt byte for byte. How the computer chooses is written out in full: it tries every move it can make, never yours, and takes up to 26 seconds over it. And its secrets: several keys the game never mentions, to take back, save, load and replay; mate by dropping a pawn, which shogi forbids and which this game accepts and also plays, because the code that would stop it never runs; and a message that says TAPE ERRO!.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/policestory-punto</id>
+    <title>The Police Story, now with its missing dot</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliceStory-disassembly/"/>
+    <published>2026-12-24T22:03:03+01:00</published>
+    <updated>2026-12-24T22:03:03+01:00</updated>
+    <summary type="text">The dump usually taken as good is missing a green dot on the trousers of the white-haired enemy. The disassembly is now made on the one that has it, marked (JP). It is a single byte of a drawing, at 0x54D9: the whole game has been compared again and nothing else changes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/renju-publicado</id>
     <title>Renju &amp; Ojama Dogs, taken apart: the five in a row that loses</title>
@@ -151,21 +167,5 @@
     <published>2026-12-24T14:15:44+01:00</published>
     <updated>2026-12-24T14:15:44+01:00</updated>
     <summary type="text">Sega's boxing game on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.1%. What each punch takes away is here, and how the rival decides, which learns to guard while it fights. And its secrets: keep your guard at the height of the other's and no punch gets through, 80 points each at any level; the player's routine is missing one instruction, so a punch thrown from the far corner can freeze you; and only a K.O. brings out the penguin.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/challengederby-publicado</id>
-    <title>Challenge Derby, taken apart: the bet that pays more than double</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChallengeDerby-disassembly/"/>
-    <published>2026-12-24T13:56:01+01:00</published>
-    <updated>2026-12-24T13:56:01+01:00</updated>
-    <summary type="text">Pony Canyon's horse racing game for the MSX, 32 KB rebuilt byte for byte and commented to 47.3%. How each race is decided is all here, measured in thousands of them. And its secrets: always betting on the two favourites returns 241 yen for every 100; the SENKOU horses win more than they should because the program compares two things that have nothing to do with each other; and now and then the payout is that of another race.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/bankpanic-publicado</id>
-    <title>Bank Panic, taken apart: the girl in the wanted poster</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BankPanic-disassembly/"/>
-    <published>2026-12-24T13:45:29+01:00</published>
-    <updated>2026-12-24T13:45:29+01:00</updated>
-    <summary type="text">Sega's bank on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 47.3%. Everybody who can open a door is here. And its secrets: if your shooting average equals the number of the door, the poster of the thief shows a girl on the beach; the extra lives at 1,500,000 and 2,000,000 points are announced on screen, but the program never gives them; and one of the customers on the list can never come out.</summary>
   </entry>
 </feed>

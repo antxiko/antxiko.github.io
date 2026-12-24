@@ -4423,6 +4423,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="shougi",
+        grupo="pony-canyon",
+        titulo="Shougi",
+        anio=1985,
+        repo="https://github.com/antxiko/Shougi-disassembly",
+        web="https://antxiko.github.io/Shougi-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Japanese chess against the computer: how it thinks, with what each piece is worth to it, and which rules it keeps. Plus <b>the keys it never tells you about and the forbidden checkmate it accepts and also gives</b>.",
+            es="Ajedrez japon&eacute;s contra el ordenador: c&oacute;mo piensa, con lo que vale cada pieza para &eacute;l, y qu&eacute; reglas cumple. Y <b>las teclas que no te cuenta y el jaque mate prohibido que acepta y tambi&eacute;n da</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12930, i)} of code and {cif(19838, i)} of data "
+                          f"&middot; {cif(621, i)} routines &middot; commented "
+                          f"to <b>52.1%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12930, i)} de c&oacute;digo y {cif(19838, i)} de datos "
+                          f"&middot; {cif(621, i)} rutinas &middot; comentado "
+                          f"al <b>52,1 %</b>"),
+        ),
+        nota=dict(
+            en="672 of the computer's turns in a row worked out again with its rules, the same as the cartridge's; and 44,353 screens painted from the ROM, 0 pixels of difference.",
+            es="672 turnos seguidos del ordenador calculados otra vez con sus reglas, iguales que los del cartucho; y 44.353 pantallas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9538,6 +9570,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="shougi-publicado", clave="shougi",
+         clase="nuevo", fecha="2026-12-24T22:03:32+01:00",
+         enlace="https://antxiko.github.io/Shougi-disassembly/",
+         titulo=dict(en="Shougi, taken apart: the computer that looks one move ahead",
+                     es="Shougi, desmontado: el ordenador que mira una sola jugada"),
+         resumen=dict(
+             en="The Japanese chess Pony published for the MSX, signed by System Soft, rebuilt byte for byte. How the computer chooses is written out in full: it tries every move it can make, never yours, and takes up to 26 seconds over it. And its secrets: several keys the game never mentions, to take back, save, load and replay; mate by dropping a pawn, which shogi forbids and which this game accepts and also plays, because the code that would stop it never runs; and a message that says TAPE ERRO!.",
+             es="El ajedrez japonés que Pony publicó para MSX, firmado por System Soft, rehecho byte a byte. Está escrito entero cómo elige el ordenador: prueba todas sus jugadas, nunca las tuyas, y tarda hasta 26 segundos. Y sus secretos: varias teclas de las que el juego no dice nada, para deshacer, grabar, cargar y repetir; el mate soltando un peón, que el shogi prohíbe y que aquí vale y también lo da él, porque el código que lo impediría no se ejecuta nunca; y un aviso que dice TAPE ERRO!.")),
+    dict(id="policestory-punto", clave="policestory",
+         clase="actualiza", fecha="2026-12-24T22:03:03+01:00",
+         enlace="https://antxiko.github.io/PoliceStory-disassembly/",
+         titulo=dict(en="The Police Story, now with its missing dot",
+                     es="The Police Story, ahora con el punto que le faltaba"),
+         resumen=dict(
+             en="The dump usually taken as good is missing a green dot on the trousers of the white-haired enemy. The disassembly is now made on the one that has it, marked (JP). It is a single byte of a drawing, at 0x54D9: the whole game has been compared again and nothing else changes.",
+             es="Al volcado que se suele dar por bueno le falta un punto verde en el pantalón del enemigo del pelo blanco. El desensamblado se hace ahora sobre el que lo tiene, el marcado (JP). Es un solo byte de dibujo, en 0x54D9: la partida entera está cotejada otra vez y no cambia nada más.")),
     dict(id="renju-publicado", clave="renju",
          clase="nuevo", fecha="2026-12-24T21:43:25+01:00",
          enlace="https://antxiko.github.io/Renju-disassembly/",

@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 219 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 220 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T21:43:25+01:00</updated>
+  <updated>2026-12-24T22:03:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/shougi-publicado</id>
+    <title>Shougi, desmontado: el ordenador que mira una sola jugada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shougi-disassembly/"/>
+    <published>2026-12-24T22:03:32+01:00</published>
+    <updated>2026-12-24T22:03:32+01:00</updated>
+    <summary type="text">El ajedrez japonés que Pony publicó para MSX, firmado por System Soft, rehecho byte a byte. Está escrito entero cómo elige el ordenador: prueba todas sus jugadas, nunca las tuyas, y tarda hasta 26 segundos. Y sus secretos: varias teclas de las que el juego no dice nada, para deshacer, grabar, cargar y repetir; el mate soltando un peón, que el shogi prohíbe y que aquí vale y también lo da él, porque el código que lo impediría no se ejecuta nunca; y un aviso que dice TAPE ERRO!.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/policestory-punto</id>
+    <title>The Police Story, ahora con el punto que le faltaba</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliceStory-disassembly/"/>
+    <published>2026-12-24T22:03:03+01:00</published>
+    <updated>2026-12-24T22:03:03+01:00</updated>
+    <summary type="text">Al volcado que se suele dar por bueno le falta un punto verde en el pantalón del enemigo del pelo blanco. El desensamblado se hace ahora sobre el que lo tiene, el marcado (JP). Es un solo byte de dibujo, en 0x54D9: la partida entera está cotejada otra vez y no cambia nada más.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/renju-publicado</id>
     <title>Renju &amp; Ojama Dogs, desmontado: el cinco en raya que pierde</title>
@@ -151,21 +167,5 @@
     <published>2026-12-24T14:15:44+01:00</published>
     <updated>2026-12-24T14:15:44+01:00</updated>
     <summary type="text">El boxeo de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,1 %. Está lo que quita cada golpe, y cómo decide el rival, que aprende a cubrirse mientras pelea. Y sus secretos: con la guardia a la altura de la del otro no entra ningún golpe, 80 puntos iguales en cualquier nivel; a la rutina del jugador le falta una instrucción, y un golpe lanzado desde la otra punta puede dejarte clavado; y solo el K.O. saca al pingüino.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/challengederby-publicado</id>
-    <title>Challenge Derby, desmontado: la apuesta que devuelve más del doble</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChallengeDerby-disassembly/"/>
-    <published>2026-12-24T13:56:01+01:00</published>
-    <updated>2026-12-24T13:56:01+01:00</updated>
-    <summary type="text">El juego de carreras de caballos de Pony Canyon para MSX, 32 KB rehechos byte a byte y comentados al 47,3 %. Está todo lo que decide una carrera, medido en miles de ellas. Y sus secretos: apostar siempre a los dos favoritos devuelve 241 yenes por cada 100; los caballos SENKOU ganan más de lo que deberían porque el programa compara dos cosas que no tienen que ver; y de vez en cuando se cobra lo de otra carrera.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bankpanic-publicado</id>
-    <title>Bank Panic, desmontado: la chica del cartel de «se busca»</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BankPanic-disassembly/"/>
-    <published>2026-12-24T13:45:29+01:00</published>
-    <updated>2026-12-24T13:45:29+01:00</updated>
-    <summary type="text">El banco de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 47,3 %. Está toda la gente que puede abrir una puerta. Y sus secretos: si la media de disparo coincide con el número de la puerta, en el cartel del ladrón sale una chica en la playa; las vidas de 1.500.000 y 2.000.000 de puntos se anuncian en pantalla, pero el programa no las da nunca; y una de las clientas de la lista no puede salir jamás.</summary>
   </entry>
 </feed>
