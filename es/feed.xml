@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 188 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 189 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T09:10:29+01:00</updated>
+  <updated>2026-12-24T09:26:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/beamrider-publicado</id>
+    <title>Beamrider, desmontado: el cartucho que se dispara a sí mismo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Beamrider-disassembly/"/>
+    <published>2026-12-24T09:26:13+01:00</published>
+    <updated>2026-12-24T09:26:13+01:00</updated>
+    <summary type="text">El juego de Dave Rolfe para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,2 %. Están los doce objetos con sus reglas, los 37 recorridos de los platillos y la rejilla en movimiento. Y sus secretos: en cada cuadro escribe un byte al azar encima de su propio programa, que en el cartucho no hace nada y en una copia lo estropea; no usa la BIOS para nada; y tras una hora sin tocar una tecla se pone solo en pausa.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/grandnational-publicado</id>
     <title>Champions - Grand National, desmontado: 30 saltos y un aviso para quien copie</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T23:50:29+01:00</published>
     <updated>2026-12-23T23:50:29+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,8 %. Está todo su vocabulario, 161 palabras en trece temas, en inglés, japonés y castellano, con las reglas exactas. Y sus secretos: coge las letras de la BIOS, así que solo se puede jugar en un MSX japonés; admite una bola sin decirlo; y esconde al cocodrilo con un truco del chip de vídeo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/karamaru-publicado</id>
-    <title>Karamaru Chindou-chuu, desmontado: 47 provincias a vuelo de cuervo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KaramaruChindouchuu-disassembly/"/>
-    <published>2026-12-23T23:03:40+01:00</published>
-    <updated>2026-12-23T23:03:40+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 53,7 %. Un cuervo visita las 47 provincias de Japón, y hay que saber dónde están. Aquí van las 47 pantallas de llegada, con sus textos en japonés leídos y traducidos, y el programa en BASIC que dibuja el mapa. Y sus secretos: una visita que cuenta dos veces, una voz que no sabe acabar, y una línea que en un MSX europeo no se entiende.</summary>
   </entry>
 </feed>

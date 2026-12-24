@@ -3435,6 +3435,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="beamrider",
+        grupo="pony-canyon",
+        titulo="Beamrider",
+        anio=1984,
+        repo="https://github.com/antxiko/Beamrider-disassembly",
+        web="https://antxiko.github.io/Beamrider-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A ship on five beams of light and 99 sectors: every enemy with its rules, the 37 flight paths of the saucers and how the grid moves without a single sprite. Plus <b>a program that shoots at itself in case somebody has copied it</b>.",
+            es="Una nave sobre cinco haces de luz y 99 sectores: cada enemigo con sus reglas, los 37 recorridos de los platillos y c&oacute;mo se mueve la rejilla sin un solo sprite. Y <b>un programa que se dispara a s&iacute; mismo por si alguien lo ha copiado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9590, i)} of code and {cif(6794, i)} of data "
+                          f"&middot; {cif(542, i)} routines &middot; commented "
+                          f"to <b>51.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9590, i)} de c&oacute;digo y {cif(6794, i)} de datos "
+                          f"&middot; {cif(542, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b>"),
+        ),
+        nota=dict(
+            en="The title, the cards, the end and 30 frames of play drawn from the ROM match the cartridge running, dot by dot; the GIFs are played with the keys.",
+            es="El t&iacute;tulo, los carteles, el final y 30 cuadros de partida dibujados desde la ROM coinciden punto por punto con el cartucho ejecutado; los GIF est&aacute;n jugados con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8550,6 +8582,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="beamrider-publicado", clave="beamrider",
+         clase="nuevo", fecha="2026-12-24T09:26:13+01:00",
+         enlace="https://antxiko.github.io/Beamrider-disassembly/",
+         titulo=dict(en="Beamrider, taken apart: the cartridge that shoots at itself",
+                     es="Beamrider, desmontado: el cartucho que se dispara a sí mismo"),
+         resumen=dict(
+             en="Dave Rolfe's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.2%. All twelve objects are here with their rules, the 37 flight paths of the saucers and the moving grid. And its secrets: on every frame it writes a random byte over its own program, harmless in the cartridge and fatal in a copy; it does not use the BIOS at all; and after an hour without a key it pauses by itself.",
+             es="El juego de Dave Rolfe para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,2 %. Están los doce objetos con sus reglas, los 37 recorridos de los platillos y la rejilla en movimiento. Y sus secretos: en cada cuadro escribe un byte al azar encima de su propio programa, que en el cartucho no hace nada y en una copia lo estropea; no usa la BIOS para nada; y tras una hora sin tocar una tecla se pone solo en pausa.")),
     dict(id="grandnational-publicado", clave="grandnational",
          clase="nuevo", fecha="2026-12-24T09:10:29+01:00",
          enlace="https://antxiko.github.io/ChampionsGrandNational-disassembly/",

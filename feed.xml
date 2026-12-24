@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 188 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 189 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T09:10:29+01:00</updated>
+  <updated>2026-12-24T09:26:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/beamrider-publicado</id>
+    <title>Beamrider, taken apart: the cartridge that shoots at itself</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Beamrider-disassembly/"/>
+    <published>2026-12-24T09:26:13+01:00</published>
+    <updated>2026-12-24T09:26:13+01:00</updated>
+    <summary type="text">Dave Rolfe's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.2%. All twelve objects are here with their rules, the 37 flight paths of the saucers and the moving grid. And its secrets: on every frame it writes a random byte over its own program, harmless in the cartridge and fatal in a copy; it does not use the BIOS at all; and after an hour without a key it pauses by itself.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/grandnational-publicado</id>
     <title>Champions - Grand National, taken apart: 30 jumps and a warning for copiers</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T23:50:29+01:00</published>
     <updated>2026-12-23T23:50:29+01:00</updated>
     <summary type="text">HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 52.8%. Its whole vocabulary is here, 161 words in thirteen subjects, in English and Japanese, with the exact rules. And its secrets: it takes its letters from the BIOS, so it can only be played on a Japanese MSX; it accepts a trackball without saying so; and it hides the crocodile with a trick of the video chip.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/karamaru-publicado</id>
-    <title>Karamaru Chindou-chuu, taken apart: 47 prefectures by crow</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KaramaruChindouchuu-disassembly/"/>
-    <published>2026-12-23T23:03:40+01:00</published>
-    <updated>2026-12-23T23:03:40+01:00</updated>
-    <summary type="text">HAL Laboratory's 1984 game for the MSX, 16 KB rebuilt byte for byte and commented to 53.7%. A crow visits the 47 prefectures of Japan, and you have to know where they are. All 47 landing screens are here, with their Japanese texts read and translated, and the BASIC program that draws the map. And its secrets: a visit that counts twice, a voice that does not know how to end, and a line that makes no sense on a European MSX.</summary>
   </entry>
 </feed>
