@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 209 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 210 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T17:12:44+01:00</updated>
+  <updated>2026-12-24T18:07:02+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gpworld-publicado</id>
+    <title>G.P. World, taken apart: the circuit you reach by equalling a record</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GPWorld-disassembly/"/>
+    <published>2026-12-24T18:07:02+01:00</published>
+    <updated>2026-12-24T18:07:02+01:00</updated>
+    <summary type="text">Sega's Formula 1 on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 51.3%. The eleven circuits are here, bend by bend, and the ten races driven with the keys. And its secrets: equal a record to the tenth, without beating it, and the next race is a hidden circuit; among the engine's numbers there are twelve unused bytes that read ASAI.TOSHINO; at 150 km/h the car covers more ground than at 200, and at 300 the same as at 201.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dizzyballoon-publicado</id>
     <title>Dizzy Balloon, taken apart: the score sheet that lies</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:56:54+01:00</published>
     <updated>2026-12-24T09:56:54+01:00</updated>
     <summary type="text">Activision's 1984 decathlon for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 50.7%. All ten events are here, played, with the formulas for the points and a complete decathlon of 11,245. And its secrets: 2.40 m in the high jump and 5.20 m in the pole vault cannot be cleared, it notices whether the MSX runs at 50 or 60 Hz and makes up for it, and it carries 31 bytes of the BIOS that are no use to it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/dizzyball-publicado</id>
-    <title>Dizzy Ball, taken apart: a drill, a rain of balls and 16 KB</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DizzyBall-disassembly/"/>
-    <published>2026-12-24T09:41:21+01:00</published>
-    <updated>2026-12-24T09:41:21+01:00</updated>
-    <summary type="text">Pony's 1984 tape for the 16 KB MSX, rebuilt byte for byte: 178 lines of BASIC explained one by one and the machine code commented to 51.8%. It loads the drawings, sends them to the screen and then loads the game over them. And its secrets: the top row kills even when nothing falls, the demo's points become the high score, and losing a man on the fourth screen makes the following ones harder, a bug that another tape going round has fixed.</summary>
   </entry>
 </feed>

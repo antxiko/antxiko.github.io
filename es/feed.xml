@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 209 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 210 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T17:12:44+01:00</updated>
+  <updated>2026-12-24T18:07:02+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gpworld-publicado</id>
+    <title>G.P. World, desmontado: el circuito al que se llega igualando un récord</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GPWorld-disassembly/"/>
+    <published>2026-12-24T18:07:02+01:00</published>
+    <updated>2026-12-24T18:07:02+01:00</updated>
+    <summary type="text">La Fórmula 1 de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 51,3 %. Están los once circuitos, curva a curva, y las diez carreras corridas con las teclas. Y sus secretos: si igualas un récord a la décima, sin mejorarlo, la siguiente carrera es un circuito escondido; entre los números del motor hay doce bytes sin usar que dicen ASAI.TOSHINO; a 150 km/h el coche avanza más que a 200, y a 300 lo mismo que a 201.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dizzyballoon-publicado</id>
     <title>Dizzy Balloon, desmontado: la hoja de los puntos miente</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:56:54+01:00</published>
     <updated>2026-12-24T09:56:54+01:00</updated>
     <summary type="text">El decatlón de Activision de 1984 para MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,7 %. Están las diez pruebas, jugadas, con las fórmulas de los puntos y un decatlón completo de 11.245. Y sus secretos: los 2,40 m en altura y los 5,20 m en pértiga no se pueden pasar, nota si el MSX va a 50 o a 60 Hz y lo compensa, y lleva dentro 31 bytes de la BIOS que no le sirven para nada.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dizzyball-publicado</id>
-    <title>Dizzy Ball, desmontado: un taladro, una lluvia de bolas y 16 KB</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DizzyBall-disassembly/"/>
-    <published>2026-12-24T09:41:21+01:00</published>
-    <updated>2026-12-24T09:41:21+01:00</updated>
-    <summary type="text">La cinta de Pony de 1984 para el MSX de 16 KB, rehecha byte a byte: 178 líneas de BASIC explicadas una a una y el código máquina comentado al 51,8 %. Carga los dibujos, los manda a la pantalla y después carga el juego encima. Y sus secretos: la fila de arriba mata aunque no caiga nada, los puntos de la demostración pasan a ser el récord, y perder un hombre en la cuarta pantalla hace más difíciles las siguientes, un fallo que otra cinta que circula trae arreglado.</summary>
   </entry>
 </feed>

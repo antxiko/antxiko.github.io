@@ -4103,6 +4103,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gpworld",
+        grupo="pony-canyon",
+        titulo="G.P. World",
+        anio=1985,
+        repo="https://github.com/antxiko/GPWorld-disassembly",
+        web="https://antxiko.github.io/GPWorld-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Formula 1 against the clock: the eleven circuits drawn whole, how the road is painted and the ten races won. Plus <b>a hidden circuit you reach by equalling a record, and a car that covers more ground at 150 than at 200</b>.",
+            es="F&oacute;rmula 1 contra el reloj: los once circuitos enteros, c&oacute;mo se pinta la carretera y las diez carreras ganadas. Y <b>un circuito escondido al que se llega igualando un r&eacute;cord, y un coche que a 150 avanza m&aacute;s que a 200</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9167, i)} of code and {cif(23601, i)} of data "
+                          f"&middot; {cif(551, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9167, i)} de c&oacute;digo y {cif(23601, i)} de datos "
+                          f"&middot; {cif(551, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="The whole calendar driven with the keys: 17,498 pictures of the road painted from the ROM and compared with the cartridge running, 0 bytes of difference.",
+            es="El calendario entero corrido con las teclas: 17.498 im&aacute;genes de la carretera pintadas desde la ROM y comparadas con el cartucho ejecutado, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9218,6 +9250,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gpworld-publicado", clave="gpworld",
+         clase="nuevo", fecha="2026-12-24T18:07:02+01:00",
+         enlace="https://antxiko.github.io/GPWorld-disassembly/",
+         titulo=dict(en="G.P. World, taken apart: the circuit you reach by equalling a record",
+                     es="G.P. World, desmontado: el circuito al que se llega igualando un récord"),
+         resumen=dict(
+             en="Sega's Formula 1 on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 51.3%. The eleven circuits are here, bend by bend, and the ten races driven with the keys. And its secrets: equal a record to the tenth, without beating it, and the next race is a hidden circuit; among the engine's numbers there are twelve unused bytes that read ASAI.TOSHINO; at 150 km/h the car covers more ground than at 200, and at 300 the same as at 201.",
+             es="La Fórmula 1 de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 51,3 %. Están los once circuitos, curva a curva, y las diez carreras corridas con las teclas. Y sus secretos: si igualas un récord a la décima, sin mejorarlo, la siguiente carrera es un circuito escondido; entre los números del motor hay doce bytes sin usar que dicen ASAI.TOSHINO; a 150 km/h el coche avanza más que a 200, y a 300 lo mismo que a 201.")),
     dict(id="dizzyballoon-publicado", clave="dizzyballoon",
          clase="nuevo", fecha="2026-12-24T17:12:44+01:00",
          enlace="https://antxiko.github.io/DizzyBalloon-disassembly/",
