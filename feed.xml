@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 190 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 191 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T09:41:21+01:00</updated>
+  <updated>2026-12-24T09:56:54+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/decathlon-publicado</id>
+    <title>Decathlon, taken apart: ten events and two impossible bars</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Decathlon-disassembly/"/>
+    <published>2026-12-24T09:56:54+01:00</published>
+    <updated>2026-12-24T09:56:54+01:00</updated>
+    <summary type="text">Activision's 1984 decathlon for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 50.7%. All ten events are here, played, with the formulas for the points and a complete decathlon of 11,245. And its secrets: 2.40 m in the high jump and 5.20 m in the pole vault cannot be cleared, it notices whether the MSX runs at 50 or 60 Hz and makes up for it, and it carries 31 bytes of the BIOS that are no use to it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dizzyball-publicado</id>
     <title>Dizzy Ball, taken apart: a drill, a rain of balls and 16 KB</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T23:55:03+01:00</published>
     <updated>2026-12-23T23:55:03+01:00</updated>
     <summary type="text">HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 53.9%. How long each plate lasts, how a pole grows up to the next floor, the nine rounds and eleven sounds. A plate that falls and is caught is worth 300 points, and with two players the controls depend on what the first button press came from.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/spacetrouble-publicado</id>
-    <title>Space Trouble, taken apart: a ship with barely enough energy</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpaceTrouble-disassembly/"/>
-    <published>2026-12-23T23:50:48+01:00</published>
-    <updated>2026-12-23T23:50:48+01:00</updated>
-    <summary type="text">HAL Laboratory's 1984 game for the MSX, 8 KB rebuilt byte for byte and commented to 56.5%. The five stages, the eight enemies with their paths drawn from the ROM, the twelve sounds and a whole round played. And its secrets: losing the ship at the station takes you to the next round, the distance flown is paid several times, and the program starts in the middle of the cartridge header.</summary>
   </entry>
 </feed>

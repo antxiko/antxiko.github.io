@@ -3499,6 +3499,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="decathlon",
+        grupo="pony-canyon",
+        titulo="Decathlon",
+        anio=1984,
+        repo="https://github.com/antxiko/Decathlon-disassembly",
+        web="https://antxiko.github.io/Decathlon-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The ten events of the decathlon, each one played, with the formulas for the points and a complete decathlon of 11,245. Plus <b>two bars nobody can clear, and a piece of the MSX BIOS left inside</b>.",
+            es="Las diez pruebas del decatl&oacute;n, cada una jugada, con las f&oacute;rmulas de los puntos y un decatl&oacute;n completo de 11.245. Y <b>dos listones que nadie puede saltar, y un trozo de la BIOS del MSX que se qued&oacute; dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9843, i)} of code and {cif(6541, i)} of data "
+                          f"&middot; {cif(736, i)} routines &middot; commented "
+                          f"to <b>50.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9843, i)} de c&oacute;digo y {cif(6541, i)} de datos "
+                          f"&middot; {cif(736, i)} rutinas &middot; comentado "
+                          f"al <b>50,7 %</b>"),
+        ),
+        nota=dict(
+            en="The ten starting screens and the 19 bars drawn from the ROM match the cartridge running, dot by dot; the events are played with the keys, with nothing changed in memory.",
+            es="Las diez pantallas de salida y los 19 listones dibujados desde la ROM coinciden punto por punto con el cartucho ejecutado; las pruebas est&aacute;n jugadas con las teclas, sin cambiar nada de la memoria.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8614,6 +8646,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="decathlon-publicado", clave="decathlon",
+         clase="nuevo", fecha="2026-12-24T09:56:54+01:00",
+         enlace="https://antxiko.github.io/Decathlon-disassembly/",
+         titulo=dict(en="Decathlon, taken apart: ten events and two impossible bars",
+                     es="Decathlon, desmontado: diez pruebas y dos listones imposibles"),
+         resumen=dict(
+             en="Activision's 1984 decathlon for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 50.7%. All ten events are here, played, with the formulas for the points and a complete decathlon of 11,245. And its secrets: 2.40 m in the high jump and 5.20 m in the pole vault cannot be cleared, it notices whether the MSX runs at 50 or 60 Hz and makes up for it, and it carries 31 bytes of the BIOS that are no use to it.",
+             es="El decatlón de Activision de 1984 para MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,7 %. Están las diez pruebas, jugadas, con las fórmulas de los puntos y un decatlón completo de 11.245. Y sus secretos: los 2,40 m en altura y los 5,20 m en pértiga no se pueden pasar, nota si el MSX va a 50 o a 60 Hz y lo compensa, y lleva dentro 31 bytes de la BIOS que no le sirven para nada.")),
     dict(id="dizzyball-publicado", clave="dizzyball",
          clase="nuevo", fecha="2026-12-24T09:41:21+01:00",
          enlace="https://antxiko.github.io/DizzyBall-disassembly/",
