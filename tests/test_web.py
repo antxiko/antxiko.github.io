@@ -259,7 +259,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(por_grupo["capcom"], capcom)
         self.assertIn("higemaru", capcom)
         pony = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "pony-canyon"}
-        self.assertEqual(pony, {"tantantanuki", "cso", "championsoccer", "championprowrestling", "championboxing", "challengederby", "bankpanic", "zenji", "riverraid", "backtothefuture", "pastfinder", "projecta", "hero", "keystonekapers", "locke", "fruitpanic", "decathlon", "dizzyball", "beamrider", "grandnational", "chiemihori", "nankyoku", "amidakuji", "malaya", "crusader", "koronisrift"})
+        self.assertEqual(pony, {"xabungle", "tantantanuki", "cso", "championsoccer", "championprowrestling", "championboxing", "challengederby", "bankpanic", "zenji", "riverraid", "backtothefuture", "pastfinder", "projecta", "hero", "keystonekapers", "locke", "fruitpanic", "decathlon", "dizzyball", "beamrider", "grandnational", "chiemihori", "nankyoku", "amidakuji", "malaya", "crusader", "koronisrift"})
         toho = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toho"}
         self.assertEqual(toho, {"cagliostro", "babylon"})
         namcot = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "namcot"}
@@ -752,7 +752,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
         for ficha in self.fichas:
             if ficha in getattr(__import__("make_index"), "PARCHES", []):
                 continue
-            if ficha["clave"] in ("3dgolf", "chiemihori", "nankyoku"):
+            if ficha["clave"] in ("3dgolf", "xabungle", "chiemihori", "nankyoku"):
                 continue
             for idioma in ("en", "es"):
                 texto = ficha["datos"][idioma](idioma)

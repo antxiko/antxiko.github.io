@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 207 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 208 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T16:01:05+01:00</updated>
+  <updated>2026-12-24T16:35:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/xabungle-publicado</id>
+    <title>Combat Mecha Xabungle, taken apart: the game that cannot be won</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Xabungle-disassembly/"/>
+    <published>2026-12-24T16:35:00+01:00</published>
+    <updated>2026-12-24T16:35:00+01:00</updated>
+    <summary type="text">Pony's 1984 tape for the MSX, 43,808 bytes rebuilt byte for byte, with all 724 lines of BASIC explained and the 112 texts translated. The exact rules are here, with the data of every robot. And its secrets: we destroyed all nine enemies without taking a single hit, and after two hours the game said "a draw, no hard feelings"; the message for your victory is written and can never appear; and because of one wrong letter the enemies always chase the same robot, even when it is already destroyed.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tantantanuki-publicado</id>
     <title>Checkers in Tan Tan Tanuki, taken apart: the 16 keywords</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:26:13+01:00</published>
     <updated>2026-12-24T09:26:13+01:00</updated>
     <summary type="text">Dave Rolfe's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.2%. All twelve objects are here with their rules, the 37 flight paths of the saucers and the moving grid. And its secrets: on every frame it writes a random byte over its own program, harmless in the cartridge and fatal in a copy; it does not use the BIOS at all; and after an hour without a key it pauses by itself.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/grandnational-publicado</id>
-    <title>Champions - Grand National, taken apart: 30 jumps and a warning for copiers</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionsGrandNational-disassembly/"/>
-    <published>2026-12-24T09:10:29+01:00</published>
-    <updated>2026-12-24T09:10:29+01:00</updated>
-    <summary type="text">Pony's 1984 horse race for the MSX, 23,264 bytes of game rebuilt byte for byte and commented to 48.0%. The whole course is here, with where to jump each obstacle from, all the bends and a race run without a fault. And its secrets: a message in katakana telling you not to copy the program, a 2,000-point obstacle left out of the course, and a fallen horse that can turn into a post.</summary>
   </entry>
 </feed>

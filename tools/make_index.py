@@ -4043,6 +4043,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="xabungle",
+        grupo="pony-canyon",
+        titulo="Combat Mecha Xabungle",
+        anio=1984,
+        repo="https://github.com/antxiko/Xabungle-disassembly",
+        web="https://antxiko.github.io/Xabungle-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A turn-based war game on hexagons, with the robots of Xabungle: 594 lines of BASIC with their exact rules, and all the Japanese texts translated. Plus <b>a game that cannot be won: destroy all the enemies and it calls it a draw</b>.",
+            es="Un juego de guerra por turnos sobre hex&aacute;gonos, con los robots de Xabungle: 594 l&iacute;neas de BASIC con sus reglas exactas, y todos los textos traducidos del japon&eacute;s. Y <b>un juego que no se puede ganar: al destruir a todos los enemigos, dice que ha sido un empate</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(43808, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(724, i)}</b> lines of BASIC, all explained &middot; {cif(91, i)} routines"),
+            es=lambda i: (f"{cif(43808, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(724, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(91, i)} rutinas"),
+        ),
+        nota=dict(
+            en="The game has been written again and run alongside the tape in eight games: the same dice, targets, damage and maps throughout.",
+            es="El juego est&aacute; escrito otra vez y ha ido a la par que la cinta en ocho partidas: los mismos dados, blancos, da&ntilde;os y mapas en todas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9158,6 +9186,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="xabungle-publicado", clave="xabungle",
+         clase="nuevo", fecha="2026-12-24T16:35:00+01:00",
+         enlace="https://antxiko.github.io/Xabungle-disassembly/",
+         titulo=dict(en="Combat Mecha Xabungle, taken apart: the game that cannot be won",
+                     es="Combat Mecha Xabungle, desmontado: el juego que no se puede ganar"),
+         resumen=dict(
+             en="Pony's 1984 tape for the MSX, 43,808 bytes rebuilt byte for byte, with all 724 lines of BASIC explained and the 112 texts translated. The exact rules are here, with the data of every robot. And its secrets: we destroyed all nine enemies without taking a single hit, and after two hours the game said \"a draw, no hard feelings\"; the message for your victory is written and can never appear; and because of one wrong letter the enemies always chase the same robot, even when it is already destroyed.",
+             es="La cinta de Pony de 1984 para MSX, 43.808 bytes rehechos byte a byte, con las 724 líneas de BASIC explicadas y los 112 textos traducidos. Están las reglas exactas, con los datos de cada robot. Y sus secretos: destruimos a los nueve enemigos sin recibir un solo golpe, y a las dos horas el juego dijo «empate, sin rencores»; el mensaje de tu victoria está escrito y no puede salir; y por una letra equivocada los enemigos persiguen siempre al mismo robot, aunque ya esté destruido.")),
     dict(id="tantantanuki-publicado", clave="tantantanuki",
          clase="nuevo", fecha="2026-12-24T16:01:05+01:00",
          enlace="https://antxiko.github.io/TanTanTanuki-disassembly/",

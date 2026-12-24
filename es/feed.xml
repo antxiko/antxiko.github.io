@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 207 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 208 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T16:01:05+01:00</updated>
+  <updated>2026-12-24T16:35:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/xabungle-publicado</id>
+    <title>Combat Mecha Xabungle, desmontado: el juego que no se puede ganar</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Xabungle-disassembly/"/>
+    <published>2026-12-24T16:35:00+01:00</published>
+    <updated>2026-12-24T16:35:00+01:00</updated>
+    <summary type="text">La cinta de Pony de 1984 para MSX, 43.808 bytes rehechos byte a byte, con las 724 líneas de BASIC explicadas y los 112 textos traducidos. Están las reglas exactas, con los datos de cada robot. Y sus secretos: destruimos a los nueve enemigos sin recibir un solo golpe, y a las dos horas el juego dijo «empate, sin rencores»; el mensaje de tu victoria está escrito y no puede salir; y por una letra equivocada los enemigos persiguen siempre al mismo robot, aunque ya esté destruido.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tantantanuki-publicado</id>
     <title>Checkers in Tan Tan Tanuki, desmontado: las 16 palabras clave</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T09:26:13+01:00</published>
     <updated>2026-12-24T09:26:13+01:00</updated>
     <summary type="text">El juego de Dave Rolfe para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,2 %. Están los doce objetos con sus reglas, los 37 recorridos de los platillos y la rejilla en movimiento. Y sus secretos: en cada cuadro escribe un byte al azar encima de su propio programa, que en el cartucho no hace nada y en una copia lo estropea; no usa la BIOS para nada; y tras una hora sin tocar una tecla se pone solo en pausa.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/grandnational-publicado</id>
-    <title>Champions - Grand National, desmontado: 30 saltos y un aviso para quien copie</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionsGrandNational-disassembly/"/>
-    <published>2026-12-24T09:10:29+01:00</published>
-    <updated>2026-12-24T09:10:29+01:00</updated>
-    <summary type="text">La carrera de caballos de Pony de 1984 para MSX, 23.264 bytes de juego rehechos byte a byte y comentados al 48,0 %. Está el recorrido entero, desde dónde se salta cada obstáculo, todas las curvas y una carrera sin un solo fallo. Y sus secretos: un mensaje en katakana que dice que no se copie el programa, un obstáculo de 2.000 puntos que se quedó fuera del recorrido, y un caballo caído que puede convertirse en poste.</summary>
   </entry>
 </feed>
