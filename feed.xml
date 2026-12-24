@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 184 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 185 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T07:05:06+01:00</updated>
+  <updated>2026-12-24T08:12:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/amidakuji-publicado</id>
+    <title>Amida Kuji, taken apart: a chick, some cats and a lottery ladder</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AmidaKuji-disassembly/"/>
+    <published>2026-12-24T08:12:50+01:00</published>
+    <updated>2026-12-24T08:12:50+01:00</updated>
+    <summary type="text">Victor / JVC's early MSX cartridge, listed under Pony Canyon, 16 KB rebuilt byte for byte and commented to 41.5%. The BASIC program is here line by line, with the machine code that plays the game. And its secrets: an item switched off with three instructions that would not have worked anyway, a speed-up the game works out and never uses, and up to three extra cats turning up at once.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/holeinonepro-bandera</id>
     <title>Hole in One Professional: it is the flag that moves, not the start</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T21:32:30+01:00</published>
     <updated>2026-12-23T21:32:30+01:00</updated>
     <summary type="text">The 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.7%. The eleven buildings drawn whole from the ROM, every enemy moving and its twelve sounds. And what nobody tells you: you have to jump to the saucer, being invincible is no use against cobwebs or holes, and at 500,000 points a two-letter code comes up.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/supersnake-publicado</id>
-    <title>Super Snake, taken apart: the skull can be seen coming</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperSnake-disassembly/"/>
-    <published>2026-12-23T21:26:14+01:00</published>
-    <updated>2026-12-23T21:26:14+01:00</updated>
-    <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 55.2%. The exact rules, everything the snake can eat and its nine sounds. And its secrets: the skull always comes at the same count, the boxes move aside when you head for them, and the random numbers are bytes of the MSX's own ROM.</summary>
   </entry>
 </feed>

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 184 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 185 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T07:05:06+01:00</updated>
+  <updated>2026-12-24T08:12:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/amidakuji-publicado</id>
+    <title>Amida Kuji, desmontado: un pollito, unos gatos y una escalera de sorteo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AmidaKuji-disassembly/"/>
+    <published>2026-12-24T08:12:50+01:00</published>
+    <updated>2026-12-24T08:12:50+01:00</updated>
+    <summary type="text">Un cartucho temprano de Victor / JVC para MSX, catalogado con Pony Canyon, 16 KB rehechos byte a byte y comentados al 41,5 %. El programa en BASIC está línea a línea, con el código máquina que lleva la partida. Y sus secretos: un objeto apagado con tres instrucciones que tampoco habría funcionado, una aceleración que el juego calcula y nunca usa, y hasta tres gatos de más que llegan de golpe.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/holeinonepro-bandera</id>
     <title>Hole in One Professional: lo que se sortea es la bandera, no la salida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T21:32:30+01:00</published>
     <updated>2026-12-23T21:32:30+01:00</updated>
     <summary type="text">El juego de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 51,7 %. Los once edificios dibujados enteros desde la ROM, todos los enemigos en movimiento y sus doce sonidos. Y lo que no dice nadie: a la nave hay que saltar, ser invencible no sirve contra las telarañas ni los agujeros, y a los 500.000 puntos sale un código de dos letras.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/supersnake-publicado</id>
-    <title>Super Snake, desmontado: la calavera se puede ver venir</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperSnake-disassembly/"/>
-    <published>2026-12-23T21:26:14+01:00</published>
-    <updated>2026-12-23T21:26:14+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 55,2 %. Las reglas exactas, todo lo que se come la serpiente y sus nueve sonidos. Y sus secretos: la calavera sale siempre a la misma cuenta, las cajas se apartan cuando se va derecho a por ellas, y los números al azar son bytes de la ROM del propio MSX.</summary>
   </entry>
 </feed>

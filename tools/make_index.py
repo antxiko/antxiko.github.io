@@ -3315,6 +3315,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="amidakuji",
+        grupo="pony-canyon",
+        titulo="Amida Kuji",
+        anio=1983,
+        repo="https://github.com/antxiko/AmidaKuji-disassembly",
+        web="https://antxiko.github.io/AmidaKuji-disassembly/",
+        meta=dict(
+            en="Victor / JVC &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Victor / JVC &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A chick climbs a Japanese lottery ladder and you slide the rungs so the cats miss it. A BASIC program, whole and line by line, with the game in machine code. Plus <b>an item somebody switched off, which would not have appeared even switched on</b>.",
+            es="Un pollito sube por una escalera de sorteo japonesa y t&uacute; mueves los pelda&ntilde;os para que los gatos no lo pillen. Un programa en BASIC, entero y l&iacute;nea a l&iacute;nea, con la partida en c&oacute;digo m&aacute;quina. Y <b>un objeto que alguien apag&oacute;, y que no habr&iacute;a salido ni encendi&eacute;ndolo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3088, i)} of code and {cif(13296, i)} of data "
+                          f"&middot; {cif(156, i)} routines &middot; commented "
+                          f"to <b>41.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3088, i)} de c&oacute;digo y {cif(13296, i)} de datos "
+                          f"&middot; {cif(156, i)} rutinas &middot; comentado "
+                          f"al <b>41,5 %</b>"),
+        ),
+        nota=dict(
+            en="The rules rewritten in Python match the cartridge step by step, 450 steps with 0 differences, and 18 screens drawn from the ROM match dot by dot; the GIFs are played with the cursor keys.",
+            es="Las reglas reescritas en Python coinciden con el cartucho paso a paso, 450 pasos con 0 diferencias, y 18 pantallas dibujadas desde la ROM coinciden punto por punto; los GIF est&aacute;n jugados con los cursores.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8430,6 +8462,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="amidakuji-publicado", clave="amidakuji",
+         clase="nuevo", fecha="2026-12-24T08:12:50+01:00",
+         enlace="https://antxiko.github.io/AmidaKuji-disassembly/",
+         titulo=dict(en="Amida Kuji, taken apart: a chick, some cats and a lottery ladder",
+                     es="Amida Kuji, desmontado: un pollito, unos gatos y una escalera de sorteo"),
+         resumen=dict(
+             en="Victor / JVC's early MSX cartridge, listed under Pony Canyon, 16 KB rebuilt byte for byte and commented to 41.5%. The BASIC program is here line by line, with the machine code that plays the game. And its secrets: an item switched off with three instructions that would not have worked anyway, a speed-up the game works out and never uses, and up to three extra cats turning up at once.",
+             es="Un cartucho temprano de Victor / JVC para MSX, catalogado con Pony Canyon, 16 KB rehechos byte a byte y comentados al 41,5 %. El programa en BASIC está línea a línea, con el código máquina que lleva la partida. Y sus secretos: un objeto apagado con tres instrucciones que tampoco habría funcionado, una aceleración que el juego calcula y nunca usa, y hasta tres gatos de más que llegan de golpe.")),
     dict(id="holeinonepro-bandera", clave="holeinonepro",
          clase="actualiza", fecha="2026-12-24T07:05:06+01:00",
          enlace="https://antxiko.github.io/HoleInOnePro-disassembly/CURIOSITIES.html",
