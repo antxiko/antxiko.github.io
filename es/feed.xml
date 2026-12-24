@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 183 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 184 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T02:49:16+01:00</updated>
+  <updated>2026-12-24T02:53:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/halcollection1-publicado</id>
+    <title>Hal Game Collection Vol. 1, desmontado: cuatro cartuchos en un disquete, y lo que quedó dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HalGameCollection1-disassembly/"/>
+    <published>2026-12-24T02:53:32+01:00</published>
+    <updated>2026-12-24T02:53:32+01:00</updated>
+    <summary type="text">El disquete de HAL Laboratory de 1990 para MSX2, 720 KB rehechos byte a byte y comentados al 69,7 %. Lo que hubo que cambiar en Tetsuman, Hole in One, Dunk Shot y Eggerland Mystery para que corrieran sin el cartucho: 48 bytes, cada uno con su porqué. Y sus secretos: una tecla que lo cuelga, un menú compartido con un disquete de Namcot, una versión anterior de sí mismo como programa de MSX-DOS y por qué guardar dos ficheros en él haría que dejara de arrancar.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/halgamecollection2-publicado</id>
     <title>Hal Game Collection Vol. 2, desmontado: HAL contra su propia trampa</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T20:23:38+01:00</published>
     <updated>2026-12-23T20:23:38+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,3 %. Los seis cuadros, dibujados desde la ROM, sus tres músicas y cómo funciona un rompecabezas que no apunta el tablero en ningún sitio más que en la pantalla. Y sus secretos: con el botón apretado solo se descoloca una pieza, la partida se acaba a la hora justa sin decir nada, y hay un caballo con puntos azules.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/spacemazeattack-publicado</id>
-    <title>Space Maze Attack, desmontado: dieciséis mapas y una firma escondida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpaceMazeAttack-disassembly/"/>
-    <published>2026-12-23T20:18:07+01:00</published>
-    <updated>2026-12-23T20:18:07+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1983 para MSX, 8 KB rehechos byte a byte y comentados al 50,2 %. Los dieciséis laberintos con su camino más corto, todas las figuras, sus sonidos y cómo mueve la pantalla de cuatro en cuatro puntos en un MSX. Y sus secretos: la firma del autor con la fecha en la cabecera del cartucho, un escudo que se coge de un disparo, una nave extra que no llega a los 100.000 puntos y una bola de la que no dice nada.</summary>
   </entry>
 </feed>

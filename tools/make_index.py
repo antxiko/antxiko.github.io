@@ -5634,6 +5634,44 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="halcollection1",
+        grupo="hal",
+        titulo="Hal Game Collection Vol. 1",
+        anio=1990,
+        repo="https://github.com/antxiko/HalGameCollection1-disassembly",
+        web="https://antxiko.github.io/HalGameCollection1-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX2 &middot; 720 KB floppy disk",
+            es="HAL Laboratory &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Four HAL cartridges on one disk: Tetsuman, Hole in One, Dunk Shot and Eggerland Mystery, and the 48 bytes that had to "
+               "be changed for them to run from memory. Plus <b>a menu it shares with another disk, an earlier version left "
+               "behind, a piece of a PC and a reason not to save anything on it</b>.",
+            es="Cuatro cartuchos de HAL en un disquete: Tetsuman, Hole in One, Dunk Shot y Eggerland Mystery, y los 48 bytes que hubo "
+               "que cambiar para que corrieran desde la memoria. Y <b>un men&uacute; que comparte con otro disquete, una versi&oacute;n "
+               "anterior olvidada dentro, un pedazo de un PC y una raz&oacute;n para no guardar nada en &eacute;l</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5943, i)} of code and {cif(41161, i)} of data of its own "
+                          f"&middot; {cif(392, i)} routines &middot; commented "
+                          f"to <b>69.7%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5943, i)} de c&oacute;digo y {cif(41161, i)} de datos propios "
+                          f"&middot; {cif(392, i)} rutinas &middot; comentado "
+                          f"al <b>69,7 %</b>"),
+        ),
+        nota=dict(
+            en="The four games have their own disassembly; here they are checked byte by byte against their cartridges. The title "
+               "screen drawn from the disk matches dot for dot the one it paints in our own emulator.",
+            es="Los cuatro juegos tienen su propio desensamblado; aqu&iacute; se comprueban byte a byte contra sus cartuchos. La "
+               "portada dibujada desde el disquete coincide punto a punto con la que pinta en nuestro propio emulador.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8392,6 +8430,20 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="halcollection1-publicado", clave="halcollection1",
+         clase="nuevo", fecha="2026-12-24T02:53:32+01:00",
+         enlace="https://antxiko.github.io/HalGameCollection1-disassembly/",
+         titulo=dict(en="Hal Game Collection Vol. 1, taken apart: four cartridges on a disk, and what was left inside",
+                     es="Hal Game Collection Vol. 1, desmontado: cuatro cartuchos en un disquete, y lo que quedó dentro"),
+         resumen=dict(
+             en="HAL Laboratory's 1990 disk for the MSX2, 720 KB rebuilt byte for byte and commented to 69.7%. What had to be changed in "
+                "Tetsuman, Hole in One, Dunk Shot and Eggerland Mystery to run without the cartridge: 48 bytes, each with its reason. "
+                "And its secrets: a key that hangs it, a menu shared with a Namcot disk, an earlier version of itself as an MSX-DOS "
+                "program and why saving two files on it would stop it from starting.",
+             es="El disquete de HAL Laboratory de 1990 para MSX2, 720 KB rehechos byte a byte y comentados al 69,7 %. Lo que hubo que "
+                "cambiar en Tetsuman, Hole in One, Dunk Shot y Eggerland Mystery para que corrieran sin el cartucho: 48 bytes, cada "
+                "uno con su porqué. Y sus secretos: una tecla que lo cuelga, un menú compartido con un disquete de Namcot, una "
+                "versión anterior de sí mismo como programa de MSX-DOS y por qué guardar dos ficheros en él haría que dejara de arrancar.")),
     dict(id="halgamecollection2-publicado", clave="halgamecollection2",
          clase="nuevo", fecha="2026-12-24T02:49:16+01:00",
          enlace="https://antxiko.github.io/HalGameCollection2-disassembly/",
