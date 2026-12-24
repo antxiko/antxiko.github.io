@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 225 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 226 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T00:10:20+01:00</updated>
+  <updated>2026-12-25T00:54:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/alpharoid-publicado</id>
+    <title>Alpha Roid, taken apart: six hidden key combinations</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AlphaRoid-disassembly/"/>
+    <published>2026-12-25T00:54:50+01:00</published>
+    <updated>2026-12-25T00:54:50+01:00</updated>
+    <summary type="text">Pony Canyon's robot game for the MSX, signed by Satoru Miki and Hiroyuki Fujiwara, rebuilt byte for byte. It is two games in one: a flight through eight rounds, and a hand-to-hand fight inside each base, to win one of ten items. The programmers' keys are still in there: CAPS and F3 make you invulnerable, others give lives, weapons or the next round. Pushing up as you start carries on from the last round reached, and nothing says so. And the stars in the sky are the program itself, read as if it were data.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/rocknbolt-publicado</id>
     <title>Rock n' Bolt, taken apart: the wages that go back to zero</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T17:12:44+01:00</published>
     <updated>2026-12-24T17:12:44+01:00</updated>
     <summary type="text">Pony's tape for the MSX, 25,806 bytes rebuilt byte for byte, with the machine code commented to 51.3% and its 292 lines of BASIC one by one. The first 25 levels are here, played. And its secrets: the help sheet promises 200 points for the Gyolon and the Fireball, and they give 50; the fireball holds a horned creature seen only when the game ends; and the tape collections call Japanese opens with a presentation by Philips, with the title misspelt.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/xabungle-publicado</id>
-    <title>Combat Mecha Xabungle, taken apart: the game that cannot be won</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Xabungle-disassembly/"/>
-    <published>2026-12-24T16:35:00+01:00</published>
-    <updated>2026-12-24T16:35:00+01:00</updated>
-    <summary type="text">Pony's 1984 tape for the MSX, 43,808 bytes rebuilt byte for byte, with all 724 lines of BASIC explained and the 112 texts translated. The exact rules are here, with the data of every robot. And its secrets: we destroyed all nine enemies without taking a single hit, and after two hours the game said "a draw, no hard feelings"; the message for your victory is written and can never appear; and because of one wrong letter the enemies always chase the same robot, even when it is already destroyed.</summary>
   </entry>
 </feed>

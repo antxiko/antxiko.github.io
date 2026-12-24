@@ -4615,6 +4615,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="alpharoid",
+        grupo="pony-canyon",
+        titulo="Alpha Roid",
+        anio=1986,
+        repo="https://github.com/antxiko/AlphaRoid-disassembly",
+        web="https://antxiko.github.io/AlphaRoid-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A robot that flies and shoots, and fights hand to hand inside the bases: the eight rounds whole and the game played to the end. Plus <b>six hidden key combinations and a way to carry on that it never mentions</b>.",
+            es="Un robot que vuela y dispara, y pelea cuerpo a cuerpo dentro de las bases: las ocho rondas enteras y la partida jugada hasta el final. Y <b>seis combinaciones de teclas escondidas y una forma de seguir que no cuenta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17015, i)} of code and {cif(15753, i)} of data "
+                          f"&middot; {cif(778, i)} routines &middot; commented "
+                          f"to <b>51.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17015, i)} de c&oacute;digo y {cif(15753, i)} de datos "
+                          f"&middot; {cif(778, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b>"),
+        ),
+        nota=dict(
+            en="The whole game with the keys alone, to YOU WIN!!, without losing a life: 54 minutes and 2,133,900 points; 23,457 robots drawn from the ROM, 0 different.",
+            es="La partida entera solo con las teclas, hasta YOU WIN!!, sin perder una vida: 54 minutos y 2.133.900 puntos; 23.457 robots dibujados desde la ROM, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9730,6 +9762,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="alpharoid-publicado", clave="alpharoid",
+         clase="nuevo", fecha="2026-12-25T00:54:50+01:00",
+         enlace="https://antxiko.github.io/AlphaRoid-disassembly/",
+         titulo=dict(en="Alpha Roid, taken apart: six hidden key combinations",
+                     es="Alpha Roid, desmontado: seis combinaciones de teclas escondidas"),
+         resumen=dict(
+             en="Pony Canyon's robot game for the MSX, signed by Satoru Miki and Hiroyuki Fujiwara, rebuilt byte for byte. It is two games in one: a flight through eight rounds, and a hand-to-hand fight inside each base, to win one of ten items. The programmers' keys are still in there: CAPS and F3 make you invulnerable, others give lives, weapons or the next round. Pushing up as you start carries on from the last round reached, and nothing says so. And the stars in the sky are the program itself, read as if it were data.",
+             es="El juego de robots de Pony Canyon para MSX, firmado por Satoru Miki y Hiroyuki Fujiwara, rehecho byte a byte. Son dos juegos en uno: un vuelo por ocho rondas, y una pelea cuerpo a cuerpo dentro de cada base, para ganar uno de diez objetos. Las teclas de los programadores siguen dentro: CAPS y F3 te hacen invulnerable, y otras dan vidas, armas o la ronda siguiente. Empujando hacia arriba al empezar se sigue desde la última ronda alcanzada, y no lo dice en ningún sitio. Y las estrellas del cielo son el propio programa, leído como si fueran datos.")),
     dict(id="rocknbolt-publicado", clave="rocknbolt",
          clase="nuevo", fecha="2026-12-25T00:10:20+01:00",
          enlace="https://antxiko.github.io/RocknBolt-disassembly/",
