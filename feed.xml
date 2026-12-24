@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 223 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 224 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T23:42:41+01:00</updated>
+  <updated>2026-12-24T23:49:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zoom909-publicado</id>
+    <title>Zoom 909, taken apart: a million points for being crazy</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zoom909-disassembly/"/>
+    <published>2026-12-24T23:49:29+01:00</published>
+    <updated>2026-12-24T23:49:29+01:00</updated>
+    <summary type="text">The MSX version of Sega's arcade game, published by Pony Canyon, rebuilt byte for byte. It is a race down a tunnel on a computer that can neither zoom nor scroll: the ground stays still and only its colours change, the posts are redrawn dot by dot, and the whole grid of space is a single character. And its secret: finish the lap by destroying the mother ship with fewer than 60 hits, and it says CRAZY! and gives you a million points. Playing well, the same lap is worth about a hundred thousand.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/zaxxon-publicado</id>
     <title>Zaxxon, taken apart: the ground that does not move</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T16:01:05+01:00</published>
     <updated>2026-12-24T16:01:05+01:00</updated>
     <summary type="text">Pony Canyon's 1985 cartridge for the MSX, with the title of a film from that year, 16 KB rebuilt byte for byte and commented to 50.5%. The 16 stages are here, played in full, and their keywords. And its secrets: stand on an exact spot with the button held and the stage is cleared, at the price of all your points; in stages 1 and 2 that spot is inside a wall; and the last keyword, YATTA!, opens a stage 17.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/cso-publicado</id>
-    <title>C-So!, taken apart: the signature you need twenty times</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CSo-disassembly/"/>
-    <published>2026-12-24T15:42:57+01:00</published>
-    <updated>2026-12-24T15:42:57+01:00</updated>
-    <summary type="text">Compile's game for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 50.3%. The hundred rooms are here, and the ending, reached by playing. And its secrets: clearing room 99 is not enough, you need to have found twenty hidden signatures or you fall back to room 1; a trap writes over the program itself and wrecks it if it is a copy in memory; and if someone removes it, instead of the signature the game writes NISEMONO, "fake".</summary>
   </entry>
 </feed>

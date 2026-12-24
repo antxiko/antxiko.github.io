@@ -4551,6 +4551,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zoom909",
+        grupo="pony-canyon",
+        titulo="Zoom 909",
+        anio=1985,
+        repo="https://github.com/antxiko/Zoom909-disassembly",
+        web="https://antxiko.github.io/Zoom909-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A tunnel in three dimensions on a computer that cannot zoom: how it is done, trick by trick. Plus <b>the million points you get for hitting very little</b>.",
+            es="Un t&uacute;nel en tres dimensiones en un ordenador que no sabe ampliar: c&oacute;mo lo hace, truco a truco. Y <b>el mill&oacute;n de puntos que te dan por acertar poco</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13091, i)} of code and {cif(19677, i)} of data "
+                          f"&middot; {cif(781, i)} routines &middot; commented "
+                          f"to <b>53.5%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13091, i)} de c&oacute;digo y {cif(19677, i)} de datos "
+                          f"&middot; {cif(781, i)} rutinas &middot; comentado "
+                          f"al <b>53,5 %</b>"),
+        ),
+        nota=dict(
+            en="Eight whole laps played with the keys alone, without a crash: 1,155,100 points; 152,372 frames painted from the ROM, 0 pixels of difference.",
+            es="Ocho vueltas enteras jugadas solo con las teclas, sin un choque: 1.155.100 puntos; 152.372 cuadros pintados desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9666,6 +9698,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zoom909-publicado", clave="zoom909",
+         clase="nuevo", fecha="2026-12-24T23:49:29+01:00",
+         enlace="https://antxiko.github.io/Zoom909-disassembly/",
+         titulo=dict(en="Zoom 909, taken apart: a million points for being crazy",
+                     es="Zoom 909, desmontado: un millón de puntos por loco"),
+         resumen=dict(
+             en="The MSX version of Sega's arcade game, published by Pony Canyon, rebuilt byte for byte. It is a race down a tunnel on a computer that can neither zoom nor scroll: the ground stays still and only its colours change, the posts are redrawn dot by dot, and the whole grid of space is a single character. And its secret: finish the lap by destroying the mother ship with fewer than 60 hits, and it says CRAZY! and gives you a million points. Playing well, the same lap is worth about a hundred thousand.",
+             es="La versión para MSX de la recreativa de Sega, editada por Pony Canyon, rehecha byte a byte. Es una carrera por un túnel en un ordenador que no sabe ampliar ni desplazar la pantalla: el suelo está quieto y solo cambia de color, los postes se redibujan punto a punto, y toda la rejilla del espacio es un solo carácter. Y su secreto: si acabas la vuelta destruyendo la nave nodriza con menos de 60 aciertos, dice CRAZY! y te da un millón de puntos. Jugando bien, la misma vuelta vale unos cien mil.")),
     dict(id="zaxxon-publicado", clave="zaxxon",
          clase="nuevo", fecha="2026-12-24T23:42:41+01:00",
          enlace="https://antxiko.github.io/Zaxxon-disassembly/",
