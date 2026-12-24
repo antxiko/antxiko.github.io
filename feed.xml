@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 179 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 180 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T02:17:17+01:00</updated>
+  <updated>2026-12-24T02:21:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/pachiprodensetsu-publicado</id>
+    <title>Pachipro Densetsu, taken apart: the balls never bounce</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PachiproDensetsu-disassembly/"/>
+    <published>2026-12-24T02:21:37+01:00</published>
+    <updated>2026-12-24T02:21:37+01:00</updated>
+    <summary type="text">HAL Laboratory's 1988 pachinko adventure for the MSX2, 128 KB rebuilt byte for byte and commented to 50.7%. There is no physics: every path is drawn in advance and the pins you see tell the real odds. All seven parlours, all fifteen machines and all 128 sentences are here, with the 0 4 7 2 5 3 6 0 cheat and a hidden message nobody could read.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/mobileplanet-publicado</id>
     <title>Mobile Planet Stylus, taken apart: the whole planet, and a boss nobody has seen</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T18:38:18+01:00</published>
     <updated>2026-12-23T18:38:18+01:00</updated>
     <summary type="text">HAL Laboratory's 1983 game for the MSX, 8 KB rebuilt byte for byte and commented to 51.9%. The exact rules, the nine rounds, every character moving and its eleven sounds. And its secrets: a two-letter code at 500,000 points that can be checked with the cartridge itself, a sweeper that grows until it cannot be jumped and ends up drawn as the hero, and imps that always turn to the right.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/f1douchuuki-publicado</id>
-    <title>F1 Douchuuki, taken apart: there is a shogi game hidden on the disk</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F1Douchuuki-disassembly/"/>
-    <published>2026-12-23T16:08:31+01:00</published>
-    <updated>2026-12-23T16:08:31+01:00</updated>
-    <summary type="text">Namcot's 1990 racing game for the MSX2, 720 KB rebuilt byte for byte and commented to 47.9%. Sixteen circuits across Japan, all shown in full, and twenty-four drivers with joke names. On sectors nobody reads there are two screens of another company's shogi program, one of them with a horse smoking a cigar. With two players, the nitro upgrade announces itself with the wrong sentence. Also, every Japanese text translated, a newer sound engine that is never loaded, and its version of one tune.</summary>
   </entry>
 </feed>

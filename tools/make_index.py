@@ -5493,6 +5493,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pachiprodensetsu",
+        grupo="hal",
+        titulo="Pachipro Densetsu",
+        anio=1988,
+        repo="https://github.com/antxiko/PachiproDensetsu-disassembly",
+        web="https://antxiko.github.io/PachiproDensetsu-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX2 &middot; 128 KB MegaROM",
+            es="HAL Laboratory &middot; MSX2 &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="Seven pachinko parlours, fifteen machines and a crowd of people giving advice: <b>every path a ball can take, and how a win is really decided</b>, the parlours whole and all 128 sentences translated. Plus <b>the eight-key cheat, a message nobody could read and the name painted over the hero's</b>.",
+            es="Siete salas de pachinko, quince m&aacute;quinas y un mont&oacute;n de gente que da consejos: <b>todos los caminos que puede seguir una bola, y c&oacute;mo se decide de verdad si sale premio</b>, las salas enteras y las 128 frases traducidas. Y <b>el truco de las ocho teclas, un mensaje que nadie pod&iacute;a leer y el nombre que hay debajo del protagonista</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(19673, i)} of code and {cif(111399, i)} of data "
+                          f"&middot; {cif(1007, i)} routines &middot; commented "
+                          f"to <b>50.7%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(19673, i)} de c&oacute;digo y {cif(111399, i)} de datos "
+                          f"&middot; {cif(1007, i)} rutinas &middot; comentado "
+                          f"al <b>50,7 %</b>"),
+        ),
+        nota=dict(
+            en="The machines, the parlours and the shopfronts drawn from the ROM match what the cartridge paints on our own minimal MSX2; the GIFs are played with the keys by a program that walks, talks and sits down to play.",
+            es="Las m&aacute;quinas, las salas y las fachadas dibujadas desde la ROM coinciden con lo que pinta el cartucho en nuestro propio MSX2 m&iacute;nimo; los GIF los juega con las teclas un programa que anda, habla y se sienta a jugar.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8251,6 +8283,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pachiprodensetsu-publicado", clave="pachiprodensetsu",
+         clase="nuevo", fecha="2026-12-24T02:21:37+01:00",
+         enlace="https://antxiko.github.io/PachiproDensetsu-disassembly/",
+         titulo=dict(en="Pachipro Densetsu, taken apart: the balls never bounce",
+                     es="Pachipro Densetsu, desmontado: las bolas no rebotan"),
+         resumen=dict(
+             en="HAL Laboratory's 1988 pachinko adventure for the MSX2, 128 KB rebuilt byte for byte and commented to 50.7%. There is "
+                "no physics: every path is drawn in advance and the pins you see tell the real odds. All seven parlours, all fifteen "
+                "machines and all 128 sentences are here, with the 0 4 7 2 5 3 6 0 cheat and a hidden message nobody could read.",
+             es="La aventura de pachinko de HAL Laboratory de 1988 para MSX2, 128 KB rehechos byte a byte y comentados al 50,7 %. No "
+                "hay física: todos los caminos están dibujados de antemano, y los clavos que se ven dicen la probabilidad de verdad. "
+                "Están las siete salas, las quince máquinas y las 128 frases, con el truco 0 4 7 2 5 3 6 0 y un mensaje escondido que "
+                "nadie podía leer.")),
     dict(id="mobileplanet-publicado", clave="mobileplanet",
          clase="nuevo", fecha="2026-12-24T02:17:17+01:00",
          enlace="https://antxiko.github.io/MobilePlanetStylus-disassembly/",
