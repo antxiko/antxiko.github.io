@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 221 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 222 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T22:19:15+01:00</updated>
+  <updated>2026-12-24T22:44:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/warhead-publicado</id>
+    <title>War Head, desmontado: SHIFT y GRAPH, y no te toca nada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarHead-disassembly/"/>
+    <published>2026-12-24T22:44:13+01:00</published>
+    <updated>2026-12-24T22:44:13+01:00</updated>
+    <summary type="text">El juego de naves de Pony para MSX, en disquete, firmado por Hirofumi Ino y Happy End, rehecho byte a byte. Con SHIFT y GRAPH apretadas a la vez, la nave es invencible. Si rompes los dos últimos aros con los dos disparos a la vez, el contador pasa de 1 a 999999 y hay que romper 255 más. Y el disquete no es lo que parece: su pantalla de carga es de otro juego, con (C)PONYCA escrito encima, y ni siquiera se ve porque le faltan los colores.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/spartanx-publicado</id>
     <title>Spartan X, desmontado: Jackie se puede morir de cansancio</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T15:17:08+01:00</published>
     <updated>2026-12-24T15:17:08+01:00</updated>
     <summary type="text">El fútbol de Sega en MSX, editado por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Está el campo entero, y un mapa de lo que hace el ordenador en cada punto. Y sus secretos: desde cuatro sitios de la derecha, el tiro cruzado entra 40 veces de 40 en el nivel más difícil; cuando el portero del ordenador se equivoca en los dos niveles altos, es siempre hacia la derecha; y en el descanso los equipos cambian de campo, pero los porteros no.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/championprowrestling-publicado</id>
-    <title>Champion Pro Wrestling, desmontado: con una llave basta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionProWrestling-disassembly/"/>
-    <published>2026-12-24T14:29:30+01:00</published>
-    <updated>2026-12-24T14:29:30+01:00</updated>
-    <summary type="text">La lucha libre de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 44,4 %. Están todos los golpes, con lo que quita cada uno y a cuáles gana. Y sus secretos: el ordenador no tiene defensa contra el ONE HAND B.B., y con esa sola llave se llega a campeón del mundo en diez caídas de diez; el rótulo TIME OVER está escrito y no sale nunca; y en uno de los volcados que circulan el CHOP no puede tumbar jamás al enmascarado.</summary>
   </entry>
 </feed>

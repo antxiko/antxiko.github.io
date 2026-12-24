@@ -4487,6 +4487,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="warhead",
+        grupo="pony-canyon",
+        titulo="War Head",
+        anio=1985,
+        repo="https://github.com/antxiko/WarHead-disassembly",
+        web="https://antxiko.github.io/WarHead-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; disk",
+            es="Pony Canyon &middot; MSX &middot; disquete",
+        ),
+        claim=dict(
+            en="A shooting game with a single background and no ending: two keys that make you invincible, a counter that jumps from 1 to 999999 and <b>a loading screen that belongs to another game</b>.",
+            es="Un juego de naves con un solo escenario y sin final: dos teclas que te hacen invencible, un contador que salta de 1 a 999999 y <b>una pantalla de carga que es de otro juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16249, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4440, i)} of code and {cif(11809, i)} of data "
+                          f"&middot; {cif(249, i)} routines &middot; commented "
+                          f"to <b>54.9%</b> &middot; plus 6 lines of BASIC"),
+            es=lambda i: (f"{cif(16249, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4440, i)} de c&oacute;digo y {cif(11809, i)} de datos "
+                          f"&middot; {cif(249, i)} rutinas &middot; comentado "
+                          f"al <b>54,9 %</b> &middot; y 6 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="A 54-minute game played with the keys alone, 103 stages; and 1,595 screens painted from the disk and compared with it running, 0 bytes of difference.",
+            es="Una partida de 54 minutos jugada solo con las teclas, 103 fases; y 1.595 pantallas pintadas desde el disquete y comparadas con &eacute;l en marcha, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9602,6 +9634,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="warhead-publicado", clave="warhead",
+         clase="nuevo", fecha="2026-12-24T22:44:13+01:00",
+         enlace="https://antxiko.github.io/WarHead-disassembly/",
+         titulo=dict(en="War Head, taken apart: SHIFT and GRAPH, and nothing touches you",
+                     es="War Head, desmontado: SHIFT y GRAPH, y no te toca nada"),
+         resumen=dict(
+             en="Pony's shooting game for the MSX, on disk, signed by Hirofumi Ino and Happy End, rebuilt byte for byte. Holding SHIFT and GRAPH together makes the ship invincible. Break the last two rings with both shots at once and the counter goes from 1 to 999999: you have to break 255 more. And the disk is not what it seems: its loading screen belongs to another game, with (C)PONYCA written over it, and it cannot even be seen because the colours are missing.",
+             es="El juego de naves de Pony para MSX, en disquete, firmado por Hirofumi Ino y Happy End, rehecho byte a byte. Con SHIFT y GRAPH apretadas a la vez, la nave es invencible. Si rompes los dos últimos aros con los dos disparos a la vez, el contador pasa de 1 a 999999 y hay que romper 255 más. Y el disquete no es lo que parece: su pantalla de carga es de otro juego, con (C)PONYCA escrito encima, y ni siquiera se ve porque le faltan los colores.")),
     dict(id="spartanx-publicado", clave="spartanx",
          clase="nuevo", fecha="2026-12-24T22:19:15+01:00",
          enlace="https://antxiko.github.io/SpartanX-disassembly/",
