@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 189 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 190 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T09:26:13+01:00</updated>
+  <updated>2026-12-24T09:41:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/dizzyball-publicado</id>
+    <title>Dizzy Ball, desmontado: un taladro, una lluvia de bolas y 16 KB</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DizzyBall-disassembly/"/>
+    <published>2026-12-24T09:41:21+01:00</published>
+    <updated>2026-12-24T09:41:21+01:00</updated>
+    <summary type="text">La cinta de Pony de 1984 para el MSX de 16 KB, rehecha byte a byte: 178 líneas de BASIC explicadas una a una y el código máquina comentado al 51,8 %. Carga los dibujos, los manda a la pantalla y después carga el juego encima. Y sus secretos: la fila de arriba mata aunque no caiga nada, los puntos de la demostración pasan a ser el récord, y perder un hombre en la cuarta pantalla hace más difíciles las siguientes, un fallo que otra cinta que circula trae arreglado.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/beamrider-publicado</id>
     <title>Beamrider, desmontado: el cartucho que se dispara a sí mismo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-23T23:50:48+01:00</published>
     <updated>2026-12-23T23:50:48+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 56,5 %. Los cinco tramos, los ocho enemigos con sus caminos dibujados desde la ROM, los doce sonidos y una ronda entera jugada. Y sus secretos: perder la nave en la estación te pasa de ronda, lo volado se cobra varias veces, y el programa empieza en medio de la cabecera del cartucho.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/oyoidetango-publicado</id>
-    <title>Oyoide Tango, desmontado: un cocodrilo que come palabras en inglés</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OyoideTango-disassembly/"/>
-    <published>2026-12-23T23:50:29+01:00</published>
-    <updated>2026-12-23T23:50:29+01:00</updated>
-    <summary type="text">El juego de HAL Laboratory de 1984 para MSX, 8 KB rehechos byte a byte y comentados al 52,8 %. Está todo su vocabulario, 161 palabras en trece temas, en inglés, japonés y castellano, con las reglas exactas. Y sus secretos: coge las letras de la BIOS, así que solo se puede jugar en un MSX japonés; admite una bola sin decirlo; y esconde al cocodrilo con un truco del chip de vídeo.</summary>
   </entry>
 </feed>

@@ -3467,6 +3467,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dizzyball",
+        grupo="pony-canyon",
+        titulo="Dizzy Ball",
+        anio=1984,
+        repo="https://github.com/antxiko/DizzyBall-disassembly",
+        web="https://antxiko.github.io/DizzyBall-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A man with a drill under a rain of balls, in a game that fits in 16 KB by loading on top of its own drawings. The BASIC line by line, and the machine code. Plus <b>a row that kills without anything touching you, and a demo whose points count for the record</b>.",
+            es="Un hombre con un taladro bajo una lluvia de bolas, en un juego que cabe en 16 KB carg&aacute;ndose encima de sus propios dibujos. El BASIC, l&iacute;nea a l&iacute;nea, y el c&oacute;digo m&aacute;quina. Y <b>una fila que mata sin que nada te toque, y una demostraci&oacute;n que punt&uacute;a para el r&eacute;cord</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(4096, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(2388, i)} of code and {cif(1708, i)} of data "
+                          f"&middot; {cif(226, i)} routines &middot; commented "
+                          f"to <b>51.8%</b> &middot; plus 178 lines of BASIC"),
+            es=lambda i: (f"{cif(4096, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(2388, i)} de c&oacute;digo y {cif(1708, i)} de datos "
+                          f"&middot; {cif(226, i)} rutinas &middot; comentado "
+                          f"al <b>51,8 %</b> &middot; y 178 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="The demo and eight screens played in a row, 1,694 pictures drawn from the tape's data, match the tape running dot by dot; the GIFs are played with the keys, with nothing changed in memory.",
+            es="La demostraci&oacute;n y ocho pantallas jugadas seguidas, 1.694 im&aacute;genes dibujadas con los datos de la cinta, coinciden punto por punto con la cinta ejecutada; los GIF est&aacute;n jugados con las teclas, sin cambiar nada de la memoria.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8582,6 +8614,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dizzyball-publicado", clave="dizzyball",
+         clase="nuevo", fecha="2026-12-24T09:41:21+01:00",
+         enlace="https://antxiko.github.io/DizzyBall-disassembly/",
+         titulo=dict(en="Dizzy Ball, taken apart: a drill, a rain of balls and 16 KB",
+                     es="Dizzy Ball, desmontado: un taladro, una lluvia de bolas y 16 KB"),
+         resumen=dict(
+             en="Pony's 1984 tape for the 16 KB MSX, rebuilt byte for byte: 178 lines of BASIC explained one by one and the machine code commented to 51.8%. It loads the drawings, sends them to the screen and then loads the game over them. And its secrets: the top row kills even when nothing falls, the demo's points become the high score, and losing a man on the fourth screen makes the following ones harder, a bug that another tape going round has fixed.",
+             es="La cinta de Pony de 1984 para el MSX de 16 KB, rehecha byte a byte: 178 líneas de BASIC explicadas una a una y el código máquina comentado al 51,8 %. Carga los dibujos, los manda a la pantalla y después carga el juego encima. Y sus secretos: la fila de arriba mata aunque no caiga nada, los puntos de la demostración pasan a ser el récord, y perder un hombre en la cuarta pantalla hace más difíciles las siguientes, un fallo que otra cinta que circula trae arreglado.")),
     dict(id="beamrider-publicado", clave="beamrider",
          clase="nuevo", fecha="2026-12-24T09:26:13+01:00",
          enlace="https://antxiko.github.io/Beamrider-disassembly/",
