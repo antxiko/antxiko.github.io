@@ -4135,6 +4135,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="finaljustice",
+        grupo="pony-canyon",
+        titulo="Final Justice",
+        anio=1985,
+        repo="https://github.com/antxiko/FinalJustice-disassembly",
+        web="https://antxiko.github.io/FinalJustice-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 16 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="One ship against 99 rounds: every enemy, one by one, what comes out in each round and the game finished. Plus <b>three keys that make you immortal, a hidden phone number and a trap that has been removed from the cartridge going around</b>.",
+            es="Una nave sola contra 99 rondas: todos los enemigos, uno a uno, lo que sale en cada ronda y el juego acabado. Y <b>tres teclas que te hacen inmortal, un tel&eacute;fono escondido y una trampa que al cartucho que circula le han quitado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7806, i)} of code and {cif(8578, i)} of data "
+                          f"&middot; {cif(454, i)} routines &middot; commented "
+                          f"to <b>62.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7806, i)} de c&oacute;digo y {cif(8578, i)} de datos "
+                          f"&middot; {cif(454, i)} rutinas &middot; comentado "
+                          f"al <b>62,3 %</b>"),
+        ),
+        nota=dict(
+            en="The 99 rounds played with the joystick, 2 hours and 15 minutes: 489,941 frames painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
+            es="Las 99 rondas jugadas con el mando, 2 horas y 15 minutos: 489.941 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9250,6 +9282,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="finaljustice-publicado", clave="finaljustice",
+         clase="nuevo", fecha="2026-12-24T18:22:05+01:00",
+         enlace="https://antxiko.github.io/FinalJustice-disassembly/",
+         titulo=dict(en="Final Justice, taken apart: hold P, A and C and you do not die",
+                     es="Final Justice, desmontado: aprieta P, A y C y no te mueres"),
+         resumen=dict(
+             en="Compile's shooter for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 62.3%. Every enemy is here, one by one, and the 99 rounds, played to the ending. And its secrets: with P, A and C held down, the programmer's signature, the shield fills up again each time it runs out; ten joystick moves bring up Compile's phone number; and the original carried a trap that crashes copies, which somebody removed from the dump usually taken as good.",
+             es="El matamarcianos de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 62,3 %. Están todos los enemigos, uno a uno, y las 99 rondas, jugadas hasta el final. Y sus secretos: con P, A y C apretadas, la firma del programador, el escudo se vuelve a llenar cada vez que se acaba; diez golpes de mando sacan el teléfono de Compile; y el original llevaba una trampa que estrella las copias, que alguien quitó del volcado que se suele dar por bueno.")),
     dict(id="gpworld-publicado", clave="gpworld",
          clase="nuevo", fecha="2026-12-24T18:07:02+01:00",
          enlace="https://antxiko.github.io/GPWorld-disassembly/",

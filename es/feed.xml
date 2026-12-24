@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 210 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 211 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T18:07:02+01:00</updated>
+  <updated>2026-12-24T18:22:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/finaljustice-publicado</id>
+    <title>Final Justice, desmontado: aprieta P, A y C y no te mueres</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FinalJustice-disassembly/"/>
+    <published>2026-12-24T18:22:05+01:00</published>
+    <updated>2026-12-24T18:22:05+01:00</updated>
+    <summary type="text">El matamarcianos de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 62,3 %. Están todos los enemigos, uno a uno, y las 99 rondas, jugadas hasta el final. Y sus secretos: con P, A y C apretadas, la firma del programador, el escudo se vuelve a llenar cada vez que se acaba; diez golpes de mando sacan el teléfono de Compile; y el original llevaba una trampa que estrella las copias, que alguien quitó del volcado que se suele dar por bueno.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/gpworld-publicado</id>
     <title>G.P. World, desmontado: el circuito al que se llega igualando un récord</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T10:01:47+01:00</published>
     <updated>2026-12-24T10:01:47+01:00</updated>
     <summary type="text">El juego de Makoto Ichinoseki de 1984 para Pony en MSX, 13.599 bytes rehechos byte a byte y comentados al 47,1 %, con sus dos programas en BASIC línea a línea. Están los diez planos, las fases de premio y las reglas que siguen los Nyanky. Y sus secretos: si se pone una bomba sobre una fruta, la fruta vuelve como fantasma; uno de los tres canales de sonido no se oye nunca; y la cinta de Philips que circula se regrabó con un trozo del MSX-DOS dentro.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/decathlon-publicado</id>
-    <title>Decathlon, desmontado: diez pruebas y dos listones imposibles</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Decathlon-disassembly/"/>
-    <published>2026-12-24T09:56:54+01:00</published>
-    <updated>2026-12-24T09:56:54+01:00</updated>
-    <summary type="text">El decatlón de Activision de 1984 para MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,7 %. Están las diez pruebas, jugadas, con las fórmulas de los puntos y un decatlón completo de 11.245. Y sus secretos: los 2,40 m en altura y los 5,20 m en pértiga no se pueden pasar, nota si el MSX va a 50 o a 60 Hz y lo compensa, y lleva dentro 31 bytes de la BIOS que no le sirven para nada.</summary>
   </entry>
 </feed>
