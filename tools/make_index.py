@@ -5602,6 +5602,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="halgamecollection2",
+        grupo="hal",
+        titulo="Hal Game Collection Vol. 2",
+        anio=1990,
+        repo="https://github.com/antxiko/HalGameCollection2-disassembly",
+        web="https://antxiko.github.io/HalGameCollection2-disassembly/",
+        meta=dict(
+            en="HAL Laboratory &middot; MSX2 &middot; 720 KB disk",
+            es="HAL Laboratory &middot; MSX2 &middot; disquete de 720 KB",
+        ),
+        claim=dict(
+            en="Hole in One Professional, Super Billiards, Roller Ball and Eddy II on one disk, and <b>how HAL put its own cartridges into RAM, byte by byte</b>: the copy trap it had to take apart, and the bug that surfaced when it did. Plus <b>an earlier menu with an option that does not exist, and a piece of HAL's PC directory</b>, both in the free sectors. Eddy II, an application, is not disassembled.",
+            es="Hole in One Professional, Super Billiards, Roller Ball y Eddy II en un disquete, y <b>c&oacute;mo HAL meti&oacute; sus propios cartuchos en la RAM, byte a byte</b>: la trampa contra las copias que tuvo que desmontar, y el fallo que apareci&oacute; al hacerlo. Y <b>un men&uacute; anterior con una opci&oacute;n que no existe y un trozo del directorio del PC de HAL</b>, los dos en los sectores libres. Eddy II, que es una aplicaci&oacute;n, no est&aacute; desensamblado.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8217, i)} of code and {cif(54263, i)} of data and leftovers "
+                          f"&middot; {cif(503, i)} routines &middot; commented "
+                          f"to <b>51.5%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8217, i)} de c&oacute;digo y {cif(54263, i)} de datos y restos "
+                          f"&middot; {cif(503, i)} rutinas &middot; comentado "
+                          f"al <b>51,5 %</b>"),
+        ),
+        nota=dict(
+            en="The whole disk is rebuilt sector by sector and boots on an MSX2 written for it, running the real BIOS; the title, the menu and the loading screen drawn from the disk match dot by dot.",
+            es="El disco entero se rehace sector a sector y arranca en un MSX2 escrito para &eacute;l, con la BIOS de verdad; el t&iacute;tulo, el men&uacute; y la pantalla de carga dibujados desde el disco coinciden punto a punto.",
+        ),
+    ),
+    dict(
         clave="eggerlandmystery",
         grupo="hal",
         titulo="Eggerland Mystery",
@@ -8360,6 +8392,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="halgamecollection2-publicado", clave="halgamecollection2",
+         clase="nuevo", fecha="2026-12-24T02:49:16+01:00",
+         enlace="https://antxiko.github.io/HalGameCollection2-disassembly/",
+         titulo=dict(en="Hal Game Collection Vol. 2, taken apart: HAL against its own copy trap",
+                     es="Hal Game Collection Vol. 2, desmontado: HAL contra su propia trampa"),
+         resumen=dict(
+             en="HAL Laboratory's 1990 disk for the MSX2, 720 KB rebuilt sector by sector. To put Roller Ball in RAM, HAL had to take "
+                "apart the trap it had set against copies, and patch a bug that could not be seen in a ROM. The free sectors still "
+                "hold three start-up programs, an earlier menu with a phantom fifth option and a piece of the directory of HAL's PC.",
+             es="El disquete de HAL Laboratory de 1990 para MSX2, 720 KB rehechos sector a sector. Para meter Roller Ball en la RAM, HAL "
+                "tuvo que desmontar la trampa que había puesto contra las copias, y parchear un fallo que en una ROM no se veía. En los "
+                "sectores libres siguen tres arranques, un menú anterior con una quinta opción fantasma y un trozo del directorio "
+                "del PC de HAL.")),
     dict(id="bullmighty-publicado", clave="bullmighty",
          clase="nuevo", fecha="2026-12-24T02:37:55+01:00",
          enlace="https://antxiko.github.io/BullAndMighty-disassembly/",
