@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T20:31:19+01:00</updated>
+  <updated>2026-12-24T20:53:03+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/finaljustice-rom-original</id>
+    <title>Final Justice, now on the original ROM</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FinalJustice-disassembly/"/>
+    <published>2026-12-24T20:53:03+01:00</published>
+    <updated>2026-12-24T20:53:03+01:00</updated>
+    <summary type="text">The dump usually taken as good had three bytes changed to remove a trap for copies. The disassembly is now made on the original, marked [a], with the trap commented as code. Those two extra instructions at power-up change the game's luck, so the 99 rounds have been played again from start to finish: 3,461,870 points, 490,091 frames compared, 0 pixels of difference.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/policestory-publicado</id>
     <title>The Police Story, taken apart: do not lose the umbrella</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T12:59:08+01:00</published>
     <updated>2026-12-24T12:59:08+01:00</updated>
     <summary type="text">Activision's game by Carol Shaw on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 53.6%. The river is not stored in the cartridge: it comes out of 20 pieces of bank and three bytes of chance, and it is the same in every game. Here it is, in full up to bridge 100. And its secrets: bridges with no tank are worth nothing, only the centre of the plane crashes into the bank, and at 100,000,000 points the program stops for good.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/backtothefuture-publicado</id>
-    <title>Back to the Future, taken apart: a sneeze in the header</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFuture-disassembly/"/>
-    <published>2026-12-24T12:54:52+01:00</published>
-    <updated>2026-12-24T12:54:52+01:00</updated>
-    <summary type="text">Pony Canyon's 1985 cartridge for the MSX, 32 KB rebuilt byte for byte and commented to 51.6%. The nine whole streets are here, and the ending, reached by playing with the keys. And its secrets: the clue to the round menu is drawn on a sign in round 3; what the red cap drops depends on how you stomp on him; and right after the header someone wrote, in Japanese, "Achoo! I've caught a cold!".</summary>
   </entry>
 </feed>

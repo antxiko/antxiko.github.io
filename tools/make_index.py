@@ -4146,24 +4146,24 @@ DESENSAMBLADOS = [
             es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 16 KB",
         ),
         claim=dict(
-            en="One ship against 99 rounds: every enemy, one by one, what comes out in each round and the game finished. Plus <b>three keys that make you immortal, a hidden phone number and a trap that has been removed from the cartridge going around</b>.",
-            es="Una nave sola contra 99 rondas: todos los enemigos, uno a uno, lo que sale en cada ronda y el juego acabado. Y <b>tres teclas que te hacen inmortal, un tel&eacute;fono escondido y una trampa que al cartucho que circula le han quitado</b>.",
+            en="One ship against 99 rounds: every enemy, one by one, what comes out in each round and the game finished. Plus <b>three keys that make you immortal, a hidden phone number and a trap that crashes copies</b>.",
+            es="Una nave sola contra 99 rondas: todos los enemigos, uno a uno, lo que sale en cada ronda y el juego acabado. Y <b>tres teclas que te hacen inmortal, un tel&eacute;fono escondido y una trampa que estrella las copias</b>.",
         ),
         datos=dict(
             en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
                           f"&middot; reassembles <b>byte for byte</b> &middot; "
-                          f"{cif(7806, i)} of code and {cif(8578, i)} of data "
-                          f"&middot; {cif(454, i)} routines &middot; commented "
-                          f"to <b>62.3%</b>"),
+                          f"{cif(7810, i)} of code and {cif(8574, i)} of data "
+                          f"&middot; {cif(455, i)} routines &middot; commented "
+                          f"to <b>62.4%</b>"),
             es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
                           f"&middot; reensambla <b>byte a byte</b> &middot; "
-                          f"{cif(7806, i)} de c&oacute;digo y {cif(8578, i)} de datos "
-                          f"&middot; {cif(454, i)} rutinas &middot; comentado "
-                          f"al <b>62,3 %</b>"),
+                          f"{cif(7810, i)} de c&oacute;digo y {cif(8574, i)} de datos "
+                          f"&middot; {cif(455, i)} rutinas &middot; comentado "
+                          f"al <b>62,4 %</b>"),
         ),
         nota=dict(
-            en="The 99 rounds played with the joystick, 2 hours and 15 minutes: 489,941 frames painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
-            es="Las 99 rondas jugadas con el mando, 2 horas y 15 minutos: 489.941 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 puntos distintos.",
+            en="The 99 rounds played with the joystick, 2 hours and 15 minutes: 490,091 frames painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
+            es="Las 99 rondas jugadas con el mando, 2 horas y 15 minutos: 490.091 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 puntos distintos.",
         ),
     ),
     dict(
@@ -9474,6 +9474,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="finaljustice-rom-original", clave="finaljustice",
+         clase="actualiza", fecha="2026-12-24T20:53:03+01:00",
+         enlace="https://antxiko.github.io/FinalJustice-disassembly/",
+         titulo=dict(en="Final Justice, now on the original ROM",
+                     es="Final Justice, ahora sobre la ROM original"),
+         resumen=dict(
+             en="The dump usually taken as good had three bytes changed to remove a trap for copies. The disassembly is now made on the original, marked [a], with the trap commented as code. Those two extra instructions at power-up change the game's luck, so the 99 rounds have been played again from start to finish: 3,461,870 points, 490,091 frames compared, 0 pixels of difference.",
+             es="El volcado que se suele dar por bueno tenía tres bytes cambiados para quitar una trampa contra copias. El desensamblado se hace ahora sobre el original, el marcado [a], con la trampa comentada como código. Esas dos instrucciones de más al arrancar cambian la suerte del juego, así que las 99 rondas están jugadas otra vez de principio a fin: 3.461.870 puntos, 490.091 cuadros comparados, 0 puntos distintos.")),
     dict(id="policestory-publicado", clave="policestory",
          clase="nuevo", fecha="2026-12-24T20:31:19+01:00",
          enlace="https://antxiko.github.io/PoliceStory-disassembly/",
