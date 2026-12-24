@@ -3627,6 +3627,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hero",
+        grupo="pony-canyon",
+        titulo="H.E.R.O.",
+        anio=1984,
+        repo="https://github.com/antxiko/HERO-disassembly",
+        web="https://antxiko.github.io/HERO-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A propeller, six sticks of dynamite and a trapped miner: the whole maps of all 20 levels, 256 rooms, everything there is in them and three levels played from start to finish. Plus <b>three levels where going down is not enough, and a background drawn with the program itself</b>.",
+            es="Una h&eacute;lice, seis cartuchos de dinamita y un minero atrapado: los mapas enteros de los 20 niveles, 256 salas, todo lo que hay en ellas y tres niveles jugados enteros. Y <b>tres niveles donde bajar no basta, y un fondo dibujado con el propio programa</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9301, i)} of code and {cif(7083, i)} of data "
+                          f"&middot; {cif(580, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9301, i)} de c&oacute;digo y {cif(7083, i)} de datos "
+                          f"&middot; {cif(580, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="All 256 rooms drawn from the ROM match the cartridge running: 0 characters, 0 colours and 0 creatures of difference; the games are played with the keys.",
+            es="Las 256 salas dibujadas desde la ROM coinciden con el cartucho ejecutado: 0 caracteres, 0 colores y 0 bichos distintos; las partidas est&aacute;n jugadas con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8742,6 +8774,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hero-publicado", clave="hero",
+         clase="nuevo", fecha="2026-12-24T11:33:55+01:00",
+         enlace="https://antxiko.github.io/HERO-disassembly/",
+         titulo=dict(en="H.E.R.O., taken apart: 256 rooms and a miner",
+                     es="H.E.R.O., desmontado: 256 salas y un minero"),
+         resumen=dict(
+             en="John Van Ryzin's Activision game for the MSX, adapted by The Softworks and published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole maps of all 20 levels are here, with every creature and every wall. And its secrets: in levels 11, 13 and 18 you have to go back up; the dynamite does nothing to you in mid-air; dying in front of the closing wall leaves it open; and the specks in the background are bytes of the program.",
+             es="El juego de John Van Ryzin para Activision en MSX, adaptado por The Softworks y editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Están los mapas enteros de los 20 niveles, con cada bicho y cada pared. Y sus secretos: en los niveles 11, 13 y 18 hay que volver a subir; la dinamita no te hace nada en el aire; morir ante la pared que se cierra la deja abierta; y las motas del fondo son bytes del programa.")),
     dict(id="keystonekapers-publicado", clave="keystonekapers",
          clase="nuevo", fecha="2026-12-24T11:10:05+01:00",
          enlace="https://antxiko.github.io/KeystoneKapers-disassembly/",

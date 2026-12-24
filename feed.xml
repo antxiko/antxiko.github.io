@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 194 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 195 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T11:10:05+01:00</updated>
+  <updated>2026-12-24T11:33:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hero-publicado</id>
+    <title>H.E.R.O., taken apart: 256 rooms and a miner</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HERO-disassembly/"/>
+    <published>2026-12-24T11:33:55+01:00</published>
+    <updated>2026-12-24T11:33:55+01:00</updated>
+    <summary type="text">John Van Ryzin's Activision game for the MSX, adapted by The Softworks and published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 51.3%. The whole maps of all 20 levels are here, with every creature and every wall. And its secrets: in levels 11, 13 and 18 you have to go back up; the dynamite does nothing to you in mid-air; dying in front of the closing wall leaves it open; and the specks in the background are bytes of the program.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/keystonekapers-publicado</id>
     <title>Keystone Kapers, taken apart: two traps and a cheating robber</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:17:17+01:00</published>
     <updated>2026-12-24T02:17:17+01:00</updated>
     <summary type="text">HAL Laboratory's 1986 game for the MSX, 32 KB rebuilt byte for byte and commented to 51.8%. The four areas drawn whole from the ROM, every enemy with its GIF, and what energy and the five devices are for. And its secrets: 99 lives with three keys, a boss that was drawn and never comes out, a demo played from garbage and a bug that sets the sound chip up wrong.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/holeinoneext-publicado</id>
-    <title>Hole in One Extension Course, taken apart: draw your own golf course</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/"/>
-    <published>2026-12-24T01:31:08+01:00</published>
-    <updated>2026-12-24T01:31:08+01:00</updated>
-    <summary type="text">HAL Laboratory's 1985 tape for the Hole in One cartridge, both sides rebuilt byte for byte. How the course editor works, with a hole drawn, tried, saved and played on the cartridge, and the 54 holes of its three courses. And its secrets: a hole with HAL spelled out in trees, another shaped like a skull, and an instruction missing from the courses you save, which can reset the MSX when you load them.</summary>
   </entry>
 </feed>

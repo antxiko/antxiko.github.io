@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 194 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 195 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T11:10:05+01:00</updated>
+  <updated>2026-12-24T11:33:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hero-publicado</id>
+    <title>H.E.R.O., desmontado: 256 salas y un minero</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HERO-disassembly/"/>
+    <published>2026-12-24T11:33:55+01:00</published>
+    <updated>2026-12-24T11:33:55+01:00</updated>
+    <summary type="text">El juego de John Van Ryzin para Activision en MSX, adaptado por The Softworks y editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 51,3 %. Están los mapas enteros de los 20 niveles, con cada bicho y cada pared. Y sus secretos: en los niveles 11, 13 y 18 hay que volver a subir; la dinamita no te hace nada en el aire; morir ante la pared que se cierra la deja abierta; y las motas del fondo son bytes del programa.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/keystonekapers-publicado</id>
     <title>Keystone Kapers, desmontado: dos trampas y un ladrón tramposo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T02:17:17+01:00</published>
     <updated>2026-12-24T02:17:17+01:00</updated>
     <summary type="text">El juego de HAL Laboratory de 1986 para MSX, 32 KB rehechos byte a byte y comentados al 51,8 %. Las cuatro fases dibujadas enteras desde la ROM, cada enemigo con su GIF, y para qué sirven la energía y los cinco aparatos. Y sus secretos: 99 vidas con tres teclas, un jefe dibujado que no sale nunca, una demostración que se juega con basura y un fallo que pone mal el chip de sonido.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/holeinoneext-publicado</id>
-    <title>Hole in One Extension Course, desmontado: dibuja tu propio campo de golf</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HoleInOneExtensionCourse-disassembly/"/>
-    <published>2026-12-24T01:31:08+01:00</published>
-    <updated>2026-12-24T01:31:08+01:00</updated>
-    <summary type="text">La cinta de HAL Laboratory de 1985 para el cartucho Hole in One, con las dos caras rehechas byte a byte. Cómo se maneja el editor de campos, con un hoyo dibujado, probado, grabado y jugado en el cartucho, y los 54 hoyos de sus tres campos. Y sus secretos: un hoyo con HAL escrito con árboles, otro con forma de calavera, y una instrucción que falta en los campos que grabas y puede reiniciar el MSX al cargarlos.</summary>
   </entry>
 </feed>
