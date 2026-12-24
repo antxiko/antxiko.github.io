@@ -3723,6 +3723,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="backtothefuture",
+        grupo="pony-canyon",
+        titulo="Back to the Future",
+        anio=1985,
+        repo="https://github.com/antxiko/BackToTheFuture-disassembly",
+        web="https://antxiko.github.io/BackToTheFuture-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Find a boy and a girl behind the windows and take them to the dance: the nine whole streets, the ending and the game that leads to it. Plus <b>a secret menu whose clue is on a sign, and a sneeze hidden in the header</b>.",
+            es="Encontrar a un chico y a una chica tras las ventanas y llevarlos al baile: las nueve calles enteras, el final y la partida que lleva hasta &eacute;l. Y <b>un men&uacute; secreto con la pista en un cartel, y un estornudo escondido en la cabecera</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9917, i)} of code and {cif(22851, i)} of data "
+                          f"&middot; {cif(507, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9917, i)} de c&oacute;digo y {cif(22851, i)} de datos "
+                          f"&middot; {cif(507, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="The game played from round 1 to the ending, drawn from the ROM and compared with the video memory: 29,104 screens, 0 pixels of difference.",
+            es="La partida jugada de la ronda 1 al final, dibujada desde la ROM y comparada con la memoria de v&iacute;deo: 29.104 pantallas, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8838,6 +8870,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="backtothefuture-publicado", clave="backtothefuture",
+         clase="nuevo", fecha="2026-12-24T12:54:52+01:00",
+         enlace="https://antxiko.github.io/BackToTheFuture-disassembly/",
+         titulo=dict(en="Back to the Future, taken apart: a sneeze in the header",
+                     es="Back to the Future, desmontado: un estornudo en la cabecera"),
+         resumen=dict(
+             en="Pony Canyon's 1985 cartridge for the MSX, 32 KB rebuilt byte for byte and commented to 51.6%. The nine whole streets are here, and the ending, reached by playing with the keys. And its secrets: the clue to the round menu is drawn on a sign in round 3; what the red cap drops depends on how you stomp on him; and right after the header someone wrote, in Japanese, \"Achoo! I've caught a cold!\".",
+             es="El cartucho de Pony Canyon de 1985 para MSX, 32 KB rehechos byte a byte y comentados al 51,6 %. Están las nueve calles enteras y el final, alcanzado jugando con las teclas. Y sus secretos: la pista del menú de rondas está dibujada en un cartel de la ronda 3; lo que suelta el de la gorra roja depende de cómo se le pise; y justo detrás de la cabecera alguien escribió, en japonés, «¡Achís! ¡Me he resfriado!».")),
     dict(id="pastfinder-publicado", clave="pastfinder",
          clase="nuevo", fecha="2026-12-24T11:45:05+01:00",
          enlace="https://antxiko.github.io/Pastfinder-disassembly/",
