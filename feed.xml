@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 193 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 194 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T10:32:55+01:00</updated>
+  <updated>2026-12-24T11:10:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/keystonekapers-publicado</id>
+    <title>Keystone Kapers, taken apart: two traps and a cheating robber</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KeystoneKapers-disassembly/"/>
+    <published>2026-12-24T11:10:05+01:00</published>
+    <updated>2026-12-24T11:10:05+01:00</updated>
+    <summary type="text">Garry Kitchen's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 52.2%. The whole building is here, with what is on it at each of its 16 levels, and every hazard played. And its secrets: it checks twice whether it is running from RAM, and if so it hangs; when the robber is about to be cornered at an escalator, he is moved up a floor and given half a screen; and at 999,999 the game is over even if you have lives left.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/locke-publicado</id>
     <title>Locke the Superman, taken apart: letters in the walls</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T01:31:08+01:00</published>
     <updated>2026-12-24T01:31:08+01:00</updated>
     <summary type="text">HAL Laboratory's 1985 tape for the Hole in One cartridge, both sides rebuilt byte for byte. How the course editor works, with a hole drawn, tried, saved and played on the cartridge, and the 54 holes of its three courses. And its secrets: a hole with HAL spelled out in trees, another shaped like a skull, and an instruction missing from the courses you save, which can reset the MSX when you load them.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/tetsuman-publicado</id>
-    <title>Tetsuman, taken apart: when an opponent slips up, you pay</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tetsuman-disassembly/"/>
-    <published>2026-12-24T01:24:28+01:00</published>
-    <updated>2026-12-24T01:24:28+01:00</updated>
-    <summary type="text">HAL Laboratory's 1985 mahjong for the MSX, 16 KB rebuilt byte for byte and commented to 51.8%, in both of its versions. All 37 scoring hands are here, scored by the cartridge itself. And its secrets: the penalty for an opponent's false win lands on you, the nine gates open in one suit only, kokushi musou does not exist in one of the versions because it reads the wrong address, and a hundred fu show up as -0.</summary>
   </entry>
 </feed>

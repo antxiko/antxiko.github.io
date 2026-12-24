@@ -3595,6 +3595,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="keystonekapers",
+        grupo="pony-canyon",
+        titulo="Keystone Kapers",
+        anio=1984,
+        repo="https://github.com/antxiko/KeystoneKapers-disassembly",
+        web="https://antxiko.github.io/KeystoneKapers-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A policeman after a robber in a department store: the whole building, level by level, every hazard played and the rules the robber follows. Plus <b>two traps for whoever copies the cartridge, and a robber who cheats when cornered</b>.",
+            es="Un polic&iacute;a detr&aacute;s de un ladr&oacute;n en unos grandes almacenes: el edificio entero, nivel a nivel, cada estorbo jugado y las reglas que sigue el ladr&oacute;n. Y <b>dos trampas para quien copie el cartucho, y un ladr&oacute;n que hace trampa cuando lo acorralan</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5590, i)} of code and {cif(10794, i)} of data "
+                          f"&middot; {cif(332, i)} routines &middot; commented "
+                          f"to <b>52.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5590, i)} de c&oacute;digo y {cif(10794, i)} de datos "
+                          f"&middot; {cif(332, i)} rutinas &middot; comentado "
+                          f"al <b>52,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 16 levels on the 8 screens, 384 pictures drawn from the ROM, match the cartridge running, dot by dot; the games are played with the keys.",
+            es="Los 16 niveles en las 8 pantallas, 384 fotos dibujadas desde la ROM, coinciden punto por punto con el cartucho ejecutado; las partidas est&aacute;n jugadas con las teclas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8710,6 +8742,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="keystonekapers-publicado", clave="keystonekapers",
+         clase="nuevo", fecha="2026-12-24T11:10:05+01:00",
+         enlace="https://antxiko.github.io/KeystoneKapers-disassembly/",
+         titulo=dict(en="Keystone Kapers, taken apart: two traps and a cheating robber",
+                     es="Keystone Kapers, desmontado: dos trampas y un ladrón tramposo"),
+         resumen=dict(
+             en="Garry Kitchen's Activision game for the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 52.2%. The whole building is here, with what is on it at each of its 16 levels, and every hazard played. And its secrets: it checks twice whether it is running from RAM, and if so it hangs; when the robber is about to be cornered at an escalator, he is moved up a floor and given half a screen; and at 999,999 the game is over even if you have lives left.",
+             es="El juego de Garry Kitchen para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 52,2 %. Está el edificio entero, con lo que hay en cada uno de sus 16 niveles, y cada estorbo jugado. Y sus secretos: comprueba dos veces si está corriendo desde RAM, y si es así se cuelga; cuando al ladrón lo van a acorralar en una escalera, lo sube de planta y le regala media pantalla; y a los 999.999 puntos se acaba la partida aunque queden vidas.")),
     dict(id="locke-publicado", clave="locke",
          clase="nuevo", fecha="2026-12-24T10:32:55+01:00",
          enlace="https://antxiko.github.io/LockeTheSuperman-disassembly/",
