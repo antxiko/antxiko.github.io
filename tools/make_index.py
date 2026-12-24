@@ -3979,6 +3979,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cso",
+        grupo="pony-canyon",
+        titulo="C-So!",
+        anio=1985,
+        repo="https://github.com/antxiko/CSo-disassembly",
+        web="https://antxiko.github.io/CSo-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 16 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A character whose only weapon is the seesaw: the hundred rooms, one by one, and the ending. Plus <b>a hidden signature to be found twenty times, a secret menu and a trap that spoils copies</b>.",
+            es="Un personaje cuya &uacute;nica arma es el balanc&iacute;n: las cien salas, una a una, y el final. Y <b>una firma escondida que hay que encontrar veinte veces, un men&uacute; secreto y una trampa que estropea las copias</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10848, i)} of code and {cif(5536, i)} of data "
+                          f"&middot; {cif(690, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10848, i)} de c&oacute;digo y {cif(5536, i)} de datos "
+                          f"&middot; {cif(690, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="The hundred rooms drawn from the ROM match those the cartridge builds, and the game that clears number 100, 170,548 screens, has 0 pixels of difference.",
+            es="Las cien salas dibujadas desde la ROM son iguales a las que monta el cartucho, y la partida que limpia la 100, 170.548 pantallas, da 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9094,6 +9126,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cso-publicado", clave="cso",
+         clase="nuevo", fecha="2026-12-24T15:42:57+01:00",
+         enlace="https://antxiko.github.io/CSo-disassembly/",
+         titulo=dict(en="C-So!, taken apart: the signature you need twenty times",
+                     es="C-So!, desmontado: la firma que hace falta veinte veces"),
+         resumen=dict(
+             en="Compile's game for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 50.3%. The hundred rooms are here, and the ending, reached by playing. And its secrets: clearing room 99 is not enough, you need to have found twenty hidden signatures or you fall back to room 1; a trap writes over the program itself and wrecks it if it is a copy in memory; and if someone removes it, instead of the signature the game writes NISEMONO, \"fake\".",
+             es="El juego de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 50,3 %. Están las cien salas, y el final, alcanzado jugando. Y sus secretos: limpiar la sala 99 no basta, hay que haber encontrado veinte firmas escondidas o se cae a la sala 1; una trampa escribe en el propio programa y lo estropea si es una copia en memoria; y si alguien la quita, en lugar de la firma el juego escribe NISEMONO, «falsificación».")),
     dict(id="championsoccer-publicado", clave="championsoccer",
          clase="nuevo", fecha="2026-12-24T15:17:08+01:00",
          enlace="https://antxiko.github.io/ChampionSoccer-disassembly/",
