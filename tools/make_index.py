@@ -4295,6 +4295,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pitfall2",
+        grupo="pony-canyon",
+        titulo="Pitfall II - Lost Caverns",
+        anio=1985,
+        repo="https://github.com/antxiko/Pitfall2-disassembly",
+        web="https://antxiko.github.io/Pitfall2-disassembly/",
+        meta=dict(
+            en="Activision &middot; Pony Canyon &middot; MSX &middot; 16 KB cartridge",
+            es="Activision &middot; Pony Canyon &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The whole caverns in a single picture, and the perfect game: 199,000 points, the maximum, with the keys. Plus <b>a rat you can only catch from one side and a balloon that used to be a bat</b>.",
+            es="Las cavernas enteras en una sola imagen, y la partida perfecta: 199.000 puntos, el m&aacute;ximo, con las teclas. Y <b>una rata que solo se deja coger por un lado y un globo que antes era un murci&eacute;lago</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9081, i)} of code and {cif(7303, i)} of data "
+                          f"&middot; {cif(530, i)} routines &middot; commented "
+                          f"to <b>48.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9081, i)} de c&oacute;digo y {cif(7303, i)} de datos "
+                          f"&middot; {cif(530, i)} rutinas &middot; comentado "
+                          f"al <b>48,9 %</b>"),
+        ),
+        nota=dict(
+            en="928 screens drawn from the ROM and compared with the ones the cartridge paints: 0 pixels of difference.",
+            es="928 pantallas dibujadas desde la ROM y comparadas con las que pinta el cartucho: 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9410,6 +9442,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pitfall2-publicado", clave="pitfall2",
+         clase="nuevo", fecha="2026-12-24T20:20:39+01:00",
+         enlace="https://antxiko.github.io/Pitfall2-disassembly/",
+         titulo=dict(en="Pitfall II, taken apart: the perfect game, 199,000 points",
+                     es="Pitfall II, desmontado: la partida perfecta, 199.000 puntos"),
+         resumen=dict(
+             en="Activision's caverns in the Pony Canyon cartridge for the MSX, 16 KB rebuilt byte for byte and commented to 48.9%. The whole map is here in a single picture, 27 floors of eight screens, with the route of a game that takes every last thing: 199,000 points, the most there are, in twelve minutes and 29 seconds and with the keys alone. And its secrets: the rat can only be caught from the left, and from the right it throws you in the lake; the balloon is a bat that has changed; and the diamond is reached by jumping down a shaft.",
+             es="Las cavernas de Activision en el cartucho de Pony Canyon para MSX, 16 KB rehechos byte a byte y comentados al 48,9 %. Está el mapa entero en una sola imagen, 27 pisos de ocho pantallas, con la ruta de una partida que lo coge absolutamente todo: 199.000 puntos, los que hay, en doce minutos y 29 segundos y solo con las teclas. Y sus secretos: la rata solo se deja coger por la izquierda, y por la derecha te tira al lago; el globo es un murciélago transformado; y al diamante se llega saltando a un pozo.")),
     dict(id="dokidoki-publicado", clave="dokidoki",
          clase="nuevo", fecha="2026-12-24T20:06:31+01:00",
          enlace="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/",

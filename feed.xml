@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 215 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 216 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-24T20:06:31+01:00</updated>
+  <updated>2026-12-24T20:20:39+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/pitfall2-publicado</id>
+    <title>Pitfall II, taken apart: the perfect game, 199,000 points</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pitfall2-disassembly/"/>
+    <published>2026-12-24T20:20:39+01:00</published>
+    <updated>2026-12-24T20:20:39+01:00</updated>
+    <summary type="text">Activision's caverns in the Pony Canyon cartridge for the MSX, 16 KB rebuilt byte for byte and commented to 48.9%. The whole map is here in a single picture, 27 floors of eight screens, with the route of a game that takes every last thing: 199,000 points, the most there are, in twelve minutes and 29 seconds and with the keys alone. And its secrets: the rat can only be caught from the left, and from the right it throws you in the lake; the balloon is a bat that has changed; and the diamond is reached by jumping down a shaft.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dokidoki-publicado</id>
     <title>Doki Doki Penguin Land, taken apart: three blocks, not four</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T11:45:05+01:00</published>
     <updated>2026-12-24T11:45:05+01:00</updated>
     <summary type="text">David Lubar's Activision game on the MSX, published in Japan by Pony Canyon, 16 KB rebuilt byte for byte and commented to 50.4%. The whole map is here, with the twenty bases it hides, and the 16 terrains. And its secrets: deliver 75 artifacts and the screen that should show your new rank fills with rubbish; the prize for visiting the bases is never paid; and between 50,000 and 70,000 points every sector starts empty.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/projecta-publicado</id>
-    <title>Project A, taken apart: the boss who dies on his own</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ProjectA-disassembly/"/>
-    <published>2026-12-24T11:40:56+01:00</published>
-    <updated>2026-12-24T11:40:56+01:00</updated>
-    <summary type="text">Pony's 1984 Jackie Chan game for the MSX, 28,416 bytes rebuilt byte for byte and commented to 51.2%. Every blow is measured, with what it takes from the pirate and from Jackie, and so is the height of every bat. And its secrets: the energy of the enemies outgrows the byte that holds it, so the boss of stages 5 and 6 dies as soon as he appears, in 7, 8 and 9 he cannot stay on his feet, and in 10 it is the pirates who drop dead.</summary>
   </entry>
 </feed>

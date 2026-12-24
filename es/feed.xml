@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 215 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 216 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T20:06:31+01:00</updated>
+  <updated>2026-12-24T20:20:39+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/pitfall2-publicado</id>
+    <title>Pitfall II, desmontado: la partida perfecta, 199.000 puntos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pitfall2-disassembly/"/>
+    <published>2026-12-24T20:20:39+01:00</published>
+    <updated>2026-12-24T20:20:39+01:00</updated>
+    <summary type="text">Las cavernas de Activision en el cartucho de Pony Canyon para MSX, 16 KB rehechos byte a byte y comentados al 48,9 %. Está el mapa entero en una sola imagen, 27 pisos de ocho pantallas, con la ruta de una partida que lo coge absolutamente todo: 199.000 puntos, los que hay, en doce minutos y 29 segundos y solo con las teclas. Y sus secretos: la rata solo se deja coger por la izquierda, y por la derecha te tira al lago; el globo es un murciélago transformado; y al diamante se llega saltando a un pozo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dokidoki-publicado</id>
     <title>Doki Doki Penguin Land, desmontado: tres bloques, no cuatro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T11:45:05+01:00</published>
     <updated>2026-12-24T11:45:05+01:00</updated>
     <summary type="text">El juego de David Lubar para Activision en MSX, editado en Japón por Pony Canyon, 16 KB rehechos byte a byte y comentados al 50,4 %. Está el mapa entero, con las veinte bases que esconde, y los 16 terrenos. Y sus secretos: al entregar 75 artefactos, la pantalla que debería enseñar el rango nuevo se llena de basura; el premio por visitar las bases no se paga nunca; y entre 50.000 y 70.000 puntos los sectores empiezan vacíos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/projecta-publicado</id>
-    <title>Project A, desmontado: el jefe que se muere solo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ProjectA-disassembly/"/>
-    <published>2026-12-24T11:40:56+01:00</published>
-    <updated>2026-12-24T11:40:56+01:00</updated>
-    <summary type="text">El juego de Jackie Chan de Pony, de 1984, en MSX: 28.416 bytes rehechos byte a byte y comentados al 51,2 %. Está medido cada golpe, con lo que le quita al pirata y lo que cansa a Jackie, y la altura de cada murciélago. Y sus secretos: la energía de los enemigos crece hasta no caber en el byte que la guarda, así que el jefe de las fases 5 y 6 se muere nada más salir, en la 7, la 8 y la 9 no se tiene en pie, y en la 10 son los piratas los que caen muertos.</summary>
   </entry>
 </feed>
