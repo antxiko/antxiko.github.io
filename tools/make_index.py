@@ -3563,6 +3563,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="locke",
+        grupo="pony-canyon",
+        titulo="Locke the Superman",
+        anio=1984,
+        repo="https://github.com/antxiko/LockeTheSuperman-disassembly",
+        web="https://antxiko.github.io/LockeTheSuperman-disassembly/",
+        meta=dict(
+            en="Pony / Ponyca &middot; MSX &middot; tape",
+            es="Pony / Ponyca &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Twelve acts in two mazes, with all the maps, enemies that cannot be killed and Lady Kahn at the end, played in one go. Plus <b>three letters hidden in the walls, and a love message nobody reads</b>.",
+            es="Doce actos en dos laberintos, con todos los mapas, enemigos que no se pueden matar y Lady Kahn al final, jugados de una vez. Y <b>tres letras escondidas en las paredes, y un mensaje de amor que no lee nadie</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(7936, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3049, i)} of code and {cif(4887, i)} of data "
+                          f"&middot; {cif(194, i)} routines &middot; commented "
+                          f"to <b>58.1%</b> &middot; plus 38 lines of BASIC"),
+            es=lambda i: (f"{cif(7936, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3049, i)} de c&oacute;digo y {cif(4887, i)} de datos "
+                          f"&middot; {cif(194, i)} rutinas &middot; comentado "
+                          f"al <b>58,1 %</b> &middot; y 38 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="The game rewritten in Python runs alongside the tape through all twelve acts: 8,102 screens compared, 0 dots of difference; the GIFs are played with the keys, with nothing changed in memory.",
+            es="El juego reescrito en Python va a la par que la cinta durante los doce actos: 8.102 pantallas comparadas, 0 puntos distintos; los GIF est&aacute;n jugados con las teclas, sin cambiar nada de la memoria.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -8678,6 +8710,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="locke-publicado", clave="locke",
+         clase="nuevo", fecha="2026-12-24T10:32:55+01:00",
+         enlace="https://antxiko.github.io/LockeTheSuperman-disassembly/",
+         titulo=dict(en="Locke the Superman, taken apart: letters in the walls",
+                     es="Locke the Superman, desmontado: letras en las paredes"),
+         resumen=dict(
+             en="Pony's 1984 tape for the MSX, 7,936 bytes of game rebuilt byte for byte and commented to 58.1%, plus the BASIC that draws the cover stroke by stroke. All twelve acts are here, mapped and played. And its secrets: the walls of the first maze spell Y, A, S, which look like the author's initials; the tape hides a message that reads OOTA TAKAKO LOVE; and when you knock an enemy down, it points to the door.",
+             es="La cinta de Pony de 1984 para MSX, 7.936 bytes de juego rehechos byte a byte y comentados al 58,1 %, más el BASIC que dibuja la portada trazo a trazo. Están los doce actos, con su mapa y jugados. Y sus secretos: las paredes del primer laberinto forman Y, A, S, que parecen el principio del nombre del autor; la cinta esconde un mensaje que dice OOTA TAKAKO LOVE; y al tumbar a un enemigo, señala dónde está la puerta.")),
     dict(id="fruitpanic-publicado", clave="fruitpanic",
          clase="nuevo", fecha="2026-12-24T10:01:47+01:00",
          enlace="https://antxiko.github.io/FruitPanic-disassembly/",

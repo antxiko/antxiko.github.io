@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 192 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 193 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T10:01:47+01:00</updated>
+  <updated>2026-12-24T10:32:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/locke-publicado</id>
+    <title>Locke the Superman, desmontado: letras en las paredes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LockeTheSuperman-disassembly/"/>
+    <published>2026-12-24T10:32:55+01:00</published>
+    <updated>2026-12-24T10:32:55+01:00</updated>
+    <summary type="text">La cinta de Pony de 1984 para MSX, 7.936 bytes de juego rehechos byte a byte y comentados al 58,1 %, más el BASIC que dibuja la portada trazo a trazo. Están los doce actos, con su mapa y jugados. Y sus secretos: las paredes del primer laberinto forman Y, A, S, que parecen el principio del nombre del autor; la cinta esconde un mensaje que dice OOTA TAKAKO LOVE; y al tumbar a un enemigo, señala dónde está la puerta.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/fruitpanic-publicado</id>
     <title>Fruit Panic, desmontado: una fruta fantasma y un trozo de MSX-DOS</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T01:24:28+01:00</published>
     <updated>2026-12-24T01:24:28+01:00</updated>
     <summary type="text">El mahjong de HAL Laboratory de 1985 para MSX, 16 KB rehechos byte a byte y comentados al 51,8 %, en sus dos versiones. Están las 37 jugadas, puntuadas por el propio cartucho. Y sus secretos: el castigo por la mano en falso de un contrario lo pagas tú, las nueve puertas solo se abren en un palo, kokushi musou no existe en una de las versiones porque lee la dirección que no es, y cien fu salen como -0.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/rollerball-publicado</id>
-    <title>Roller Ball, desmontado: un pinball que se estropea si lo copias</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RollerBall-disassembly/"/>
-    <published>2026-12-24T00:37:22+01:00</published>
-    <updated>2026-12-24T00:37:22+01:00</updated>
-    <summary type="text">El pinball de HAL Laboratory de 1984 para MSX, 16 KB rehechos byte a byte y comentados al 47,8 %. La mesa de cuatro pantallas dibujada desde la ROM, cada diana con sus puntos y su GIF, y la física de la bola reproducida paso a paso. Y sus secretos: una trampa que estropea el programa si se copia a RAM, dos fallos en los rebotes y una tecla que calla la demostración.</summary>
   </entry>
 </feed>
