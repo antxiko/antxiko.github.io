@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 220 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 221 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-24T22:03:32+01:00</updated>
+  <updated>2026-12-24T22:19:15+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/spartanx-publicado</id>
+    <title>Spartan X, desmontado: Jackie se puede morir de cansancio</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpartanX-disassembly/"/>
+    <published>2026-12-24T22:19:15+01:00</published>
+    <updated>2026-12-24T22:19:15+01:00</updated>
+    <summary type="text">El juego de Jackie Chan en Barcelona, de Pony, en cinta y por T. Otsuka, rehecho byte a byte. El BASIC pinta los fondos y el código máquina pelea, pasándose el turno. Está cada golpe, con lo que quita y lo que cuesta, porque la energía con que pegas es la misma con que vives: cuarenta pisotones al aire y Jackie se muere solo. La cinta guarda además la última partida de quien la grabó: 3.120 puntos, muerto en el segundo piso. Y en el nivel 11 una cuenta que se desborda saca las motos en cadena.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/shougi-publicado</id>
     <title>Shougi, desmontado: el ordenador que mira una sola jugada</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T14:29:30+01:00</published>
     <updated>2026-12-24T14:29:30+01:00</updated>
     <summary type="text">La lucha libre de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 44,4 %. Están todos los golpes, con lo que quita cada uno y a cuáles gana. Y sus secretos: el ordenador no tiene defensa contra el ONE HAND B.B., y con esa sola llave se llega a campeón del mundo en diez caídas de diez; el rótulo TIME OVER está escrito y no sale nunca; y en uno de los volcados que circulan el CHOP no puede tumbar jamás al enmascarado.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/championboxing-publicado</id>
-    <title>Champion Boxing, desmontado: el empate seguro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionBoxing-disassembly/"/>
-    <published>2026-12-24T14:15:44+01:00</published>
-    <updated>2026-12-24T14:15:44+01:00</updated>
-    <summary type="text">El boxeo de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,1 %. Está lo que quita cada golpe, y cómo decide el rival, que aprende a cubrirse mientras pelea. Y sus secretos: con la guardia a la altura de la del otro no entra ningún golpe, 80 puntos iguales en cualquier nivel; a la rutina del jugador le falta una instrucción, y un golpe lanzado desde la otra punta puede dejarte clavado; y solo el K.O. saca al pingüino.</summary>
   </entry>
 </feed>

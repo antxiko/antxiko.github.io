@@ -4455,6 +4455,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="spartanx",
+        grupo="pony-canyon",
+        titulo="Spartan X",
+        anio=1985,
+        repo="https://github.com/antxiko/SpartanX-disassembly",
+        web="https://antxiko.github.io/SpartanX-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; tape",
+            es="Pony Canyon &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Jackie Chan in Barcelona: motorbikes and three fights to rescue Silvia, with what each blow takes and what it costs. Plus <b>Jackie dying of tiredness, and the last game of whoever recorded the tape</b>.",
+            es="Jackie Chan en Barcelona: motos y tres peleas para rescatar a Silvia, con lo que quita y lo que cansa cada golpe. Y <b>Jackie, que se muere de cansancio, y la &uacute;ltima partida de quien grab&oacute; la cinta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(27984, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6771, i)} of code and {cif(21213, i)} of data "
+                          f"&middot; {cif(387, i)} routines &middot; commented "
+                          f"to <b>56.5%</b> &middot; plus 11 lines of BASIC"),
+            es=lambda i: (f"{cif(27984, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6771, i)} de c&oacute;digo y {cif(21213, i)} de datos "
+                          f"&middot; {cif(387, i)} rutinas &middot; comentado "
+                          f"al <b>56,5 %</b> &middot; y 11 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Five whole levels played with the keys alone without losing a life; 6,189 screens painted from the tape and compared with it running, 0 pixels of difference.",
+            es="Cinco niveles enteros jugados solo con las teclas, sin perder una vida; 6.189 pantallas pintadas desde la cinta y comparadas con ella en marcha, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9570,6 +9602,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="spartanx-publicado", clave="spartanx",
+         clase="nuevo", fecha="2026-12-24T22:19:15+01:00",
+         enlace="https://antxiko.github.io/SpartanX-disassembly/",
+         titulo=dict(en="Spartan X, taken apart: Jackie can die of tiredness",
+                     es="Spartan X, desmontado: Jackie se puede morir de cansancio"),
+         resumen=dict(
+             en="Pony's Jackie Chan game set in Barcelona, on tape, by T. Otsuka, rebuilt byte for byte. BASIC paints the backgrounds and machine code does the fighting, passing control back and forth. Every blow is there, with what it takes and what it costs, because the energy you hit with is the same you live on: forty stamps on the floor and Jackie drops dead on his own. The tape also still holds the last game of whoever recorded it: 3,120 points, dead on the second floor. And on level 11 a sum that overflows sends the motorbikes out in a chain.",
+             es="El juego de Jackie Chan en Barcelona, de Pony, en cinta y por T. Otsuka, rehecho byte a byte. El BASIC pinta los fondos y el código máquina pelea, pasándose el turno. Está cada golpe, con lo que quita y lo que cuesta, porque la energía con que pegas es la misma con que vives: cuarenta pisotones al aire y Jackie se muere solo. La cinta guarda además la última partida de quien la grabó: 3.120 puntos, muerto en el segundo piso. Y en el nivel 11 una cuenta que se desborda saca las motos en cadena.")),
     dict(id="shougi-publicado", clave="shougi",
          clase="nuevo", fecha="2026-12-24T22:03:32+01:00",
          enlace="https://antxiko.github.io/Shougi-disassembly/",
