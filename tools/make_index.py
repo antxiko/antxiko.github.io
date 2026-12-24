@@ -4199,6 +4199,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lunarball",
+        grupo="pony-canyon",
+        titulo="Lunar Ball",
+        anio=1985,
+        repo="https://github.com/antxiko/LunarBall-disassembly",
+        web="https://antxiko.github.io/LunarBall-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Pool on impossible tables: the 32 of them, drawn and cleared without a single miss, and the physics of the balls in figures. Plus <b>endless balls with two keys, six tables that were left out and an author who signs five times</b>.",
+            es="Billar en mesas imposibles: las 32, dibujadas y limpias sin un solo fallo, y la f&iacute;sica de las bolas en n&uacute;meros. Y <b>bolas sin fin con dos teclas, seis mesas que se quedaron fuera y un autor que firma cinco veces</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10286, i)} of code and {cif(22482, i)} of data "
+                          f"&middot; {cif(749, i)} routines &middot; commented "
+                          f"to <b>55.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10286, i)} de c&oacute;digo y {cif(22482, i)} de datos "
+                          f"&middot; {cif(749, i)} rutinas &middot; comentado "
+                          f"al <b>55,3 %</b>"),
+        ),
+        nota=dict(
+            en="The 32 tables cleared in 92 shots with the keys: 134,637 frames painted from the ROM and compared with the cartridge running, 0 pixels of difference.",
+            es="Las 32 mesas limpias en 92 tiros, con las teclas: 134.637 cuadros pintados desde la ROM y comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9314,6 +9346,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lunarball-publicado", clave="lunarball",
+         clase="nuevo", fecha="2026-12-24T19:06:57+01:00",
+         enlace="https://antxiko.github.io/LunarBall-disassembly/",
+         titulo=dict(en="Lunar Ball, taken apart: 32 tables, 92 shots and no misses",
+                     es="Lunar Ball, desmontado: 32 mesas, 92 tiros y ningún fallo"),
+         resumen=dict(
+             en="Compile's strange pool for Pony Canyon on the MSX, 32 KB rebuilt byte for byte and commented to 55.3%. The 32 tables are here, each one drawn and played, and the exact physics of the balls. And its secrets: SELECT and T give you endless balls, SELECT and N skip to the next table, six layouts are in the cartridge but on no table, and the author signs five times, one of them in a drawing made of at signs.",
+             es="El extraño billar de Compile para Pony Canyon en MSX, 32 KB rehechos byte a byte y comentados al 55,3 %. Están las 32 mesas, cada una dibujada y jugada, y la física exacta de las bolas. Y sus secretos: SELECT y T dan bolas sin fin, SELECT y N pasan de mesa, seis colocaciones están en el cartucho pero en ninguna mesa, y el autor firma cinco veces, una de ellas en un dibujo hecho con arrobas.")),
     dict(id="ghostbusters-publicado", clave="ghostbusters",
          clase="nuevo", fecha="2026-12-24T19:01:14+01:00",
          enlace="https://antxiko.github.io/Ghostbusters-disassembly/",
