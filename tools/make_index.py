@@ -5095,6 +5095,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tanigawa",
+        grupo="pony-canyon",
+        titulo="Tanigawa Kouji no Shougi Shinan",
+        anio=1986,
+        repo="https://github.com/antxiko/TanigawaShougi-disassembly",
+        web="https://antxiko.github.io/TanigawaShougi-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Shogi, Japanese chess, against the computer: how it thinks, explained, and the nine games it takes to beat it every time. Plus <b>three levels that play almost the same and a mate seen with pieces that do not exist</b>.",
+            es="El shogi, el ajedrez japon&eacute;s, contra el ordenador: c&oacute;mo piensa, explicado, y las nueve partidas que hacen falta para ganarle siempre. Y <b>tres niveles que juegan casi igual y un mate visto con piezas que no existen</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22112, i)} of code and {cif(10656, i)} of data "
+                          f"&middot; {cif(1054, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22112, i)} de c&oacute;digo y {cif(10656, i)} de datos "
+                          f"&middot; {cif(1054, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="Its way of thinking rewritten apart: 100 turns, the same move and the same score as the cartridge in all.",
+            es="Su manera de pensar, reescrita aparte: 100 turnos, la misma jugada y la misma nota que el cartucho en todos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10210,6 +10242,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tanigawa-publicado", clave="tanigawa",
+         clase="nuevo", fecha="2026-12-25T08:17:48+01:00",
+         enlace="https://antxiko.github.io/TanigawaShougi-disassembly/",
+         titulo=dict(en="Tanigawa Kouji no Shougi Shinan, taken apart: nine games to always beat it",
+                     es="Tanigawa Kouji no Shougi Shinan, desmontado: nueve partidas para ganarle siempre"),
+         resumen=dict(
+             en="Pony Canyon's second shogi, rebuilt byte for byte, with the way it thinks explained: what it looks at, what each piece is worth to it, how far it searches for mate and the eleven books of openings it carries, whole. The only thing left to chance is which of three books it opens with, and its second move gives it away: so nine games, three per level, are enough to beat it every time, and here they are, played with the keys alone. And its secrets: in 265 turns levels 1 and 2 chose a different move in only 4; level 1 confuses the pieces in your hand with the position of the cursor; it lets you give the forbidden pawn mate; and from move 1,000 the counter shows a piece of a face.",
+             es="El segundo shogi de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: qué mira, lo que vale para él cada pieza, hasta dónde busca el mate y los once libros de aperturas que lleva, enteros. Lo único que deja al azar es con cuál de tres libros abre, y su segunda jugada lo delata: así que con nueve partidas, tres por nivel, se le gana siempre, y aquí están, jugadas solo con teclas. Y sus secretos: en 265 turnos, los niveles 1 y 2 eligieron jugada distinta en solo 4; el nivel 1 confunde las piezas que tienes en la mano con la posición del cursor; te deja dar el mate de peón, que está prohibido; y desde la jugada 1.000 el contador enseña un trozo de cara.")),
     dict(id="othello-publicado", clave="othello",
          clase="nuevo", fecha="2026-12-25T08:04:55+01:00",
          enlace="https://antxiko.github.io/Othello-disassembly/",

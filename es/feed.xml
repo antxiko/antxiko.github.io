@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 240 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 241 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T08:04:55+01:00</updated>
+  <updated>2026-12-25T08:17:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/tanigawa-publicado</id>
+    <title>Tanigawa Kouji no Shougi Shinan, desmontado: nueve partidas para ganarle siempre</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi-disassembly/"/>
+    <published>2026-12-25T08:17:48+01:00</published>
+    <updated>2026-12-25T08:17:48+01:00</updated>
+    <summary type="text">El segundo shogi de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: qué mira, lo que vale para él cada pieza, hasta dónde busca el mate y los once libros de aperturas que lleva, enteros. Lo único que deja al azar es con cuál de tres libros abre, y su segunda jugada lo delata: así que con nueve partidas, tres por nivel, se le gana siempre, y aquí están, jugadas solo con teclas. Y sus secretos: en 265 turnos, los niveles 1 y 2 eligieron jugada distinta en solo 4; el nivel 1 confunde las piezas que tienes en la mano con la posición del cursor; te deja dar el mate de peón, que está prohibido; y desde la jugada 1.000 el contador enseña un trozo de cara.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/othello-publicado</id>
     <title>Othello, desmontado: cómo ganarle 23 a 0 en diez jugadas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:44:13+01:00</published>
     <updated>2026-12-24T22:44:13+01:00</updated>
     <summary type="text">El juego de naves de Pony para MSX, en disquete, firmado por Hirofumi Ino y Happy End, rehecho byte a byte. Con SHIFT y GRAPH apretadas a la vez, la nave es invencible. Si rompes los dos últimos aros con los dos disparos a la vez, el contador pasa de 1 a 999999 y hay que romper 255 más. Y el disquete no es lo que parece: su pantalla de carga es de otro juego, con (C)PONYCA escrito encima, y ni siquiera se ve porque le faltan los colores.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/spartanx-publicado</id>
-    <title>Spartan X, desmontado: Jackie se puede morir de cansancio</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpartanX-disassembly/"/>
-    <published>2026-12-24T22:19:15+01:00</published>
-    <updated>2026-12-24T22:19:15+01:00</updated>
-    <summary type="text">El juego de Jackie Chan en Barcelona, de Pony, en cinta y por T. Otsuka, rehecho byte a byte. El BASIC pinta los fondos y el código máquina pelea, pasándose el turno. Está cada golpe, con lo que quita y lo que cuesta, porque la energía con que pegas es la misma con que vives: cuarenta pisotones al aire y Jackie se muere solo. La cinta guarda además la última partida de quien la grabó: 3.120 puntos, muerto en el segundo piso. Y en el nivel 11 una cuenta que se desborda saca las motos en cadena.</summary>
   </entry>
 </feed>

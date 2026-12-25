@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 240 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 241 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T08:04:55+01:00</updated>
+  <updated>2026-12-25T08:17:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tanigawa-publicado</id>
+    <title>Tanigawa Kouji no Shougi Shinan, taken apart: nine games to always beat it</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi-disassembly/"/>
+    <published>2026-12-25T08:17:48+01:00</published>
+    <updated>2026-12-25T08:17:48+01:00</updated>
+    <summary type="text">Pony Canyon's second shogi, rebuilt byte for byte, with the way it thinks explained: what it looks at, what each piece is worth to it, how far it searches for mate and the eleven books of openings it carries, whole. The only thing left to chance is which of three books it opens with, and its second move gives it away: so nine games, three per level, are enough to beat it every time, and here they are, played with the keys alone. And its secrets: in 265 turns levels 1 and 2 chose a different move in only 4; level 1 confuses the pieces in your hand with the position of the cursor; it lets you give the forbidden pawn mate; and from move 1,000 the counter shows a piece of a face.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/othello-publicado</id>
     <title>Othello, taken apart: how to beat it 23 to 0 in ten moves</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:44:13+01:00</published>
     <updated>2026-12-24T22:44:13+01:00</updated>
     <summary type="text">Pony's shooting game for the MSX, on disk, signed by Hirofumi Ino and Happy End, rebuilt byte for byte. Holding SHIFT and GRAPH together makes the ship invincible. Break the last two rings with both shots at once and the counter goes from 1 to 999999: you have to break 255 more. And the disk is not what it seems: its loading screen belongs to another game, with (C)PONYCA written over it, and it cannot even be seen because the colours are missing.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/spartanx-publicado</id>
-    <title>Spartan X, taken apart: Jackie can die of tiredness</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SpartanX-disassembly/"/>
-    <published>2026-12-24T22:19:15+01:00</published>
-    <updated>2026-12-24T22:19:15+01:00</updated>
-    <summary type="text">Pony's Jackie Chan game set in Barcelona, on tape, by T. Otsuka, rebuilt byte for byte. BASIC paints the backgrounds and machine code does the fighting, passing control back and forth. Every blow is there, with what it takes and what it costs, because the energy you hit with is the same you live on: forty stamps on the floor and Jackie drops dead on his own. The tape also still holds the last game of whoever recorded it: 3,120 points, dead on the second floor. And on level 11 a sum that overflows sends the motorbikes out in a chain.</summary>
   </entry>
 </feed>
