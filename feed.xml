@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 242 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 243 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T09:48:59+01:00</updated>
+  <updated>2026-12-25T10:23:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/bttf2-disco-arreglado</id>
+    <title>Back to the Future for MSX2: the split picture, mended</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/"/>
+    <published>2026-12-25T10:23:38+01:00</published>
+    <updated>2026-12-25T10:23:38+01:00</updated>
+    <summary type="text">The disks going around have one sector read wrongly, and because of it George's picture outside the soda shop comes out split. The disassembly is now made on a second disk mended with the sector from another dump, and the pictures of that scene and the chase have been made again. If yours has the fault, the repository has a command that mends it.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zanacex-publicado</id>
+    <title>Zanac-Ex, taken apart: the ending has a second half, and it needs a code</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ZanacEx-disassembly/"/>
+    <published>2026-12-25T10:23:30+01:00</published>
+    <updated>2026-12-25T10:23:30+01:00</updated>
+    <summary type="text">The MSX2 Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The credits stop half way and stay there: only up once, right twice, down three times, left four, up five and down once brings out the rest. With the twelve areas drawn whole, the 27 bases, 36 enemies, the eight weapons on their six levels and the three sums that decide how hard it gets on you. And more secrets: a sound test, a menu to choose the area, a colour editor somebody left inside, a box that is worth five if you touch it before opening it, and a bomb that turns everything on the screen into free ships. And a bug: if you let the winged figure get away, the game crashes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/gulkave-volcado-bueno</id>
     <title>Gulkave, now on the dump with the right byte</title>
@@ -151,21 +167,5 @@
     <published>2026-12-25T00:54:50+01:00</published>
     <updated>2026-12-25T00:54:50+01:00</updated>
     <summary type="text">Pony Canyon's robot game for the MSX, signed by Satoru Miki and Hiroyuki Fujiwara, rebuilt byte for byte. It is two games in one: a flight through eight rounds, and a hand-to-hand fight inside each base, to win one of ten items. The programmers' keys are still in there: CAPS and F3 make you invulnerable, others give lives, weapons or the next round. Pushing up as you start carries on from the last round reached, and nothing says so. And the stars in the sky are the program itself, read as if it were data.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rocknbolt-publicado</id>
-    <title>Rock n' Bolt, taken apart: the wages that go back to zero</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RocknBolt-disassembly/"/>
-    <published>2026-12-25T00:10:20+01:00</published>
-    <updated>2026-12-25T00:10:20+01:00</updated>
-    <summary type="text">Activision's game about bolting down moving girders, published in Japan by Pony Canyon, rebuilt byte for byte. There are no stored levels: there are 20 floors, all of them here, and each building is drawn from them by lots. We checked every combination up to level 24 and none leaves the worker without a way to the lift. And its secrets: the fifth prize bolt gives you a life, the wages have only two digits of dollars and roll over at level 79, and the game without a clock has one, hidden, just to change the music.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zoom909-publicado</id>
-    <title>Zoom 909, taken apart: a million points for being crazy</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zoom909-disassembly/"/>
-    <published>2026-12-24T23:49:29+01:00</published>
-    <updated>2026-12-24T23:49:29+01:00</updated>
-    <summary type="text">The MSX version of Sega's arcade game, published by Pony Canyon, rebuilt byte for byte. It is a race down a tunnel on a computer that can neither zoom nor scroll: the ground stays still and only its colours change, the posts are redrawn dot by dot, and the whole grid of space is a single character. And its secret: finish the lap by destroying the mother ship with fewer than 60 hits, and it says CRAZY! and gives you a million points. Playing well, the same lap is worth about a hundred thousand.</summary>
   </entry>
 </feed>

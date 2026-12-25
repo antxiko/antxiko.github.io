@@ -5159,6 +5159,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zanacex",
+        grupo="pony-canyon",
+        titulo="Zanac-Ex",
+        anio=1986,
+        repo="https://github.com/antxiko/ZanacEx-disassembly",
+        web="https://antxiko.github.io/ZanacEx-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="The MSX2 Zanac: the twelve areas whole, 27 bases, 36 enemies and the three sums of a difficulty that watches you play. Plus <b>credits that stop until you enter a code, a forgotten colour editor and a bomb that turns enemies into ships</b>.",
+            es="El Zanac del MSX2: las doce &aacute;reas enteras, 27 bases, 36 enemigos y las tres cuentas de una dificultad que te mira jugar. Y <b>unos cr&eacute;ditos que se paran hasta que marcas una clave, un editor de colores olvidado y una bomba que convierte enemigos en naves</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(21567, i)} of code and {cif(109505, i)} of data "
+                          f"&middot; {cif(1157, i)} routines &middot; commented "
+                          f"to <b>54.6%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(21567, i)} de c&oacute;digo y {cif(109505, i)} de datos "
+                          f"&middot; {cif(1157, i)} rutinas &middot; comentado "
+                          f"al <b>54,6 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the joystick alone without losing a ship; the twelve maps compared with the cartridge running, 0 pixels of difference.",
+            es="Acabado solo con el mando sin perder una nave; los doce mapas comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10274,6 +10306,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bttf2-disco-arreglado", clave="bttf2",
+         clase="actualiza", fecha="2026-12-25T10:23:38+01:00",
+         enlace="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/",
+         titulo=dict(en="Back to the Future for MSX2: the split picture, mended",
+                     es="Back to the Future de MSX2: el dibujo partido, arreglado"),
+         resumen=dict(
+             en="The disks going around have one sector read wrongly, and because of it George's picture outside the soda shop comes out split. The disassembly is now made on a second disk mended with the sector from another dump, and the pictures of that scene and the chase have been made again. If yours has the fault, the repository has a command that mends it.",
+             es="Los disquetes que circulan traen un sector mal leído, y por su culpa el dibujo de George a la puerta de la cafetería sale partido. El desensamblado se hace ahora sobre un segundo disquete arreglado con el sector de otro volcado, y están rehechas las imágenes de esa escena y la de la persecución. Si el tuyo tiene el fallo, en el repositorio hay una orden que lo arregla.")),
+    dict(id="zanacex-publicado", clave="zanacex",
+         clase="nuevo", fecha="2026-12-25T10:23:30+01:00",
+         enlace="https://antxiko.github.io/ZanacEx-disassembly/",
+         titulo=dict(en="Zanac-Ex, taken apart: the ending has a second half, and it needs a code",
+                     es="Zanac-Ex, desmontado: el final tiene una segunda mitad, y pide una clave"),
+         resumen=dict(
+             en="The MSX2 Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The credits stop half way and stay there: only up once, right twice, down three times, left four, up five and down once brings out the rest. With the twelve areas drawn whole, the 27 bases, 36 enemies, the eight weapons on their six levels and the three sums that decide how hard it gets on you. And more secrets: a sound test, a menu to choose the area, a colour editor somebody left inside, a box that is worth five if you touch it before opening it, and a bomb that turns everything on the screen into free ships. And a bug: if you let the winged figure get away, the game crashes.",
+             es="El Zanac del MSX2, de Compile y Pony Canyon, rehecho byte a byte. Los créditos se paran a la mitad y ahí se quedan: solo marcando arriba una vez, derecha dos, abajo tres, izquierda cuatro, arriba cinco y abajo una sale lo que falta. Con las doce áreas dibujadas enteras, las 27 bases, 36 enemigos, las ocho armas en sus seis niveles y las tres cuentas que deciden cuánto se te complica. Y más secretos: una prueba de sonido, un menú para elegir el área, un editor de colores que alguien se dejó dentro, una caja que vale por cinco si la tocas antes de abrirla y una bomba que convierte todo lo que hay en la pantalla en naves de regalo. Y un fallo: si dejas escapar a la figura con alas, el juego se cuelga.")),
     dict(id="gulkave-volcado-bueno", clave="gulkave",
          clase="actualiza", fecha="2026-12-25T09:48:59+01:00",
          enlace="https://antxiko.github.io/Gulkave-disassembly/",
