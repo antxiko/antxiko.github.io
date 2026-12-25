@@ -5287,6 +5287,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fantasyzone2",
+        grupo="pony-canyon",
+        titulo="Fantasy Zone II",
+        anio=1987,
+        repo="https://github.com/antxiko/FantasyZone2-disassembly",
+        web="https://antxiko.github.io/FantasyZone2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX2 &middot; 256 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; MSX2 &middot; cartucho de 256 KB",
+        ),
+        claim=dict(
+            en="Opa-Opa's second outing: the 31 zones whole, where each door leads, the shortest way, the shops, the bosses and the ending. Plus <b>bases that break when rammed, a bottle that does nothing and a bomb no shop sells</b>.",
+            es="La segunda vuelta de Opa-Opa: las 31 zonas enteras, a d&oacute;nde lleva cada puerta, el camino m&aacute;s corto, las tiendas, los jefes y el final. Y <b>bases que se rompen a embestidas, una botella que no hace nada y una bomba que ninguna tienda vende</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(25707, i)} of code and {cif(236437, i)} of data "
+                          f"&middot; {cif(1270, i)} routines &middot; commented "
+                          f"to <b>58.1%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(25707, i)} de c&oacute;digo y {cif(236437, i)} de datos "
+                          f"&middot; {cif(1270, i)} rutinas &middot; comentado "
+                          f"al <b>58,1 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone in ten minutes without losing a ship; the 31 zones compared with the cartridge running, 0 bytes of difference.",
+            es="Acabado solo con teclas en diez minutos sin perder una nave; las 31 zonas comparadas con el cartucho ejecutado, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10402,6 +10434,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fantasyzone2-publicado", clave="fantasyzone2",
+         clase="nuevo", fecha="2026-12-25T12:09:26+01:00",
+         enlace="https://antxiko.github.io/FantasyZone2-disassembly/",
+         titulo=dict(en="Fantasy Zone II, taken apart: where every door leads",
+                     es="Fantasy Zone II, desmontado: a dónde lleva cada puerta"),
+         resumen=dict(
+             en="The MSX2 version of Sega's shooter, published by Pony Canyon, rebuilt byte for byte. The 31 zones are drawn whole, with where the door behind each base leads and the shortest way to every boss, along with the shops, what each item does, the enemies' paths and the ending. And its secrets: with the shield you can break the bases by ramming them, and it costs nothing, so a whole zone falls in 11 seconds; the blue bottle, at 8,000, does nothing because one instruction is missing; the red ones and the automatic fire survive even the end of the game; the seven-way shot fires six; and there is a finished 100-ton bomb that no shop sells.",
+             es="La versión para MSX2 del juego de naves de Sega, editada por Pony Canyon, rehecha byte a byte. Están dibujadas enteras las 31 zonas, con a dónde lleva la puerta que hay detrás de cada base y el camino más corto hasta cada jefe, además de las tiendas, lo que hace cada artículo, las rutas de los enemigos y el final. Y sus secretos: con el escudo puedes romper las bases a embestidas, y no cuesta nada, así que una zona entera cae en 11 segundos; la botella azul, de 8.000, no hace nada porque le falta una instrucción; las rojas y el disparo automático sobreviven hasta al fin de la partida; el disparo séptuple tira seis; y hay una bomba de 100 toneladas acabada que ninguna tienda vende.")),
     dict(id="dawnpatrol-publicado", clave="dawnpatrol",
          clase="nuevo", fecha="2026-12-25T11:38:58+01:00",
          enlace="https://antxiko.github.io/DawnPatrol-disassembly/",

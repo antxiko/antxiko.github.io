@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 246 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 247 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T11:38:58+01:00</updated>
+  <updated>2026-12-25T12:09:26+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/fantasyzone2-publicado</id>
+    <title>Fantasy Zone II, desmontado: a dónde lleva cada puerta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FantasyZone2-disassembly/"/>
+    <published>2026-12-25T12:09:26+01:00</published>
+    <updated>2026-12-25T12:09:26+01:00</updated>
+    <summary type="text">La versión para MSX2 del juego de naves de Sega, editada por Pony Canyon, rehecha byte a byte. Están dibujadas enteras las 31 zonas, con a dónde lleva la puerta que hay detrás de cada base y el camino más corto hasta cada jefe, además de las tiendas, lo que hace cada artículo, las rutas de los enemigos y el final. Y sus secretos: con el escudo puedes romper las bases a embestidas, y no cuesta nada, así que una zona entera cae en 11 segundos; la botella azul, de 8.000, no hace nada porque le falta una instrucción; las rojas y el disparo automático sobreviven hasta al fin de la partida; el disparo séptuple tira seis; y hay una bomba de 100 toneladas acabada que ninguna tienda vende.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dawnpatrol-publicado</id>
     <title>Dawn Patrol, desmontado: el encargo que no se puede cumplir</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T02:20:38+01:00</published>
     <updated>2026-12-25T02:20:38+01:00</updated>
     <summary type="text">Un juego de guerra japonés para MSX2, de Pony con licencia de TSR y programado por Yasunori Tanioka, rehecho byte a byte. Están explicadas sus 1.114 líneas de BASIC, traducidos sus 168 textos y dibujados enteros sus ocho mapas, ganados en el nivel más alto. Y sus secretos: cuando varios pelotones disparan juntos, el tiro va al número del recuadro que buscaste, no al enemigo; los golpes al aire en el cuerpo a cuerpo se acumulan hasta que nadie los para; y si dices que sí a disparar sin munición, el juego pide un número del 1 al 0 y no hay salida.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kendo-publicado</id>
-    <title>Champion Kendo, desmontado: el combate a oscuras</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionKendo-disassembly/"/>
-    <published>2026-12-25T02:02:22+01:00</published>
-    <updated>2026-12-25T02:02:22+01:00</updated>
-    <summary type="text">El kendo de Sega para MSX, editado por Pony Canyon, rehecho byte a byte. Los luchadores andan solos; tú solo eliges el golpe, y cada uno puntúa a una única distancia. Y sus secretos: si ganas cuando quedan pocos segundos, el combate siguiente es a oscuras, con los puntos por diez; un ratón, un gato y un perro cruzan la sala si te los ganas; y debajo del casco del que gana, muy de vez en cuando, hay una chica. Hay otra dibujada que no sale nunca.</summary>
   </entry>
 </feed>
