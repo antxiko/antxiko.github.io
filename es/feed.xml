@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 257 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 258 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T18:41:42+01:00</updated>
+  <updated>2026-12-25T19:20:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/ultima4-publicado</id>
+    <title>Ultima IV de MSX2, desmontado: bienvenido otra vez, profesor Falcon</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima4-disassembly/"/>
+    <published>2026-12-25T19:20:38+01:00</published>
+    <updated>2026-12-25T19:20:38+01:00</updated>
+    <summary type="text">La versión japonesa del cuarto Ultima, dos disquetes rehechos byte a byte. Con las cuentas exactas de las ocho virtudes, las 28 preguntas de la gitana, el mundo entero, lo que dicen sus 363 habitantes, las ocho mazmorras con sus 176 salas y la partida acabada, de encender al Códice, solo con teclas. Y lo que esconde: el juego busca un programa que no está en los disquetes. Es el menú de trucos de los propios autores, y sus primeros 1.024 bytes siguen ahí, borrados, con su contraseña. Si se lo devuelves, el juego te saluda con un «Bienvenido otra vez, profesor Falcon» y puedes navegar en barco por tierra firme.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/asada-publicado</id>
     <title>El mahjong de Asada Tetsuya, desmontado: el maestro se duerme y nadie hace trampas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T08:17:48+01:00</published>
     <updated>2026-12-25T08:17:48+01:00</updated>
     <summary type="text">El segundo shogi de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: qué mira, lo que vale para él cada pieza, hasta dónde busca el mate y los once libros de aperturas que lleva, enteros. Lo único que deja al azar es con cuál de tres libros abre, y su segunda jugada lo delata: así que con nueve partidas, tres por nivel, se le gana siempre, y aquí están, jugadas solo con teclas. Y sus secretos: en 265 turnos, los niveles 1 y 2 eligieron jugada distinta en solo 4; el nivel 1 confunde las piezas que tienes en la mano con la posición del cursor; te deja dar el mate de peón, que está prohibido; y desde la jugada 1.000 el contador enseña un trozo de cara.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/othello-publicado</id>
-    <title>Othello, desmontado: cómo ganarle 23 a 0 en diez jugadas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Othello-disassembly/"/>
-    <published>2026-12-25T08:04:55+01:00</published>
-    <updated>2026-12-25T08:04:55+01:00</updated>
-    <summary type="text">El Othello de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: cuánto mira, qué cuenta y el libro de aperturas que lleva. Está vencido en los ocho niveles solo con teclas, y como del 2 en adelante contesta siempre lo mismo, puedes repetir las partidas jugada a jugada; en los niveles 2 y 3 bastan diez. Y sus secretos: el 2 y el 3 son iguales, y el 4 y el 5, y el 6 y el 7; del nivel 4 en adelante, una instrucción equivocada le hace rechazar una victoria que tiene en la mano; y debajo de sus textos hay otros en otro alfabeto, de la máquina de la que vino, que hasta prometían decirte tu grado.</summary>
   </entry>
 </feed>

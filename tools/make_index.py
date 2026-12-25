@@ -5607,6 +5607,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ultima4",
+        grupo="pony-canyon",
+        titulo="Ultima IV - Quest of the Avatar",
+        anio=1987,
+        repo="https://github.com/antxiko/Ultima4-disassembly",
+        web="https://antxiko.github.io/Ultima4-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; two disks",
+            es="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; dos disquetes",
+        ),
+        claim=dict(
+            en="The fourth Ultima, in Japanese: the sums behind the eight virtues, the whole world, what its 363 inhabitants say, the eight dungeons with their 176 rooms and the game finished from power-up to the Codex. Plus <b>the authors' cheat program, half erased on the disk, and a greeting for Professor Falcon</b>.",
+            es="El cuarto Ultima, en japon&eacute;s: las cuentas de las ocho virtudes, el mundo entero, lo que dicen sus 363 habitantes, las ocho mazmorras con sus 176 salas y la partida acabada, de encender al C&oacute;dice. Y <b>el programa de trucos de los autores, borrado a medias en el disquete, y un saludo al profesor Falcon</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(187121, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(115772, i)} of code and {cif(71349, i)} of data "
+                          f"&middot; {cif(5120, i)} routines &middot; commented "
+                          f"to <b>48.8%</b>"),
+            es=lambda i: (f"{cif(187121, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(115772, i)} de c&oacute;digo y {cif(71349, i)} de datos "
+                          f"&middot; {cif(5120, i)} rutinas &middot; comentado "
+                          f"al <b>48,8 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, in almost ten hours of MSX; 4,050 screens compared, 0 differ.",
+            es="Acabado solo con teclas, en casi diez horas de MSX; 4.050 pantallas comparadas, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10754,6 +10786,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ultima4-publicado", clave="ultima4",
+         clase="nuevo", fecha="2026-12-25T19:20:38+01:00",
+         enlace="https://antxiko.github.io/Ultima4-disassembly/",
+         titulo=dict(en="Ultima IV for MSX2, taken apart: welcome back, Professor Falcon",
+                     es="Ultima IV de MSX2, desmontado: bienvenido otra vez, profesor Falcon"),
+         resumen=dict(
+             en="The Japanese version of the fourth Ultima, two disks rebuilt byte for byte. With the exact sums of the eight virtues, the gypsy's 28 questions, the whole world, what its 363 inhabitants say, the eight dungeons with their 176 rooms and the game finished from power-up to the Codex with the keys alone. And what it hides: the game looks for a program that is not on the disks. It is the authors' own cheat menu, and its first 1,024 bytes are still there, erased, with its password. If you put it back, the game greets you with \"Welcome back, Prof. Falcon\" and you can sail a ship over dry land.",
+             es="La versión japonesa del cuarto Ultima, dos disquetes rehechos byte a byte. Con las cuentas exactas de las ocho virtudes, las 28 preguntas de la gitana, el mundo entero, lo que dicen sus 363 habitantes, las ocho mazmorras con sus 176 salas y la partida acabada, de encender al Códice, solo con teclas. Y lo que esconde: el juego busca un programa que no está en los disquetes. Es el menú de trucos de los propios autores, y sus primeros 1.024 bytes siguen ahí, borrados, con su contraseña. Si se lo devuelves, el juego te saluda con un «Bienvenido otra vez, profesor Falcon» y puedes navegar en barco por tierra firme.")),
     dict(id="asada-publicado", clave="asada",
          clase="nuevo", fecha="2026-12-25T18:41:42+01:00",
          enlace="https://antxiko.github.io/Asada-disassembly/",

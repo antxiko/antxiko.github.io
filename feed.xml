@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 257 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 258 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T18:41:42+01:00</updated>
+  <updated>2026-12-25T19:20:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ultima4-publicado</id>
+    <title>Ultima IV for MSX2, taken apart: welcome back, Professor Falcon</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima4-disassembly/"/>
+    <published>2026-12-25T19:20:38+01:00</published>
+    <updated>2026-12-25T19:20:38+01:00</updated>
+    <summary type="text">The Japanese version of the fourth Ultima, two disks rebuilt byte for byte. With the exact sums of the eight virtues, the gypsy's 28 questions, the whole world, what its 363 inhabitants say, the eight dungeons with their 176 rooms and the game finished from power-up to the Codex with the keys alone. And what it hides: the game looks for a program that is not on the disks. It is the authors' own cheat menu, and its first 1,024 bytes are still there, erased, with its password. If you put it back, the game greets you with "Welcome back, Prof. Falcon" and you can sail a ship over dry land.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/asada-publicado</id>
     <title>Asada Tetsuya's mahjong, taken apart: the master falls asleep and nobody cheats</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T08:17:48+01:00</published>
     <updated>2026-12-25T08:17:48+01:00</updated>
     <summary type="text">Pony Canyon's second shogi, rebuilt byte for byte, with the way it thinks explained: what it looks at, what each piece is worth to it, how far it searches for mate and the eleven books of openings it carries, whole. The only thing left to chance is which of three books it opens with, and its second move gives it away: so nine games, three per level, are enough to beat it every time, and here they are, played with the keys alone. And its secrets: in 265 turns levels 1 and 2 chose a different move in only 4; level 1 confuses the pieces in your hand with the position of the cursor; it lets you give the forbidden pawn mate; and from move 1,000 the counter shows a piece of a face.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/othello-publicado</id>
-    <title>Othello, taken apart: how to beat it 23 to 0 in ten moves</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Othello-disassembly/"/>
-    <published>2026-12-25T08:04:55+01:00</published>
-    <updated>2026-12-25T08:04:55+01:00</updated>
-    <summary type="text">Pony Canyon's Othello, rebuilt byte for byte, with the way it thinks explained: how far it looks, what it counts and the book of openings it carries. It is beaten on all eight levels with the keys alone, and since from level 2 up it always answers the same, you can repeat the games move by move; on levels 2 and 3 ten are enough. And its secrets: levels 2 and 3 are the same, and so are 4 and 5, and 6 and 7; from level 4 up, one wrong instruction makes it reject a win it has in its hand; and under its texts there are others in another alphabet, from the machine it was brought from, which even promised to tell you your rank.</summary>
   </entry>
 </feed>
