@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 253 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 254 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T16:21:25+01:00</updated>
+  <updated>2026-12-25T16:39:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ultima3-publicado</id>
+    <title>Ultima III for MSX2, taken apart: the composer was hungry in Yew</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima3-disassembly/"/>
+    <published>2026-12-25T16:39:41+01:00</published>
+    <updated>2026-12-25T16:39:41+01:00</updated>
+    <summary type="text">The Japanese version of the third Ultima, a 256 KB cartridge rebuilt byte for byte. With both worlds drawn whole, the twelve towns and castles and what everyone says in them, the seven dungeons floor by floor, the 32 spells, the 669 texts translated and the game finished from power-up to the credits. And what it hides: a man in Yew says he is hungry and, if you talk to him again, that he wrote the music; Richard Garriott is in jail in Montor West; a guard teaches you to bribe the others; there is no game over; and in the gaps there is code for the Famicom, another machine, that nobody took out.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ultima2-publicado</id>
     <title>Ultima II for MSX2, taken apart: three hidden passwords and a village with no way in</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T07:03:50+01:00</published>
     <updated>2026-12-25T07:03:50+01:00</updated>
     <summary type="text">A Japanese adventure for the MSX2 born from a radio craze, the Hiranya, a six-pointed star said to improve sake. The disk is rebuilt byte for byte, its 1,125 lines of BASIC explained, its 299 texts translated and its 27 scenes drawn whole. And its secrets: use a certain disk on a certain computer, twice, and a whole different game starts, a 3-D maze with ten passwords where you must find the radio host; the code 3589 jumps to the ending; and if you go straight to the musician in a new game and talk to him, a bug sends you back to the credits.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/picot-publicado</id>
-    <title>Come On! Picot, taken apart: press S and V, and all the keys are yours</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComeOnPicot-disassembly/"/>
-    <published>2026-12-25T06:01:56+01:00</published>
-    <updated>2026-12-25T06:01:56+01:00</updated>
-    <summary type="text">Pony Canyon's tower game, rebuilt byte for byte. The whole tower is drawn, 160 rooms with every enemy in its place and every item marked, and it is played through to the ending with the keys alone. And its secrets: S and V pressed together give all eight keys; E and F, strength and a life every turn; the last box, the one with Marie inside, is drawn exactly like the wall; and in the ending the round creature that has been with you all along turns out to be somebody else.</summary>
   </entry>
 </feed>

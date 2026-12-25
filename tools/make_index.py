@@ -5511,6 +5511,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ultima3",
+        grupo="pony-canyon",
+        titulo="Ultima - Kyoufu no Exodus",
+        anio=1987,
+        repo="https://github.com/antxiko/Ultima3-disassembly",
+        web="https://antxiko.github.io/Ultima3-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; 256 KB cartridge",
+            es="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; cartucho de 256 KB",
+        ),
+        claim=dict(
+            en="The third Ultima, in Japanese: Sosaria and Ambrosia whole, the twelve towns and castles with what everyone says, the seven dungeons floor by floor, the 669 texts translated and the game finished. Plus <b>the composer and the author hidden in two towns, an order to bribe guards and pieces of the Famicom version left inside</b>.",
+            es="El tercer Ultima, en japon&eacute;s: Sosaria y Ambrosia enteras, los doce pueblos y castillos con lo que dice cada cual, los siete calabozos piso a piso, los 669 textos traducidos y la partida acabada. Y <b>el compositor y el autor escondidos en dos pueblos, una orden para sobornar guardias y trozos de la versi&oacute;n de Famicom olvidados dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(48636, i)} of code and {cif(213508, i)} of data "
+                          f"&middot; {cif(2020, i)} routines &middot; commented "
+                          f"to <b>47.3%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(48636, i)} de c&oacute;digo y {cif(213508, i)} de datos "
+                          f"&middot; {cif(2020, i)} rutinas &middot; comentado "
+                          f"al <b>47,3 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, in 47 minutes; 27 maps and 4,491 dungeon views compared with the cartridge running, 0 differ.",
+            es="Acabado solo con teclas, en 47 minutos; 27 mapas y 4.491 vistas de calabozo comparados con el cartucho en marcha, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10626,6 +10658,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ultima3-publicado", clave="ultima3",
+         clase="nuevo", fecha="2026-12-25T16:39:41+01:00",
+         enlace="https://antxiko.github.io/Ultima3-disassembly/",
+         titulo=dict(en="Ultima III for MSX2, taken apart: the composer was hungry in Yew",
+                     es="Ultima III de MSX2, desmontado: el compositor pasaba hambre en Yew"),
+         resumen=dict(
+             en="The Japanese version of the third Ultima, a 256 KB cartridge rebuilt byte for byte. With both worlds drawn whole, the twelve towns and castles and what everyone says in them, the seven dungeons floor by floor, the 32 spells, the 669 texts translated and the game finished from power-up to the credits. And what it hides: a man in Yew says he is hungry and, if you talk to him again, that he wrote the music; Richard Garriott is in jail in Montor West; a guard teaches you to bribe the others; there is no game over; and in the gaps there is code for the Famicom, another machine, that nobody took out.",
+             es="La versión japonesa del tercer Ultima, un cartucho de 256 KB rehecho byte a byte. Con los dos mundos dibujados enteros, los doce pueblos y castillos y lo que dice en ellos cada cual, los siete calabozos piso a piso, los 32 hechizos, los 669 textos traducidos y la partida acabada, de encender a los créditos. Y lo que esconde: un hombre de Yew dice que tiene hambre y, si le hablas otra vez, que la música la ha hecho él; Richard Garriott está en la cárcel de Montor West; hay quien te enseña a sobornar guardias; no existe el «game over»; y en los huecos queda código de la Famicom, otra máquina, que nadie quitó.")),
     dict(id="ultima2-publicado", clave="ultima2",
          clase="nuevo", fecha="2026-12-25T16:21:25+01:00",
          enlace="https://antxiko.github.io/Ultima2-disassembly/",
