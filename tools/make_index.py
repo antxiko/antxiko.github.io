@@ -5255,6 +5255,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dawnpatrol",
+        grupo="pony-canyon",
+        titulo="Dawn Patrol",
+        anio=1987,
+        repo="https://github.com/antxiko/DawnPatrol-disassembly",
+        web="https://antxiko.github.io/DawnPatrol-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; The ByteBusters &middot; MSX &middot; 64 KB cartridge",
+            es="Pony Canyon &middot; The ByteBusters &middot; MSX &middot; cartucho de 64 KB",
+        ),
+        claim=dict(
+            en="A submarine on the loose in the Mediterranean: the whole sea with the routes of the 24 ships, the missions and the eight ways to sink. Plus <b>a mission that cannot be done and a counter that goes mad past 99</b>.",
+            es="Un submarino suelto en el Mediterr&aacute;neo: el mar entero con las rutas de los 24 barcos, los encargos y las ocho maneras de hundirte. Y <b>un encargo que no se puede cumplir y un marcador que se vuelve loco al pasar de 99</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12984, i)} of code and {cif(52552, i)} of data "
+                          f"&middot; {cif(748, i)} routines &middot; commented "
+                          f"to <b>50.5%</b>"),
+            es=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12984, i)} de c&oacute;digo y {cif(52552, i)} de datos "
+                          f"&middot; {cif(748, i)} rutinas &middot; comentado "
+                          f"al <b>50,5 %</b>"),
+        ),
+        nota=dict(
+            en="260 missions done with the keys alone, almost 20 MSX hours; the whole map compared with the cartridge running, 0 differ.",
+            es="260 encargos cumplidos solo con teclas, casi 20 horas de MSX; el mapa entero comparado con el cartucho ejecutado, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10370,6 +10402,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dawnpatrol-publicado", clave="dawnpatrol",
+         clase="nuevo", fecha="2026-12-25T11:38:58+01:00",
+         enlace="https://antxiko.github.io/DawnPatrol-disassembly/",
+         titulo=dict(en="Dawn Patrol, taken apart: the mission that cannot be done",
+                     es="Dawn Patrol, desmontado: el encargo que no se puede cumplir"),
+         resumen=dict(
+             en="The Japanese edition of The ByteBusters' submarine simulator, published by Pony Canyon, rebuilt byte for byte. One of its eight missions, picking up a man at an exact time and bringing him back, cannot be done: he comes aboard and two seconds later you have failed for being late. With the whole Mediterranean drawn, the routes of the 24 ships, when they see you and when they do not, the eight ways to lose and a game of 260 missions played with the keys alone. And its secrets: under water everything runs up to five times faster, past 99 missions the counter writes a colon, the pressure warning can come out with bytes of the computer's own system, and the cartridge fixes two bugs of the European tapes.",
+             es="La edición japonesa del simulador de submarino de The ByteBusters, editada por Pony Canyon, rehecha byte a byte. Uno de sus ocho encargos, recoger a un hombre a una hora exacta y traerlo, no se puede cumplir: sube a bordo y dos segundos después has fallado por llegar tarde. Con el Mediterráneo entero dibujado, las rutas de los 24 barcos, cuándo te ven y cuándo no, las ocho maneras de perder y una partida de 260 encargos jugada solo con teclas. Y sus secretos: bajo el agua todo va hasta cinco veces más deprisa, al pasar de 99 misiones el marcador escribe dos puntos, el aviso de presión puede salir con bytes del sistema del ordenador, y el cartucho arregla dos fallos de las cintas europeas.")),
     dict(id="arctic-publicado", clave="arctic",
          clase="nuevo", fecha="2026-12-25T11:06:12+01:00",
          enlace="https://antxiko.github.io/Arctic-disassembly/",

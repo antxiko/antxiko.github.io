@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 245 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 246 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T11:06:12+01:00</updated>
+  <updated>2026-12-25T11:38:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dawnpatrol-publicado</id>
+    <title>Dawn Patrol, taken apart: the mission that cannot be done</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DawnPatrol-disassembly/"/>
+    <published>2026-12-25T11:38:58+01:00</published>
+    <updated>2026-12-25T11:38:58+01:00</updated>
+    <summary type="text">The Japanese edition of The ByteBusters' submarine simulator, published by Pony Canyon, rebuilt byte for byte. One of its eight missions, picking up a man at an exact time and bringing him back, cannot be done: he comes aboard and two seconds later you have failed for being late. With the whole Mediterranean drawn, the routes of the 24 ships, when they see you and when they do not, the eight ways to lose and a game of 260 missions played with the keys alone. And its secrets: under water everything runs up to five times faster, past 99 missions the counter writes a colon, the pressure warning can come out with bytes of the computer's own system, and the cartridge fixes two bugs of the European tapes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/arctic-publicado</id>
     <title>Arctic, taken apart: the 31 maps, solved</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T02:02:22+01:00</published>
     <updated>2026-12-25T02:02:22+01:00</updated>
     <summary type="text">Sega's kendo for the MSX, published by Pony Canyon, rebuilt byte for byte. The fighters walk on their own; you only choose the blow, and each one scores at a single distance. And its secrets: win with a few seconds left and the next fight is in the dark, with the points multiplied by ten; a mouse, a cat and a dog cross the hall if you earn them; and under the winner's helmet, once in a while, there is a girl. Another one is drawn and never comes out.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/icehockey-publicado</id>
-    <title>Champion Ice Hockey, taken apart: the two buttons that cancel the computer out</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionIceHockey-disassembly/"/>
-    <published>2026-12-25T01:19:09+01:00</published>
-    <updated>2026-12-25T01:19:09+01:00</updated>
-    <summary type="text">Sega's ice hockey for the MSX, published by Pony Canyon, rebuilt byte for byte. To know whether the computer has just pressed a button, the game looks at the person's keys by mistake: hold space and GRAPH down and it neither shoots nor passes. A whole match at the top level doing nothing else ends 0-1; touching nothing at all, 0-41. And we measured the shots: from straight in front none goes in; across, from the bottom circle, all of them. Inside there is also a referee who never appears and a sign, KOKOWA DEMO DESUYO, that nothing shows.</summary>
   </entry>
 </feed>
