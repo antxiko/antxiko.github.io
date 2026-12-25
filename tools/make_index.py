@@ -5319,6 +5319,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kimengumi",
+        grupo="pony-canyon",
+        titulo="High School! Kimengumi",
+        anio=1987,
+        repo="https://github.com/antxiko/Kimengumi-disassembly",
+        web="https://antxiko.github.io/Kimengumi-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Five troublemakers hidden in a school, to be tied up one by one: the fifteen rooms with what each desk hides, the solution and the texts translated from Japanese. Plus <b>a diamond hidden in each room and half of somebody else's baseball game inside</b>.",
+            es="Cinco gamberros escondidos en un colegio, a los que hay que atar uno a uno: las quince salas con lo que esconde cada pupitre, la soluci&oacute;n y los textos traducidos del japon&eacute;s. Y <b>un diamante escondido en cada sala y medio juego de b&eacute;isbol de otro dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17366, i)} of code and {cif(113706, i)} of data "
+                          f"&middot; {cif(908, i)} routines &middot; commented "
+                          f"to <b>62.2%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17366, i)} de c&oacute;digo y {cif(113706, i)} de datos "
+                          f"&middot; {cif(908, i)} rutinas &middot; comentado "
+                          f"al <b>62,2 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, with 209,300 points; the fifteen rooms compared with the cartridge running, 0 pixels of difference.",
+            es="Acabado solo con teclas, con 209.300 puntos; las quince salas comparadas con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10434,6 +10466,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kimengumi-publicado", clave="kimengumi",
+         clase="nuevo", fecha="2026-12-25T12:19:51+01:00",
+         enlace="https://antxiko.github.io/Kimengumi-disassembly/",
+         titulo=dict(en="High School! Kimengumi, taken apart: a diamond hidden in each room",
+                     es="High School! Kimengumi, desmontado: un diamante escondido en cada sala"),
+         resumen=dict(
+             en="The MSX2 game of Motoei Shinzawa's manga, by Sega and Pony, rebuilt byte for byte. You are Yui, and you have to find and tie up the five members of the Kimengumi in a fifteen-room school: here are all the rooms with what each desk hides, what each thing is for, the solution and every text translated from Japanese. And its secrets: there is a diamond hidden in each room, with its own trick, and nothing in the game tells you; one of them can be taken as many times as you like and another cannot be taken together with its neighbour's; and in a corner of the cartridge there is a baseball roster in English, tables and code from another game, that nobody reads.",
+             es="El juego de MSX2 del manga de Motoei Shinzawa, de Sega y Pony, rehecho byte a byte. Eres Yui, y tienes que encontrar y atar a los cinco del Kimengumi en un colegio de quince salas: aquí están todas, con lo que esconde cada pupitre, para qué sirve cada cosa, la solución y los textos traducidos del japonés. Y sus secretos: hay un diamante escondido en cada sala, cada uno con su truco, y nada en el juego te lo cuenta; uno se puede sacar todas las veces que quieras y otro no se puede sacar junto con el de otra sala; y en un rincón del cartucho hay una lista de jugadores de béisbol en inglés, tablas y código de otro juego, que nadie lee.")),
     dict(id="fantasyzone2-publicado", clave="fantasyzone2",
          clase="nuevo", fecha="2026-12-25T12:09:26+01:00",
          enlace="https://antxiko.github.io/FantasyZone2-disassembly/",

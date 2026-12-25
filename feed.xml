@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 247 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 248 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T12:09:26+01:00</updated>
+  <updated>2026-12-25T12:19:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kimengumi-publicado</id>
+    <title>High School! Kimengumi, taken apart: a diamond hidden in each room</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Kimengumi-disassembly/"/>
+    <published>2026-12-25T12:19:51+01:00</published>
+    <updated>2026-12-25T12:19:51+01:00</updated>
+    <summary type="text">The MSX2 game of Motoei Shinzawa's manga, by Sega and Pony, rebuilt byte for byte. You are Yui, and you have to find and tie up the five members of the Kimengumi in a fifteen-room school: here are all the rooms with what each desk hides, what each thing is for, the solution and every text translated from Japanese. And its secrets: there is a diamond hidden in each room, with its own trick, and nothing in the game tells you; one of them can be taken as many times as you like and another cannot be taken together with its neighbour's; and in a corner of the cartridge there is a baseball roster in English, tables and code from another game, that nobody reads.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/fantasyzone2-publicado</id>
     <title>Fantasy Zone II, taken apart: where every door leads</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T03:16:46+01:00</published>
     <updated>2026-12-25T03:16:46+01:00</updated>
     <summary type="text">Sega's game in its 1986 MSX cartridge, published by Pony and rebuilt byte for byte. Its seven rounds are drawn whole, with every base, all 33 enemy formations and the seven bosses, and it is played through to the ending without losing a ship. And its secrets: press STOP twenty times on the title and you go straight to the ending, with its million points; fire one bomb more than you have while a boss's coins are falling and the counter wraps round to 255; and in round 3 a wrong number leaves the bases without enemies.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/cityfight-publicado</id>
-    <title>City Fight, taken apart: the fire that never lands where it should</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CityFight-disassembly/"/>
-    <published>2026-12-25T02:20:38+01:00</published>
-    <updated>2026-12-25T02:20:38+01:00</updated>
-    <summary type="text">A Japanese war game for the MSX2, by Pony with TSR's licence and programmed by Yasunori Tanioka, rebuilt byte for byte. Its 1,114 lines of BASIC are explained, its 168 texts translated and its eight maps drawn whole and won at the top level. And its secrets: when several squads fire together the shot goes to the number of the box you searched, not to the enemy; misses in close combat pile up until they are unstoppable; and if you agree to fire with no ammunition the game asks for a number from 1 to 0 and there is no way out.</summary>
   </entry>
 </feed>

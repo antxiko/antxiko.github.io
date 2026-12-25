@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 247 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 248 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T12:09:26+01:00</updated>
+  <updated>2026-12-25T12:19:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/kimengumi-publicado</id>
+    <title>High School! Kimengumi, desmontado: un diamante escondido en cada sala</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Kimengumi-disassembly/"/>
+    <published>2026-12-25T12:19:51+01:00</published>
+    <updated>2026-12-25T12:19:51+01:00</updated>
+    <summary type="text">El juego de MSX2 del manga de Motoei Shinzawa, de Sega y Pony, rehecho byte a byte. Eres Yui, y tienes que encontrar y atar a los cinco del Kimengumi en un colegio de quince salas: aquí están todas, con lo que esconde cada pupitre, para qué sirve cada cosa, la solución y los textos traducidos del japonés. Y sus secretos: hay un diamante escondido en cada sala, cada uno con su truco, y nada en el juego te lo cuenta; uno se puede sacar todas las veces que quieras y otro no se puede sacar junto con el de otra sala; y en un rincón del cartucho hay una lista de jugadores de béisbol en inglés, tablas y código de otro juego, que nadie lee.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/fantasyzone2-publicado</id>
     <title>Fantasy Zone II, desmontado: a dónde lleva cada puerta</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T03:16:46+01:00</published>
     <updated>2026-12-25T03:16:46+01:00</updated>
     <summary type="text">El juego de Sega en su cartucho para MSX de 1986, publicado por Pony y rehecho byte a byte. Están dibujadas enteras sus siete rondas, con cada base, las 33 formaciones de enemigos y los siete jefes, y está jugado hasta el final sin perder una nave. Y sus secretos: pulsa STOP veinte veces en la portada y vas derecho al final, con su millón de puntos; suelta una bomba más de las que tienes mientras caen las monedas de un jefe y el contador da la vuelta a 255; y en la ronda 3 un número equivocado deja a las bases sin enemigos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cityfight-publicado</id>
-    <title>City Fight, desmontado: el fuego que nunca cae donde debe</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CityFight-disassembly/"/>
-    <published>2026-12-25T02:20:38+01:00</published>
-    <updated>2026-12-25T02:20:38+01:00</updated>
-    <summary type="text">Un juego de guerra japonés para MSX2, de Pony con licencia de TSR y programado por Yasunori Tanioka, rehecho byte a byte. Están explicadas sus 1.114 líneas de BASIC, traducidos sus 168 textos y dibujados enteros sus ocho mapas, ganados en el nivel más alto. Y sus secretos: cuando varios pelotones disparan juntos, el tiro va al número del recuadro que buscaste, no al enemigo; los golpes al aire en el cuerpo a cuerpo se acumulan hasta que nadie los para; y si dices que sí a disparar sin munición, el juego pide un número del 1 al 0 y no hay salida.</summary>
   </entry>
 </feed>
