@@ -5223,6 +5223,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="arctic",
+        grupo="pony-canyon",
+        titulo="Arctic",
+        anio=1989,
+        repo="https://github.com/antxiko/Arctic-disassembly",
+        web="https://antxiko.github.io/Arctic-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Artdink &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; Artdink &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="The railway puzzle where the balls roll by themselves: the 31 maps, all solved and in motion, with their key presses, and the twelve tunes. Plus <b>a hidden list you cannot leave and a clock that wipes your computer's time</b>.",
+            es="El rompecabezas de v&iacute;as en el que las bolas ruedan solas: los 31 mapas, todos resueltos y en marcha, con sus pulsaciones, y las doce m&uacute;sicas. Y <b>una lista escondida de la que no se puede salir y un reloj que te borra la hora del ordenador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11816, i)} of code and {cif(119256, i)} of data "
+                          f"&middot; {cif(732, i)} routines &middot; commented "
+                          f"to <b>48.0%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11816, i)} de c&oacute;digo y {cif(119256, i)} de datos "
+                          f"&middot; {cif(732, i)} rutinas &middot; comentado "
+                          f"al <b>48,0 %</b>"),
+        ),
+        nota=dict(
+            en="The 31 maps solved with the keys alone; 14,098 turns compared with the cartridge running, 0 bytes of difference.",
+            es="Los 31 mapas resueltos solo con teclas; 14.098 vueltas comparadas con el cartucho ejecutado, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10338,6 +10370,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="arctic-publicado", clave="arctic",
+         clase="nuevo", fecha="2026-12-25T11:06:12+01:00",
+         enlace="https://antxiko.github.io/Arctic-disassembly/",
+         titulo=dict(en="Arctic, taken apart: the 31 maps, solved",
+                     es="Arctic, desmontado: los 31 mapas, resueltos"),
+         resumen=dict(
+             en="Artdink's railway puzzle for the MSX2, published by Pony Canyon, rebuilt byte for byte. The balls roll by themselves and you only move the points: here are the 31 maps, each one being solved, with the key presses turn by turn. With the twelve tunes, written as text in a little language of their own. And its secrets: on the title, pressing left instead of the space bar opens a list with all the tunes, and there is no way out but the power switch; to time you, the game sets your computer's clock to zero; and after a win the next map comes out with a colour that is not its own.",
+             es="El rompecabezas de vías de Artdink para MSX2, editado por Pony Canyon, rehecho byte a byte. Las bolas ruedan solas y tú solo mueves las agujas: aquí están los 31 mapas, cada uno resolviéndose, con las pulsaciones vuelta a vuelta. Con las doce músicas, escritas como texto en un pequeño lenguaje propio. Y sus secretos: en la portada, pulsar izquierda en vez de la barra abre una lista con todas las músicas, y de ahí solo se sale apagando; para cronometrarte, el juego pone a cero el reloj del ordenador; y tras ganar, el mapa siguiente sale con un color que no es el suyo.")),
     dict(id="ultima1-publicado", clave="ultima1",
          clase="nuevo", fecha="2026-12-25T10:57:02+01:00",
          enlace="https://antxiko.github.io/Ultima1-disassembly/",

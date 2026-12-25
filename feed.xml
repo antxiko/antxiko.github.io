@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 244 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 245 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T10:57:02+01:00</updated>
+  <updated>2026-12-25T11:06:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/arctic-publicado</id>
+    <title>Arctic, taken apart: the 31 maps, solved</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Arctic-disassembly/"/>
+    <published>2026-12-25T11:06:12+01:00</published>
+    <updated>2026-12-25T11:06:12+01:00</updated>
+    <summary type="text">Artdink's railway puzzle for the MSX2, published by Pony Canyon, rebuilt byte for byte. The balls roll by themselves and you only move the points: here are the 31 maps, each one being solved, with the key presses turn by turn. With the twelve tunes, written as text in a little language of their own. And its secrets: on the title, pressing left instead of the space bar opens a list with all the tunes, and there is no way out but the power switch; to time you, the game sets your computer's clock to zero; and after a win the next map comes out with a colour that is not its own.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ultima1-publicado</id>
     <title>Ultima I for MSX2, taken apart: the princess who cannot be rescued</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T01:19:09+01:00</published>
     <updated>2026-12-25T01:19:09+01:00</updated>
     <summary type="text">Sega's ice hockey for the MSX, published by Pony Canyon, rebuilt byte for byte. To know whether the computer has just pressed a button, the game looks at the person's keys by mistake: hold space and GRAPH down and it neither shoots nor passes. A whole match at the top level doing nothing else ends 0-1; touching nothing at all, 0-41. And we measured the shots: from straight in front none goes in; across, from the bottom circle, all of them. Inside there is also a referee who never appears and a sign, KOKOWA DEMO DESUYO, that nothing shows.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/bttf2-publicado</id>
-    <title>Back to the Future for the MSX2, taken apart: the adventure, whole and translated</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/"/>
-    <published>2026-12-25T01:13:50+01:00</published>
-    <updated>2026-12-25T01:13:50+01:00</updated>
-    <summary type="text">It is not the 1985 cartridge: it is a Japanese text adventure on two disks, by Data West for Pony, that retells the film and lets you spoil it. Its 697 texts are translated, all 958 lines of BASIC explained, and every possible game has been followed: 312,799 situations, five endings and nowhere to get stuck. And its secrets: say no to Lorraine and you skip eight scenes and still win; one ending leaves you in the Village, where you are number 6; and a lock in an empty corner of the directory hangs file-by-file copies without a word.</summary>
   </entry>
 </feed>

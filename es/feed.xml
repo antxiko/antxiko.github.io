@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 244 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 245 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T10:57:02+01:00</updated>
+  <updated>2026-12-25T11:06:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/arctic-publicado</id>
+    <title>Arctic, desmontado: los 31 mapas, resueltos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Arctic-disassembly/"/>
+    <published>2026-12-25T11:06:12+01:00</published>
+    <updated>2026-12-25T11:06:12+01:00</updated>
+    <summary type="text">El rompecabezas de vías de Artdink para MSX2, editado por Pony Canyon, rehecho byte a byte. Las bolas ruedan solas y tú solo mueves las agujas: aquí están los 31 mapas, cada uno resolviéndose, con las pulsaciones vuelta a vuelta. Con las doce músicas, escritas como texto en un pequeño lenguaje propio. Y sus secretos: en la portada, pulsar izquierda en vez de la barra abre una lista con todas las músicas, y de ahí solo se sale apagando; para cronometrarte, el juego pone a cero el reloj del ordenador; y tras ganar, el mapa siguiente sale con un color que no es el suyo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ultima1-publicado</id>
     <title>Ultima I de MSX2, desmontado: la princesa a la que no se puede rescatar</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T01:19:09+01:00</published>
     <updated>2026-12-25T01:19:09+01:00</updated>
     <summary type="text">El hockey sobre hielo de Sega para MSX, editado por Pony Canyon, rehecho byte a byte. Para saber si el ordenador acaba de apretar un botón, el juego mira por error las teclas de la persona: con espacio y GRAPH apretados, no tira ni pasa. Un partido entero en el nivel más alto sin hacer otra cosa acaba 0-1; sin tocar nada, 0-41. Y hemos medido los tiros: de frente no entra ninguno; cruzados, desde el círculo de abajo, todos. Dentro hay además un árbitro que no sale nunca y un letrero, KOKOWA DEMO DESUYO, que nadie enseña.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bttf2-publicado</id>
-    <title>Back to the Future para MSX2, desmontado: la aventura, entera y traducida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/"/>
-    <published>2026-12-25T01:13:50+01:00</published>
-    <updated>2026-12-25T01:13:50+01:00</updated>
-    <summary type="text">No es el cartucho de 1985: es una aventura de texto japonesa en dos disquetes, de Data West para Pony, que cuenta la película y te deja estropearla. Están traducidos sus 697 textos, explicadas sus 958 líneas de BASIC, y recorridas todas las partidas posibles: 312.799 situaciones, cinco finales y ningún sitio donde quedarse atascado. Y sus secretos: si le dices que no a Lorraine te saltas ocho escenas y ganas igual; un final te deja en la Villa, donde eres el número 6; y un candado en un rincón vacío del directorio cuelga las copias hechas fichero a fichero, sin decir nada.</summary>
   </entry>
 </feed>
