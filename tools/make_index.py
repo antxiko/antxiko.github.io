@@ -4871,6 +4871,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="golgo13",
+        grupo="pony-canyon",
+        titulo="Golgo 13 - Ookami no Su",
+        anio=1986,
+        repo="https://github.com/antxiko/Golgo13-disassembly",
+        web="https://antxiko.github.io/Golgo13-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Saito Production &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Saito Production &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="An adventure of typed commands: the three floors whole, every command and all the texts translated. Plus <b>a cartridge that cannot be finished, because moving it from tape broke the stairs</b>.",
+            es="Una aventura de &oacute;rdenes escritas: las tres plantas enteras, todas las &oacute;rdenes y todos los textos traducidos. Y <b>un cartucho que no se puede acabar, porque al pasarlo desde la cinta se rompieron las escaleras</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6703, i)} of code and {cif(26065, i)} of data "
+                          f"&middot; {cif(673, i)} routines &middot; commented "
+                          f"to <b>54.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6703, i)} de c&oacute;digo y {cif(26065, i)} de datos "
+                          f"&middot; {cif(673, i)} rutinas &middot; comentado "
+                          f"al <b>54,3 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone: the program in RAM, the 1984 tape, and the cartridge with a game saved on the tape.",
+            es="Acabado solo con teclas: el programa en RAM, la cinta de 1984, y el cartucho con una partida salvada en la cinta.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9986,6 +10018,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="golgo13-publicado", clave="golgo13",
+         clase="nuevo", fecha="2026-12-25T04:24:38+01:00",
+         enlace="https://antxiko.github.io/Golgo13-disassembly/",
+         titulo=dict(en="Golgo 13, taken apart: the cartridge that cannot be finished",
+                     es="Golgo 13, desmontado: el cartucho que no se puede acabar"),
+         resumen=dict(
+             en="Pony Canyon's typed adventure inside a neo-Nazi hideout, rebuilt byte for byte. Its three floors are drawn whole, with their doors and traps, and all its texts are translated from Japanese. And its secret: the 1984 tape changed its own program to turn \"go up\" into \"go down\". The cartridge kept the trick, but a cartridge cannot be written to, so DOWN always answers that you cannot go that way and nobody ever leaves the first floor. There is one way round it: load a game saved on the tape.",
+             es="La aventura de órdenes escritas de Pony Canyon en una guarida de neonazis, rehecha byte a byte. Están dibujadas enteras sus tres plantas, con sus puertas y sus trampas, y traducidos del japonés todos sus textos. Y su secreto: la cinta de 1984 cambiaba su propio programa para convertir «subir» en «bajar». El cartucho conservó el truco, pero en un cartucho no se puede escribir, así que DOWN contesta siempre que por ahí no se puede ir y nadie sale de la primera planta. Solo hay un rodeo: cargar una partida salvada en la cinta.")),
     dict(id="flightdeck2-publicado", clave="flightdeck2",
          clase="nuevo", fecha="2026-12-25T04:17:11+01:00",
          enlace="https://antxiko.github.io/FlightDeck2-disassembly/",

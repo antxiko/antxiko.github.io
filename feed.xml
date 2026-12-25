@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 233 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 234 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T04:17:11+01:00</updated>
+  <updated>2026-12-25T04:24:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/golgo13-publicado</id>
+    <title>Golgo 13, taken apart: the cartridge that cannot be finished</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Golgo13-disassembly/"/>
+    <published>2026-12-25T04:24:38+01:00</published>
+    <updated>2026-12-25T04:24:38+01:00</updated>
+    <summary type="text">Pony Canyon's typed adventure inside a neo-Nazi hideout, rebuilt byte for byte. Its three floors are drawn whole, with their doors and traps, and all its texts are translated from Japanese. And its secret: the 1984 tape changed its own program to turn "go up" into "go down". The cartridge kept the trick, but a cartridge cannot be written to, so DOWN always answers that you cannot go that way and nobody ever leaves the first floor. There is one way round it: load a game saved on the tape.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/flightdeck2-publicado</id>
     <title>Flight Deck II, taken apart: four keys and they stop shooting you down</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T20:31:19+01:00</published>
     <updated>2026-12-24T20:31:19+01:00</updated>
     <summary type="text">Pony's Jackie Chan game for the MSX, 32 KB rebuilt byte for byte and commented to 53.3%. The six buildings are here, whole and with a plan of every passage, and a game that clears them with the keys and picks up everything. And its secrets: CTRL with F1, F2 or F3 gives you all the items, more strength or an empty room; the sixth building cannot be finished without the umbrella; one of the enemies only appears one time in seven and runs away until he is alone; and a piece of the author's source code was left in the cartridge.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/pitfall2-publicado</id>
-    <title>Pitfall II, taken apart: the perfect game, 199,000 points</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pitfall2-disassembly/"/>
-    <published>2026-12-24T20:20:39+01:00</published>
-    <updated>2026-12-24T20:20:39+01:00</updated>
-    <summary type="text">Activision's caverns in the Pony Canyon cartridge for the MSX, 16 KB rebuilt byte for byte and commented to 48.9%. The whole map is here in a single picture, 27 floors of eight screens, with the route of a game that takes every last thing: 199,000 points, the most there are, in twelve minutes and 29 seconds and with the keys alone. And its secrets: the rat can only be caught from the left, and from the right it throws you in the lake; the balloon is a bat that has changed; and the diamond is reached by jumping down a shaft.</summary>
   </entry>
 </feed>
