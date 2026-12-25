@@ -4967,6 +4967,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hiranya",
+        grupo="pony-canyon",
+        titulo="Hiranya no Nazo",
+        anio=1986,
+        repo="https://github.com/antxiko/HiranyaNoNazo-disassembly",
+        web="https://antxiko.github.io/HiranyaNoNazo-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; ASCII &middot; MSX2 &middot; disk",
+            es="Pony Canyon &middot; ASCII &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="A Japanese adventure about a star that brings good luck: the 27 scenes whole, all 299 texts translated and the solution. Plus <b>a second game hidden on the disk, a code that jumps to the ending and bugs that ruin your saved game</b>.",
+            es="Una aventura japonesa sobre una estrella que da suerte: las 27 escenas enteras, los 299 textos traducidos y la soluci&oacute;n. Y <b>un segundo juego escondido en el disco, una clave que salta al final y fallos que estropean la partida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(2629, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1880, i)} of code and {cif(749, i)} of data "
+                          f"&middot; {cif(80, i)} routines &middot; commented "
+                          f"to <b>43.8%</b> &middot; plus 1,125 lines of BASIC"),
+            es=lambda i: (f"{cif(2629, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1880, i)} de c&oacute;digo y {cif(749, i)} de datos "
+                          f"&middot; {cif(80, i)} rutinas &middot; comentado "
+                          f"al <b>43,8 %</b> &middot; y 1.125 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, and the hidden maze too; 7,715 screens painted from the disk, 0 pixels of difference.",
+            es="Acabado solo con teclas, y el laberinto escondido tambi&eacute;n; 7.715 pantallas pintadas desde el disquete, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10082,6 +10114,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hiranya-publicado", clave="hiranya",
+         clase="nuevo", fecha="2026-12-25T07:03:50+01:00",
+         enlace="https://antxiko.github.io/HiranyaNoNazo-disassembly/",
+         titulo=dict(en="Hiranya no Nazo, taken apart: another game inside the game",
+                     es="Hiranya no Nazo, desmontado: otro juego dentro del juego"),
+         resumen=dict(
+             en="A Japanese adventure for the MSX2 born from a radio craze, the Hiranya, a six-pointed star said to improve sake. The disk is rebuilt byte for byte, its 1,125 lines of BASIC explained, its 299 texts translated and its 27 scenes drawn whole. And its secrets: use a certain disk on a certain computer, twice, and a whole different game starts, a 3-D maze with ten passwords where you must find the radio host; the code 3589 jumps to the ending; and if you go straight to the musician in a new game and talk to him, a bug sends you back to the credits.",
+             es="Una aventura japonesa para MSX2 nacida de una moda de la radio, la Hiranya, una estrella de seis puntas que decían que mejoraba el sake. El disquete está rehecho byte a byte, explicadas sus 1.125 líneas de BASIC, traducidos sus 299 textos y dibujadas enteras sus 27 escenas. Y sus secretos: usa cierto disquete en cierto ordenador, dos veces, y empieza otro juego entero, un laberinto en 3-D con diez contraseñas donde hay que encontrar al locutor; la clave 3589 salta al final; y si en una partida nueva vas derecho al músico y le hablas, un fallo te devuelve a los créditos.")),
     dict(id="picot-publicado", clave="picot",
          clase="nuevo", fecha="2026-12-25T06:01:56+01:00",
          enlace="https://antxiko.github.io/ComeOnPicot-disassembly/",

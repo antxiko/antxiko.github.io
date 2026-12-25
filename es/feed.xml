@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 236 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 237 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T06:01:56+01:00</updated>
+  <updated>2026-12-25T07:03:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hiranya-publicado</id>
+    <title>Hiranya no Nazo, desmontado: otro juego dentro del juego</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HiranyaNoNazo-disassembly/"/>
+    <published>2026-12-25T07:03:50+01:00</published>
+    <updated>2026-12-25T07:03:50+01:00</updated>
+    <summary type="text">Una aventura japonesa para MSX2 nacida de una moda de la radio, la Hiranya, una estrella de seis puntas que decían que mejoraba el sake. El disquete está rehecho byte a byte, explicadas sus 1.125 líneas de BASIC, traducidos sus 299 textos y dibujadas enteras sus 27 escenas. Y sus secretos: usa cierto disquete en cierto ordenador, dos veces, y empieza otro juego entero, un laberinto en 3-D con diez contraseñas donde hay que encontrar al locutor; la clave 3589 salta al final; y si en una partida nueva vas derecho al músico y le hablas, un fallo te devuelve a los créditos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/picot-publicado</id>
     <title>Come On! Picot, desmontado: aprieta S y V, y las llaves son tuyas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T21:43:25+01:00</published>
     <updated>2026-12-24T21:43:25+01:00</updated>
     <summary type="text">El renju de Pony para MSX, un cartucho de 16 KB escrito en BASIC con un cerebro en código máquina, rehecho byte a byte. Están las 331 líneas, explicadas, y qué mira exactamente el ordenador antes de cada jugada. Y sus secretos: si haces cinco en raya y dos treses a la vez, el juego te da por perdido, y en la misma posición el ordenador gana; si le quitas los comentarios no se rinde nunca; y con todo al máximo, a la tercera victoria seguida dice «¡una fuerza imposible!».</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/protector-publicado</id>
-    <title>The Protector, desmontado: el programa original que se quedó dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Protector-disassembly/"/>
-    <published>2026-12-24T21:10:41+01:00</published>
-    <updated>2026-12-24T21:10:41+01:00</updated>
-    <summary type="text">El otro juego de Jackie Chan de Pony para MSX, 16 KB rehechos byte a byte y comentados al 51,0 %. Están las 16 escenas, dibujadas y jugadas. Y un hallazgo: cinco trozos del texto que escribió el autor, uno de 18 líneas, que ensamblado da exactamente los 47 bytes del programa. Gracias a él sabemos cómo llamaba el autor a la energía, a la posición del jugador o a la rutina que pinta una escena. Y sus secretos: la O y la T juntas pasan de escena, un bulto roto en el aire puede esconder 10.000 puntos, y un puñetazo en el borde de la pantalla para a todos los enemigos.</summary>
   </entry>
 </feed>
