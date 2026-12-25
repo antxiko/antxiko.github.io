@@ -5735,6 +5735,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="outrun",
+        grupo="pony-canyon",
+        titulo="Out Run",
+        anio=1988,
+        repo="https://github.com/antxiko/OutRun-disassembly",
+        web="https://antxiko.github.io/OutRun-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX2 &middot; 256 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; MSX2 &middot; cartucho de 256 KB",
+        ),
+        claim=dict(
+            en="Fifteen stages, five goals and the wind in your hair. The whole plan of every stage with its bends and signs, the driving in figures, the five endings and how the road runs by changing only four colours. Plus <b>three cheats on the title, one of them to never run out of time, and bits of the authors' own computer</b>.",
+            es="Quince etapas, cinco metas y el viento en la cara. El plano entero de cada etapa con sus curvas y se&ntilde;ales, la conducci&oacute;n en n&uacute;meros, los cinco finales y c&oacute;mo la carretera corre cambiando solo cuatro colores. Y <b>tres claves en el t&iacute;tulo, una para que el tiempo no te eche nunca, y trozos del ordenador de los autores</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17540, i)} of code and {cif(244604, i)} of data "
+                          f"&middot; {cif(854, i)} routines &middot; commented "
+                          f"to <b>53.8%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17540, i)} de c&oacute;digo y {cif(244604, i)} de datos "
+                          f"&middot; {cif(854, i)} rutinas &middot; comentado "
+                          f"al <b>53,8 %</b>"),
+        ),
+        nota=dict(
+            en="All five goals reached with the keys alone, found by a program of ours; 22,276 road pictures compared, 0 differ.",
+            es="Las cinco metas, alcanzadas solo con las teclas; el camino lo busc&oacute; un programa nuestro. 22.276 pantallas de carretera comparadas, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10882,6 +10914,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="outrun-publicado", clave="outrun",
+         clase="nuevo", fecha="2026-12-25T21:10:25+01:00",
+         enlace="https://antxiko.github.io/OutRun-disassembly/",
+         titulo=dict(en="Out Run for MSX2, taken apart: four colours that make the road run",
+                     es="Out Run de MSX2, desmontado: cuatro colores que hacen correr la carretera"),
+         resumen=dict(
+             en="The MSX2 version of Sega's driving game, rebuilt byte for byte. Here is the plan of the fifteen stages, with every bend, every hill and every sign; how fast you can take each bend; the five endings, reached with the keys alone; and how the road seems to run although nothing is drawn again: the stripes are painted in four colours, and they take turns to be white. And its secrets: hold E, H, or F and K on the title screen and you get more time, less time, or no game over at all. The cartridge also holds bits of the authors' computer, with the names they gave to their variables.",
+             es="La versión para MSX2 del juego de carreras de Sega, rehecha byte a byte. Aquí está el plano de las quince etapas, con cada curva, cada cuesta y cada señal; a qué velocidad se puede tomar cada curva; los cinco finales, alcanzados solo con las teclas; y cómo la carretera parece correr aunque no se vuelva a dibujar nada: las rayas están pintadas con cuatro colores, y se turnan para ser el blanco. Y sus secretos: mantén E, H, o F y K en el título y tendrás más tiempo, menos tiempo o ningún GAME OVER. En el cartucho quedaron además trozos del ordenador de los autores, con los nombres que daban a sus variables.")),
     dict(id="shinan2-publicado", clave="shinan2",
          clase="nuevo", fecha="2026-12-25T20:14:53+01:00",
          enlace="https://antxiko.github.io/TanigawaShougi2-disassembly/",

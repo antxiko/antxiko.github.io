@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 261 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 262 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T20:14:53+01:00</updated>
+  <updated>2026-12-25T21:10:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/outrun-publicado</id>
+    <title>Out Run de MSX2, desmontado: cuatro colores que hacen correr la carretera</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OutRun-disassembly/"/>
+    <published>2026-12-25T21:10:25+01:00</published>
+    <updated>2026-12-25T21:10:25+01:00</updated>
+    <summary type="text">La versión para MSX2 del juego de carreras de Sega, rehecha byte a byte. Aquí está el plano de las quince etapas, con cada curva, cada cuesta y cada señal; a qué velocidad se puede tomar cada curva; los cinco finales, alcanzados solo con las teclas; y cómo la carretera parece correr aunque no se vuelva a dibujar nada: las rayas están pintadas con cuatro colores, y se turnan para ser el blanco. Y sus secretos: mantén E, H, o F y K en el título y tendrás más tiempo, menos tiempo o ningún GAME OVER. En el cartucho quedaron además trozos del ordenador de los autores, con los nombres que daban a sus variables.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/shinan2-publicado</id>
     <title>Shougi Shinan II, desmontado: 60 problemas resueltos y una clave para saltárselos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T10:23:38+01:00</published>
     <updated>2026-12-25T10:23:38+01:00</updated>
     <summary type="text">Los disquetes que circulan traen un sector mal leído, y por su culpa el dibujo de George a la puerta de la cafetería sale partido. El desensamblado se hace ahora sobre un segundo disquete arreglado con el sector de otro volcado, y están rehechas las imágenes de esa escena y la de la persecución. Si el tuyo tiene el fallo, en el repositorio hay una orden que lo arregla.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/zanacex-publicado</id>
-    <title>Zanac-Ex, desmontado: el final tiene una segunda mitad, y pide una clave</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ZanacEx-disassembly/"/>
-    <published>2026-12-25T10:23:30+01:00</published>
-    <updated>2026-12-25T10:23:30+01:00</updated>
-    <summary type="text">El Zanac del MSX2, de Compile y Pony Canyon, rehecho byte a byte. Los créditos se paran a la mitad y ahí se quedan: solo marcando arriba una vez, derecha dos, abajo tres, izquierda cuatro, arriba cinco y abajo una sale lo que falta. Con las doce áreas dibujadas enteras, las 27 bases, 36 enemigos, las ocho armas en sus seis niveles y las tres cuentas que deciden cuánto se te complica. Y más secretos: una prueba de sonido, un menú para elegir el área, un editor de colores que alguien se dejó dentro, una caja que vale por cinco si la tocas antes de abrirla y una bomba que convierte todo lo que hay en la pantalla en naves de regalo. Y un fallo: si dejas escapar a la figura con alas, el juego se cuelga.</summary>
   </entry>
 </feed>
