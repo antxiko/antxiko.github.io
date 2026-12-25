@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 228 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 229 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T01:19:09+01:00</updated>
+  <updated>2026-12-25T02:02:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kendo-publicado</id>
+    <title>Champion Kendo, taken apart: the fight in the dark</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionKendo-disassembly/"/>
+    <published>2026-12-25T02:02:22+01:00</published>
+    <updated>2026-12-25T02:02:22+01:00</updated>
+    <summary type="text">Sega's kendo for the MSX, published by Pony Canyon, rebuilt byte for byte. The fighters walk on their own; you only choose the blow, and each one scores at a single distance. And its secrets: win with a few seconds left and the next fight is in the dark, with the points multiplied by ten; a mouse, a cat and a dog cross the hall if you earn them; and under the winner's helmet, once in a while, there is a girl. Another one is drawn and never comes out.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/icehockey-publicado</id>
     <title>Champion Ice Hockey, taken apart: the two buttons that cancel the computer out</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T19:01:14+01:00</published>
     <updated>2026-12-24T19:01:14+01:00</updated>
     <summary type="text">Activision's game in the Pony Canyon cartridge for the MSX, 32 KB rebuilt byte for byte and commented to 48.3%. The whole city is here, and the three endings, played with the keys. And its secrets: the exact sum behind the account number, which lets you start with 999,900 dollars; an arrow combination that fails because of one wrong byte; and a message about your car being full that the game never shows.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/finaljustice-publicado</id>
-    <title>Final Justice, taken apart: hold P, A and C and you do not die</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FinalJustice-disassembly/"/>
-    <published>2026-12-24T18:22:05+01:00</published>
-    <updated>2026-12-24T18:22:05+01:00</updated>
-    <summary type="text">Compile's shooter for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 62.3%. Every enemy is here, one by one, and the 99 rounds, played to the ending. And its secrets: with P, A and C held down, the programmer's signature, the shield fills up again each time it runs out; ten joystick moves bring up Compile's phone number; and the original carried a trap that crashes copies, which somebody removed from the dump usually taken as good.</summary>
   </entry>
 </feed>

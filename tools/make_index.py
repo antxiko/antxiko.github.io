@@ -4711,6 +4711,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kendo",
+        grupo="pony-canyon",
+        titulo="Champion Kendo",
+        anio=1986,
+        repo="https://github.com/antxiko/ChampionKendo-disassembly",
+        web="https://antxiko.github.io/ChampionKendo-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Japanese fencing: the distance at which each blow scores and what beats what. Plus <b>a mouse, a cat and a dog that multiply the points, and a fight in the dark</b>.",
+            es="Esgrima japonesa: a qu&eacute; distancia punt&uacute;a cada golpe y qu&eacute; gana a qu&eacute;. Y <b>un rat&oacute;n, un gato y un perro que multiplican los puntos, y un combate a oscuras</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14440, i)} of code and {cif(18328, i)} of data "
+                          f"&middot; {cif(827, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14440, i)} de c&oacute;digo y {cif(18328, i)} de datos "
+                          f"&middot; {cif(827, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="105 fights won in a row with the keys alone; in that game, 346,018 frames painted from the ROM, 0 bytes of difference.",
+            es="105 combates seguidos ganados solo con las teclas; en esa partida, 346.018 cuadros pintados desde la ROM, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9826,6 +9858,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kendo-publicado", clave="kendo",
+         clase="nuevo", fecha="2026-12-25T02:02:22+01:00",
+         enlace="https://antxiko.github.io/ChampionKendo-disassembly/",
+         titulo=dict(en="Champion Kendo, taken apart: the fight in the dark",
+                     es="Champion Kendo, desmontado: el combate a oscuras"),
+         resumen=dict(
+             en="Sega's kendo for the MSX, published by Pony Canyon, rebuilt byte for byte. The fighters walk on their own; you only choose the blow, and each one scores at a single distance. And its secrets: win with a few seconds left and the next fight is in the dark, with the points multiplied by ten; a mouse, a cat and a dog cross the hall if you earn them; and under the winner's helmet, once in a while, there is a girl. Another one is drawn and never comes out.",
+             es="El kendo de Sega para MSX, editado por Pony Canyon, rehecho byte a byte. Los luchadores andan solos; tú solo eliges el golpe, y cada uno puntúa a una única distancia. Y sus secretos: si ganas cuando quedan pocos segundos, el combate siguiente es a oscuras, con los puntos por diez; un ratón, un gato y un perro cruzan la sala si te los ganas; y debajo del casco del que gana, muy de vez en cuando, hay una chica. Hay otra dibujada que no sale nunca.")),
     dict(id="icehockey-publicado", clave="icehockey",
          clase="nuevo", fecha="2026-12-25T01:19:09+01:00",
          enlace="https://antxiko.github.io/ChampionIceHockey-disassembly/",
