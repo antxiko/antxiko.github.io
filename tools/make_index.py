@@ -8562,6 +8562,38 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="ballblazer",
+        grupo="ports",
+        titulo="Ballblazer",
+        anio=1987,
+        repo="https://github.com/antxiko/Ballblazer-disassembly",
+        web="https://antxiko.github.io/Ballblazer-disassembly/",
+        meta=dict(
+            en="Lucasfilm Games &middot; Mr. Micro &middot; MSX &middot; 64 KB",
+            es="Lucasfilm Games &middot; Mr. Micro &middot; MSX &middot; 64 KB",
+        ),
+        claim=dict(
+            en="Football of the future seen from inside the craft: how the nine droids think, the trick that draws a field in perspective on a split screen and the title music, which composes itself. Plus <b>a secret word that brings out the authors and a post that spoils the score</b>.",
+            es="F&uacute;tbol del futuro visto desde dentro de la nave: c&oacute;mo piensan los nueve droides, el truco que dibuja un campo en perspectiva a pantalla partida y la m&uacute;sica del t&iacute;tulo, que se compone sola. Y <b>una palabra secreta que saca a los autores y un poste que estropea el marcador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(21856, i)} of code and {cif(43680, i)} of data "
+                          f"&middot; {cif(953, i)} routines &middot; commented "
+                          f"to <b>45.0%</b>"),
+            es=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(21856, i)} de c&oacute;digo y {cif(43680, i)} de datos "
+                          f"&middot; {cif(953, i)} rutinas &middot; comentado "
+                          f"al <b>45,0 %</b>"),
+        ),
+        nota=dict(
+            en="All nine droids beaten 10 to 0 with the keys alone; 800 pictures compared with the game running, 0 pixels differ.",
+            es="Los nueve droides vencidos 10 a 0 solo con teclas; 800 dibujos comparados con el juego en marcha, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="alcazar",
         grupo="ports",
         titulo="Alcazar - The Forgotten Fortress",
@@ -10690,6 +10722,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ballblazer-publicado", clave="ballblazer",
+         clase="nuevo", fecha="2026-12-25T18:20:52+01:00",
+         enlace="https://antxiko.github.io/Ballblazer-disassembly/",
+         titulo=dict(en="Ballblazer, taken apart: a tune that composes itself and a post that spoils the score",
+                     es="Ballblazer, desmontado: una música que se compone sola y un poste que estropea el marcador"),
+         resumen=dict(
+             en="The MSX version of Lucasfilm's Ballblazer, rebuilt byte for byte. The nine droids are the same program with a single number changed: it says how often they think and how far away they dare to shoot. The field in perspective is not calculated: it is drawn beforehand in twenty strips. The title music is put together at random from five phrases, and a jump written the wrong way round leaves two of them silent for ever. Typing MOYA brings out the authors. And if a goalpost passes too close to you, it can be drawn on top of the score and ruin the match.",
+             es="La versión para MSX del Ballblazer de Lucasfilm, rehecha byte a byte. Los nueve droides son el mismo programa con un solo número cambiado: dice cada cuánto piensan y desde qué lejos se atreven a tirar. El campo en perspectiva no se calcula: está dibujado de antemano en veinte tiras. La música del título se arma al azar con cinco frases, y un salto escrito al revés deja dos mudas para siempre. Teclear MOYA saca a los autores. Y si un poste pasa demasiado cerca de ti, puede pintarse encima del marcador y estropear el partido.")),
     dict(id="zanac2-publicado", clave="zanac2",
          clase="nuevo", fecha="2026-12-25T17:27:54+01:00",
          enlace="https://antxiko.github.io/Zanac2-disassembly/",
