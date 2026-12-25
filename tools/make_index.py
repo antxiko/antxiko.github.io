@@ -4999,6 +4999,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ninjaprincess",
+        grupo="pony-canyon",
+        titulo="Ninja Princess",
+        anio=1986,
+        repo="https://github.com/antxiko/NinjaPrincess-disassembly",
+        web="https://antxiko.github.io/NinjaPrincess-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Princess Kurumi on her way to the castle: the thirteen steps whole, every enemy where it appears and the bosses. Plus <b>five hidden scrolls, a secret passage without which the game never ends, and a hidden menu</b>.",
+            es="La princesa Kurumi camino del castillo: las trece fases enteras, cada enemigo donde sale y los jefes. Y <b>cinco pergaminos escondidos, un paso secreto sin el que el juego no se acaba nunca y un men&uacute; oculto</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8714, i)} of code and {cif(24054, i)} of data "
+                          f"&middot; {cif(528, i)} routines &middot; commented "
+                          f"to <b>52.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8714, i)} de c&oacute;digo y {cif(24054, i)} de datos "
+                          f"&middot; {cif(528, i)} rutinas &middot; comentado "
+                          f"al <b>52,3 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, without losing a life; 22,243 screens painted from the ROM, 0 bytes of difference.",
+            es="Acabado solo con teclas, sin perder una vida; 22.243 pantallas pintadas desde la ROM, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10114,6 +10146,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ninjaprincess-publicado", clave="ninjaprincess",
+         clase="nuevo", fecha="2026-12-25T07:12:57+01:00",
+         enlace="https://antxiko.github.io/NinjaPrincess-disassembly/",
+         titulo=dict(en="Ninja Princess, taken apart: the ending almost nobody saw",
+                     es="Ninja Princess, desmontado: el final que casi nadie vio"),
+         resumen=dict(
+             en="Sega's princess in her 1986 MSX cartridge, published by Pony Canyon and rebuilt byte for byte. All thirteen steps are drawn whole, with every enemy where it appears, and the game is played through to its ending. And that is the secret: after step 12 it goes back to step 1, for ever. To reach the ending you need five hidden scrolls, one of which only appears if you did not miss a single throw in the step before; then vanish three times beside a stone lantern and hit it with two knives. There is also a menu, hidden behind eleven presses on the title, that lets you start with 99 lives.",
+             es="La princesa de Sega en su cartucho para MSX de 1986, publicado por Pony Canyon y rehecho byte a byte. Están dibujadas enteras sus trece fases, con cada enemigo donde sale, y está jugado hasta el final. Y ese es el secreto: después de la fase 12 vuelve a la 1, para siempre. Para llegar al final hacen falta cinco pergaminos escondidos, uno de ellos solo si en la fase anterior no fallaste ni un tiro; después, desaparecer tres veces junto a una linterna de piedra y darle con dos cuchillos. Hay además un menú, escondido tras once pulsaciones en el título, que deja empezar con 99 vidas.")),
     dict(id="hiranya-publicado", clave="hiranya",
          clase="nuevo", fecha="2026-12-25T07:03:50+01:00",
          enlace="https://antxiko.github.io/HiranyaNoNazo-disassembly/",

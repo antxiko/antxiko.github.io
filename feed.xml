@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 237 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 238 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T07:03:50+01:00</updated>
+  <updated>2026-12-25T07:12:57+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ninjaprincess-publicado</id>
+    <title>Ninja Princess, taken apart: the ending almost nobody saw</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NinjaPrincess-disassembly/"/>
+    <published>2026-12-25T07:12:57+01:00</published>
+    <updated>2026-12-25T07:12:57+01:00</updated>
+    <summary type="text">Sega's princess in her 1986 MSX cartridge, published by Pony Canyon and rebuilt byte for byte. All thirteen steps are drawn whole, with every enemy where it appears, and the game is played through to its ending. And that is the secret: after step 12 it goes back to step 1, for ever. To reach the ending you need five hidden scrolls, one of which only appears if you did not miss a single throw in the step before; then vanish three times beside a stone lantern and hit it with two knives. There is also a menu, hidden behind eleven presses on the title, that lets you start with 99 lives.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hiranya-publicado</id>
     <title>Hiranya no Nazo, taken apart: another game inside the game</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:03:03+01:00</published>
     <updated>2026-12-24T22:03:03+01:00</updated>
     <summary type="text">The dump usually taken as good is missing a green dot on the trousers of the white-haired enemy. The disassembly is now made on the one that has it, marked (JP). It is a single byte of a drawing, at 0x54D9: the whole game has been compared again and nothing else changes.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/renju-publicado</id>
-    <title>Renju &amp; Ojama Dogs, taken apart: the five in a row that loses</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Renju-disassembly/"/>
-    <published>2026-12-24T21:43:25+01:00</published>
-    <updated>2026-12-24T21:43:25+01:00</updated>
-    <summary type="text">Pony's renju for the MSX, a 16 KB cartridge written in BASIC with a machine code brain, rebuilt byte for byte. The 331 lines are here, explained, and exactly what the computer looks at before each move. And its secrets: if you make five in a row and two threes at once, the game counts it as a loss, while in the same position the computer wins; if you silence its remarks it never gives up; and at the top of everything, the third win running makes it say "impossible strength!".</summary>
   </entry>
 </feed>

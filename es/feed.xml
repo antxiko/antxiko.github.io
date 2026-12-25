@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 237 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 238 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T07:03:50+01:00</updated>
+  <updated>2026-12-25T07:12:57+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/ninjaprincess-publicado</id>
+    <title>Ninja Princess, desmontado: el final que casi nadie vio</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NinjaPrincess-disassembly/"/>
+    <published>2026-12-25T07:12:57+01:00</published>
+    <updated>2026-12-25T07:12:57+01:00</updated>
+    <summary type="text">La princesa de Sega en su cartucho para MSX de 1986, publicado por Pony Canyon y rehecho byte a byte. Están dibujadas enteras sus trece fases, con cada enemigo donde sale, y está jugado hasta el final. Y ese es el secreto: después de la fase 12 vuelve a la 1, para siempre. Para llegar al final hacen falta cinco pergaminos escondidos, uno de ellos solo si en la fase anterior no fallaste ni un tiro; después, desaparecer tres veces junto a una linterna de piedra y darle con dos cuchillos. Hay además un menú, escondido tras once pulsaciones en el título, que deja empezar con 99 vidas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hiranya-publicado</id>
     <title>Hiranya no Nazo, desmontado: otro juego dentro del juego</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:03:03+01:00</published>
     <updated>2026-12-24T22:03:03+01:00</updated>
     <summary type="text">Al volcado que se suele dar por bueno le falta un punto verde en el pantalón del enemigo del pelo blanco. El desensamblado se hace ahora sobre el que lo tiene, el marcado (JP). Es un solo byte de dibujo, en 0x54D9: la partida entera está cotejada otra vez y no cambia nada más.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/renju-publicado</id>
-    <title>Renju &amp; Ojama Dogs, desmontado: el cinco en raya que pierde</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Renju-disassembly/"/>
-    <published>2026-12-24T21:43:25+01:00</published>
-    <updated>2026-12-24T21:43:25+01:00</updated>
-    <summary type="text">El renju de Pony para MSX, un cartucho de 16 KB escrito en BASIC con un cerebro en código máquina, rehecho byte a byte. Están las 331 líneas, explicadas, y qué mira exactamente el ordenador antes de cada jugada. Y sus secretos: si haces cinco en raya y dos treses a la vez, el juego te da por perdido, y en la misma posición el ordenador gana; si le quitas los comentarios no se rinde nunca; y con todo al máximo, a la tercera victoria seguida dice «¡una fuerza imposible!».</summary>
   </entry>
 </feed>
