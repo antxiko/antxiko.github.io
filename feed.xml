@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 258 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 259 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T19:20:38+01:00</updated>
+  <updated>2026-12-25T19:29:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hacker-publicado</id>
+    <title>Hacker for MSX2, taken apart: one way to win, and not a step to spare</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hacker-disassembly/"/>
+    <published>2026-12-25T19:29:58+01:00</published>
+    <updated>2026-12-25T19:29:58+01:00</updated>
+    <summary type="text">You switch on, it asks for a password, and nobody tells you what the game is. The MSX2 version of Hacker, rebuilt byte for byte, with everything it keeps quiet: where the tunnels really go (the map on screen is wrong), what each of the ten spies wants and what each one sells. We tried every combination: only one works. It costs 22,700 of your 22,800 dollars and takes the 173 steps allowed, not one more. And its secrets: a password that goes straight to the ending, a screen saver after 73 minutes, and a name the game asks you for, tries to print in the newspaper, and never shows.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ultima4-publicado</id>
     <title>Ultima IV for MSX2, taken apart: welcome back, Professor Falcon</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T09:47:38+01:00</published>
     <updated>2026-12-25T09:47:38+01:00</updated>
     <summary type="text">The first Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The figures next to ALC, at the top right, are the difficulty itself, and here is the whole sum: hammering the button raises it, up to 32 times more than holding it down; destroying a base takes a quarter off; letting one get away adds 16. With the nine rounds drawn whole and what each box holds, the fourteen bases, 34 enemies with their paths, the eight weapons and the game finished with the keys alone. And its secrets: two icons side by side in round 2, one of which leads to a passage with an invisible icon, and from there to a round 0 with the eight weapons in a row and the fortress behind; the thousands figure of your score, which decides what the boxes hold; and the capsule that is lost because of a jump two bytes short.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/tanigawa-publicado</id>
-    <title>Tanigawa Kouji no Shougi Shinan, taken apart: nine games to always beat it</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi-disassembly/"/>
-    <published>2026-12-25T08:17:48+01:00</published>
-    <updated>2026-12-25T08:17:48+01:00</updated>
-    <summary type="text">Pony Canyon's second shogi, rebuilt byte for byte, with the way it thinks explained: what it looks at, what each piece is worth to it, how far it searches for mate and the eleven books of openings it carries, whole. The only thing left to chance is which of three books it opens with, and its second move gives it away: so nine games, three per level, are enough to beat it every time, and here they are, played with the keys alone. And its secrets: in 265 turns levels 1 and 2 chose a different move in only 4; level 1 confuses the pieces in your hand with the position of the cursor; it lets you give the forbidden pawn mate; and from move 1,000 the counter shows a piece of a face.</summary>
   </entry>
 </feed>

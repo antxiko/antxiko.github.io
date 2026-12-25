@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 258 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 259 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T19:20:38+01:00</updated>
+  <updated>2026-12-25T19:29:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hacker-publicado</id>
+    <title>Hacker de MSX2, desmontado: una sola forma de ganar, y ni un paso de sobra</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hacker-disassembly/"/>
+    <published>2026-12-25T19:29:58+01:00</published>
+    <updated>2026-12-25T19:29:58+01:00</updated>
+    <summary type="text">Enciendes, te pide una clave, y nadie te dice a qué se juega. La versión de Hacker para MSX2, rehecha byte a byte, con todo lo que calla: por dónde van de verdad los túneles (el mapa de la pantalla engaña), qué quiere cada uno de los diez espías y qué vende. Hemos probado todas las combinaciones: solo vale una. Cuesta 22.700 de tus 22.800 dólares y gasta los 173 pasos permitidos, ni uno más. Y sus secretos: una clave que lleva derecho al final, un protector de pantalla a los 73 minutos, y un nombre que el juego te pide, intenta escribir en el periódico y nunca sale.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ultima4-publicado</id>
     <title>Ultima IV de MSX2, desmontado: bienvenido otra vez, profesor Falcon</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T09:47:38+01:00</published>
     <updated>2026-12-25T09:47:38+01:00</updated>
     <summary type="text">El primer Zanac, de Compile y Pony Canyon, rehecho byte a byte. Las cifras que salen junto a ALC, arriba a la derecha, son la dificultad misma, y aquí está la cuenta entera: aporrear el botón la sube hasta 32 veces más que dejarlo apretado; destruir una base le quita un cuarto; dejar escapar una suma 16. Con las nueve rondas dibujadas enteras y lo que da cada caja, las catorce bases, 34 enemigos con su ruta, las ocho armas y el juego acabado solo con teclas. Y sus secretos: dos iconos seguidos en la ronda 2, uno de los cuales lleva a un pasadizo con un icono invisible, y de ahí a una ronda 0 con las ocho armas en fila y la fortaleza detrás; la cifra de los millares de tus puntos, que decide qué llevan las cajas; y la cápsula que se pierde por un salto dos bytes corto.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tanigawa-publicado</id>
-    <title>Tanigawa Kouji no Shougi Shinan, desmontado: nueve partidas para ganarle siempre</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi-disassembly/"/>
-    <published>2026-12-25T08:17:48+01:00</published>
-    <updated>2026-12-25T08:17:48+01:00</updated>
-    <summary type="text">El segundo shogi de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: qué mira, lo que vale para él cada pieza, hasta dónde busca el mate y los once libros de aperturas que lleva, enteros. Lo único que deja al azar es con cuál de tres libros abre, y su segunda jugada lo delata: así que con nueve partidas, tres por nivel, se le gana siempre, y aquí están, jugadas solo con teclas. Y sus secretos: en 265 turnos, los niveles 1 y 2 eligieron jugada distinta en solo 4; el nivel 1 confunde las piezas que tienes en la mano con la posición del cursor; te deja dar el mate de peón, que está prohibido; y desde la jugada 1.000 el contador enseña un trozo de cara.</summary>
   </entry>
 </feed>

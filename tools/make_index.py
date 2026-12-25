@@ -5639,6 +5639,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hacker",
+        grupo="pony-canyon",
+        titulo="Hacker",
+        anio=1988,
+        repo="https://github.com/antxiko/Hacker-disassembly",
+        web="https://antxiko.github.io/Hacker-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Activision &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; Activision &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="The game that asks for a password and explains nothing. Here is everything it keeps quiet: the real tunnels under the world, what each spy wants and <b>the only solution there is, which takes exactly the 173 steps allowed</b>. Plus the password that goes straight to the ending and a name that never shows.",
+            es="El juego que pide una clave y no explica nada. Aqu&iacute; est&aacute; todo lo que calla: los t&uacute;neles de verdad, qu&eacute; quiere cada esp&iacute;a y <b>la &uacute;nica soluci&oacute;n que hay, que gasta los 173 pasos justos</b>. Y la clave que lleva derecho al final y un nombre que nunca sale.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13550, i)} of code and {cif(117522, i)} of data "
+                          f"&middot; {cif(852, i)} routines &middot; commented "
+                          f"to <b>52.5%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13550, i)} de c&oacute;digo y {cif(117522, i)} de datos "
+                          f"&middot; {cif(852, i)} rutinas &middot; comentado "
+                          f"al <b>52,5 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, from power-up to the news, in 173 steps; 72 screens compared, 0 differ.",
+            es="Acabado solo con teclas, de encender a la noticia, en 173 pasos; 72 pantallas comparadas, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10786,6 +10818,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hacker-publicado", clave="hacker",
+         clase="nuevo", fecha="2026-12-25T19:29:58+01:00",
+         enlace="https://antxiko.github.io/Hacker-disassembly/",
+         titulo=dict(en="Hacker for MSX2, taken apart: one way to win, and not a step to spare",
+                     es="Hacker de MSX2, desmontado: una sola forma de ganar, y ni un paso de sobra"),
+         resumen=dict(
+             en="You switch on, it asks for a password, and nobody tells you what the game is. The MSX2 version of Hacker, rebuilt byte for byte, with everything it keeps quiet: where the tunnels really go (the map on screen is wrong), what each of the ten spies wants and what each one sells. We tried every combination: only one works. It costs 22,700 of your 22,800 dollars and takes the 173 steps allowed, not one more. And its secrets: a password that goes straight to the ending, a screen saver after 73 minutes, and a name the game asks you for, tries to print in the newspaper, and never shows.",
+             es="Enciendes, te pide una clave, y nadie te dice a qué se juega. La versión de Hacker para MSX2, rehecha byte a byte, con todo lo que calla: por dónde van de verdad los túneles (el mapa de la pantalla engaña), qué quiere cada uno de los diez espías y qué vende. Hemos probado todas las combinaciones: solo vale una. Cuesta 22.700 de tus 22.800 dólares y gasta los 173 pasos permitidos, ni uno más. Y sus secretos: una clave que lleva derecho al final, un protector de pantalla a los 73 minutos, y un nombre que el juego te pide, intenta escribir en el periódico y nunca sale.")),
     dict(id="ultima4-publicado", clave="ultima4",
          clase="nuevo", fecha="2026-12-25T19:20:38+01:00",
          enlace="https://antxiko.github.io/Ultima4-disassembly/",
