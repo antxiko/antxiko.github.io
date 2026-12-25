@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 264 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 265 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T21:42:48+01:00</updated>
+  <updated>2026-12-25T22:29:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/judo-publicado</id>
+    <title>Nekketsu Judo for MSX2, taken apart: the name that makes you a champion</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NekketsuJudo-disassembly/"/>
+    <published>2026-12-25T22:29:52+01:00</published>
+    <updated>2026-12-25T22:29:52+01:00</updated>
+    <summary type="text">The MSX2 judo game, rebuilt byte for byte. You join a dojo, train, sit exams and fight your way through five tournaments up to the Olympics, and the game never tells you how the fighting works: here it is, with every number, and the eight techniques drawing by drawing. The whole career was won with the keys alone, 35 matches and 35 ippons. And its secrets: each of the four characters has a name that makes them a champion from the start; pressing C before a match wins you the tournament even if you lose; there is a set of programmers' keys behind SHIFT and F2; and the cartridge carries FM music that hardly anybody has heard, because it looks for the chip in the wrong place.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/starvirgin-publicado</id>
     <title>Star Virgin for MSX2, taken apart: the fifth kick is worth one</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T11:38:58+01:00</published>
     <updated>2026-12-25T11:38:58+01:00</updated>
     <summary type="text">The Japanese edition of The ByteBusters' submarine simulator, published by Pony Canyon, rebuilt byte for byte. One of its eight missions, picking up a man at an exact time and bringing him back, cannot be done: he comes aboard and two seconds later you have failed for being late. With the whole Mediterranean drawn, the routes of the 24 ships, when they see you and when they do not, the eight ways to lose and a game of 260 missions played with the keys alone. And its secrets: under water everything runs up to five times faster, past 99 missions the counter writes a colon, the pressure warning can come out with bytes of the computer's own system, and the cartridge fixes two bugs of the European tapes.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/arctic-publicado</id>
-    <title>Arctic, taken apart: the 31 maps, solved</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Arctic-disassembly/"/>
-    <published>2026-12-25T11:06:12+01:00</published>
-    <updated>2026-12-25T11:06:12+01:00</updated>
-    <summary type="text">Artdink's railway puzzle for the MSX2, published by Pony Canyon, rebuilt byte for byte. The balls roll by themselves and you only move the points: here are the 31 maps, each one being solved, with the key presses turn by turn. With the twelve tunes, written as text in a little language of their own. And its secrets: on the title, pressing left instead of the space bar opens a list with all the tunes, and there is no way out but the power switch; to time you, the game sets your computer's clock to zero; and after a win the next map comes out with a colour that is not its own.</summary>
   </entry>
 </feed>

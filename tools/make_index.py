@@ -5831,6 +5831,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="judo",
+        grupo="pony-canyon",
+        titulo="Nekketsu Judo",
+        anio=1989,
+        repo="https://github.com/antxiko/NekketsuJudo-disassembly",
+        web="https://antxiko.github.io/NekketsuJudo-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 256 KB cartridge",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 256 KB",
+        ),
+        claim=dict(
+            en="From a neighbourhood dojo to the Olympics. How the fighting really works, the eight techniques drawing by drawing, how the computer thinks and the whole career, with its 35 matches won by ippon. Plus <b>four names that make you a champion, the programmers' keys and a tournament you win by losing</b>.",
+            es="De un dojo de barrio a los Juegos Ol&iacute;mpicos. C&oacute;mo se pelea de verdad, las ocho llaves dibujo a dibujo, c&oacute;mo piensa el ordenador y la carrera entera, con sus 35 combates ganados por ippon. Y <b>cuatro nombres que te hacen campe&oacute;n, las teclas de los programadores y un torneo que se gana perdiendo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(31633, i)} of code and {cif(230511, i)} of data "
+                          f"&middot; {cif(1320, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(31633, i)} de c&oacute;digo y {cif(230511, i)} de datos "
+                          f"&middot; {cif(1320, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone in 28 minutes, by a program of ours; 4,448 pairs of fighters compared, 0 dots differ.",
+            es="Acabado solo con las teclas en 28 minutos, por un programa nuestro; 4.448 parejas de luchadores comparadas, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10978,6 +11010,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="judo-publicado", clave="judo",
+         clase="nuevo", fecha="2026-12-25T22:29:52+01:00",
+         enlace="https://antxiko.github.io/NekketsuJudo-disassembly/",
+         titulo=dict(en="Nekketsu Judo for MSX2, taken apart: the name that makes you a champion",
+                     es="Nekketsu Judo de MSX2, desmontado: el nombre que te hace campeón"),
+         resumen=dict(
+             en="The MSX2 judo game, rebuilt byte for byte. You join a dojo, train, sit exams and fight your way through five tournaments up to the Olympics, and the game never tells you how the fighting works: here it is, with every number, and the eight techniques drawing by drawing. The whole career was won with the keys alone, 35 matches and 35 ippons. And its secrets: each of the four characters has a name that makes them a champion from the start; pressing C before a match wins you the tournament even if you lose; there is a set of programmers' keys behind SHIFT and F2; and the cartridge carries FM music that hardly anybody has heard, because it looks for the chip in the wrong place.",
+             es="El juego de judo para MSX2, rehecho byte a byte. Entras en un dojo, entrenas, te examinas y peleas en cinco torneos hasta los Juegos Olímpicos, y el juego nunca te cuenta cómo se pelea: aquí está, con todos los números, y las ocho llaves dibujo a dibujo. La carrera entera está ganada solo con las teclas, 35 combates y 35 ippones. Y sus secretos: cada uno de los cuatro personajes tiene un nombre que lo hace campeón desde el principio; pulsar la C antes de un combate te da el torneo aunque pierdas; hay unas teclas de los programadores detrás de SHIFT y F2; y el cartucho lleva música para el FM que casi nadie ha oído, porque busca el chip donde no es.")),
     dict(id="starvirgin-publicado", clave="starvirgin",
          clase="nuevo", fecha="2026-12-25T21:42:48+01:00",
          enlace="https://antxiko.github.io/StarVirgin-disassembly/",
