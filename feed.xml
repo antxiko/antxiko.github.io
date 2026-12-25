@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 238 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 239 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T07:12:57+01:00</updated>
+  <updated>2026-12-25T07:41:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hangon-publicado</id>
+    <title>Hang-On, taken apart: the moon that smiles</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HangOn-disassembly/"/>
+    <published>2026-12-25T07:41:10+01:00</published>
+    <updated>2026-12-25T07:41:10+01:00</updated>
+    <summary type="text">Sega's motorbike race in its MSX cartridge, published by Pony Canyon and rebuilt byte for byte. Its eight courses turn out to be the same five layouts shuffled, and they are drawn in plan; the way the road is painted is explained step by step; and it is played for forty stages in a row on each level with the keys alone. And its secrets: at night, the moon grows with each course until in the eighth it is full and has a smiling face; the music has a third voice, fully written, that the engine's noise leaves out, and here it can be heard; and a bug makes level 2 repeat courses and leaves the list for level 3 unread.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ninjaprincess-publicado</id>
     <title>Ninja Princess, taken apart: the ending almost nobody saw</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:03:32+01:00</published>
     <updated>2026-12-24T22:03:32+01:00</updated>
     <summary type="text">The Japanese chess Pony published for the MSX, signed by System Soft, rebuilt byte for byte. How the computer chooses is written out in full: it tries every move it can make, never yours, and takes up to 26 seconds over it. And its secrets: several keys the game never mentions, to take back, save, load and replay; mate by dropping a pawn, which shogi forbids and which this game accepts and also plays, because the code that would stop it never runs; and a message that says TAPE ERRO!.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/policestory-punto</id>
-    <title>The Police Story, now with its missing dot</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliceStory-disassembly/"/>
-    <published>2026-12-24T22:03:03+01:00</published>
-    <updated>2026-12-24T22:03:03+01:00</updated>
-    <summary type="text">The dump usually taken as good is missing a green dot on the trousers of the white-haired enemy. The disassembly is now made on the one that has it, marked (JP). It is a single byte of a drawing, at 0x54D9: the whole game has been compared again and nothing else changes.</summary>
   </entry>
 </feed>

@@ -5031,6 +5031,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hangon",
+        grupo="pony-canyon",
+        titulo="Hang-On",
+        anio=1986,
+        repo="https://github.com/antxiko/HangOn-disassembly",
+        web="https://antxiko.github.io/HangOn-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Motorbikes against the clock: the eight courses in plan, every number of the bike and how the road is painted step by step. Plus <b>a moon that ends up smiling and a voice of the music nobody has heard</b>.",
+            es="Motos contra el reloj: los ocho recorridos en planta, cada n&uacute;mero de la moto y c&oacute;mo se pinta la carretera paso a paso. Y <b>una luna que acaba sonriendo y una voz de la m&uacute;sica que nadie ha o&iacute;do</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12086, i)} of code and {cif(20682, i)} of data "
+                          f"&middot; {cif(643, i)} routines &middot; commented "
+                          f"to <b>48.8%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12086, i)} de c&oacute;digo y {cif(20682, i)} de datos "
+                          f"&middot; {cif(643, i)} rutinas &middot; comentado "
+                          f"al <b>48,8 %</b>"),
+        ),
+        nota=dict(
+            en="Eight courses in a row on each level, 40 stages without losing, with the keys alone; the finished screens painted from the ROM, 0 bytes of difference.",
+            es="Ocho recorridos seguidos en cada nivel, 40 etapas sin perder, solo con teclas; las pantallas acabadas, pintadas desde la ROM, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10146,6 +10178,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hangon-publicado", clave="hangon",
+         clase="nuevo", fecha="2026-12-25T07:41:10+01:00",
+         enlace="https://antxiko.github.io/HangOn-disassembly/",
+         titulo=dict(en="Hang-On, taken apart: the moon that smiles",
+                     es="Hang-On, desmontado: la luna que sonríe"),
+         resumen=dict(
+             en="Sega's motorbike race in its MSX cartridge, published by Pony Canyon and rebuilt byte for byte. Its eight courses turn out to be the same five layouts shuffled, and they are drawn in plan; the way the road is painted is explained step by step; and it is played for forty stages in a row on each level with the keys alone. And its secrets: at night, the moon grows with each course until in the eighth it is full and has a smiling face; the music has a third voice, fully written, that the engine's noise leaves out, and here it can be heard; and a bug makes level 2 repeat courses and leaves the list for level 3 unread.",
+             es="La carrera de motos de Sega en su cartucho para MSX, publicado por Pony Canyon y rehecho byte a byte. Sus ocho recorridos resultan ser los mismos cinco trazados barajados, y están dibujados en planta; está explicado paso a paso cómo se pinta la carretera; y está jugado cuarenta etapas seguidas en cada nivel, solo con teclas. Y sus secretos: de noche la luna crece con cada recorrido, hasta que en el octavo está llena y tiene una cara que sonríe; la música tiene una tercera voz, escrita entera, que el ruido del motor deja fuera, y aquí se puede oír; y un fallo hace que el nivel 2 repita recorridos y que la lista del 3 no la lea nadie.")),
     dict(id="ninjaprincess-publicado", clave="ninjaprincess",
          clase="nuevo", fecha="2026-12-25T07:12:57+01:00",
          enlace="https://antxiko.github.io/NinjaPrincess-disassembly/",
