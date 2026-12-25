@@ -4839,6 +4839,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="flightdeck2",
+        grupo="pony-canyon",
+        titulo="Flight Deck II",
+        anio=1986,
+        repo="https://github.com/antxiko/FlightDeck2-disassembly",
+        web="https://antxiko.github.io/FlightDeck2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; The Bytebusters &middot; Aackosoft &middot; MSX &middot; 64 KB cartridge",
+            es="Pony Canyon &middot; The Bytebusters &middot; Aackosoft &middot; MSX &middot; cartucho de 64 KB",
+        ),
+        claim=dict(
+            en="An aircraft carrier, ten planes and twelve hours: the eight islands whole, the numbers of taking off and landing and the five ways to lose. Plus <b>a pause cheat that only the Japanese version has</b>.",
+            es="Un portaaviones, diez aviones y doce horas: las ocho islas enteras, los n&uacute;meros del despegue y del aterrizaje y las cinco maneras de perder. Y <b>una trampa en la pausa que solo tiene la versi&oacute;n japonesa</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(18404, i)} of code and {cif(47132, i)} of data "
+                          f"&middot; {cif(944, i)} routines &middot; commented "
+                          f"to <b>51.0%</b>"),
+            es=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(18404, i)} de c&oacute;digo y {cif(47132, i)} de datos "
+                          f"&middot; {cif(944, i)} rutinas &middot; comentado "
+                          f"al <b>51,0 %</b>"),
+        ),
+        nota=dict(
+            en="The game won and lost in all five ways with the keys alone; 159,423 screens painted from the ROM, 0 pixels of difference.",
+            es="La partida ganada y perdida de las cinco maneras solo con teclas; 159.423 pantallas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9954,6 +9986,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="flightdeck2-publicado", clave="flightdeck2",
+         clase="nuevo", fecha="2026-12-25T04:17:11+01:00",
+         enlace="https://antxiko.github.io/FlightDeck2-disassembly/",
+         titulo=dict(en="Flight Deck II, taken apart: four keys and they stop shooting you down",
+                     es="Flight Deck II, desmontado: cuatro teclas y dejan de derribarte"),
+         resumen=dict(
+             en="The Japanese cartridge of the Dutch aircraft carrier game by The Bytebusters, rebuilt byte for byte. Its eight islands are drawn whole, taking off and landing are explained with their numbers, and the game is won, and lost in all five possible ways, with the keys alone. And its secrets: with the game paused, K, L, M and N pressed together make the enemy fighter harmless, something the European version does not have; a sign with the author, the version and the date that is never shown; and the first island after power-on is always one of the same two.",
+             es="El cartucho japonés del juego holandés de portaaviones de The Bytebusters, rehecho byte a byte. Están dibujadas enteras sus ocho islas, explicados con números el despegue y el aterrizaje, y está ganado, y perdido de las cinco maneras posibles, solo con teclas. Y sus secretos: con el juego en pausa, K, L, M y N a la vez vuelven inofensivo al caza enemigo, cosa que la versión europea no tiene; un rótulo con el autor, la versión y la fecha que nunca se enseña; y la primera isla tras encender es siempre una de las mismas dos.")),
     dict(id="eidolon-publicado", clave="eidolon",
          clase="nuevo", fecha="2026-12-25T03:30:45+01:00",
          enlace="https://antxiko.github.io/TheEidolon-disassembly/",

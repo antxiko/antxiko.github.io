@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 232 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 233 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T03:30:45+01:00</updated>
+  <updated>2026-12-25T04:17:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/flightdeck2-publicado</id>
+    <title>Flight Deck II, taken apart: four keys and they stop shooting you down</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FlightDeck2-disassembly/"/>
+    <published>2026-12-25T04:17:11+01:00</published>
+    <updated>2026-12-25T04:17:11+01:00</updated>
+    <summary type="text">The Japanese cartridge of the Dutch aircraft carrier game by The Bytebusters, rebuilt byte for byte. Its eight islands are drawn whole, taking off and landing are explained with their numbers, and the game is won, and lost in all five possible ways, with the keys alone. And its secrets: with the game paused, K, L, M and N pressed together make the enemy fighter harmless, something the European version does not have; a sign with the author, the version and the date that is never shown; and the first island after power-on is always one of the same two.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/eidolon-publicado</id>
     <title>The Eidolon, taken apart: a cartridge run by BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T20:20:39+01:00</published>
     <updated>2026-12-24T20:20:39+01:00</updated>
     <summary type="text">Activision's caverns in the Pony Canyon cartridge for the MSX, 16 KB rebuilt byte for byte and commented to 48.9%. The whole map is here in a single picture, 27 floors of eight screens, with the route of a game that takes every last thing: 199,000 points, the most there are, in twelve minutes and 29 seconds and with the keys alone. And its secrets: the rat can only be caught from the left, and from the right it throws you in the lake; the balloon is a bat that has changed; and the diamond is reached by jumping down a shaft.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/dokidoki-publicado</id>
-    <title>Doki Doki Penguin Land, taken apart: three blocks, not four</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/"/>
-    <published>2026-12-24T20:06:31+01:00</published>
-    <updated>2026-12-24T20:06:31+01:00</updated>
-    <summary type="text">Sega's penguin on the MSX, published by Pony Canyon, 32 KB rebuilt byte for byte and commented to 50.6%. The 25 scenes are here, whole, with the hidden hearts marked. And the measure of the egg: it takes a fall of exactly three blocks and breaks at four, and the little line under it marks that limit. And its secrets: dig ten blocks or fewer and a face looks in at the window; the extra egg comes with six hearts, not with all of them; and there is a whole tune nothing asks for.</summary>
   </entry>
 </feed>

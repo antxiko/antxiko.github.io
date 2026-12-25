@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 232 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 233 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T03:30:45+01:00</updated>
+  <updated>2026-12-25T04:17:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/flightdeck2-publicado</id>
+    <title>Flight Deck II, desmontado: cuatro teclas y dejan de derribarte</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FlightDeck2-disassembly/"/>
+    <published>2026-12-25T04:17:11+01:00</published>
+    <updated>2026-12-25T04:17:11+01:00</updated>
+    <summary type="text">El cartucho japonés del juego holandés de portaaviones de The Bytebusters, rehecho byte a byte. Están dibujadas enteras sus ocho islas, explicados con números el despegue y el aterrizaje, y está ganado, y perdido de las cinco maneras posibles, solo con teclas. Y sus secretos: con el juego en pausa, K, L, M y N a la vez vuelven inofensivo al caza enemigo, cosa que la versión europea no tiene; un rótulo con el autor, la versión y la fecha que nunca se enseña; y la primera isla tras encender es siempre una de las mismas dos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/eidolon-publicado</id>
     <title>The Eidolon, desmontado: un cartucho gobernado por BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T20:20:39+01:00</published>
     <updated>2026-12-24T20:20:39+01:00</updated>
     <summary type="text">Las cavernas de Activision en el cartucho de Pony Canyon para MSX, 16 KB rehechos byte a byte y comentados al 48,9 %. Está el mapa entero en una sola imagen, 27 pisos de ocho pantallas, con la ruta de una partida que lo coge absolutamente todo: 199.000 puntos, los que hay, en doce minutos y 29 segundos y solo con las teclas. Y sus secretos: la rata solo se deja coger por la izquierda, y por la derecha te tira al lago; el globo es un murciélago transformado; y al diamante se llega saltando a un pozo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dokidoki-publicado</id>
-    <title>Doki Doki Penguin Land, desmontado: tres bloques, no cuatro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DokiDokiPenguinLand-disassembly/"/>
-    <published>2026-12-24T20:06:31+01:00</published>
-    <updated>2026-12-24T20:06:31+01:00</updated>
-    <summary type="text">El pingüino de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,6 %. Están las 25 escenas, enteras, con los corazones escondidos marcados. Y la medida del huevo: aguanta una caída de tres bloques justos y con cuatro se rompe, y la rayita que lleva debajo marca ese límite. Y sus secretos: si picas diez bloques o menos, una cara se asoma a la ventana; el huevo de regalo sale con seis corazones, no con todos; y hay una música entera que nadie pide.</summary>
   </entry>
 </feed>
