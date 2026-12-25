@@ -5479,6 +5479,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ultima2",
+        grupo="pony-canyon",
+        titulo="Ultima II",
+        anio=1989,
+        repo="https://github.com/antxiko/Ultima2-disassembly",
+        web="https://antxiko.github.io/Ultima2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; one disk",
+            es="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; un disquete",
+        ),
+        claim=dict(
+            en="The second Ultima, in Japanese: five ages, nine planets and sixteen towns and castles drawn whole, the 798 texts translated and the game finished with 17,013 keys. Plus <b>three hidden passwords, a rule about fuel that nobody tells you and a village with no way in</b>.",
+            es="El segundo Ultima, en japon&eacute;s: cinco &eacute;pocas, nueve planetas y diecis&eacute;is pueblos y castillos dibujados enteros, los 798 textos traducidos y la partida acabada con 17.013 teclas. Y <b>tres claves ocultas, una regla del combustible que nadie te cuenta y un pueblo sin entrada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(210545, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(90118, i)} of code and {cif(120427, i)} of data "
+                          f"&middot; {cif(3988, i)} routines &middot; commented "
+                          f"to <b>47.1%</b>"),
+            es=lambda i: (f"{cif(210545, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(90118, i)} de c&oacute;digo y {cif(120427, i)} de datos "
+                          f"&middot; {cif(3988, i)} rutinas &middot; comentado "
+                          f"al <b>47,1 %</b>"),
+        ),
+        nota=dict(
+            en="227 views of the world, 3,811 of towns and castles and 412 of the dungeons compared with the game running, 0 differ.",
+            es="227 ventanas del mundo, 3.811 de pueblos y castillos y 412 vistas de mazmorra comparadas con el juego en marcha, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10594,6 +10626,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ultima2-publicado", clave="ultima2",
+         clase="nuevo", fecha="2026-12-25T16:21:25+01:00",
+         enlace="https://antxiko.github.io/Ultima2-disassembly/",
+         titulo=dict(en="Ultima II for MSX2, taken apart: three hidden passwords and a village with no way in",
+                     es="Ultima II de MSX2, desmontado: tres claves ocultas y un pueblo sin entrada"),
+         resumen=dict(
+             en="The Japanese version of the second Ultima, rebuilt byte for byte. With the five ages and the nine planets drawn whole, the sixteen towns and castles and what everyone says in them, the seven towers and dungeons floor by floor, the 798 texts translated and the game finished, from power-up to the credits, with 17,013 keys. And what it hides: three passwords that are typed as if they were orders; an odd number of TRI-LITHIUM left in the tank always makes you lose your way in space; several of the innkeeper's clues are no use; and Tommersville has a plan, people and lines, but nobody put its door on the map.",
+             es="La versión japonesa del segundo Ultima, rehecha byte a byte. Con las cinco épocas y los nueve planetas dibujados enteros, los dieciséis pueblos y castillos y lo que dice en ellos cada cual, las siete torres y mazmorras piso a piso, los 798 textos traducidos y la partida acabada, de encender a los créditos, con 17.013 teclas. Y lo que esconde: tres claves que se teclean como si fueran órdenes; quedarse con un número impar de TRI-LITHIUM en el depósito hace siempre perder el rumbo en el espacio; varias pistas del tabernero no sirven de nada; y Tommersville tiene plano, gente y frases, pero nadie puso su puerta en el mapa.")),
     dict(id="skooter-publicado", clave="skooter",
          clase="nuevo", fecha="2026-12-25T15:37:02+01:00",
          enlace="https://antxiko.github.io/Skooter-disassembly/",
