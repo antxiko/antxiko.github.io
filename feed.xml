@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 230 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 231 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T02:20:38+01:00</updated>
+  <updated>2026-12-25T03:16:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/fantasyzone-publicado</id>
+    <title>Fantasy Zone, taken apart: twenty STOPs to the ending</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FantasyZone-disassembly/"/>
+    <published>2026-12-25T03:16:46+01:00</published>
+    <updated>2026-12-25T03:16:46+01:00</updated>
+    <summary type="text">Sega's game in its 1986 MSX cartridge, published by Pony and rebuilt byte for byte. Its seven rounds are drawn whole, with every base, all 33 enemy formations and the seven bosses, and it is played through to the ending without losing a ship. And its secrets: press STOP twenty times on the title and you go straight to the ending, with its million points; fire one bomb more than you have while a boss's coins are falling and the counter wraps round to 255; and in round 3 a wrong number leaves the bases without enemies.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cityfight-publicado</id>
     <title>City Fight, taken apart: the fire that never lands where it should</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T19:33:10+01:00</published>
     <updated>2026-12-24T19:33:10+01:00</updated>
     <summary type="text">Compile's window cleaner for Pony Canyon on the MSX, 16 KB rebuilt byte for byte and commented to 50.3%. The 25 buildings are here, whole, with the windows that hide something marked, because in the game they look just like the rest: some give a life, some 5,000 points and another colour for the front, and one draw in thirty makes everyone twice the size. And its secrets: C, I and N give you 50 lives; W, A, O and SELECT let you choose the building; and three traps wreck the program if it is a copy in memory.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/lunarball-publicado</id>
-    <title>Lunar Ball, taken apart: 32 tables, 92 shots and no misses</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LunarBall-disassembly/"/>
-    <published>2026-12-24T19:06:57+01:00</published>
-    <updated>2026-12-24T19:06:57+01:00</updated>
-    <summary type="text">Compile's strange pool for Pony Canyon on the MSX, 32 KB rebuilt byte for byte and commented to 55.3%. The 32 tables are here, each one drawn and played, and the exact physics of the balls. And its secrets: SELECT and T give you endless balls, SELECT and N skip to the next table, six layouts are in the cartridge but on no table, and the author signs five times, one of them in a drawing made of at signs.</summary>
   </entry>
 </feed>

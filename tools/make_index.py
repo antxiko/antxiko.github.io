@@ -4775,6 +4775,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fantasyzone",
+        grupo="pony-canyon",
+        titulo="Fantasy Zone",
+        anio=1986,
+        repo="https://github.com/antxiko/FantasyZone-disassembly",
+        web="https://antxiko.github.io/FantasyZone-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; MSX &middot; 128 KB MegaROM",
+            es="Pony Canyon &middot; Sega &middot; MSX &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="Opa-Opa's seven rounds, whole; the shop with every price, the 33 formations and the seven bosses. Plus <b>a STOP trick that jumps to the ending and a bomb too many that makes them endless</b>.",
+            es="Las siete rondas de Opa-Opa, enteras; la tienda con todos sus precios, las 33 formaciones y los siete jefes. Y <b>un truco con STOP que salta al final y una bomba de m&aacute;s que las hace infinitas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(18504, i)} of code and {cif(112568, i)} of data "
+                          f"&middot; {cif(839, i)} routines &middot; commented "
+                          f"to <b>50.8%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(18504, i)} de c&oacute;digo y {cif(112568, i)} de datos "
+                          f"&middot; {cif(839, i)} rutinas &middot; comentado "
+                          f"al <b>50,8 %</b>"),
+        ),
+        nota=dict(
+            en="Played from the title to the ending with the keys alone, without losing a ship; 20,552 frames painted from the ROM, 0 pixels of difference.",
+            es="Jugado de la portada al final solo con las teclas, sin perder una nave; 20.552 pantallas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9890,6 +9922,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fantasyzone-publicado", clave="fantasyzone",
+         clase="nuevo", fecha="2026-12-25T03:16:46+01:00",
+         enlace="https://antxiko.github.io/FantasyZone-disassembly/",
+         titulo=dict(en="Fantasy Zone, taken apart: twenty STOPs to the ending",
+                     es="Fantasy Zone, desmontado: veinte STOP hasta el final"),
+         resumen=dict(
+             en="Sega's game in its 1986 MSX cartridge, published by Pony and rebuilt byte for byte. Its seven rounds are drawn whole, with every base, all 33 enemy formations and the seven bosses, and it is played through to the ending without losing a ship. And its secrets: press STOP twenty times on the title and you go straight to the ending, with its million points; fire one bomb more than you have while a boss's coins are falling and the counter wraps round to 255; and in round 3 a wrong number leaves the bases without enemies.",
+             es="El juego de Sega en su cartucho para MSX de 1986, publicado por Pony y rehecho byte a byte. Están dibujadas enteras sus siete rondas, con cada base, las 33 formaciones de enemigos y los siete jefes, y está jugado hasta el final sin perder una nave. Y sus secretos: pulsa STOP veinte veces en la portada y vas derecho al final, con su millón de puntos; suelta una bomba más de las que tienes mientras caen las monedas de un jefe y el contador da la vuelta a 255; y en la ronda 3 un número equivocado deja a las bases sin enemigos.")),
     dict(id="cityfight-publicado", clave="cityfight",
          clase="nuevo", fecha="2026-12-25T02:20:38+01:00",
          enlace="https://antxiko.github.io/CityFight-disassembly/",
