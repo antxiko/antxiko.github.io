@@ -5383,6 +5383,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="projecta2",
+        grupo="pony-canyon",
+        titulo="Project A2",
+        anio=1987,
+        repo="https://github.com/antxiko/ProjectA2-disassembly",
+        web="https://antxiko.github.io/ProjectA2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="A kung fu adventure in Hong Kong, with eight streets and 32 buildings drawn whole, the solution step by step and every dialogue translated from Japanese. Plus <b>the programmers' secret keys, one of them for two players</b>.",
+            es="Una aventura de kung-fu en Hong Kong, con las ocho calles y los 32 edificios dibujados enteros, la soluci&oacute;n paso a paso y todos los di&aacute;logos traducidos del japon&eacute;s. Y <b>las teclas secretas de los programadores, una de ellas para jugar dos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17870, i)} of code and {cif(113202, i)} of data "
+                          f"&middot; {cif(869, i)} routines &middot; commented "
+                          f"to <b>49.0%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17870, i)} de c&oacute;digo y {cif(113202, i)} de datos "
+                          f"&middot; {cif(869, i)} rutinas &middot; comentado "
+                          f"al <b>49,0 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, without losing a life; the 203 places of the city compared with the cartridge running, 0 pixels of difference.",
+            es="Acabado solo con teclas, sin perder una vida; los 203 sitios de la ciudad comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10498,6 +10530,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="projecta2-publicado", clave="projecta2",
+         clase="nuevo", fecha="2026-12-25T13:26:48+01:00",
+         enlace="https://antxiko.github.io/ProjectA2-disassembly/",
+         titulo=dict(en="Project A2, taken apart: secret keys, and one of them for two players",
+                     es="Project A2, desmontado: teclas secretas, y una de ellas para jugar dos"),
+         resumen=dict(
+             en="The 1987 MSX2 kung fu adventure, rebuilt byte for byte. The chief's daughter has been kidnapped, and Dragon looks for her through a Hong Kong of eight streets and 32 buildings where each conversation opens a door somewhere else: here is the whole city, how much each enemy takes, the solution step by step and every dialogue translated from Japanese. And its secrets: with two keys at once your energy fills up, with another two every door opens, and with another two a friend takes over the enemies with the second joystick; and there is a fighter who never appears and jokes about another game of the house.",
+             es="La aventura de kung-fu para MSX2 de 1987, rehecha byte a byte. Han secuestrado a la hija del jefe de policía, y Dragon la busca por un Hong Kong de ocho calles y 32 edificios en el que cada conversación abre una puerta en otro sitio: aquí está la ciudad entera, cuánto aguanta cada enemigo, la solución paso a paso y todos los diálogos traducidos del japonés. Y sus secretos: con dos teclas a la vez se llena la fuerza, con otras dos se abren todas las puertas, y con otras dos un amigo pasa a manejar a los enemigos con el segundo mando; y hay un luchador que no sale nunca y hace un chiste sobre otro juego de la casa.")),
     dict(id="gabalin-publicado", clave="gabalin",
          clase="nuevo", fecha="2026-12-25T12:46:39+01:00",
          enlace="https://antxiko.github.io/Gabalin-disassembly/",
