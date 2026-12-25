@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 266 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 267 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T22:50:37+01:00</updated>
+  <updated>2026-12-25T23:11:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lance-publicado</id>
+    <title>Heroes of the Lance for MSX2, taken apart: killing a dragon nobody saw</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeroesOfTheLance-disassembly/"/>
+    <published>2026-12-25T23:11:09+01:00</published>
+    <updated>2026-12-25T23:11:09+01:00</updated>
+    <summary type="text">The 1991 MSX2 cartridge, rebuilt byte for byte. Eight heroes go down into the ruins of Xak Tsaroth for the Disks of Mishakal. Here is the whole map, three levels with every door, chasm, trap and monster; what each hero is really good for, because the six characteristics on their cards are used for nothing; the exact sums behind every blow; and the game won with the keys alone in under nine minutes. And its secrets: two of the healer's spells only waste charges; the staff kills the dragon even if you throw it from so far away that you never see it; and behind a question about the manual, skipped in this copy, there is an authors' menu to pick a room and become immortal.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/atrain-publicado</id>
     <title>Take the A Train for MSX2, taken apart: the way through is hidden</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T12:19:51+01:00</published>
     <updated>2026-12-25T12:19:51+01:00</updated>
     <summary type="text">The MSX2 game of Motoei Shinzawa's manga, by Sega and Pony, rebuilt byte for byte. You are Yui, and you have to find and tie up the five members of the Kimengumi in a fifteen-room school: here are all the rooms with what each desk hides, what each thing is for, the solution and every text translated from Japanese. And its secrets: there is a diamond hidden in each room, with its own trick, and nothing in the game tells you; one of them can be taken as many times as you like and another cannot be taken together with its neighbour's; and in a corner of the cartridge there is a baseball roster in English, tables and code from another game, that nobody reads.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/fantasyzone2-publicado</id>
-    <title>Fantasy Zone II, taken apart: where every door leads</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FantasyZone2-disassembly/"/>
-    <published>2026-12-25T12:09:26+01:00</published>
-    <updated>2026-12-25T12:09:26+01:00</updated>
-    <summary type="text">The MSX2 version of Sega's shooter, published by Pony Canyon, rebuilt byte for byte. The 31 zones are drawn whole, with where the door behind each base leads and the shortest way to every boss, along with the shops, what each item does, the enemies' paths and the ending. And its secrets: with the shield you can break the bases by ramming them, and it costs nothing, so a whole zone falls in 11 seconds; the blue bottle, at 8,000, does nothing because one instruction is missing; the red ones and the automatic fire survive even the end of the game; the seven-way shot fires six; and there is a finished 100-ton bomb that no shop sells.</summary>
   </entry>
 </feed>

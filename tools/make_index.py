@@ -5895,6 +5895,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lance",
+        grupo="pony-canyon",
+        titulo="Heroes of the Lance",
+        anio=1991,
+        repo="https://github.com/antxiko/HeroesOfTheLance-disassembly",
+        web="https://antxiko.github.io/HeroesOfTheLance-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; U.S. Gold &middot; MSX2 &middot; 512 KB cartridge with battery RAM",
+            es="Pony Canyon &middot; U.S. Gold &middot; MSX2 &middot; cartucho de 512 KB con RAM y pila",
+        ),
+        claim=dict(
+            en="Eight heroes, three levels of ruins and a dragon. The whole map with every door, chasm, trap and monster, what each hero is really good for, the sums behind the fighting and the game won in 8 minutes 45 seconds. Plus <b>the authors' menu that makes you immortal, two spells that do nothing and how to kill the dragon without seeing it</b>.",
+            es="Ocho h&eacute;roes, tres niveles de ruinas y un drag&oacute;n. El mapa entero con cada puerta, sima, trampa y monstruo, para qu&eacute; sirve de verdad cada h&eacute;roe, las cuentas del combate y la partida ganada en 8 minutos y 45 segundos. Y <b>el men&uacute; de los autores que te hace inmortal, dos conjuros que no hacen nada y c&oacute;mo matar al drag&oacute;n sin verlo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(524288, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(27726, i)} of code and {cif(496562, i)} of data "
+                          f"&middot; {cif(1289, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(524288, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(27726, i)} de c&oacute;digo y {cif(496562, i)} de datos "
+                          f"&middot; {cif(1289, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="Won with the keys alone, by a program of ours; 86 rooms and 1,407 drawings compared, 0 differ.",
+            es="Ganado solo con las teclas, por un programa nuestro; 86 salas y 1.407 dibujos comparados, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -11042,6 +11074,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lance-publicado", clave="lance",
+         clase="nuevo", fecha="2026-12-25T23:11:09+01:00",
+         enlace="https://antxiko.github.io/HeroesOfTheLance-disassembly/",
+         titulo=dict(en="Heroes of the Lance for MSX2, taken apart: killing a dragon nobody saw",
+                     es="Heroes of the Lance de MSX2, desmontado: matar a un dragón que nadie vio"),
+         resumen=dict(
+             en="The 1991 MSX2 cartridge, rebuilt byte for byte. Eight heroes go down into the ruins of Xak Tsaroth for the Disks of Mishakal. Here is the whole map, three levels with every door, chasm, trap and monster; what each hero is really good for, because the six characteristics on their cards are used for nothing; the exact sums behind every blow; and the game won with the keys alone in under nine minutes. And its secrets: two of the healer's spells only waste charges; the staff kills the dragon even if you throw it from so far away that you never see it; and behind a question about the manual, skipped in this copy, there is an authors' menu to pick a room and become immortal.",
+             es="El cartucho de MSX2 de 1991, rehecho byte a byte. Ocho héroes bajan a las ruinas de Xak Tsaroth a por los Discos de Mishakal. Aquí está el mapa entero, tres niveles con cada puerta, sima, trampa y monstruo; para qué sirve de verdad cada héroe, porque las seis características de su ficha no se usan para nada; las cuentas exactas de cada golpe; y la partida ganada solo con las teclas en menos de nueve minutos. Y sus secretos: dos conjuros de la sanadora solo gastan cargas; el bastón mata al dragón aunque lo lances desde tan lejos que no llegues a verlo; y detrás de una pregunta sobre el manual, saltada en esta copia, hay un menú de los autores para elegir sala y hacerse inmortal.")),
     dict(id="atrain-publicado", clave="atrain",
          clase="nuevo", fecha="2026-12-25T22:50:37+01:00",
          enlace="https://antxiko.github.io/TakeTheATrain-disassembly/",
