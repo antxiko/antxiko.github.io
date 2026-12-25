@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 254 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 255 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T16:39:41+01:00</updated>
+  <updated>2026-12-25T17:27:54+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/zanac2-publicado</id>
+    <title>Zanac 2nd Version, desmontado: si aciertas demasiado, te degradan</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac2-disassembly/"/>
+    <published>2026-12-25T17:27:54+01:00</published>
+    <updated>2026-12-25T17:27:54+01:00</updated>
+    <summary type="text">El segundo Zanac de Compile, rehecho byte a byte. Con sus doce rondas dibujadas enteras y lo que da cada caja, las bases, 35 enemigos con su ruta, una página con lo que cambia respecto al primero y el juego acabado solo con teclas. Y sus secretos: las teclas del 0 al 7 te ponen esa arma en plena partida; empezar con una dirección apretada te da 99 naves; cinco caras invisibles llevan de la ronda 2 a la fortaleza; la ronda 11 no se acaba si no conoces la salida; los créditos, con el nombre entero de cada uno, están escritos en el cartucho y nada los enseña; y un descuido en la cuenta te baja de general a teniente por jugar demasiado bien.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ultima3-publicado</id>
     <title>Ultima III de MSX2, desmontado: el compositor pasaba hambre en Yew</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T07:12:57+01:00</published>
     <updated>2026-12-25T07:12:57+01:00</updated>
     <summary type="text">La princesa de Sega en su cartucho para MSX de 1986, publicado por Pony Canyon y rehecho byte a byte. Están dibujadas enteras sus trece fases, con cada enemigo donde sale, y está jugado hasta el final. Y ese es el secreto: después de la fase 12 vuelve a la 1, para siempre. Para llegar al final hacen falta cinco pergaminos escondidos, uno de ellos solo si en la fase anterior no fallaste ni un tiro; después, desaparecer tres veces junto a una linterna de piedra y darle con dos cuchillos. Hay además un menú, escondido tras once pulsaciones en el título, que deja empezar con 99 vidas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/hiranya-publicado</id>
-    <title>Hiranya no Nazo, desmontado: otro juego dentro del juego</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HiranyaNoNazo-disassembly/"/>
-    <published>2026-12-25T07:03:50+01:00</published>
-    <updated>2026-12-25T07:03:50+01:00</updated>
-    <summary type="text">Una aventura japonesa para MSX2 nacida de una moda de la radio, la Hiranya, una estrella de seis puntas que decían que mejoraba el sake. El disquete está rehecho byte a byte, explicadas sus 1.125 líneas de BASIC, traducidos sus 299 textos y dibujadas enteras sus 27 escenas. Y sus secretos: usa cierto disquete en cierto ordenador, dos veces, y empieza otro juego entero, un laberinto en 3-D con diez contraseñas donde hay que encontrar al locutor; la clave 3589 salta al final; y si en una partida nueva vas derecho al músico y le hablas, un fallo te devuelve a los créditos.</summary>
   </entry>
 </feed>

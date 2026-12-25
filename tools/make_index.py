@@ -5543,6 +5543,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zanac2",
+        grupo="pony-canyon",
+        titulo="Zanac - 2nd Version",
+        anio=1987,
+        repo="https://github.com/antxiko/Zanac2-disassembly",
+        web="https://antxiko.github.io/Zanac2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The second Zanac: its twelve rounds drawn whole, the bases, 35 enemies with their paths, what changes from the first and the sum behind your rank. Plus <b>keys that give you any weapon, an invisible short cut to the fortress and credits that nobody can see</b>.",
+            es="El segundo Zanac: sus doce rondas dibujadas enteras, las bases, 35 enemigos con su ruta, qu&eacute; cambia respecto al primero y la cuenta que hay detr&aacute;s de tu graduaci&oacute;n. Y <b>teclas que ponen el arma que quieras, un atajo invisible a la fortaleza y unos cr&eacute;ditos que nadie puede ver</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14505, i)} of code and {cif(18263, i)} of data "
+                          f"&middot; {cif(805, i)} routines &middot; commented "
+                          f"to <b>50.0%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14505, i)} de c&oacute;digo y {cif(18263, i)} de datos "
+                          f"&middot; {cif(805, i)} rutinas &middot; comentado "
+                          f"al <b>50,0 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone without losing a ship; 65,519 screens compared, 0 differ.",
+            es="Acabado solo con teclas sin perder una nave; 65.519 pantallas comparadas, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10658,6 +10690,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zanac2-publicado", clave="zanac2",
+         clase="nuevo", fecha="2026-12-25T17:27:54+01:00",
+         enlace="https://antxiko.github.io/Zanac2-disassembly/",
+         titulo=dict(en="Zanac 2nd Version, taken apart: hit too much and you are demoted",
+                     es="Zanac 2nd Version, desmontado: si aciertas demasiado, te degradan"),
+         resumen=dict(
+             en="Compile's second Zanac, rebuilt byte for byte. With its twelve rounds drawn whole and what each box gives, the bases, 35 enemies with their paths, a page on what changes from the first game and the whole thing finished with the keys alone. And its secrets: keys 0 to 7 give you that weapon in the middle of the game; starting with a direction held down gives you 99 ships; five invisible faces lead from round 2 to the fortress; round 11 never ends unless you know the way out; the credits, with everybody's full name, are written in the cartridge and nothing shows them; and a slip in the sums drops you from general to lieutenant for playing too well.",
+             es="El segundo Zanac de Compile, rehecho byte a byte. Con sus doce rondas dibujadas enteras y lo que da cada caja, las bases, 35 enemigos con su ruta, una página con lo que cambia respecto al primero y el juego acabado solo con teclas. Y sus secretos: las teclas del 0 al 7 te ponen esa arma en plena partida; empezar con una dirección apretada te da 99 naves; cinco caras invisibles llevan de la ronda 2 a la fortaleza; la ronda 11 no se acaba si no conoces la salida; los créditos, con el nombre entero de cada uno, están escritos en el cartucho y nada los enseña; y un descuido en la cuenta te baja de general a teniente por jugar demasiado bien.")),
     dict(id="ultima3-publicado", clave="ultima3",
          clase="nuevo", fecha="2026-12-25T16:39:41+01:00",
          enlace="https://antxiko.github.io/Ultima3-disassembly/",

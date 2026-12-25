@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 254 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 255 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T16:39:41+01:00</updated>
+  <updated>2026-12-25T17:27:54+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zanac2-publicado</id>
+    <title>Zanac 2nd Version, taken apart: hit too much and you are demoted</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac2-disassembly/"/>
+    <published>2026-12-25T17:27:54+01:00</published>
+    <updated>2026-12-25T17:27:54+01:00</updated>
+    <summary type="text">Compile's second Zanac, rebuilt byte for byte. With its twelve rounds drawn whole and what each box gives, the bases, 35 enemies with their paths, a page on what changes from the first game and the whole thing finished with the keys alone. And its secrets: keys 0 to 7 give you that weapon in the middle of the game; starting with a direction held down gives you 99 ships; five invisible faces lead from round 2 to the fortress; round 11 never ends unless you know the way out; the credits, with everybody's full name, are written in the cartridge and nothing shows them; and a slip in the sums drops you from general to lieutenant for playing too well.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ultima3-publicado</id>
     <title>Ultima III for MSX2, taken apart: the composer was hungry in Yew</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T07:12:57+01:00</published>
     <updated>2026-12-25T07:12:57+01:00</updated>
     <summary type="text">Sega's princess in her 1986 MSX cartridge, published by Pony Canyon and rebuilt byte for byte. All thirteen steps are drawn whole, with every enemy where it appears, and the game is played through to its ending. And that is the secret: after step 12 it goes back to step 1, for ever. To reach the ending you need five hidden scrolls, one of which only appears if you did not miss a single throw in the step before; then vanish three times beside a stone lantern and hit it with two knives. There is also a menu, hidden behind eleven presses on the title, that lets you start with 99 lives.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hiranya-publicado</id>
-    <title>Hiranya no Nazo, taken apart: another game inside the game</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HiranyaNoNazo-disassembly/"/>
-    <published>2026-12-25T07:03:50+01:00</published>
-    <updated>2026-12-25T07:03:50+01:00</updated>
-    <summary type="text">A Japanese adventure for the MSX2 born from a radio craze, the Hiranya, a six-pointed star said to improve sake. The disk is rebuilt byte for byte, its 1,125 lines of BASIC explained, its 299 texts translated and its 27 scenes drawn whole. And its secrets: use a certain disk on a certain computer, twice, and a whole different game starts, a 3-D maze with ten passwords where you must find the radio host; the code 3589 jumps to the ending; and if you go straight to the musician in a new game and talk to him, a bug sends you back to the credits.</summary>
   </entry>
 </feed>
