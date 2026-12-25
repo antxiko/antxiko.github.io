@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 262 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 263 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T21:10:25+01:00</updated>
+  <updated>2026-12-25T21:28:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kujakuou-publicado</id>
+    <title>Kujaku Ou for MSX2, taken apart: the author was hiding in a billboard</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KujakuOu-disassembly/"/>
+    <published>2026-12-25T21:28:32+01:00</published>
+    <updated>2026-12-25T21:28:32+01:00</updated>
+    <summary type="text">The MSX2 adventure from Makoto Ogino's manga, rebuilt byte for byte. A monk casts out demons across Japan, from a fishing village to the land of the dead, and it was only ever sold in Japanese: here are its 1,562 texts translated into English and Spanish, the solution step by step, the maps, the 51 enemies and what each spell does. And its secrets: point at a billboard in Izumo and Makoto Ogino himself turns up, late with his pages; some keys at the start jump straight to the ending; dying is not the end, but hitting Ashura four times is; and turning the page seventeen times in the list of spells hangs the game.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/outrun-publicado</id>
     <title>Out Run for MSX2, taken apart: four colours that make the road run</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T10:57:02+01:00</published>
     <updated>2026-12-25T10:57:02+01:00</updated>
     <summary type="text">The Japanese version of the first Ultima, rebuilt byte for byte: seven programs that hand over to one another. With the whole world drawn, its 84 places, the ten plans of towns and castles, the monsters, every rule with its sum, the 1,009 texts translated and the game finished, from power-up to the credits, with 10,096 keys. And what it hides: H, V and a colon, one after another, bring up the programmer's call sign; the most expensive spell doubles the last enemy's strength; one of the nine tunes is never heard; and in four of the eight castles the key always opens the wrong cell, because that program forgets to stir its luck.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/bttf2-disco-arreglado</id>
-    <title>Back to the Future for MSX2: the split picture, mended</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/"/>
-    <published>2026-12-25T10:23:38+01:00</published>
-    <updated>2026-12-25T10:23:38+01:00</updated>
-    <summary type="text">The disks going around have one sector read wrongly, and because of it George's picture outside the soda shop comes out split. The disassembly is now made on a second disk mended with the sector from another dump, and the pictures of that scene and the chase have been made again. If yours has the fault, the repository has a command that mends it.</summary>
   </entry>
 </feed>

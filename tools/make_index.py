@@ -5767,6 +5767,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kujakuou",
+        grupo="pony-canyon",
+        titulo="Kujaku Ou",
+        anio=1988,
+        repo="https://github.com/antxiko/KujakuOu-disassembly",
+        web="https://antxiko.github.io/KujakuOu-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Makoto Ogino &middot; MSX2 &middot; one disk",
+            es="Pony Canyon &middot; Makoto Ogino &middot; MSX2 &middot; un disquete",
+        ),
+        claim=dict(
+            en="The adventure of the monk who casts out demons, from Makoto Ogino's manga. It only came out in Japanese: here are its 1,562 texts translated, the whole solution, the 51 enemies and the spells. Plus <b>the author himself, hidden in a billboard, the keys that jump to the ending and the only way to finish badly</b>.",
+            es="La aventura del monje que expulsa demonios, del manga de Makoto Ogino. Solo sali&oacute; en japon&eacute;s: aqu&iacute; est&aacute;n sus 1.562 textos traducidos, la soluci&oacute;n entera, los 51 enemigos y los conjuros. Y <b>el propio autor, escondido en un cartel, las teclas que saltan al final y la &uacute;nica manera de acabar mal</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(187683, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(15296, i)} of code and {cif(172387, i)} of data "
+                          f"&middot; {cif(905, i)} routines &middot; commented "
+                          f"to <b>51.4%</b>"),
+            es=lambda i: (f"{cif(187683, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(15296, i)} de c&oacute;digo y {cif(172387, i)} de datos "
+                          f"&middot; {cif(905, i)} rutinas &middot; comentado "
+                          f"al <b>51,4 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone in 61 minutes; 152 pictures compared with the game, all the same.",
+            es="Acabado solo con las teclas en 61 minutos; 152 im&aacute;genes comparadas con el juego, todas iguales.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10914,6 +10946,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kujakuou-publicado", clave="kujakuou",
+         clase="nuevo", fecha="2026-12-25T21:28:32+01:00",
+         enlace="https://antxiko.github.io/KujakuOu-disassembly/",
+         titulo=dict(en="Kujaku Ou for MSX2, taken apart: the author was hiding in a billboard",
+                     es="Kujaku Ou de MSX2, desmontado: el autor estaba escondido en un cartel"),
+         resumen=dict(
+             en="The MSX2 adventure from Makoto Ogino's manga, rebuilt byte for byte. A monk casts out demons across Japan, from a fishing village to the land of the dead, and it was only ever sold in Japanese: here are its 1,562 texts translated into English and Spanish, the solution step by step, the maps, the 51 enemies and what each spell does. And its secrets: point at a billboard in Izumo and Makoto Ogino himself turns up, late with his pages; some keys at the start jump straight to the ending; dying is not the end, but hitting Ashura four times is; and turning the page seventeen times in the list of spells hangs the game.",
+             es="La aventura para MSX2 del manga de Makoto Ogino, rehecha byte a byte. Un monje expulsa demonios por todo Japón, de un pueblo de pescadores al mundo de los muertos, y solo se vendió en japonés: aquí están sus 1.562 textos traducidos al castellano y al inglés, la solución paso a paso, los mapas, los 51 enemigos y lo que hace cada conjuro. Y sus secretos: señala un cartel en Izumo y aparece el propio Makoto Ogino, que tiene que entregar hoy; unas teclas al empezar saltan derechas al final; morir no acaba la partida, pero pegar cuatro veces a Ashura sí; y pasar diecisiete veces la página en la lista de conjuros cuelga el juego.")),
     dict(id="outrun-publicado", clave="outrun",
          clase="nuevo", fecha="2026-12-25T21:10:25+01:00",
          enlace="https://antxiko.github.io/OutRun-disassembly/",
