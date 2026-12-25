@@ -5447,6 +5447,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="skooter",
+        grupo="pony-canyon",
+        titulo="Skooter",
+        anio=1987,
+        repo="https://github.com/antxiko/Skooter-disassembly",
+        web="https://antxiko.github.io/Skooter-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; The ByteBusters &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; The ByteBusters &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A puzzle of blocks and arrows with four robots behind you: the sixteen levels, whole and solved, what each block does and how each robot thinks. Plus <b>a heart hidden inside some blocks, the authors' keys and a demo that can turn into your own game</b>.",
+            es="Un rompecabezas de bloques y flechas con cuatro robots detr&aacute;s: los diecis&eacute;is niveles, enteros y resueltos, qu&eacute; hace cada bloque y c&oacute;mo piensa cada robot. Y <b>un coraz&oacute;n escondido en algunos bloques, las teclas de los autores y una demostraci&oacute;n que puede acabar siendo tu partida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7747, i)} of code and {cif(25021, i)} of data "
+                          f"&middot; {cif(423, i)} routines &middot; commented "
+                          f"to <b>49.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7747, i)} de c&oacute;digo y {cif(25021, i)} de datos "
+                          f"&middot; {cif(423, i)} rutinas &middot; comentado "
+                          f"al <b>49,6 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, all sixteen levels in seven minutes and without losing a life.",
+            es="Acabado solo con teclas, los diecis&eacute;is niveles en siete minutos y sin perder una vida.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10562,6 +10594,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="skooter-publicado", clave="skooter",
+         clase="nuevo", fecha="2026-12-25T15:37:02+01:00",
+         enlace="https://antxiko.github.io/Skooter-disassembly/",
+         titulo=dict(en="Skooter, taken apart: sixteen levels solved and a heart inside the blocks",
+                     es="Skooter, desmontado: dieciséis niveles resueltos y un corazón dentro de los bloques"),
+         resumen=dict(
+             en="The ByteBusters' puzzle for MSX, in its Japanese Pony Canyon edition, rebuilt byte for byte. Here are the sixteen levels, whole and solved, what each block and arrow does and how each of the four robots thinks. And its secrets: some blocks hide a heart that lets you hunt the robots for twelve seconds; holding left as you start switches on the authors' keys; the demo becomes your own game when you reach level 7; and the notice Pony Canyon added comes out black on MSX computers before the MSX2.",
+             es="El rompecabezas de The ByteBusters para MSX, en su edición japonesa de Pony Canyon, rehecho byte a byte. Aquí están los dieciséis niveles, enteros y resueltos, qué hace cada bloque y cada flecha y cómo piensa cada uno de los cuatro robots. Y sus secretos: algunos bloques esconden un corazón que te deja cazar a los robots doce segundos; con la izquierda apretada al empezar quedan puestas las teclas de los autores; la demostración pasa a ser tu partida cuando llegas al nivel 7; y el letrero que añadió Pony Canyon sale en negro en los MSX anteriores al MSX2.")),
     dict(id="superrunner-publicado", clave="superrunner",
          clase="nuevo", fecha="2026-12-25T14:14:38+01:00",
          enlace="https://antxiko.github.io/SuperRunner-disassembly/",

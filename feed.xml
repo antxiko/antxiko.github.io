@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 251 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 252 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T14:14:38+01:00</updated>
+  <updated>2026-12-25T15:37:02+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/skooter-publicado</id>
+    <title>Skooter, taken apart: sixteen levels solved and a heart inside the blocks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Skooter-disassembly/"/>
+    <published>2026-12-25T15:37:02+01:00</published>
+    <updated>2026-12-25T15:37:02+01:00</updated>
+    <summary type="text">The ByteBusters' puzzle for MSX, in its Japanese Pony Canyon edition, rebuilt byte for byte. Here are the sixteen levels, whole and solved, what each block and arrow does and how each of the four robots thinks. And its secrets: some blocks hide a heart that lets you hunt the robots for twelve seconds; holding left as you start switches on the authors' keys; the demo becomes your own game when you reach level 7; and the notice Pony Canyon added comes out black on MSX computers before the MSX2.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/superrunner-publicado</id>
     <title>Super Runner, taken apart: a hidden stage and a kiss that may not be yours</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T05:30:07+01:00</published>
     <updated>2026-12-25T05:30:07+01:00</updated>
     <summary type="text">The MSX version of Compile's shooter for Sega, rebuilt byte for byte. All 46 enemies are shown on their own with their paths, along with the 32 acts, the eight fortresses and both endings, reached with the keys alone. And its secrets: right behind the cartridge header the programmer left a message in Japanese scolding whoever copies the ROM, which the game never shows; an unopened box becomes an extra life if your weapon matches a digit of your score; the hard ending signs in cipher; and near the end there are 494 bytes of Zanac.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/golgo13-publicado</id>
-    <title>Golgo 13, taken apart: the cartridge that cannot be finished</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Golgo13-disassembly/"/>
-    <published>2026-12-25T04:24:38+01:00</published>
-    <updated>2026-12-25T04:24:38+01:00</updated>
-    <summary type="text">Pony Canyon's typed adventure inside a neo-Nazi hideout, rebuilt byte for byte. Its three floors are drawn whole, with their doors and traps, and all its texts are translated from Japanese. And its secret: the 1984 tape changed its own program to turn "go up" into "go down". The cartridge kept the trick, but a cartridge cannot be written to, so DOWN always answers that you cannot go that way and nobody ever leaves the first floor. There is one way round it: load a game saved on the tape.</summary>
   </entry>
 </feed>
