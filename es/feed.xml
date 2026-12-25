@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 248 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 249 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T12:19:51+01:00</updated>
+  <updated>2026-12-25T12:46:39+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gabalin-publicado</id>
+    <title>Mashou no Yakata Gabalin, desmontado: la casa embrujada, entera</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gabalin-disassembly/"/>
+    <published>2026-12-25T12:46:39+01:00</published>
+    <updated>2026-12-25T12:46:39+01:00</updated>
+    <summary type="text">El juego de Pony de 1987, rehecho byte a byte. Un monstruo se lleva a tu hijo Jimmy y lo buscas por una casa de 173 habitaciones: aquí está el mapa entero, un plano de cada fase con a dónde lleva cada agujero, los enemigos con lo que quitan y lo que aguantan, la solución y todos los textos traducidos del japonés. Y sus secretos: un truco para continuar mientras caes, once trampillas dibujadas igual que el suelo que llevan a despensas llenas de comida, y un fallo que estropea el final: si le das a Jimmy con un arma, desaparece y te quedas encerrado para siempre.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/kimengumi-publicado</id>
     <title>High School! Kimengumi, desmontado: un diamante escondido en cada sala</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T03:30:45+01:00</published>
     <updated>2026-12-25T03:30:45+01:00</updated>
     <summary type="text">La versión para MSX2 del juego de cuevas de Lucasfilm Games, rehecha byte a byte. Las ocho cuevas están dibujadas en planta con el camino que las resuelve, las nueve criaturas y los ocho dragones se ven moverse solos, y está jugado hasta el final solo con teclas. Y sus secretos: al cartucho lo gobiernan tres programas en BASIC con órdenes propias; a una criatura le faltan cuatro bytes por un número mal puesto en una línea DATA; una bola amarilla a la bestia recién despierta cuelga la máquina; y el hombre del final lleva un traje negro sobre una pantalla negra, que hemos aclarado para que se vea.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/fantasyzone-publicado</id>
-    <title>Fantasy Zone, desmontado: veinte STOP hasta el final</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FantasyZone-disassembly/"/>
-    <published>2026-12-25T03:16:46+01:00</published>
-    <updated>2026-12-25T03:16:46+01:00</updated>
-    <summary type="text">El juego de Sega en su cartucho para MSX de 1986, publicado por Pony y rehecho byte a byte. Están dibujadas enteras sus siete rondas, con cada base, las 33 formaciones de enemigos y los siete jefes, y está jugado hasta el final sin perder una nave. Y sus secretos: pulsa STOP veinte veces en la portada y vas derecho al final, con su millón de puntos; suelta una bomba más de las que tienes mientras caen las monedas de un jefe y el contador da la vuelta a 255; y en la ronda 3 un número equivocado deja a las bases sin enemigos.</summary>
   </entry>
 </feed>

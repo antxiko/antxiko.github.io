@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 248 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 249 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T12:19:51+01:00</updated>
+  <updated>2026-12-25T12:46:39+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gabalin-publicado</id>
+    <title>Mashou no Yakata Gabalin, taken apart: the haunted house, whole</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gabalin-disassembly/"/>
+    <published>2026-12-25T12:46:39+01:00</published>
+    <updated>2026-12-25T12:46:39+01:00</updated>
+    <summary type="text">The 1987 Pony game, rebuilt byte for byte. A monster takes your son Jimmy away, and you look for him through a house of 173 rooms: here is the whole map, a plan of each stage with where every hole leads, the enemies with how much they hurt and how much they take, the solution and every text translated from Japanese. And its secrets: a trick to continue as you fall, eleven trapdoors drawn just like the floor that lead to pantries full of food, and a bug that spoils the ending: if you hit Jimmy with a weapon, he disappears and you are locked in for ever.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/kimengumi-publicado</id>
     <title>High School! Kimengumi, taken apart: a diamond hidden in each room</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T03:30:45+01:00</published>
     <updated>2026-12-25T03:30:45+01:00</updated>
     <summary type="text">The MSX2 version of the Lucasfilm Games cave crawler, rebuilt byte for byte. All eight caves are drawn in plan with the route that solves them, the nine creatures and eight dragons are shown moving on their own, and the game is played through to the ending with the keys alone. And its secrets: the cartridge is run by three BASIC programs with commands of its own; one of the creatures loses four bytes because of a wrong number in a DATA line; a yellow ball on the newly woken beast hangs the machine; and the man in the ending wears a black suit on a black screen, which we have lit up so he can be seen.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/fantasyzone-publicado</id>
-    <title>Fantasy Zone, taken apart: twenty STOPs to the ending</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FantasyZone-disassembly/"/>
-    <published>2026-12-25T03:16:46+01:00</published>
-    <updated>2026-12-25T03:16:46+01:00</updated>
-    <summary type="text">Sega's game in its 1986 MSX cartridge, published by Pony and rebuilt byte for byte. Its seven rounds are drawn whole, with every base, all 33 enemy formations and the seven bosses, and it is played through to the ending without losing a ship. And its secrets: press STOP twenty times on the title and you go straight to the ending, with its million points; fire one bomb more than you have while a boss's coins are falling and the counter wraps round to 255; and in round 3 a wrong number leaves the bases without enemies.</summary>
   </entry>
 </feed>

@@ -5351,6 +5351,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gabalin",
+        grupo="pony-canyon",
+        titulo="Mashou no Yakata Gabalin",
+        anio=1987,
+        repo="https://github.com/antxiko/Gabalin-disassembly",
+        web="https://antxiko.github.io/Gabalin-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 64 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 64 KB",
+        ),
+        claim=dict(
+            en="A haunted house of 173 rooms, seen from above, and a son to rescue: the whole map, a plan of each stage with where every hole leads, the solution and the texts translated from Japanese. Plus <b>eleven trapdoors you cannot see and a way to get locked in for ever</b>.",
+            es="Una casa embrujada de 173 habitaciones, vista desde arriba, y un hijo al que rescatar: el mapa entero, un plano de cada fase con a d&oacute;nde lleva cada agujero, la soluci&oacute;n y los textos traducidos del japon&eacute;s. Y <b>once trampillas que no se ven y una manera de quedarse encerrado para siempre</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17319, i)} of code and {cif(48217, i)} of data "
+                          f"&middot; {cif(791, i)} routines &middot; commented "
+                          f"to <b>44.8%</b>"),
+            es=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17319, i)} de c&oacute;digo y {cif(48217, i)} de datos "
+                          f"&middot; {cif(791, i)} rutinas &middot; comentado "
+                          f"al <b>44,8 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, without touching the memory; the 215 rooms and pieces of garden compared with the cartridge running, 0 pixels of difference.",
+            es="Acabado solo con teclas, sin tocar la memoria; las 215 habitaciones y trozos de jard&iacute;n comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10466,6 +10498,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gabalin-publicado", clave="gabalin",
+         clase="nuevo", fecha="2026-12-25T12:46:39+01:00",
+         enlace="https://antxiko.github.io/Gabalin-disassembly/",
+         titulo=dict(en="Mashou no Yakata Gabalin, taken apart: the haunted house, whole",
+                     es="Mashou no Yakata Gabalin, desmontado: la casa embrujada, entera"),
+         resumen=dict(
+             en="The 1987 Pony game, rebuilt byte for byte. A monster takes your son Jimmy away, and you look for him through a house of 173 rooms: here is the whole map, a plan of each stage with where every hole leads, the enemies with how much they hurt and how much they take, the solution and every text translated from Japanese. And its secrets: a trick to continue as you fall, eleven trapdoors drawn just like the floor that lead to pantries full of food, and a bug that spoils the ending: if you hit Jimmy with a weapon, he disappears and you are locked in for ever.",
+             es="El juego de Pony de 1987, rehecho byte a byte. Un monstruo se lleva a tu hijo Jimmy y lo buscas por una casa de 173 habitaciones: aquí está el mapa entero, un plano de cada fase con a dónde lleva cada agujero, los enemigos con lo que quitan y lo que aguantan, la solución y todos los textos traducidos del japonés. Y sus secretos: un truco para continuar mientras caes, once trampillas dibujadas igual que el suelo que llevan a despensas llenas de comida, y un fallo que estropea el final: si le das a Jimmy con un arma, desaparece y te quedas encerrado para siempre.")),
     dict(id="kimengumi-publicado", clave="kimengumi",
          clase="nuevo", fecha="2026-12-25T12:19:51+01:00",
          enlace="https://antxiko.github.io/Kimengumi-disassembly/",
