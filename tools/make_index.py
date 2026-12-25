@@ -4679,6 +4679,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="icehockey",
+        grupo="pony-canyon",
+        titulo="Champion Ice Hockey",
+        anio=1986,
+        repo="https://github.com/antxiko/ChampionIceHockey-disassembly",
+        web="https://antxiko.github.io/ChampionIceHockey-disassembly/",
+        meta=dict(
+            en="Sega &middot; Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Sega &middot; Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Ice hockey, three against three: where a shot goes in from and where it never does. Plus <b>the two buttons that stop the computer from shooting or passing, and a referee who never appears</b>.",
+            es="Hockey sobre hielo, tres contra tres: desde d&oacute;nde entra un tiro y desde d&oacute;nde no entra nunca. Y <b>los dos botones que dejan al ordenador sin tirar ni pasar, y un &aacute;rbitro que no sale</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14449, i)} of code and {cif(18319, i)} of data "
+                          f"&middot; {cif(844, i)} routines &middot; commented "
+                          f"to <b>50.9%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14449, i)} de c&oacute;digo y {cif(18319, i)} de datos "
+                          f"&middot; {cif(844, i)} rutinas &middot; comentado "
+                          f"al <b>50,9 %</b>"),
+        ),
+        nota=dict(
+            en="A match won at each level with the keys alone; the 407 views of the rink painted from the ROM, 0 pixels of difference.",
+            es="Un partido ganado en cada nivel, solo con las teclas; las 407 vistas de la pista pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9794,6 +9826,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="icehockey-publicado", clave="icehockey",
+         clase="nuevo", fecha="2026-12-25T01:19:09+01:00",
+         enlace="https://antxiko.github.io/ChampionIceHockey-disassembly/",
+         titulo=dict(en="Champion Ice Hockey, taken apart: the two buttons that cancel the computer out",
+                     es="Champion Ice Hockey, desmontado: los dos botones que anulan al ordenador"),
+         resumen=dict(
+             en="Sega's ice hockey for the MSX, published by Pony Canyon, rebuilt byte for byte. To know whether the computer has just pressed a button, the game looks at the person's keys by mistake: hold space and GRAPH down and it neither shoots nor passes. A whole match at the top level doing nothing else ends 0-1; touching nothing at all, 0-41. And we measured the shots: from straight in front none goes in; across, from the bottom circle, all of them. Inside there is also a referee who never appears and a sign, KOKOWA DEMO DESUYO, that nothing shows.",
+             es="El hockey sobre hielo de Sega para MSX, editado por Pony Canyon, rehecho byte a byte. Para saber si el ordenador acaba de apretar un botón, el juego mira por error las teclas de la persona: con espacio y GRAPH apretados, no tira ni pasa. Un partido entero en el nivel más alto sin hacer otra cosa acaba 0-1; sin tocar nada, 0-41. Y hemos medido los tiros: de frente no entra ninguno; cruzados, desde el círculo de abajo, todos. Dentro hay además un árbitro que no sale nunca y un letrero, KOKOWA DEMO DESUYO, que nadie enseña.")),
     dict(id="bttf2-publicado", clave="bttf2",
          clase="nuevo", fecha="2026-12-25T01:13:50+01:00",
          enlace="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/",

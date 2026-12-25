@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 227 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 228 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T01:13:50+01:00</updated>
+  <updated>2026-12-25T01:19:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/icehockey-publicado</id>
+    <title>Champion Ice Hockey, desmontado: los dos botones que anulan al ordenador</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionIceHockey-disassembly/"/>
+    <published>2026-12-25T01:19:09+01:00</published>
+    <updated>2026-12-25T01:19:09+01:00</updated>
+    <summary type="text">El hockey sobre hielo de Sega para MSX, editado por Pony Canyon, rehecho byte a byte. Para saber si el ordenador acaba de apretar un botón, el juego mira por error las teclas de la persona: con espacio y GRAPH apretados, no tira ni pasa. Un partido entero en el nivel más alto sin hacer otra cosa acaba 0-1; sin tocar nada, 0-41. Y hemos medido los tiros: de frente no entra ninguno; cruzados, desde el círculo de abajo, todos. Dentro hay además un árbitro que no sale nunca y un letrero, KOKOWA DEMO DESUYO, que nadie enseña.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/bttf2-publicado</id>
     <title>Back to the Future para MSX2, desmontado: la aventura, entera y traducida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T18:22:05+01:00</published>
     <updated>2026-12-24T18:22:05+01:00</updated>
     <summary type="text">El matamarcianos de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 62,3 %. Están todos los enemigos, uno a uno, y las 99 rondas, jugadas hasta el final. Y sus secretos: con P, A y C apretadas, la firma del programador, el escudo se vuelve a llenar cada vez que se acaba; diez golpes de mando sacan el teléfono de Compile; y el original llevaba una trampa que estrella las copias, que alguien quitó del volcado que se suele dar por bueno.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/gpworld-publicado</id>
-    <title>G.P. World, desmontado: el circuito al que se llega igualando un récord</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GPWorld-disassembly/"/>
-    <published>2026-12-24T18:07:02+01:00</published>
-    <updated>2026-12-24T18:07:02+01:00</updated>
-    <summary type="text">La Fórmula 1 de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 51,3 %. Están los once circuitos, curva a curva, y las diez carreras corridas con las teclas. Y sus secretos: si igualas un récord a la décima, sin mejorarlo, la siguiente carrera es un circuito escondido; entre los números del motor hay doce bytes sin usar que dicen ASAI.TOSHINO; a 150 km/h el coche avanza más que a 200, y a 300 lo mismo que a 201.</summary>
   </entry>
 </feed>
