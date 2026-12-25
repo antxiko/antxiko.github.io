@@ -5703,6 +5703,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="shinan2",
+        grupo="pony-canyon",
+        titulo="Tanigawa Kouji no Shougi Shinan II",
+        anio=1988,
+        repo="https://github.com/antxiko/TanigawaShougi2-disassembly",
+        web="https://antxiko.github.io/TanigawaShougi2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB cartridge with battery RAM",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 128 KB con RAM y pila",
+        ),
+        claim=dict(
+            en="Japanese chess with a ladder of five rivals, from the monk of the bog to the master. The 40 mate problems and the 20 next-move ones solved, how it thinks, all it knows by heart and the seven games that win the certificate. Plus <b>the authors' key, five figures hidden on the title and keywords that nobody asks for</b>.",
+            es="El ajedrez japon&eacute;s con una escalera de cinco rivales, del monje del cenagal al maestro. Los 40 mates y los 20 problemas de la siguiente jugada resueltos, c&oacute;mo piensa, todo lo que se sabe de memoria y las siete partidas que ganan el diploma. Y <b>la clave de los autores, cinco figuras escondidas en la portada y unas palabras clave que nadie pide</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(43394, i)} of code and {cif(87678, i)} of data "
+                          f"&middot; {cif(2275, i)} routines &middot; commented "
+                          f"to <b>55.3%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(43394, i)} de c&oacute;digo y {cif(87678, i)} de datos "
+                          f"&middot; {cif(2275, i)} rutinas &middot; comentado "
+                          f"al <b>55,3 %</b>"),
+        ),
+        nota=dict(
+            en="The whole ladder, the 40 mates and the 20 problems won with the keys alone; the moves were chosen by a program of ours. Every kind of screen compared, 0 dots differ.",
+            es="La escalera entera, los 40 mates y los 20 problemas, ganados solo con las teclas; las jugadas las eligi&oacute; un programa nuestro. Cotejadas todas las clases de pantalla, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10850,6 +10882,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="shinan2-publicado", clave="shinan2",
+         clase="nuevo", fecha="2026-12-25T20:14:53+01:00",
+         enlace="https://antxiko.github.io/TanigawaShougi2-disassembly/",
+         titulo=dict(en="Shougi Shinan II, taken apart: 60 problems solved and a key to skip them all",
+                     es="Shougi Shinan II, desmontado: 60 problemas resueltos y una clave para saltárselos"),
+         resumen=dict(
+             en="The second part of Kouji Tanigawa's shogi lessons, for MSX2, rebuilt byte for byte. This time there is a ladder of five rivals: a monk, a king, a general, a hermit and the master, who you must beat in a best of five. Here are the seven games that do it, the 40 mate problems and the 20 next-move ones solved, how the computer thinks and everything it knows by heart. And its secrets: press P, O, N and Y together and you are the champion; five figures stand on the title screen, painted the same colour as the sky, and you only see them when lightning strikes; and the keywords it gives you as a prize are of no use anywhere in the cartridge.",
+             es="La segunda parte de las lecciones de shogi de Kouji Tanigawa, para MSX2, rehecha byte a byte. Esta vez hay una escalera de cinco rivales: un monje, un rey, un general, un ermitaño y el maestro, al que hay que ganar al mejor de cinco. Aquí están las siete partidas que lo consiguen, los 40 mates y los 20 problemas de la siguiente jugada resueltos, cómo piensa el ordenador y todo lo que se sabe de memoria. Y sus secretos: pulsa P, O, N e Y a la vez y eres campeón; en la portada hay cinco figuras pintadas del color del cielo, que solo se ven cuando cae un rayo; y las palabras clave que te da de premio no sirven para nada en el cartucho.")),
     dict(id="kempelen-publicado", clave="kempelen",
          clase="nuevo", fecha="2026-12-25T19:57:46+01:00",
          enlace="https://antxiko.github.io/KempelenChess-disassembly/",
