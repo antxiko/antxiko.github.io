@@ -4807,6 +4807,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="eidolon",
+        grupo="pony-canyon",
+        titulo="The Eidolon",
+        anio=1986,
+        repo="https://github.com/antxiko/TheEidolon-disassembly",
+        web="https://antxiko.github.io/TheEidolon-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Lucasfilm Games &middot; MSX2 &middot; 128 KB MegaROM",
+            es="Pony Canyon &middot; Lucasfilm Games &middot; MSX2 &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="Eight caves in first person: all of them in plan, with their creatures, their dragons and the way out. Plus <b>a cartridge run by a BASIC program and a yellow ball that hangs the game</b>.",
+            es="Ocho cuevas en primera persona: todas en planta, con sus criaturas, sus dragones y la salida. Y <b>un cartucho gobernado por un programa en BASIC y una bola amarilla que cuelga el juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17322, i)} of code and {cif(113750, i)} of data "
+                          f"&middot; {cif(1253, i)} routines &middot; commented "
+                          f"to <b>47.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17322, i)} de c&oacute;digo y {cif(113750, i)} de datos "
+                          f"&middot; {cif(1253, i)} rutinas &middot; comentado "
+                          f"al <b>47,4 %</b>"),
+        ),
+        nota=dict(
+            en="Played from power-on to the ending with the keys alone; the creatures painted 1,375 times from the ROM, 0 bytes of difference.",
+            es="Jugado desde que se enciende hasta el final solo con teclas; las criaturas pintadas 1.375 veces desde la ROM, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9922,6 +9954,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="eidolon-publicado", clave="eidolon",
+         clase="nuevo", fecha="2026-12-25T03:30:45+01:00",
+         enlace="https://antxiko.github.io/TheEidolon-disassembly/",
+         titulo=dict(en="The Eidolon, taken apart: a cartridge run by BASIC",
+                     es="The Eidolon, desmontado: un cartucho gobernado por BASIC"),
+         resumen=dict(
+             en="The MSX2 version of the Lucasfilm Games cave crawler, rebuilt byte for byte. All eight caves are drawn in plan with the route that solves them, the nine creatures and eight dragons are shown moving on their own, and the game is played through to the ending with the keys alone. And its secrets: the cartridge is run by three BASIC programs with commands of its own; one of the creatures loses four bytes because of a wrong number in a DATA line; a yellow ball on the newly woken beast hangs the machine; and the man in the ending wears a black suit on a black screen, which we have lit up so he can be seen.",
+             es="La versión para MSX2 del juego de cuevas de Lucasfilm Games, rehecha byte a byte. Las ocho cuevas están dibujadas en planta con el camino que las resuelve, las nueve criaturas y los ocho dragones se ven moverse solos, y está jugado hasta el final solo con teclas. Y sus secretos: al cartucho lo gobiernan tres programas en BASIC con órdenes propias; a una criatura le faltan cuatro bytes por un número mal puesto en una línea DATA; una bola amarilla a la bestia recién despierta cuelga la máquina; y el hombre del final lleva un traje negro sobre una pantalla negra, que hemos aclarado para que se vea.")),
     dict(id="fantasyzone-publicado", clave="fantasyzone",
          clase="nuevo", fecha="2026-12-25T03:16:46+01:00",
          enlace="https://antxiko.github.io/FantasyZone-disassembly/",

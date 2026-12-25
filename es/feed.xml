@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 231 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 232 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T03:16:46+01:00</updated>
+  <updated>2026-12-25T03:30:45+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/eidolon-publicado</id>
+    <title>The Eidolon, desmontado: un cartucho gobernado por BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheEidolon-disassembly/"/>
+    <published>2026-12-25T03:30:45+01:00</published>
+    <updated>2026-12-25T03:30:45+01:00</updated>
+    <summary type="text">La versión para MSX2 del juego de cuevas de Lucasfilm Games, rehecha byte a byte. Las ocho cuevas están dibujadas en planta con el camino que las resuelve, las nueve criaturas y los ocho dragones se ven moverse solos, y está jugado hasta el final solo con teclas. Y sus secretos: al cartucho lo gobiernan tres programas en BASIC con órdenes propias; a una criatura le faltan cuatro bytes por un número mal puesto en una línea DATA; una bola amarilla a la bestia recién despierta cuelga la máquina; y el hombre del final lleva un traje negro sobre una pantalla negra, que hemos aclarado para que se vea.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/fantasyzone-publicado</id>
     <title>Fantasy Zone, desmontado: veinte STOP hasta el final</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T20:06:31+01:00</published>
     <updated>2026-12-24T20:06:31+01:00</updated>
     <summary type="text">El pingüino de Sega en MSX, editado por Pony Canyon, 32 KB rehechos byte a byte y comentados al 50,6 %. Están las 25 escenas, enteras, con los corazones escondidos marcados. Y la medida del huevo: aguanta una caída de tres bloques justos y con cuatro se rompe, y la rayita que lleva debajo marca ese límite. Y sus secretos: si picas diez bloques o menos, una cara se asoma a la ventana; el huevo de regalo sale con seis corazones, no con todos; y hay una música entera que nadie pide.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/swing-publicado</id>
-    <title>Swing, desmontado: las ventanas que esconden algo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Swing-disassembly/"/>
-    <published>2026-12-24T19:33:10+01:00</published>
-    <updated>2026-12-24T19:33:10+01:00</updated>
-    <summary type="text">El limpiacristales de Compile para Pony Canyon en MSX, 16 KB rehechos byte a byte y comentados al 50,3 %. Están los 25 edificios, enteros, con las ventanas que esconden algo señaladas, porque en el juego son iguales a las demás: unas dan una vida, otras 5.000 puntos y otro color de fachada, y un sorteo de cada treinta pone a todos al doble de tamaño. Y sus secretos: C, I y N dan 50 vidas; W, A, O y SELECT dejan elegir edificio; y tres trampas destrozan el programa si es una copia en memoria.</summary>
   </entry>
 </feed>
