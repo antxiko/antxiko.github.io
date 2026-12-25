@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 239 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 240 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T07:41:10+01:00</updated>
+  <updated>2026-12-25T08:04:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/othello-publicado</id>
+    <title>Othello, desmontado: cómo ganarle 23 a 0 en diez jugadas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Othello-disassembly/"/>
+    <published>2026-12-25T08:04:55+01:00</published>
+    <updated>2026-12-25T08:04:55+01:00</updated>
+    <summary type="text">El Othello de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: cuánto mira, qué cuenta y el libro de aperturas que lleva. Está vencido en los ocho niveles solo con teclas, y como del 2 en adelante contesta siempre lo mismo, puedes repetir las partidas jugada a jugada; en los niveles 2 y 3 bastan diez. Y sus secretos: el 2 y el 3 son iguales, y el 4 y el 5, y el 6 y el 7; del nivel 4 en adelante, una instrucción equivocada le hace rechazar una victoria que tiene en la mano; y debajo de sus textos hay otros en otro alfabeto, de la máquina de la que vino, que hasta prometían decirte tu grado.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hangon-publicado</id>
     <title>Hang-On, desmontado: la luna que sonríe</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:19:15+01:00</published>
     <updated>2026-12-24T22:19:15+01:00</updated>
     <summary type="text">El juego de Jackie Chan en Barcelona, de Pony, en cinta y por T. Otsuka, rehecho byte a byte. El BASIC pinta los fondos y el código máquina pelea, pasándose el turno. Está cada golpe, con lo que quita y lo que cuesta, porque la energía con que pegas es la misma con que vives: cuarenta pisotones al aire y Jackie se muere solo. La cinta guarda además la última partida de quien la grabó: 3.120 puntos, muerto en el segundo piso. Y en el nivel 11 una cuenta que se desborda saca las motos en cadena.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/shougi-publicado</id>
-    <title>Shougi, desmontado: el ordenador que mira una sola jugada</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shougi-disassembly/"/>
-    <published>2026-12-24T22:03:32+01:00</published>
-    <updated>2026-12-24T22:03:32+01:00</updated>
-    <summary type="text">El ajedrez japonés que Pony publicó para MSX, firmado por System Soft, rehecho byte a byte. Está escrito entero cómo elige el ordenador: prueba todas sus jugadas, nunca las tuyas, y tarda hasta 26 segundos. Y sus secretos: varias teclas de las que el juego no dice nada, para deshacer, grabar, cargar y repetir; el mate soltando un peón, que el shogi prohíbe y que aquí vale y también lo da él, porque el código que lo impediría no se ejecuta nunca; y un aviso que dice TAPE ERRO!.</summary>
   </entry>
 </feed>

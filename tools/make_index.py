@@ -5063,6 +5063,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="othello",
+        grupo="pony-canyon",
+        titulo="Othello",
+        anio=1986,
+        repo="https://github.com/antxiko/Othello-disassembly",
+        web="https://antxiko.github.io/Othello-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Tsukuda Original &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Tsukuda Original &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The board game against the computer: how it thinks, explained, and a game won on each level that you can repeat. Plus <b>eight levels that are really five and a win the high ones do not see</b>.",
+            es="El juego de tablero contra el ordenador: c&oacute;mo piensa, explicado, y una partida ganada en cada nivel que puedes repetir. Y <b>ocho niveles que en realidad son cinco y una victoria que los altos no ven</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16447, i)} of code and {cif(16321, i)} of data "
+                          f"&middot; {cif(1142, i)} routines &middot; commented "
+                          f"to <b>51.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16447, i)} de c&oacute;digo y {cif(16321, i)} de datos "
+                          f"&middot; {cif(1142, i)} rutinas &middot; comentado "
+                          f"al <b>51,3 %</b>"),
+        ),
+        nota=dict(
+            en="Beaten on all eight levels with the keys alone; 2,051 screens painted from the ROM, 0 bytes of difference.",
+            es="Vencido en los ocho niveles solo con teclas; 2.051 pantallas pintadas desde la ROM, 0 bytes distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10178,6 +10210,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="othello-publicado", clave="othello",
+         clase="nuevo", fecha="2026-12-25T08:04:55+01:00",
+         enlace="https://antxiko.github.io/Othello-disassembly/",
+         titulo=dict(en="Othello, taken apart: how to beat it 23 to 0 in ten moves",
+                     es="Othello, desmontado: cómo ganarle 23 a 0 en diez jugadas"),
+         resumen=dict(
+             en="Pony Canyon's Othello, rebuilt byte for byte, with the way it thinks explained: how far it looks, what it counts and the book of openings it carries. It is beaten on all eight levels with the keys alone, and since from level 2 up it always answers the same, you can repeat the games move by move; on levels 2 and 3 ten are enough. And its secrets: levels 2 and 3 are the same, and so are 4 and 5, and 6 and 7; from level 4 up, one wrong instruction makes it reject a win it has in its hand; and under its texts there are others in another alphabet, from the machine it was brought from, which even promised to tell you your rank.",
+             es="El Othello de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: cuánto mira, qué cuenta y el libro de aperturas que lleva. Está vencido en los ocho niveles solo con teclas, y como del 2 en adelante contesta siempre lo mismo, puedes repetir las partidas jugada a jugada; en los niveles 2 y 3 bastan diez. Y sus secretos: el 2 y el 3 son iguales, y el 4 y el 5, y el 6 y el 7; del nivel 4 en adelante, una instrucción equivocada le hace rechazar una victoria que tiene en la mano; y debajo de sus textos hay otros en otro alfabeto, de la máquina de la que vino, que hasta prometían decirte tu grado.")),
     dict(id="hangon-publicado", clave="hangon",
          clase="nuevo", fecha="2026-12-25T07:41:10+01:00",
          enlace="https://antxiko.github.io/HangOn-disassembly/",

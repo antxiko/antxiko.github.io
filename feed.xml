@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 239 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 240 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T07:41:10+01:00</updated>
+  <updated>2026-12-25T08:04:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/othello-publicado</id>
+    <title>Othello, taken apart: how to beat it 23 to 0 in ten moves</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Othello-disassembly/"/>
+    <published>2026-12-25T08:04:55+01:00</published>
+    <updated>2026-12-25T08:04:55+01:00</updated>
+    <summary type="text">Pony Canyon's Othello, rebuilt byte for byte, with the way it thinks explained: how far it looks, what it counts and the book of openings it carries. It is beaten on all eight levels with the keys alone, and since from level 2 up it always answers the same, you can repeat the games move by move; on levels 2 and 3 ten are enough. And its secrets: levels 2 and 3 are the same, and so are 4 and 5, and 6 and 7; from level 4 up, one wrong instruction makes it reject a win it has in its hand; and under its texts there are others in another alphabet, from the machine it was brought from, which even promised to tell you your rank.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hangon-publicado</id>
     <title>Hang-On, taken apart: the moon that smiles</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T22:19:15+01:00</published>
     <updated>2026-12-24T22:19:15+01:00</updated>
     <summary type="text">Pony's Jackie Chan game set in Barcelona, on tape, by T. Otsuka, rebuilt byte for byte. BASIC paints the backgrounds and machine code does the fighting, passing control back and forth. Every blow is there, with what it takes and what it costs, because the energy you hit with is the same you live on: forty stamps on the floor and Jackie drops dead on his own. The tape also still holds the last game of whoever recorded it: 3,120 points, dead on the second floor. And on level 11 a sum that overflows sends the motorbikes out in a chain.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/shougi-publicado</id>
-    <title>Shougi, taken apart: the computer that looks one move ahead</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Shougi-disassembly/"/>
-    <published>2026-12-24T22:03:32+01:00</published>
-    <updated>2026-12-24T22:03:32+01:00</updated>
-    <summary type="text">The Japanese chess Pony published for the MSX, signed by System Soft, rebuilt byte for byte. How the computer chooses is written out in full: it tries every move it can make, never yours, and takes up to 26 seconds over it. And its secrets: several keys the game never mentions, to take back, save, load and replay; mate by dropping a pawn, which shogi forbids and which this game accepts and also plays, because the code that would stop it never runs; and a message that says TAPE ERRO!.</summary>
   </entry>
 </feed>
