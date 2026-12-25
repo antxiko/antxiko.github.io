@@ -5415,6 +5415,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="superrunner",
+        grupo="pony-canyon",
+        titulo="Super Runner",
+        anio=1987,
+        repo="https://github.com/antxiko/SuperRunner-disassembly",
+        web="https://antxiko.github.io/SuperRunner-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="A race between two for a ball, on a split screen: the twenty-one stages drawn whole, the twenty passwords, every thing and every enemy and how to beat the computer. Plus <b>a stage you can only play with a password, and an ending where the girl may kiss your rival</b>.",
+            es="Una carrera entre dos por una pelota, a pantalla partida: las veintiuna etapas dibujadas enteras, las veinte claves, todos los objetos y enemigos y c&oacute;mo se le gana al ordenador. Y <b>una etapa que solo se juega con clave y un final en el que la chica puede besar a tu rival</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29092, i)} of code and {cif(101980, i)} of data "
+                          f"&middot; {cif(1301, i)} routines &middot; commented "
+                          f"to <b>44.9%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29092, i)} de c&oacute;digo y {cif(101980, i)} de datos "
+                          f"&middot; {cif(1301, i)} rutinas &middot; comentado "
+                          f"al <b>44,9 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone, all twenty stages plus the hidden one; the fields compared with the cartridge running, 0 pixels of difference.",
+            es="Acabado solo con teclas, las veinte etapas y la escondida; los campos comparados con el cartucho ejecutado, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10530,6 +10562,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="superrunner-publicado", clave="superrunner",
+         clase="nuevo", fecha="2026-12-25T14:14:38+01:00",
+         enlace="https://antxiko.github.io/SuperRunner-disassembly/",
+         titulo=dict(en="Super Runner, taken apart: a hidden stage and a kiss that may not be yours",
+                     es="Super Runner, desmontado: una etapa escondida y un beso que puede no ser tuyo"),
+         resumen=dict(
+             en="Pony Canyon's MSX2 race, rebuilt byte for byte. Two runners fight for a ball on a split screen, and only the one who crosses the goal with it wins: here are the twenty-one stages drawn whole, the twenty passwords, what each thing does and how the computer thinks. And its secrets: stage 21, Roma, can only be played by typing the password WATA; four key combinations during the pause fill your energy, add time, skip the stage or take you to the end; and in the ending the girl kisses whoever has more points, even if it is your rival.",
+             es="La carrera para MSX2 de Pony Canyon, rehecha byte a byte. Dos corredores se disputan una pelota a pantalla partida, y solo gana quien cruza la meta con ella: aquí están las veintiuna etapas dibujadas enteras, las veinte claves, qué hace cada objeto y cómo piensa el ordenador. Y sus secretos: la etapa 21, Roma, solo se juega tecleando la clave WATA; cuatro combinaciones de teclas durante la pausa llenan la energía, dan tiempo, saltan la etapa o llevan al final; y en el final la chica besa a quien tenga más puntos, aunque sea tu rival.")),
     dict(id="projecta2-publicado", clave="projecta2",
          clase="nuevo", fecha="2026-12-25T13:26:48+01:00",
          enlace="https://antxiko.github.io/ProjectA2-disassembly/",
