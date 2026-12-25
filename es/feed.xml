@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 256 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 257 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T18:20:52+01:00</updated>
+  <updated>2026-12-25T18:41:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/asada-publicado</id>
+    <title>El mahjong de Asada Tetsuya, desmontado: el maestro se duerme y nadie hace trampas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Asada-disassembly/"/>
+    <published>2026-12-25T18:41:42+01:00</published>
+    <updated>2026-12-25T18:41:42+01:00</updated>
+    <summary type="text">El mahjong para MSX2 de Pony Canyon, rehecho byte a byte, con el juego explicado para quien no ha jugado nunca. Les cambiamos al azar a los rivales todo lo que no pueden ver, 2.640 veces, y nunca decidieron otra cosa: no hacen trampas. Pero las fichas no se barajan: se sortean una a una, y salen el doble de tríos de los que tocarían. El maestro que te aconseja da cabezadas. El torneo empieza en tu distrito y acaba en la galaxia, con una carta que te manda dominar la Fuerza. Y escondido entre los dibujos hay un juego de naves en el que los invasores son fichas de mahjong.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ballblazer-publicado</id>
     <title>Ballblazer, desmontado: una música que se compone sola y un poste que estropea el marcador</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T08:04:55+01:00</published>
     <updated>2026-12-25T08:04:55+01:00</updated>
     <summary type="text">El Othello de Pony Canyon, rehecho byte a byte, con su manera de pensar explicada: cuánto mira, qué cuenta y el libro de aperturas que lleva. Está vencido en los ocho niveles solo con teclas, y como del 2 en adelante contesta siempre lo mismo, puedes repetir las partidas jugada a jugada; en los niveles 2 y 3 bastan diez. Y sus secretos: el 2 y el 3 son iguales, y el 4 y el 5, y el 6 y el 7; del nivel 4 en adelante, una instrucción equivocada le hace rechazar una victoria que tiene en la mano; y debajo de sus textos hay otros en otro alfabeto, de la máquina de la que vino, que hasta prometían decirte tu grado.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/hangon-publicado</id>
-    <title>Hang-On, desmontado: la luna que sonríe</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HangOn-disassembly/"/>
-    <published>2026-12-25T07:41:10+01:00</published>
-    <updated>2026-12-25T07:41:10+01:00</updated>
-    <summary type="text">La carrera de motos de Sega en su cartucho para MSX, publicado por Pony Canyon y rehecho byte a byte. Sus ocho recorridos resultan ser los mismos cinco trazados barajados, y están dibujados en planta; está explicado paso a paso cómo se pinta la carretera; y está jugado cuarenta etapas seguidas en cada nivel, solo con teclas. Y sus secretos: de noche la luna crece con cada recorrido, hasta que en el octavo está llena y tiene una cara que sonríe; la música tiene una tercera voz, escrita entera, que el ruido del motor deja fuera, y aquí se puede oír; y un fallo hace que el nivel 2 repita recorridos y que la lista del 3 no la lea nadie.</summary>
   </entry>
 </feed>

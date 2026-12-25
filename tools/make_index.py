@@ -5575,6 +5575,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="asada",
+        grupo="pony-canyon",
+        titulo="Asada Tetsuya no A-kyuu Mahjong",
+        anio=1989,
+        repo="https://github.com/antxiko/Asada-disassembly",
+        web="https://antxiko.github.io/Asada-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Japanese mahjong explained from scratch: every scoring hand with an example, how the 47 rivals think and the proof that they do not cheat, and the eighteen-table tournament finished. Plus <b>a master who falls asleep, three hidden short cuts and a shooting game with mahjong tiles</b>.",
+            es="Mahjong japon&eacute;s explicado desde cero: todas las jugadas con un ejemplo, c&oacute;mo piensan los 47 rivales y la prueba de que no hacen trampas, y el torneo de dieciocho mesas acabado. Y <b>un maestro que se queda dormido, tres atajos escondidos y un juego de naves con fichas de mahjong</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(30192, i)} of code and {cif(100880, i)} of data "
+                          f"&middot; {cif(1627, i)} routines &middot; commented "
+                          f"to <b>51.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(30192, i)} de c&oacute;digo y {cif(100880, i)} de datos "
+                          f"&middot; {cif(1627, i)} rutinas &middot; comentado "
+                          f"al <b>51,4 %</b>"),
+        ),
+        nota=dict(
+            en="The rivals were tested 2,640 times by changing what they cannot see: they never decided anything different.",
+            es="A los rivales se les cambi&oacute; 2.640 veces lo que no pueden ver: nunca decidieron otra cosa.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10722,6 +10754,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="asada-publicado", clave="asada",
+         clase="nuevo", fecha="2026-12-25T18:41:42+01:00",
+         enlace="https://antxiko.github.io/Asada-disassembly/",
+         titulo=dict(en="Asada Tetsuya's mahjong, taken apart: the master falls asleep and nobody cheats",
+                     es="El mahjong de Asada Tetsuya, desmontado: el maestro se duerme y nadie hace trampas"),
+         resumen=dict(
+             en="Pony Canyon's MSX2 mahjong, rebuilt byte for byte, with the game explained for those who have never played. We changed at random everything the rivals cannot see, 2,640 times, and they never decided anything different: they do not cheat. But the tiles are not shuffled: each one is drawn by lot, and you get twice as many triplets as you should. The master who advises you nods off now and then. The tournament starts in your district and ends in the galaxy, with a letter that tells you to master the Force. And hidden among the drawings there is a shooting game whose invaders are mahjong tiles.",
+             es="El mahjong para MSX2 de Pony Canyon, rehecho byte a byte, con el juego explicado para quien no ha jugado nunca. Les cambiamos al azar a los rivales todo lo que no pueden ver, 2.640 veces, y nunca decidieron otra cosa: no hacen trampas. Pero las fichas no se barajan: se sortean una a una, y salen el doble de tríos de los que tocarían. El maestro que te aconseja da cabezadas. El torneo empieza en tu distrito y acaba en la galaxia, con una carta que te manda dominar la Fuerza. Y escondido entre los dibujos hay un juego de naves en el que los invasores son fichas de mahjong.")),
     dict(id="ballblazer-publicado", clave="ballblazer",
          clase="nuevo", fecha="2026-12-25T18:20:52+01:00",
          enlace="https://antxiko.github.io/Ballblazer-disassembly/",

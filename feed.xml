@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 256 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 257 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T18:20:52+01:00</updated>
+  <updated>2026-12-25T18:41:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/asada-publicado</id>
+    <title>Asada Tetsuya's mahjong, taken apart: the master falls asleep and nobody cheats</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Asada-disassembly/"/>
+    <published>2026-12-25T18:41:42+01:00</published>
+    <updated>2026-12-25T18:41:42+01:00</updated>
+    <summary type="text">Pony Canyon's MSX2 mahjong, rebuilt byte for byte, with the game explained for those who have never played. We changed at random everything the rivals cannot see, 2,640 times, and they never decided anything different: they do not cheat. But the tiles are not shuffled: each one is drawn by lot, and you get twice as many triplets as you should. The master who advises you nods off now and then. The tournament starts in your district and ends in the galaxy, with a letter that tells you to master the Force. And hidden among the drawings there is a shooting game whose invaders are mahjong tiles.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ballblazer-publicado</id>
     <title>Ballblazer, taken apart: a tune that composes itself and a post that spoils the score</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T08:04:55+01:00</published>
     <updated>2026-12-25T08:04:55+01:00</updated>
     <summary type="text">Pony Canyon's Othello, rebuilt byte for byte, with the way it thinks explained: how far it looks, what it counts and the book of openings it carries. It is beaten on all eight levels with the keys alone, and since from level 2 up it always answers the same, you can repeat the games move by move; on levels 2 and 3 ten are enough. And its secrets: levels 2 and 3 are the same, and so are 4 and 5, and 6 and 7; from level 4 up, one wrong instruction makes it reject a win it has in its hand; and under its texts there are others in another alphabet, from the machine it was brought from, which even promised to tell you your rank.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hangon-publicado</id>
-    <title>Hang-On, taken apart: the moon that smiles</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HangOn-disassembly/"/>
-    <published>2026-12-25T07:41:10+01:00</published>
-    <updated>2026-12-25T07:41:10+01:00</updated>
-    <summary type="text">Sega's motorbike race in its MSX cartridge, published by Pony Canyon and rebuilt byte for byte. Its eight courses turn out to be the same five layouts shuffled, and they are drawn in plan; the way the road is painted is explained step by step; and it is played for forty stages in a row on each level with the keys alone. And its secrets: at night, the moon grows with each course until in the eighth it is full and has a smiling face; the music has a third voice, fully written, that the engine's noise leaves out, and here it can be heard; and a bug makes level 2 repeat courses and leaves the list for level 3 unread.</summary>
   </entry>
 </feed>
