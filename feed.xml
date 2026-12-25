@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 241 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 242 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T08:17:48+01:00</updated>
+  <updated>2026-12-25T09:48:59+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gulkave-volcado-bueno</id>
+    <title>Gulkave, now on the dump with the right byte</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gulkave-disassembly/"/>
+    <published>2026-12-25T09:48:59+01:00</published>
+    <updated>2026-12-25T09:48:59+01:00</updated>
+    <summary type="text">The most widespread dump has one damaged byte, at 0x7FFF, and because of it one of the fortress guns appears with the drawing of the nose of your ship. The disassembly is now made on another dump that has it right, the same as in the other four guns. If yours is the damaged one, changing that byte from F0 to CB is enough.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zanac-publicado</id>
+    <title>Zanac, taken apart: the exact sum of its difficulty</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac-disassembly/"/>
+    <published>2026-12-25T09:47:38+01:00</published>
+    <updated>2026-12-25T09:47:38+01:00</updated>
+    <summary type="text">The first Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The figures next to ALC, at the top right, are the difficulty itself, and here is the whole sum: hammering the button raises it, up to 32 times more than holding it down; destroying a base takes a quarter off; letting one get away adds 16. With the nine rounds drawn whole and what each box holds, the fourteen bases, 34 enemies with their paths, the eight weapons and the game finished with the keys alone. And its secrets: two icons side by side in round 2, one of which leads to a passage with an invisible icon, and from there to a round 0 with the eight weapons in a row and the fortress behind; the thousands figure of your score, which decides what the boxes hold; and the capsule that is lost because of a jump two bytes short.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tanigawa-publicado</id>
     <title>Tanigawa Kouji no Shougi Shinan, taken apart: nine games to always beat it</title>
@@ -151,21 +167,5 @@
     <published>2026-12-24T23:49:29+01:00</published>
     <updated>2026-12-24T23:49:29+01:00</updated>
     <summary type="text">The MSX version of Sega's arcade game, published by Pony Canyon, rebuilt byte for byte. It is a race down a tunnel on a computer that can neither zoom nor scroll: the ground stays still and only its colours change, the posts are redrawn dot by dot, and the whole grid of space is a single character. And its secret: finish the lap by destroying the mother ship with fewer than 60 hits, and it says CRAZY! and gives you a million points. Playing well, the same lap is worth about a hundred thousand.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zaxxon-publicado</id>
-    <title>Zaxxon, taken apart: the ground that does not move</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zaxxon-disassembly/"/>
-    <published>2026-12-24T23:42:41+01:00</published>
-    <updated>2026-12-24T23:42:41+01:00</updated>
-    <summary type="text">The Japanese MSX version of Zaxxon, reprogrammed by Sega in 1985 and published by Pony Canyon, rebuilt byte for byte. The four fortresses are here whole, over 2,000 pixels long. The secret of the perspective is that nothing scrolls: 22 straight strips, each painted one row down and two squares to the left of the one before, are painted all over again at every step. And its secrets: the robot can be killed in two ways, but it only counts the first of your four shots, and on the third stage a slip breaks the tips of the roofs.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/warhead-publicado</id>
-    <title>War Head, taken apart: SHIFT and GRAPH, and nothing touches you</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarHead-disassembly/"/>
-    <published>2026-12-24T22:44:13+01:00</published>
-    <updated>2026-12-24T22:44:13+01:00</updated>
-    <summary type="text">Pony's shooting game for the MSX, on disk, signed by Hirofumi Ino and Happy End, rebuilt byte for byte. Holding SHIFT and GRAPH together makes the ship invincible. Break the last two rings with both shots at once and the counter goes from 1 to 999999: you have to break 255 more. And the disk is not what it seems: its loading screen belongs to another game, with (C)PONYCA written over it, and it cannot even be seen because the colours are missing.</summary>
   </entry>
 </feed>

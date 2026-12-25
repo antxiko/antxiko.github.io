@@ -4920,12 +4920,12 @@ DESENSAMBLADOS = [
         datos=dict(
             en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
                           f"&middot; reassembles <b>byte for byte</b> &middot; "
-                          f"{cif(16284, i)} of code and {cif(16484, i)} of data "
+                          f"{cif(16285, i)} of code and {cif(16483, i)} of data "
                           f"&middot; {cif(802, i)} routines &middot; commented "
                           f"to <b>54.4%</b>"),
             es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
                           f"&middot; reensambla <b>byte a byte</b> &middot; "
-                          f"{cif(16284, i)} de c&oacute;digo y {cif(16484, i)} de datos "
+                          f"{cif(16285, i)} de c&oacute;digo y {cif(16483, i)} de datos "
                           f"&middot; {cif(802, i)} rutinas &middot; comentado "
                           f"al <b>54,4 %</b>"),
         ),
@@ -5124,6 +5124,38 @@ DESENSAMBLADOS = [
         nota=dict(
             en="Its way of thinking rewritten apart: 100 turns, the same move and the same score as the cartridge in all.",
             es="Su manera de pensar, reescrita aparte: 100 turnos, la misma jugada y la misma nota que el cartucho en todos.",
+        ),
+    ),
+    dict(
+        clave="zanac",
+        grupo="pony-canyon",
+        titulo="Zanac",
+        anio=1986,
+        repo="https://github.com/antxiko/Zanac-disassembly",
+        web="https://antxiko.github.io/Zanac-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Compile &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Compile &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The shooter that gets hard according to how you play, with the exact sum explained: what raises it and what lowers it. The nine rounds whole, the bases, 34 enemies with their paths, and <b>a hidden round 0 with a short cut to the fortress</b>.",
+            es="El juego de naves que se pone dif&iacute;cil seg&uacute;n juegas, con la cuenta exacta explicada: qu&eacute; la sube y qu&eacute; la baja. Las nueve rondas enteras, las bases, 34 enemigos con su ruta y <b>una ronda 0 escondida con un atajo a la fortaleza</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14480, i)} of code and {cif(18288, i)} of data "
+                          f"&middot; {cif(822, i)} routines &middot; commented "
+                          f"to <b>50.1%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14480, i)} de c&oacute;digo y {cif(18288, i)} de datos "
+                          f"&middot; {cif(822, i)} rutinas &middot; comentado "
+                          f"al <b>50,1 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone without losing a ship; 49,860 screens compared, 0 differ.",
+            es="Acabado solo con teclas sin perder una nave; 49.860 pantallas comparadas, 0 distintas.",
         ),
     ),
     dict(
@@ -10242,6 +10274,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gulkave-volcado-bueno", clave="gulkave",
+         clase="actualiza", fecha="2026-12-25T09:48:59+01:00",
+         enlace="https://antxiko.github.io/Gulkave-disassembly/",
+         titulo=dict(en="Gulkave, now on the dump with the right byte",
+                     es="Gulkave, ahora sobre el volcado con el byte bueno"),
+         resumen=dict(
+             en="The most widespread dump has one damaged byte, at 0x7FFF, and because of it one of the fortress guns appears with the drawing of the nose of your ship. The disassembly is now made on another dump that has it right, the same as in the other four guns. If yours is the damaged one, changing that byte from F0 to CB is enough.",
+             es="El volcado más extendido trae un byte estropeado, en 0x7FFF, y por su culpa una de las bocas de los fuertes sale con el dibujo de la punta de tu nave. El desensamblado se hace ahora sobre otro volcado que lo trae bien, igual que en las otras cuatro bocas. Si el tuyo es el estropeado, basta con cambiar ese byte de F0 a CB.")),
+    dict(id="zanac-publicado", clave="zanac",
+         clase="nuevo", fecha="2026-12-25T09:47:38+01:00",
+         enlace="https://antxiko.github.io/Zanac-disassembly/",
+         titulo=dict(en="Zanac, taken apart: the exact sum of its difficulty",
+                     es="Zanac, desmontado: la cuenta exacta de su dificultad"),
+         resumen=dict(
+             en="The first Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The figures next to ALC, at the top right, are the difficulty itself, and here is the whole sum: hammering the button raises it, up to 32 times more than holding it down; destroying a base takes a quarter off; letting one get away adds 16. With the nine rounds drawn whole and what each box holds, the fourteen bases, 34 enemies with their paths, the eight weapons and the game finished with the keys alone. And its secrets: two icons side by side in round 2, one of which leads to a passage with an invisible icon, and from there to a round 0 with the eight weapons in a row and the fortress behind; the thousands figure of your score, which decides what the boxes hold; and the capsule that is lost because of a jump two bytes short.",
+             es="El primer Zanac, de Compile y Pony Canyon, rehecho byte a byte. Las cifras que salen junto a ALC, arriba a la derecha, son la dificultad misma, y aquí está la cuenta entera: aporrear el botón la sube hasta 32 veces más que dejarlo apretado; destruir una base le quita un cuarto; dejar escapar una suma 16. Con las nueve rondas dibujadas enteras y lo que da cada caja, las catorce bases, 34 enemigos con su ruta, las ocho armas y el juego acabado solo con teclas. Y sus secretos: dos iconos seguidos en la ronda 2, uno de los cuales lleva a un pasadizo con un icono invisible, y de ahí a una ronda 0 con las ocho armas en fila y la fortaleza detrás; la cifra de los millares de tus puntos, que decide qué llevan las cajas; y la cápsula que se pierde por un salto dos bytes corto.")),
     dict(id="tanigawa-publicado", clave="tanigawa",
          clase="nuevo", fecha="2026-12-25T08:17:48+01:00",
          enlace="https://antxiko.github.io/TanigawaShougi-disassembly/",

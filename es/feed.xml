@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 241 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 242 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T08:17:48+01:00</updated>
+  <updated>2026-12-25T09:48:59+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gulkave-volcado-bueno</id>
+    <title>Gulkave, ahora sobre el volcado con el byte bueno</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gulkave-disassembly/"/>
+    <published>2026-12-25T09:48:59+01:00</published>
+    <updated>2026-12-25T09:48:59+01:00</updated>
+    <summary type="text">El volcado más extendido trae un byte estropeado, en 0x7FFF, y por su culpa una de las bocas de los fuertes sale con el dibujo de la punta de tu nave. El desensamblado se hace ahora sobre otro volcado que lo trae bien, igual que en las otras cuatro bocas. Si el tuyo es el estropeado, basta con cambiar ese byte de F0 a CB.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/zanac-publicado</id>
+    <title>Zanac, desmontado: la cuenta exacta de su dificultad</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac-disassembly/"/>
+    <published>2026-12-25T09:47:38+01:00</published>
+    <updated>2026-12-25T09:47:38+01:00</updated>
+    <summary type="text">El primer Zanac, de Compile y Pony Canyon, rehecho byte a byte. Las cifras que salen junto a ALC, arriba a la derecha, son la dificultad misma, y aquí está la cuenta entera: aporrear el botón la sube hasta 32 veces más que dejarlo apretado; destruir una base le quita un cuarto; dejar escapar una suma 16. Con las nueve rondas dibujadas enteras y lo que da cada caja, las catorce bases, 34 enemigos con su ruta, las ocho armas y el juego acabado solo con teclas. Y sus secretos: dos iconos seguidos en la ronda 2, uno de los cuales lleva a un pasadizo con un icono invisible, y de ahí a una ronda 0 con las ocho armas en fila y la fortaleza detrás; la cifra de los millares de tus puntos, que decide qué llevan las cajas; y la cápsula que se pierde por un salto dos bytes corto.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tanigawa-publicado</id>
     <title>Tanigawa Kouji no Shougi Shinan, desmontado: nueve partidas para ganarle siempre</title>
@@ -151,21 +167,5 @@
     <published>2026-12-24T23:49:29+01:00</published>
     <updated>2026-12-24T23:49:29+01:00</updated>
     <summary type="text">La versión para MSX de la recreativa de Sega, editada por Pony Canyon, rehecha byte a byte. Es una carrera por un túnel en un ordenador que no sabe ampliar ni desplazar la pantalla: el suelo está quieto y solo cambia de color, los postes se redibujan punto a punto, y toda la rejilla del espacio es un solo carácter. Y su secreto: si acabas la vuelta destruyendo la nave nodriza con menos de 60 aciertos, dice CRAZY! y te da un millón de puntos. Jugando bien, la misma vuelta vale unos cien mil.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/zaxxon-publicado</id>
-    <title>Zaxxon, desmontado: el suelo que no se mueve</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zaxxon-disassembly/"/>
-    <published>2026-12-24T23:42:41+01:00</published>
-    <updated>2026-12-24T23:42:41+01:00</updated>
-    <summary type="text">La versión japonesa de Zaxxon para MSX, reprogramada por Sega en 1985 y editada por Pony Canyon, rehecha byte a byte. Están las cuatro fortalezas enteras, de unos 2.000 puntos de largo. El secreto de la perspectiva es que nada se desplaza: son 22 tiras rectas, cada una pintada una fila más abajo y dos casillas más a la izquierda que la anterior, y en cada paso se vuelven a pintar todas. Y sus secretos: al robot se le mata de dos maneras, pero solo le cuenta el primero de tus cuatro disparos, y en la tercera fase un descuido rompe la punta de los tejados.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/warhead-publicado</id>
-    <title>War Head, desmontado: SHIFT y GRAPH, y no te toca nada</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarHead-disassembly/"/>
-    <published>2026-12-24T22:44:13+01:00</published>
-    <updated>2026-12-24T22:44:13+01:00</updated>
-    <summary type="text">El juego de naves de Pony para MSX, en disquete, firmado por Hirofumi Ino y Happy End, rehecho byte a byte. Con SHIFT y GRAPH apretadas a la vez, la nave es invencible. Si rompes los dos últimos aros con los dos disparos a la vez, el contador pasa de 1 a 999999 y hay que romper 255 más. Y el disquete no es lo que parece: su pantalla de carga es de otro juego, con (C)PONYCA escrito encima, y ni siquiera se ve porque le faltan los colores.</summary>
   </entry>
 </feed>
