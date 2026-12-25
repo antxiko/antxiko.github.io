@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 243 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 244 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T10:23:38+01:00</updated>
+  <updated>2026-12-25T10:57:02+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ultima1-publicado</id>
+    <title>Ultima I for MSX2, taken apart: the princess who cannot be rescued</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima1-disassembly/"/>
+    <published>2026-12-25T10:57:02+01:00</published>
+    <updated>2026-12-25T10:57:02+01:00</updated>
+    <summary type="text">The Japanese version of the first Ultima, rebuilt byte for byte: seven programs that hand over to one another. With the whole world drawn, its 84 places, the ten plans of towns and castles, the monsters, every rule with its sum, the 1,009 texts translated and the game finished, from power-up to the credits, with 10,096 keys. And what it hides: H, V and a colon, one after another, bring up the programmer's call sign; the most expensive spell doubles the last enemy's strength; one of the nine tunes is never heard; and in four of the eight castles the key always opens the wrong cell, because that program forgets to stir its luck.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/bttf2-disco-arreglado</id>
     <title>Back to the Future for MSX2: the split picture, mended</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T01:13:50+01:00</published>
     <updated>2026-12-25T01:13:50+01:00</updated>
     <summary type="text">It is not the 1985 cartridge: it is a Japanese text adventure on two disks, by Data West for Pony, that retells the film and lets you spoil it. Its 697 texts are translated, all 958 lines of BASIC explained, and every possible game has been followed: 312,799 situations, five endings and nowhere to get stuck. And its secrets: say no to Lorraine and you skip eight scenes and still win; one ending leaves you in the Village, where you are number 6; and a lock in an empty corner of the directory hangs file-by-file copies without a word.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/alpharoid-publicado</id>
-    <title>Alpha Roid, taken apart: six hidden key combinations</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AlphaRoid-disassembly/"/>
-    <published>2026-12-25T00:54:50+01:00</published>
-    <updated>2026-12-25T00:54:50+01:00</updated>
-    <summary type="text">Pony Canyon's robot game for the MSX, signed by Satoru Miki and Hiroyuki Fujiwara, rebuilt byte for byte. It is two games in one: a flight through eight rounds, and a hand-to-hand fight inside each base, to win one of ten items. The programmers' keys are still in there: CAPS and F3 make you invulnerable, others give lives, weapons or the next round. Pushing up as you start carries on from the last round reached, and nothing says so. And the stars in the sky are the program itself, read as if it were data.</summary>
   </entry>
 </feed>

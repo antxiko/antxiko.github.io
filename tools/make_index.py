@@ -5191,6 +5191,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ultima1",
+        grupo="pony-canyon",
+        titulo="Ultima I",
+        anio=1988,
+        repo="https://github.com/antxiko/Ultima1-disassembly",
+        web="https://antxiko.github.io/Ultima1-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; one disk",
+            es="Pony Canyon &middot; Origin Systems &middot; MSX2 &middot; un disquete",
+        ),
+        claim=dict(
+            en="The first Ultima, in Japanese: the whole world with its 84 places, every rule with its sum, the 1,009 texts translated and the game finished with 10,096 keys. Plus <b>a hidden message, a princess who cannot be rescued and a spell that helps the villain</b>.",
+            es="El primer Ultima, en japon&eacute;s: el mundo entero con sus 84 sitios, cada regla con su cuenta, los 1.009 textos traducidos y la partida acabada con 10.096 teclas. Y <b>un mensaje escondido, una princesa a la que no se puede rescatar y un hechizo que ayuda al malo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(307270, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(160138, i)} of code and {cif(147132, i)} of data "
+                          f"&middot; {cif(6540, i)} routines &middot; commented "
+                          f"to <b>46.3%</b>"),
+            es=lambda i: (f"{cif(307270, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(160138, i)} de c&oacute;digo y {cif(147132, i)} de datos "
+                          f"&middot; {cif(6540, i)} rutinas &middot; comentado "
+                          f"al <b>46,3 %</b>"),
+        ),
+        nota=dict(
+            en="1,239 town and castle screens, 503 dungeon views and the 49 sectors of space compared with the game running, 0 differ.",
+            es="1.239 pantallas de pueblos y castillos, 503 vistas de mazmorra y los 49 sectores del espacio comparados con el juego en marcha, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10306,6 +10338,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ultima1-publicado", clave="ultima1",
+         clase="nuevo", fecha="2026-12-25T10:57:02+01:00",
+         enlace="https://antxiko.github.io/Ultima1-disassembly/",
+         titulo=dict(en="Ultima I for MSX2, taken apart: the princess who cannot be rescued",
+                     es="Ultima I de MSX2, desmontado: la princesa a la que no se puede rescatar"),
+         resumen=dict(
+             en="The Japanese version of the first Ultima, rebuilt byte for byte: seven programs that hand over to one another. With the whole world drawn, its 84 places, the ten plans of towns and castles, the monsters, every rule with its sum, the 1,009 texts translated and the game finished, from power-up to the credits, with 10,096 keys. And what it hides: H, V and a colon, one after another, bring up the programmer's call sign; the most expensive spell doubles the last enemy's strength; one of the nine tunes is never heard; and in four of the eight castles the key always opens the wrong cell, because that program forgets to stir its luck.",
+             es="La versión japonesa del primer Ultima, rehecha byte a byte: siete programas que se van pasando el turno. Con el mundo entero dibujado, sus 84 sitios, los diez planos de pueblos y castillos, los monstruos, cada regla con su cuenta, los 1.009 textos traducidos y la partida acabada, de encender a los créditos, con 10.096 teclas. Y lo que esconde: H, V y dos puntos, seguidas, sacan el indicativo de quien lo programó; el hechizo más caro le dobla la fuerza al último enemigo; una de las nueve músicas no suena nunca; y en cuatro de los ocho castillos la llave abre siempre la celda equivocada, porque ese programa se olvida de barajar la suerte.")),
     dict(id="bttf2-disco-arreglado", clave="bttf2",
          clase="actualiza", fecha="2026-12-25T10:23:38+01:00",
          enlace="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/",
