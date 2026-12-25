@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 229 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 230 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T02:02:22+01:00</updated>
+  <updated>2026-12-25T02:20:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/cityfight-publicado</id>
+    <title>City Fight, desmontado: el fuego que nunca cae donde debe</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CityFight-disassembly/"/>
+    <published>2026-12-25T02:20:38+01:00</published>
+    <updated>2026-12-25T02:20:38+01:00</updated>
+    <summary type="text">Un juego de guerra japonés para MSX2, de Pony con licencia de TSR y programado por Yasunori Tanioka, rehecho byte a byte. Están explicadas sus 1.114 líneas de BASIC, traducidos sus 168 textos y dibujados enteros sus ocho mapas, ganados en el nivel más alto. Y sus secretos: cuando varios pelotones disparan juntos, el tiro va al número del recuadro que buscaste, no al enemigo; los golpes al aire en el cuerpo a cuerpo se acumulan hasta que nadie los para; y si dices que sí a disparar sin munición, el juego pide un número del 1 al 0 y no hay salida.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/kendo-publicado</id>
     <title>Champion Kendo, desmontado: el combate a oscuras</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T19:06:57+01:00</published>
     <updated>2026-12-24T19:06:57+01:00</updated>
     <summary type="text">El extraño billar de Compile para Pony Canyon en MSX, 32 KB rehechos byte a byte y comentados al 55,3 %. Están las 32 mesas, cada una dibujada y jugada, y la física exacta de las bolas. Y sus secretos: SELECT y T dan bolas sin fin, SELECT y N pasan de mesa, seis colocaciones están en el cartucho pero en ninguna mesa, y el autor firma cinco veces, una de ellas en un dibujo hecho con arrobas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/ghostbusters-publicado</id>
-    <title>Ghostbusters, desmontado: cómo hacerte tu número de cuenta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ghostbusters-disassembly/"/>
-    <published>2026-12-24T19:01:14+01:00</published>
-    <updated>2026-12-24T19:01:14+01:00</updated>
-    <summary type="text">El juego de Activision en el cartucho de Pony Canyon para MSX, 32 KB rehechos byte a byte y comentados al 48,3 %. Está la ciudad entera, y los tres finales, jugados con las teclas. Y sus secretos: la cuenta exacta que hay detrás del número de cuenta, con la que se puede empezar con 999.900 dólares; una combinación de flechas que falla por un solo byte; y un mensaje sobre el coche lleno que el juego no enseña nunca.</summary>
   </entry>
 </feed>

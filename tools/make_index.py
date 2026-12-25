@@ -4743,6 +4743,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cityfight",
+        grupo="pony-canyon",
+        titulo="City Fight",
+        anio=1986,
+        repo="https://github.com/antxiko/CityFight-disassembly",
+        web="https://antxiko.github.io/CityFight-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; TSR &middot; MSX2 &middot; disk",
+            es="Pony Canyon &middot; TSR &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="A turn-based war game: the eight maps whole, the rules with their numbers and how to win at level 9. Plus <b>joint fire that always lands on the wrong square and a commander worth more dead than far away</b>.",
+            es="Un juego de guerra por turnos: los ocho mapas enteros, las reglas con sus n&uacute;meros y c&oacute;mo se gana en el nivel 9. Y <b>un fuego conjunto que cae siempre donde no es y un comandante que vale m&aacute;s muerto que lejos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(287, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(253, i)} of code and {cif(34, i)} of data "
+                          f"&middot; {cif(12, i)} routines &middot; commented "
+                          f"to <b>52.1%</b> &middot; plus 1,114 lines of BASIC"),
+            es=lambda i: (f"{cif(287, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(253, i)} de c&oacute;digo y {cif(34, i)} de datos "
+                          f"&middot; {cif(12, i)} rutinas &middot; comentado "
+                          f"al <b>52,1 %</b> &middot; y 1.114 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="All eight maps won in real combat at level 9, with the keys alone; and 10,890 screens painted from the disk, 0 pixels of difference.",
+            es="Los ocho mapas ganados en combate real y en el nivel 9, solo con las teclas; y 10.890 pantallas pintadas desde el disquete, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9858,6 +9890,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cityfight-publicado", clave="cityfight",
+         clase="nuevo", fecha="2026-12-25T02:20:38+01:00",
+         enlace="https://antxiko.github.io/CityFight-disassembly/",
+         titulo=dict(en="City Fight, taken apart: the fire that never lands where it should",
+                     es="City Fight, desmontado: el fuego que nunca cae donde debe"),
+         resumen=dict(
+             en="A Japanese war game for the MSX2, by Pony with TSR's licence and programmed by Yasunori Tanioka, rebuilt byte for byte. Its 1,114 lines of BASIC are explained, its 168 texts translated and its eight maps drawn whole and won at the top level. And its secrets: when several squads fire together the shot goes to the number of the box you searched, not to the enemy; misses in close combat pile up until they are unstoppable; and if you agree to fire with no ammunition the game asks for a number from 1 to 0 and there is no way out.",
+             es="Un juego de guerra japonés para MSX2, de Pony con licencia de TSR y programado por Yasunori Tanioka, rehecho byte a byte. Están explicadas sus 1.114 líneas de BASIC, traducidos sus 168 textos y dibujados enteros sus ocho mapas, ganados en el nivel más alto. Y sus secretos: cuando varios pelotones disparan juntos, el tiro va al número del recuadro que buscaste, no al enemigo; los golpes al aire en el cuerpo a cuerpo se acumulan hasta que nadie los para; y si dices que sí a disparar sin munición, el juego pide un número del 1 al 0 y no hay salida.")),
     dict(id="kendo-publicado", clave="kendo",
          clase="nuevo", fecha="2026-12-25T02:02:22+01:00",
          enlace="https://antxiko.github.io/ChampionKendo-disassembly/",
