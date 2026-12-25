@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 226 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 227 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T00:54:50+01:00</updated>
+  <updated>2026-12-25T01:13:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/bttf2-publicado</id>
+    <title>Back to the Future para MSX2, desmontado: la aventura, entera y traducida</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/"/>
+    <published>2026-12-25T01:13:50+01:00</published>
+    <updated>2026-12-25T01:13:50+01:00</updated>
+    <summary type="text">No es el cartucho de 1985: es una aventura de texto japonesa en dos disquetes, de Data West para Pony, que cuenta la película y te deja estropearla. Están traducidos sus 697 textos, explicadas sus 958 líneas de BASIC, y recorridas todas las partidas posibles: 312.799 situaciones, cinco finales y ningún sitio donde quedarse atascado. Y sus secretos: si le dices que no a Lorraine te saltas ocho escenas y ganas igual; un final te deja en la Villa, donde eres el número 6; y un candado en un rincón vacío del directorio cuelga las copias hechas fichero a fichero, sin decir nada.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/alpharoid-publicado</id>
     <title>Alpha Roid, desmontado: seis combinaciones de teclas escondidas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T18:07:02+01:00</published>
     <updated>2026-12-24T18:07:02+01:00</updated>
     <summary type="text">La Fórmula 1 de Sega en MSX, editada por Pony Canyon, 32 KB rehechos byte a byte y comentados al 51,3 %. Están los once circuitos, curva a curva, y las diez carreras corridas con las teclas. Y sus secretos: si igualas un récord a la décima, sin mejorarlo, la siguiente carrera es un circuito escondido; entre los números del motor hay doce bytes sin usar que dicen ASAI.TOSHINO; a 150 km/h el coche avanza más que a 200, y a 300 lo mismo que a 201.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dizzyballoon-publicado</id>
-    <title>Dizzy Balloon, desmontado: la hoja de los puntos miente</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DizzyBalloon-disassembly/"/>
-    <published>2026-12-24T17:12:44+01:00</published>
-    <updated>2026-12-24T17:12:44+01:00</updated>
-    <summary type="text">La cinta de Pony para MSX, 25.806 bytes rehechos byte a byte, con el código máquina comentado al 51,3 % y sus 292 líneas de BASIC una a una. Están los 25 primeros niveles, jugados. Y sus secretos: la hoja de ayuda promete 200 puntos por el Gyolon y por la Fireball, y dan 50; la bola de fuego lleva dentro un bicho con cuernos que solo se ve al acabar la partida; y la cinta que las colecciones dan por japonesa empieza con una presentación de Philips, con el título mal escrito.</summary>
   </entry>
 </feed>

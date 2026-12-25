@@ -4647,6 +4647,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bttf2",
+        grupo="pony-canyon",
+        titulo="Back to the Future (MSX2)",
+        anio=1986,
+        repo="https://github.com/antxiko/BackToTheFutureMSX2-disassembly",
+        web="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Data West &middot; MSX2 &middot; two disks",
+            es="Pony Canyon &middot; Data West &middot; MSX2 &middot; dos disquetes",
+        ),
+        claim=dict(
+            en="The film as a text adventure, whole and translated from Japanese, with the solution and the five endings. Plus <b>a shortcut that skips eight scenes and an ending that is not in the film</b>.",
+            es="La pel&iacute;cula en una aventura de texto, entera y traducida del japon&eacute;s, con la soluci&oacute;n y los cinco finales. Y <b>un atajo que se salta ocho escenas y un final que no es de la pel&iacute;cula</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(334, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(296, i)} of code and {cif(38, i)} of data "
+                          f"&middot; {cif(11, i)} routines &middot; commented "
+                          f"to <b>52.1%</b> &middot; plus 958 lines of BASIC"),
+            es=lambda i: (f"{cif(334, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(296, i)} de c&oacute;digo y {cif(38, i)} de datos "
+                          f"&middot; {cif(11, i)} rutinas &middot; comentado "
+                          f"al <b>52,1 %</b> &middot; y 958 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Every possible game followed, 312,799 different situations; and 7,771 screens painted from the disks, 0 pixels of difference. It is not the 1985 cartridge.",
+            es="Todas las partidas posibles recorridas, 312.799 situaciones distintas; y 7.771 pantallas pintadas desde los disquetes, 0 puntos distintos. No es el cartucho de 1985.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -9762,6 +9794,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bttf2-publicado", clave="bttf2",
+         clase="nuevo", fecha="2026-12-25T01:13:50+01:00",
+         enlace="https://antxiko.github.io/BackToTheFutureMSX2-disassembly/",
+         titulo=dict(en="Back to the Future for the MSX2, taken apart: the adventure, whole and translated",
+                     es="Back to the Future para MSX2, desmontado: la aventura, entera y traducida"),
+         resumen=dict(
+             en="It is not the 1985 cartridge: it is a Japanese text adventure on two disks, by Data West for Pony, that retells the film and lets you spoil it. Its 697 texts are translated, all 958 lines of BASIC explained, and every possible game has been followed: 312,799 situations, five endings and nowhere to get stuck. And its secrets: say no to Lorraine and you skip eight scenes and still win; one ending leaves you in the Village, where you are number 6; and a lock in an empty corner of the directory hangs file-by-file copies without a word.",
+             es="No es el cartucho de 1985: es una aventura de texto japonesa en dos disquetes, de Data West para Pony, que cuenta la película y te deja estropearla. Están traducidos sus 697 textos, explicadas sus 958 líneas de BASIC, y recorridas todas las partidas posibles: 312.799 situaciones, cinco finales y ningún sitio donde quedarse atascado. Y sus secretos: si le dices que no a Lorraine te saltas ocho escenas y ganas igual; un final te deja en la Villa, donde eres el número 6; y un candado en un rincón vacío del directorio cuelga las copias hechas fichero a fichero, sin decir nada.")),
     dict(id="alpharoid-publicado", clave="alpharoid",
          clase="nuevo", fecha="2026-12-25T00:54:50+01:00",
          enlace="https://antxiko.github.io/AlphaRoid-disassembly/",
