@@ -4903,6 +4903,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gulkave",
+        grupo="pony-canyon",
+        titulo="Gulkave",
+        anio=1986,
+        repo="https://github.com/antxiko/Gulkave-disassembly",
+        web="https://antxiko.github.io/Gulkave-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Sega &middot; Compile &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; Sega &middot; Compile &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A side-scrolling shooter: the 46 enemies with their paths, the 32 acts, the eight fortresses and both endings. Plus <b>a telling-off for ROM copiers, a life hidden in your score and 494 bytes of Zanac left inside</b>.",
+            es="Naves de lado: los 46 enemigos con su ruta, las 32 fases, los ocho fuertes y los dos finales. Y <b>una bronca a los que copian ROM, una vida escondida en tus puntos y 494 bytes de Zanac que quedaron dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16284, i)} of code and {cif(16484, i)} of data "
+                          f"&middot; {cif(802, i)} routines &middot; commented "
+                          f"to <b>54.4%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16284, i)} de c&oacute;digo y {cif(16484, i)} de datos "
+                          f"&middot; {cif(802, i)} rutinas &middot; comentado "
+                          f"al <b>54,4 %</b>"),
+        ),
+        nota=dict(
+            en="Finished on easy and on hard with the keys alone; 10,468 frames painted from the ROM, 0 pixels of difference.",
+            es="Acabado en f&aacute;cil y en dif&iacute;cil solo con teclas; 10.468 cuadros pintados desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10018,6 +10050,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gulkave-publicado", clave="gulkave",
+         clase="nuevo", fecha="2026-12-25T05:30:07+01:00",
+         enlace="https://antxiko.github.io/Gulkave-disassembly/",
+         titulo=dict(en="Gulkave, taken apart: \"don't copy this, you idiot\"",
+                     es="Gulkave, desmontado: «no copies, imbécil»"),
+         resumen=dict(
+             en="The MSX version of Compile's shooter for Sega, rebuilt byte for byte. All 46 enemies are shown on their own with their paths, along with the 32 acts, the eight fortresses and both endings, reached with the keys alone. And its secrets: right behind the cartridge header the programmer left a message in Japanese scolding whoever copies the ROM, which the game never shows; an unopened box becomes an extra life if your weapon matches a digit of your score; the hard ending signs in cipher; and near the end there are 494 bytes of Zanac.",
+             es="La versión para MSX del juego de naves que Compile hizo para Sega, rehecha byte a byte. Están los 46 enemigos, cada uno solo y con su ruta, las 32 fases, los ocho fuertes y los dos finales, alcanzados solo con teclas. Y sus secretos: justo detrás de la cabecera del cartucho el programador dejó un mensaje en japonés que abronca a quien copie la ROM, y que el juego nunca enseña; una caja sin abrir se convierte en una vida si tu arma coincide con una cifra de tus puntos; el final difícil firma en clave; y casi al final hay 494 bytes de Zanac.")),
     dict(id="golgo13-publicado", clave="golgo13",
          clase="nuevo", fecha="2026-12-25T04:24:38+01:00",
          enlace="https://antxiko.github.io/Golgo13-disassembly/",
