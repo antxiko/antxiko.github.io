@@ -5863,6 +5863,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="atrain",
+        grupo="pony-canyon",
+        titulo="Take the A Train",
+        anio=1989,
+        repo="https://github.com/antxiko/TakeTheATrain-disassembly",
+        web="https://antxiko.github.io/TakeTheATrain-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Artdink &middot; MSX2 &middot; 128 KB cartridge with battery RAM",
+            es="Pony Canyon &middot; Artdink &middot; MSX2 &middot; cartucho de 128 KB con RAM y pila",
+        ),
+        claim=dict(
+            en="One year to lay the track for the president's train. The whole map, the exact formulas behind the money and the towns, and the game won in 51 days, step by step. Plus <b>the way through, hidden under trees that are not there, and the key that stops the game and leaves you in BASIC</b>.",
+            es="Un a&ntilde;o para tender la v&iacute;a del tren del presidente. El mapa entero, las f&oacute;rmulas exactas del dinero y de los pueblos, y la partida ganada en 51 d&iacute;as, paso a paso. Y <b>el camino, escondido bajo unos &aacute;rboles que no est&aacute;n, y la tecla que para el juego y te deja en BASIC</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17761, i)} of code and {cif(113311, i)} of data "
+                          f"&middot; {cif(984, i)} routines &middot; commented "
+                          f"to <b>50.2%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17761, i)} de c&oacute;digo y {cif(113311, i)} de datos "
+                          f"&middot; {cif(984, i)} rutinas &middot; comentado "
+                          f"al <b>50,2 %</b>"),
+        ),
+        nota=dict(
+            en="Won with the keys alone, by a program of ours; the 249 rows of map you can see compared, 0 dots differ.",
+            es="Ganado solo con las teclas, por un programa nuestro; las 249 filas de mapa que se ven, comparadas: 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -11010,6 +11042,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="atrain-publicado", clave="atrain",
+         clase="nuevo", fecha="2026-12-25T22:50:37+01:00",
+         enlace="https://antxiko.github.io/TakeTheATrain-disassembly/",
+         titulo=dict(en="Take the A Train for MSX2, taken apart: the way through is hidden",
+                     es="Take the A Train de MSX2, desmontado: el camino está escondido"),
+         resumen=dict(
+             en="Artdink's railway game for MSX2, rebuilt byte for byte. You have 365 days to lay a line across the whole country and send the president's train along it before the money runs out. Here is the map, whole; the exact formulas for what a train earns, what a day costs and how a town grows; and the game won in 51 days with the keys alone. And its great secret: ten squares are painted as forest but are not forest, and without going through them there is no way from one end to the other. Half the game is written in BASIC, and pressing CTRL and P leaves you inside it.",
+             es="El juego de trenes de Artdink para MSX2, rehecho byte a byte. Tienes 365 días para tender una vía de punta a punta del país y que pase por ella el tren del presidente antes de quedarte sin dinero. Aquí está el mapa, entero; las fórmulas exactas de lo que gana un tren, lo que cuesta un día y cómo crece un pueblo; y la partida ganada en 51 días solo con las teclas. Y su gran secreto: diez casillas están pintadas de bosque y no son bosque, y sin pasar por ellas no hay camino de un extremo al otro. Medio juego está escrito en BASIC, y pulsando CTRL y P te quedas dentro.")),
     dict(id="judo-publicado", clave="judo",
          clase="nuevo", fecha="2026-12-25T22:29:52+01:00",
          enlace="https://antxiko.github.io/NekketsuJudo-disassembly/",

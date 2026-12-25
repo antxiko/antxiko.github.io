@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 265 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 266 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T22:29:52+01:00</updated>
+  <updated>2026-12-25T22:50:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/atrain-publicado</id>
+    <title>Take the A Train for MSX2, taken apart: the way through is hidden</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TakeTheATrain-disassembly/"/>
+    <published>2026-12-25T22:50:37+01:00</published>
+    <updated>2026-12-25T22:50:37+01:00</updated>
+    <summary type="text">Artdink's railway game for MSX2, rebuilt byte for byte. You have 365 days to lay a line across the whole country and send the president's train along it before the money runs out. Here is the map, whole; the exact formulas for what a train earns, what a day costs and how a town grows; and the game won in 51 days with the keys alone. And its great secret: ten squares are painted as forest but are not forest, and without going through them there is no way from one end to the other. Half the game is written in BASIC, and pressing CTRL and P leaves you inside it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/judo-publicado</id>
     <title>Nekketsu Judo for MSX2, taken apart: the name that makes you a champion</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T12:09:26+01:00</published>
     <updated>2026-12-25T12:09:26+01:00</updated>
     <summary type="text">The MSX2 version of Sega's shooter, published by Pony Canyon, rebuilt byte for byte. The 31 zones are drawn whole, with where the door behind each base leads and the shortest way to every boss, along with the shops, what each item does, the enemies' paths and the ending. And its secrets: with the shield you can break the bases by ramming them, and it costs nothing, so a whole zone falls in 11 seconds; the blue bottle, at 8,000, does nothing because one instruction is missing; the red ones and the automatic fire survive even the end of the game; the seven-way shot fires six; and there is a finished 100-ton bomb that no shop sells.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/dawnpatrol-publicado</id>
-    <title>Dawn Patrol, taken apart: the mission that cannot be done</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DawnPatrol-disassembly/"/>
-    <published>2026-12-25T11:38:58+01:00</published>
-    <updated>2026-12-25T11:38:58+01:00</updated>
-    <summary type="text">The Japanese edition of The ByteBusters' submarine simulator, published by Pony Canyon, rebuilt byte for byte. One of its eight missions, picking up a man at an exact time and bringing him back, cannot be done: he comes aboard and two seconds later you have failed for being late. With the whole Mediterranean drawn, the routes of the 24 ships, when they see you and when they do not, the eight ways to lose and a game of 260 missions played with the keys alone. And its secrets: under water everything runs up to five times faster, past 99 missions the counter writes a colon, the pressure warning can come out with bytes of the computer's own system, and the cartridge fixes two bugs of the European tapes.</summary>
   </entry>
 </feed>

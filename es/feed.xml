@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 265 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 266 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T22:29:52+01:00</updated>
+  <updated>2026-12-25T22:50:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/atrain-publicado</id>
+    <title>Take the A Train de MSX2, desmontado: el camino está escondido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TakeTheATrain-disassembly/"/>
+    <published>2026-12-25T22:50:37+01:00</published>
+    <updated>2026-12-25T22:50:37+01:00</updated>
+    <summary type="text">El juego de trenes de Artdink para MSX2, rehecho byte a byte. Tienes 365 días para tender una vía de punta a punta del país y que pase por ella el tren del presidente antes de quedarte sin dinero. Aquí está el mapa, entero; las fórmulas exactas de lo que gana un tren, lo que cuesta un día y cómo crece un pueblo; y la partida ganada en 51 días solo con las teclas. Y su gran secreto: diez casillas están pintadas de bosque y no son bosque, y sin pasar por ellas no hay camino de un extremo al otro. Medio juego está escrito en BASIC, y pulsando CTRL y P te quedas dentro.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/judo-publicado</id>
     <title>Nekketsu Judo de MSX2, desmontado: el nombre que te hace campeón</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T12:09:26+01:00</published>
     <updated>2026-12-25T12:09:26+01:00</updated>
     <summary type="text">La versión para MSX2 del juego de naves de Sega, editada por Pony Canyon, rehecha byte a byte. Están dibujadas enteras las 31 zonas, con a dónde lleva la puerta que hay detrás de cada base y el camino más corto hasta cada jefe, además de las tiendas, lo que hace cada artículo, las rutas de los enemigos y el final. Y sus secretos: con el escudo puedes romper las bases a embestidas, y no cuesta nada, así que una zona entera cae en 11 segundos; la botella azul, de 8.000, no hace nada porque le falta una instrucción; las rojas y el disparo automático sobreviven hasta al fin de la partida; el disparo séptuple tira seis; y hay una bomba de 100 toneladas acabada que ninguna tienda vende.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dawnpatrol-publicado</id>
-    <title>Dawn Patrol, desmontado: el encargo que no se puede cumplir</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DawnPatrol-disassembly/"/>
-    <published>2026-12-25T11:38:58+01:00</published>
-    <updated>2026-12-25T11:38:58+01:00</updated>
-    <summary type="text">La edición japonesa del simulador de submarino de The ByteBusters, editada por Pony Canyon, rehecha byte a byte. Uno de sus ocho encargos, recoger a un hombre a una hora exacta y traerlo, no se puede cumplir: sube a bordo y dos segundos después has fallado por llegar tarde. Con el Mediterráneo entero dibujado, las rutas de los 24 barcos, cuándo te ven y cuándo no, las ocho maneras de perder y una partida de 260 encargos jugada solo con teclas. Y sus secretos: bajo el agua todo va hasta cinco veces más deprisa, al pasar de 99 misiones el marcador escribe dos puntos, el aviso de presión puede salir con bytes del sistema del ordenador, y el cartucho arregla dos fallos de las cintas europeas.</summary>
   </entry>
 </feed>
