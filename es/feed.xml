@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 235 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 236 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T05:30:07+01:00</updated>
+  <updated>2026-12-25T06:01:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/picot-publicado</id>
+    <title>Come On! Picot, desmontado: aprieta S y V, y las llaves son tuyas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComeOnPicot-disassembly/"/>
+    <published>2026-12-25T06:01:56+01:00</published>
+    <updated>2026-12-25T06:01:56+01:00</updated>
+    <summary type="text">El juego de la torre de Pony Canyon, rehecho byte a byte. Está dibujada la torre entera, 160 salas con cada enemigo en su sitio y cada cosa señalada, y está jugado hasta el final solo con teclas. Y sus secretos: S y V a la vez dan las ocho llaves; E y F, fuerza y una vida por vuelta; la última caja, la que lleva a Marie dentro, está pintada igual que la pared; y en el final, el bicho redondo que te ha acompañado todo el camino resulta ser otra persona.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/gulkave-publicado</id>
     <title>Gulkave, desmontado: «no copies, imbécil»</title>
@@ -159,13 +167,5 @@
     <published>2026-12-24T21:10:41+01:00</published>
     <updated>2026-12-24T21:10:41+01:00</updated>
     <summary type="text">El otro juego de Jackie Chan de Pony para MSX, 16 KB rehechos byte a byte y comentados al 51,0 %. Están las 16 escenas, dibujadas y jugadas. Y un hallazgo: cinco trozos del texto que escribió el autor, uno de 18 líneas, que ensamblado da exactamente los 47 bytes del programa. Gracias a él sabemos cómo llamaba el autor a la energía, a la posición del jugador o a la rutina que pinta una escena. Y sus secretos: la O y la T juntas pasan de escena, un bulto roto en el aire puede esconder 10.000 puntos, y un puñetazo en el borde de la pantalla para a todos los enemigos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/finaljustice-rom-original</id>
-    <title>Final Justice, ahora sobre la ROM original</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FinalJustice-disassembly/"/>
-    <published>2026-12-24T20:53:03+01:00</published>
-    <updated>2026-12-24T20:53:03+01:00</updated>
-    <summary type="text">El volcado que se suele dar por bueno tenía tres bytes cambiados para quitar una trampa contra copias. El desensamblado se hace ahora sobre el original, el marcado [a], con la trampa comentada como código. Esas dos instrucciones de más al arrancar cambian la suerte del juego, así que las 99 rondas están jugadas otra vez de principio a fin: 3.461.870 puntos, 490.091 cuadros comparados, 0 puntos distintos.</summary>
   </entry>
 </feed>

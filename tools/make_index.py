@@ -4935,6 +4935,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="picot",
+        grupo="pony-canyon",
+        titulo="Come On! Picot",
+        anio=1986,
+        repo="https://github.com/antxiko/ComeOnPicot-disassembly",
+        web="https://antxiko.github.io/ComeOnPicot-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX &middot; 32 KB cartridge",
+            es="Pony Canyon &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A boy and a round creature that has to be called: the 160 rooms of the tower drawn whole, where everything is, the fifteen enemies and the ending. Plus <b>two pairs of keys that give the eight keys or endless strength, and an invisible box</b>.",
+            es="Un ni&ntilde;o y un bicho redondo al que hay que llamar: las 160 salas de la torre dibujadas enteras, d&oacute;nde est&aacute; cada cosa, los quince enemigos y el final. Y <b>dos parejas de teclas que dan las ocho llaves o fuerza sin fin, y una caja invisible</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(15329, i)} of code and {cif(17439, i)} of data "
+                          f"&middot; {cif(732, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(15329, i)} de c&oacute;digo y {cif(17439, i)} de datos "
+                          f"&middot; {cif(732, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone; all 160 rooms painted from the ROM, 0 pixels of difference.",
+            es="Acabado solo con teclas; las 160 salas pintadas desde la ROM, 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10050,6 +10082,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="picot-publicado", clave="picot",
+         clase="nuevo", fecha="2026-12-25T06:01:56+01:00",
+         enlace="https://antxiko.github.io/ComeOnPicot-disassembly/",
+         titulo=dict(en="Come On! Picot, taken apart: press S and V, and all the keys are yours",
+                     es="Come On! Picot, desmontado: aprieta S y V, y las llaves son tuyas"),
+         resumen=dict(
+             en="Pony Canyon's tower game, rebuilt byte for byte. The whole tower is drawn, 160 rooms with every enemy in its place and every item marked, and it is played through to the ending with the keys alone. And its secrets: S and V pressed together give all eight keys; E and F, strength and a life every turn; the last box, the one with Marie inside, is drawn exactly like the wall; and in the ending the round creature that has been with you all along turns out to be somebody else.",
+             es="El juego de la torre de Pony Canyon, rehecho byte a byte. Está dibujada la torre entera, 160 salas con cada enemigo en su sitio y cada cosa señalada, y está jugado hasta el final solo con teclas. Y sus secretos: S y V a la vez dan las ocho llaves; E y F, fuerza y una vida por vuelta; la última caja, la que lleva a Marie dentro, está pintada igual que la pared; y en el final, el bicho redondo que te ha acompañado todo el camino resulta ser otra persona.")),
     dict(id="gulkave-publicado", clave="gulkave",
          clase="nuevo", fecha="2026-12-25T05:30:07+01:00",
          enlace="https://antxiko.github.io/Gulkave-disassembly/",
