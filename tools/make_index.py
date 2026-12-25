@@ -5799,6 +5799,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="starvirgin",
+        grupo="pony-canyon",
+        titulo="Star Virgin",
+        anio=1988,
+        repo="https://github.com/antxiko/StarVirgin-disassembly",
+        web="https://antxiko.github.io/StarVirgin-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="A heroine, a town full of talkers and a colonel with four robots. The whole maps with every room and what each person gives, where to hit each robot, passwords to start at any stage and the game finished. Plus <b>the fifth kick, which leaves you as you began, and a sword stroke that loses its legs</b>.",
+            es="Una hero&iacute;na, una ciudad llena de charlatanes y un coronel con cuatro robots. Los mapas enteros con todas las salas y lo que da cada persona, d&oacute;nde se le da a cada robot, claves para empezar en cualquier fase y la partida acabada. Y <b>la quinta patada, que te deja como al principio, y un tajo que pierde las piernas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(25238, i)} of code and {cif(105834, i)} of data "
+                          f"&middot; {cif(1160, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(25238, i)} de c&oacute;digo y {cif(105834, i)} de datos "
+                          f"&middot; {cif(1160, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="Finished with the keys alone in 21 minutes 51 seconds, by a program of ours; 2.6 million dots of map compared, 0 differ.",
+            es="Acabado solo con las teclas en 21 minutos y 51 segundos, por un programa nuestro; 2,6 millones de puntos de mapa comparados, 0 distintos.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10946,6 +10978,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="starvirgin-publicado", clave="starvirgin",
+         clase="nuevo", fecha="2026-12-25T21:42:48+01:00",
+         enlace="https://antxiko.github.io/StarVirgin-disassembly/",
+         titulo=dict(en="Star Virgin for MSX2, taken apart: the fifth kick is worth one",
+                     es="Star Virgin de MSX2, desmontado: la quinta patada vale uno"),
+         resumen=dict(
+             en="The 1988 MSX2 action game, rebuilt byte for byte. A heroine walks through a town, a village, a jungle and a secret laboratory, talking to everyone to find out where the robot is. Here are the whole maps, with every room and what each person gives; where to hit each robot, which some of the neighbours tell you; the texts translated from Japanese; a password for each stage; and the game finished with the keys alone in under 22 minutes. And its bugs: there are five kick capsules but the table only has five values, counting zero, so the fifth leaves you as you began; and when she swings the sword to the left, her legs are missing.",
+             es="El juego de acción para MSX2 de 1988, rehecho byte a byte. Una heroína recorre una ciudad, una aldea, una selva y un laboratorio secreto, hablando con todos para saber dónde está el robot. Aquí están los mapas enteros, con todas las salas y lo que da cada persona; dónde se le da a cada robot, que algunos vecinos te lo cuentan; los textos traducidos del japonés; una clave para cada fase; y la partida acabada solo con las teclas en menos de 22 minutos. Y sus fallos: hay cinco cápsulas de patada, pero la tabla solo tiene cinco valores contando el cero, así que la quinta te deja como al principio; y cuando da un tajo hacia la izquierda, le faltan las piernas.")),
     dict(id="kujakuou-publicado", clave="kujakuou",
          clase="nuevo", fecha="2026-12-25T21:28:32+01:00",
          enlace="https://antxiko.github.io/KujakuOu-disassembly/",

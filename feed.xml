@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 263 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 264 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T21:28:32+01:00</updated>
+  <updated>2026-12-25T21:42:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/starvirgin-publicado</id>
+    <title>Star Virgin for MSX2, taken apart: the fifth kick is worth one</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarVirgin-disassembly/"/>
+    <published>2026-12-25T21:42:48+01:00</published>
+    <updated>2026-12-25T21:42:48+01:00</updated>
+    <summary type="text">The 1988 MSX2 action game, rebuilt byte for byte. A heroine walks through a town, a village, a jungle and a secret laboratory, talking to everyone to find out where the robot is. Here are the whole maps, with every room and what each person gives; where to hit each robot, which some of the neighbours tell you; the texts translated from Japanese; a password for each stage; and the game finished with the keys alone in under 22 minutes. And its bugs: there are five kick capsules but the table only has five values, counting zero, so the fifth leaves you as you began; and when she swings the sword to the left, her legs are missing.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/kujakuou-publicado</id>
     <title>Kujaku Ou for MSX2, taken apart: the author was hiding in a billboard</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T11:06:12+01:00</published>
     <updated>2026-12-25T11:06:12+01:00</updated>
     <summary type="text">Artdink's railway puzzle for the MSX2, published by Pony Canyon, rebuilt byte for byte. The balls roll by themselves and you only move the points: here are the 31 maps, each one being solved, with the key presses turn by turn. With the twelve tunes, written as text in a little language of their own. And its secrets: on the title, pressing left instead of the space bar opens a list with all the tunes, and there is no way out but the power switch; to time you, the game sets your computer's clock to zero; and after a win the next map comes out with a colour that is not its own.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ultima1-publicado</id>
-    <title>Ultima I for MSX2, taken apart: the princess who cannot be rescued</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima1-disassembly/"/>
-    <published>2026-12-25T10:57:02+01:00</published>
-    <updated>2026-12-25T10:57:02+01:00</updated>
-    <summary type="text">The Japanese version of the first Ultima, rebuilt byte for byte: seven programs that hand over to one another. With the whole world drawn, its 84 places, the ten plans of towns and castles, the monsters, every rule with its sum, the 1,009 texts translated and the game finished, from power-up to the credits, with 10,096 keys. And what it hides: H, V and a colon, one after another, bring up the programmer's call sign; the most expensive spell doubles the last enemy's strength; one of the nine tunes is never heard; and in four of the eight castles the key always opens the wrong cell, because that program forgets to stir its luck.</summary>
   </entry>
 </feed>
