@@ -5671,6 +5671,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kempelen",
+        grupo="pony-canyon",
+        titulo="Kempelen Chess",
+        anio=1988,
+        repo="https://github.com/antxiko/KempelenChess-disassembly",
+        web="https://antxiko.github.io/KempelenChess-disassembly/",
+        meta=dict(
+            en="Pony Canyon &middot; Andromeda Software &middot; MSX2 &middot; 128 KB cartridge",
+            es="Pony Canyon &middot; Andromeda Software &middot; MSX2 &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Chess with three armies: wooden pieces, tanks and planes, or knights against monsters. How it thinks, what each level really changes and a game won against each of the seven. Plus <b>a hidden sound test, a level that would think for fifteen hours and a bug that makes it forget its best move</b>.",
+            es="Un ajedrez con tres ej&eacute;rcitos: las piezas de siempre, tanques y aviones, o caballeros contra monstruos. C&oacute;mo piensa, qu&eacute; cambia de verdad en cada nivel y una partida ganada a cada uno de los siete. Y <b>una prueba de sonido escondida, un nivel que pensar&iacute;a quince horas y un fallo que le hace olvidar su mejor jugada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(19256, i)} of code and {cif(111816, i)} of data "
+                          f"&middot; {cif(1174, i)} routines &middot; commented "
+                          f"to <b>56.8%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(19256, i)} de c&oacute;digo y {cif(111816, i)} de datos "
+                          f"&middot; {cif(1174, i)} rutinas &middot; comentado "
+                          f"al <b>56,8 %</b>"),
+        ),
+        nota=dict(
+            en="Beaten on its seven levels with the keys alone; the moves were chosen by a program of ours. 44 screens compared, 0 differ.",
+            es="Ganado en sus siete niveles solo con las teclas; las jugadas las eligi&oacute; un programa nuestro. 44 pantallas comparadas, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="malaya",
         grupo="pony-canyon",
         titulo="Malaya no Hihou",
@@ -10818,6 +10850,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kempelen-publicado", clave="kempelen",
+         clase="nuevo", fecha="2026-12-25T19:57:46+01:00",
+         enlace="https://antxiko.github.io/KempelenChess-disassembly/",
+         titulo=dict(en="Kempelen Chess, taken apart: tanks, monsters and a forgotten move",
+                     es="Kempelen Chess, desmontado: tanques, monstruos y una jugada olvidada"),
+         resumen=dict(
+             en="The 1988 MSX2 chess cartridge, rebuilt byte for byte. You can play with ordinary pieces, with tanks and planes, or with knights against monsters. Here is how it thinks, what each piece is worth to it and what the levels really change: only the time. We beat all seven; the hardest one took seven and a half hours of MSX. And its secrets: a sound test that opens by holding UP on the title, three levels the menu will not let you choose, one of them of fifteen hours a move, and a bug that sometimes makes it forget its best move and give the queen away.",
+             es="El ajedrez para MSX2 de 1988, rehecho byte a byte. Se juega con las piezas de siempre, con tanques y aviones, o con caballeros contra monstruos. Aquí está cómo piensa, cuánto vale para él cada pieza y qué cambian de verdad los niveles: solo el tiempo. Le hemos ganado en los siete; el más alto costó siete horas y media de MSX. Y sus secretos: una prueba de sonido que se abre con ARRIBA en la portada, tres niveles que el menú no deja elegir, uno de ellos de quince horas por jugada, y un fallo que a veces le hace olvidar su mejor jugada y regalar la dama.")),
     dict(id="hacker-publicado", clave="hacker",
          clase="nuevo", fecha="2026-12-25T19:29:58+01:00",
          enlace="https://antxiko.github.io/Hacker-disassembly/",

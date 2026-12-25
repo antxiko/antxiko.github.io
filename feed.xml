@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 259 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 260 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-25T19:29:58+01:00</updated>
+  <updated>2026-12-25T19:57:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kempelen-publicado</id>
+    <title>Kempelen Chess, taken apart: tanks, monsters and a forgotten move</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KempelenChess-disassembly/"/>
+    <published>2026-12-25T19:57:46+01:00</published>
+    <updated>2026-12-25T19:57:46+01:00</updated>
+    <summary type="text">The 1988 MSX2 chess cartridge, rebuilt byte for byte. You can play with ordinary pieces, with tanks and planes, or with knights against monsters. Here is how it thinks, what each piece is worth to it and what the levels really change: only the time. We beat all seven; the hardest one took seven and a half hours of MSX. And its secrets: a sound test that opens by holding UP on the title, three levels the menu will not let you choose, one of them of fifteen hours a move, and a bug that sometimes makes it forget its best move and give the queen away.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hacker-publicado</id>
     <title>Hacker for MSX2, taken apart: one way to win, and not a step to spare</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T09:48:59+01:00</published>
     <updated>2026-12-25T09:48:59+01:00</updated>
     <summary type="text">The most widespread dump has one damaged byte, at 0x7FFF, and because of it one of the fortress guns appears with the drawing of the nose of your ship. The disassembly is now made on another dump that has it right, the same as in the other four guns. If yours is the damaged one, changing that byte from F0 to CB is enough.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zanac-publicado</id>
-    <title>Zanac, taken apart: the exact sum of its difficulty</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac-disassembly/"/>
-    <published>2026-12-25T09:47:38+01:00</published>
-    <updated>2026-12-25T09:47:38+01:00</updated>
-    <summary type="text">The first Zanac, by Compile and Pony Canyon, rebuilt byte for byte. The figures next to ALC, at the top right, are the difficulty itself, and here is the whole sum: hammering the button raises it, up to 32 times more than holding it down; destroying a base takes a quarter off; letting one get away adds 16. With the nine rounds drawn whole and what each box holds, the fourteen bases, 34 enemies with their paths, the eight weapons and the game finished with the keys alone. And its secrets: two icons side by side in round 2, one of which leads to a passage with an invisible icon, and from there to a round 0 with the eight weapons in a row and the fortress behind; the thousands figure of your score, which decides what the boxes hold; and the capsule that is lost because of a jump two bytes short.</summary>
   </entry>
 </feed>

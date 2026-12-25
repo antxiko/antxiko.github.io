@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 259 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 260 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T19:29:58+01:00</updated>
+  <updated>2026-12-25T19:57:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/kempelen-publicado</id>
+    <title>Kempelen Chess, desmontado: tanques, monstruos y una jugada olvidada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KempelenChess-disassembly/"/>
+    <published>2026-12-25T19:57:46+01:00</published>
+    <updated>2026-12-25T19:57:46+01:00</updated>
+    <summary type="text">El ajedrez para MSX2 de 1988, rehecho byte a byte. Se juega con las piezas de siempre, con tanques y aviones, o con caballeros contra monstruos. Aquí está cómo piensa, cuánto vale para él cada pieza y qué cambian de verdad los niveles: solo el tiempo. Le hemos ganado en los siete; el más alto costó siete horas y media de MSX. Y sus secretos: una prueba de sonido que se abre con ARRIBA en la portada, tres niveles que el menú no deja elegir, uno de ellos de quince horas por jugada, y un fallo que a veces le hace olvidar su mejor jugada y regalar la dama.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hacker-publicado</id>
     <title>Hacker de MSX2, desmontado: una sola forma de ganar, y ni un paso de sobra</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T09:48:59+01:00</published>
     <updated>2026-12-25T09:48:59+01:00</updated>
     <summary type="text">El volcado más extendido trae un byte estropeado, en 0x7FFF, y por su culpa una de las bocas de los fuertes sale con el dibujo de la punta de tu nave. El desensamblado se hace ahora sobre otro volcado que lo trae bien, igual que en las otras cuatro bocas. Si el tuyo es el estropeado, basta con cambiar ese byte de F0 a CB.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/zanac-publicado</id>
-    <title>Zanac, desmontado: la cuenta exacta de su dificultad</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac-disassembly/"/>
-    <published>2026-12-25T09:47:38+01:00</published>
-    <updated>2026-12-25T09:47:38+01:00</updated>
-    <summary type="text">El primer Zanac, de Compile y Pony Canyon, rehecho byte a byte. Las cifras que salen junto a ALC, arriba a la derecha, son la dificultad misma, y aquí está la cuenta entera: aporrear el botón la sube hasta 32 veces más que dejarlo apretado; destruir una base le quita un cuarto; dejar escapar una suma 16. Con las nueve rondas dibujadas enteras y lo que da cada caja, las catorce bases, 34 enemigos con su ruta, las ocho armas y el juego acabado solo con teclas. Y sus secretos: dos iconos seguidos en la ronda 2, uno de los cuales lleva a un pasadizo con un icono invisible, y de ahí a una ronda 0 con las ocho armas en fila y la fortaleza detrás; la cifra de los millares de tus puntos, que decide qué llevan las cajas; y la cápsula que se pierde por un salto dos bytes corto.</summary>
   </entry>
 </feed>
