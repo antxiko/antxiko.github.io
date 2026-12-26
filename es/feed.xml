@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 310 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 311 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T18:35:25+01:00</updated>
+  <updated>2026-12-26T18:43:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/avespacial-publicado</id>
+    <title>La Aventura Espacial, desmontada: el sonido que nadie oyó bien</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraEspacial-disassembly/"/>
+    <published>2026-12-26T18:43:43+01:00</published>
+    <updated>2026-12-26T18:43:43+01:00</updated>
+    <summary type="text">La Aventura Espacial de Aventuras AD de 1990 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. Es una aventura de texto que se juega con menús: se viaja en una nave por cuatro planetas, y luego se dirige a cuatro compañeros dentro de otra. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera. Y el sonido: uno de cada dos bytes de sus datos sobra, así que nunca sonó como debía. Se puede oír como viene en la cinta y como tendría que haber sido.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/templos-publicado</id>
     <title>Los Templos Sagrados, desmontado: la cinta que no se podía leer</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T12:46:38+01:00</published>
     <updated>2026-12-26T12:46:38+01:00</updated>
     <summary type="text">El Cosmic Sheriff de Dinamic de 1989 para MSX, con programa de Teddy y gráficos de Rubens, con la cinta rehecha byte a byte y los listados comentados al 56,5 %. Con la cinta que se conserva, las cajas que esconden las bombas no se abren y la primera fase no tiene final: el cargador enciende las interrupciones un paso antes de tiempo, y una de ellas escribe justo encima de la rutina que cuenta los tiros. Se arregla con un byte. Están también los mapas de las tres fases con cada caja, todos los enemigos, las fases jugadas enteras y la palabra GEMMA, que salta a la fase siguiente y que el juego vigila: si alguien la cambia, reinicia el MSX.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bestialwarrior-publicado</id>
-    <title>Bestial Warrior, desmontado: detrás de la pared hay un aparcamiento</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BestialWarrior-disassembly/"/>
-    <published>2026-12-26T12:29:46+01:00</published>
-    <updated>2026-12-26T12:29:46+01:00</updated>
-    <summary type="text">El Bestial Warrior de Zeus Soft para Dinamic, de 1989, en MSX, con programa de Julio Santos y gráficos de Raúl López, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están los mapas de los cuatro sectores con cada enemigo y cada objeto, la solución y el juego acabado sin perder una vida. Y sus secretos: en el sector 4 una pared que se atraviesa lleva a una sala con dos coches deportivos y una vida; la cinta arrastra 259 líneas del programa original de sus autores, escrito en un Amstrad CPC, donde el menú pone MAGNUM; el fallo que le da mala fama a la cinta es solo de colores; y el récord se borra en cada partida.</summary>
   </entry>
 </feed>

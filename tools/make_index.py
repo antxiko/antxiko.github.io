@@ -9873,6 +9873,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="avespacial",
+        grupo="dinamic",
+        titulo="La Aventura Espacial",
+        anio=1990,
+        repo="https://github.com/antxiko/LaAventuraEspacial-disassembly",
+        web="https://antxiko.github.io/LaAventuraEspacial-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A text adventure with no typing: a ship, four planets and a mad cerebellum. With <b>a map of each part to move around</b>, its 36 screens and texts in Spanish and English, the whole solution, and <b>the sound as it should have been</b>.",
+            es="Una aventura de texto sin escribir: una nave, cuatro planetas y un cerebelo loco. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 36 pantallas y sus textos en espa&ntilde;ol e ingl&eacute;s, la soluci&oacute;n entera, y <b>el sonido como tendr&iacute;a que haber sido</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(87111, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8924, i)} of code and {cif(78187, i)} of data "
+                          f"&middot; {cif(696, i)} routines &middot; commented "
+                          f"to <b>42.3%</b>"),
+            es=lambda i: (f"{cif(87111, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8924, i)} de c&oacute;digo y {cif(78187, i)} de datos "
+                          f"&middot; {cif(696, i)} rutinas &middot; comentado "
+                          f"al <b>42,3 %</b>"),
+        ),
+        nota=dict(
+            en="Every other byte of the sounds is rubbish. Remove them and out come notes that fall and fade.",
+            es="Uno de cada dos bytes de los sonidos sobra. Al quitarlos salen notas que bajan y se apagan.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12450,6 +12482,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="avespacial-publicado", clave="avespacial",
+         clase="nuevo", fecha="2026-12-26T18:43:43+01:00",
+         enlace="https://antxiko.github.io/LaAventuraEspacial-disassembly/",
+         titulo=dict(en="La Aventura Espacial, taken apart: the sound nobody heard right",
+                     es="La Aventura Espacial, desmontada: el sonido que nadie oyó bien"),
+         resumen=dict(
+             en="Aventuras AD's 1990 La Aventura Espacial for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. It is a text adventure played with menus: you fly a ship to four planets and then lead four companions inside an enemy one. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there. And the sound: every other byte of its data is rubbish, so it never played as intended. You can listen to it as it is on the tape and as it should have been.",
+             es="La Aventura Espacial de Aventuras AD de 1990 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. Es una aventura de texto que se juega con menús: se viaja en una nave por cuatro planetas, y luego se dirige a cuatro compañeros dentro de otra. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera. Y el sonido: uno de cada dos bytes de sus datos sobra, así que nunca sonó como debía. Se puede oír como viene en la cinta y como tendría que haber sido.")),
     dict(id="templos-publicado", clave="templos",
          clase="nuevo", fecha="2026-12-26T18:35:25+01:00",
          enlace="https://antxiko.github.io/LosTemplosSagrados-disassembly/",

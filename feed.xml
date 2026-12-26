@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 310 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 311 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T18:35:25+01:00</updated>
+  <updated>2026-12-26T18:43:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/avespacial-publicado</id>
+    <title>La Aventura Espacial, taken apart: the sound nobody heard right</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraEspacial-disassembly/"/>
+    <published>2026-12-26T18:43:43+01:00</published>
+    <updated>2026-12-26T18:43:43+01:00</updated>
+    <summary type="text">Aventuras AD's 1990 La Aventura Espacial for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. It is a text adventure played with menus: you fly a ship to four planets and then lead four companions inside an enemy one. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there. And the sound: every other byte of its data is rubbish, so it never played as intended. You can listen to it as it is on the tape and as it should have been.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/templos-publicado</id>
     <title>Los Templos Sagrados, taken apart: the unreadable tape</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T12:46:38+01:00</published>
     <updated>2026-12-26T12:46:38+01:00</updated>
     <summary type="text">Dinamic's 1989 Cosmic Sheriff for the MSX, program by Teddy and graphics by Rubens, with its tape rebuilt byte for byte and the listings commented to 56.5%. With the surviving tape the boxes that hide the bombs do not open, and the first stage has no end: the loader switches the interrupts on one step too early, and one of them writes over the very routine that counts the shots. It is mended with one byte. Here too are the maps of the three stages with every box, all the enemies, the stages played in full and the word GEMMA, which jumps to the next stage and which the game guards by resetting the MSX if anybody changes it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/bestialwarrior-publicado</id>
-    <title>Bestial Warrior, taken apart: there is a car park behind the wall</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BestialWarrior-disassembly/"/>
-    <published>2026-12-26T12:29:46+01:00</published>
-    <updated>2026-12-26T12:29:46+01:00</updated>
-    <summary type="text">Bestial Warrior for the MSX, by Zeus Soft for Dinamic, 1989, with program by Julio Santos and graphics by Raúl López, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the maps of the four sectors with every enemy and object, the solution and the game finished without losing a life. And its secrets: in sector 4 a wall that can be walked through leads to a room with two sports cars and a life; the tape carries 259 lines of the authors' original program, written on an Amstrad CPC, where the menu says MAGNUM; the bug that gives the tape its bad name is only a matter of colours; and the record is wiped in every game.</summary>
   </entry>
 </feed>
