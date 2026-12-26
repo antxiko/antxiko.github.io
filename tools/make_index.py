@@ -8881,6 +8881,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="freddy",
+        grupo="dinamic",
+        titulo="Freddy Hardest",
+        anio=1987,
+        repo="https://github.com/antxiko/FreddyHardest-disassembly",
+        web="https://antxiko.github.io/FreddyHardest-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A planet to cross on foot and a ship to steal, with the map of the surface, the 65 rooms of the building and both parts played from beginning to end. Plus <b>film credits that nobody paints, six rooms with a hidden broken floor and a code that hangs the computer at the third mistake</b>.",
+            es="Un planeta que cruzar a pie y una nave que robar, con el mapa de la superficie, las 65 salas del edificio y las dos partes jugadas de principio a fin. Y <b>unos cr&eacute;ditos de pel&iacute;cula que nadie pinta, seis salas con el suelo roto escondido y una clave que cuelga el ordenador al tercer error</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(97600, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22147, i)} of code and {cif(75453, i)} of data "
+                          f"&middot; {cif(1311, i)} routines &middot; commented "
+                          f"to <b>52.2%</b>"),
+            es=lambda i: (f"{cif(97600, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22147, i)} de c&oacute;digo y {cif(75453, i)} de datos "
+                          f"&middot; {cif(1311, i)} rutinas &middot; comentado "
+                          f"al <b>52,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 65 rooms and the 6,333 pictures of the two games, drawn from the tape's data, match the game running dot by dot; they are played with the keys, without touching the memory.",
+            es="Las 65 salas y las 6.333 im&aacute;genes de las dos partidas, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado; est&aacute;n jugadas con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11458,6 +11490,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="freddy-publicado", clave="freddy",
+         clase="nuevo", fecha="2026-12-26T06:00:36+01:00",
+         enlace="https://antxiko.github.io/FreddyHardest-disassembly/",
+         titulo=dict(en="Freddy Hardest, taken apart: 65 rooms and some hidden credits",
+                     es="Freddy Hardest, desmontado: 65 salas y unos créditos escondidos"),
+         resumen=dict(
+             en="Dinamic's 1987 Freddy Hardest for the MSX, by Emilio Salgueiro and Pedro Sudon, with both sides of its tape rebuilt byte for byte and the listings commented to 52.2%. Here are the map of the surface, the 65 rooms of the building, every creature and both parts played from beginning to end. And its secrets: the cast of a joke film that the game never shows, six rooms whose broken floor is written down but not painted, a take-off cut short, and a code that hangs the computer at the third mistake.",
+             es="El Freddy Hardest de Dinamic de 1987 para MSX, de Emilio Salgueiro y Pedro Sudon, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,2 %. Están el mapa de la superficie, las 65 salas del edificio, todas las criaturas y las dos partes jugadas de principio a fin. Y sus secretos: el reparto de una película de broma que el juego no enseña nunca, seis salas con un suelo roto que está escrito pero no se pinta, un despegue cortado y una clave que cuelga el ordenador al tercer error.")),
     dict(id="dustin-publicado", clave="dustin",
          clase="nuevo", fecha="2026-12-26T05:14:36+01:00",
          enlace="https://antxiko.github.io/Dustin-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 279 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 280 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T05:14:36+01:00</updated>
+  <updated>2026-12-26T06:00:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/freddy-publicado</id>
+    <title>Freddy Hardest, taken apart: 65 rooms and some hidden credits</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FreddyHardest-disassembly/"/>
+    <published>2026-12-26T06:00:36+01:00</published>
+    <updated>2026-12-26T06:00:36+01:00</updated>
+    <summary type="text">Dinamic's 1987 Freddy Hardest for the MSX, by Emilio Salgueiro and Pedro Sudon, with both sides of its tape rebuilt byte for byte and the listings commented to 52.2%. Here are the map of the surface, the 65 rooms of the building, every creature and both parts played from beginning to end. And its secrets: the cast of a joke film that the game never shows, six rooms whose broken floor is written down but not painted, a take-off cut short, and a code that hangs the computer at the third mistake.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dustin-publicado</id>
     <title>Dustin, taken apart: 207 screens and an alarm that never sounds</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T20:14:53+01:00</published>
     <updated>2026-12-25T20:14:53+01:00</updated>
     <summary type="text">The second part of Kouji Tanigawa's shogi lessons, for MSX2, rebuilt byte for byte. This time there is a ladder of five rivals: a monk, a king, a general, a hermit and the master, who you must beat in a best of five. Here are the seven games that do it, the 40 mate problems and the 20 next-move ones solved, how the computer thinks and everything it knows by heart. And its secrets: press P, O, N and Y together and you are the champion; five figures stand on the title screen, painted the same colour as the sky, and you only see them when lightning strikes; and the keywords it gives you as a prize are of no use anywhere in the cartridge.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/kempelen-publicado</id>
-    <title>Kempelen Chess, taken apart: tanks, monsters and a forgotten move</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KempelenChess-disassembly/"/>
-    <published>2026-12-25T19:57:46+01:00</published>
-    <updated>2026-12-25T19:57:46+01:00</updated>
-    <summary type="text">The 1988 MSX2 chess cartridge, rebuilt byte for byte. You can play with ordinary pieces, with tanks and planes, or with knights against monsters. Here is how it thinks, what each piece is worth to it and what the levels really change: only the time. We beat all seven; the hardest one took seven and a half hours of MSX. And its secrets: a sound test that opens by holding UP on the title, three levels the menu will not let you choose, one of them of fifteen hours a move, and a bug that sometimes makes it forget its best move and give the queen away.</summary>
   </entry>
 </feed>
