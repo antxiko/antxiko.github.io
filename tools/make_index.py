@@ -8529,6 +8529,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rocky",
+        grupo="dinamic",
+        titulo="Rocky",
+        anio=1985,
+        repo="https://github.com/antxiko/Rocky-disassembly",
+        web="https://antxiko.github.io/Rocky-disassembly/",
+        meta=dict(
+            en="Dinamic / Armid Soft &middot; MSX &middot; tape",
+            es="Dinamic / Armid Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="First-person boxing against four opponents, with every punch explained and the ten bouts played. Plus <b>why becoming world champion breaks the game, and why the sixth bout is the easiest</b>.",
+            es="Boxeo en primera persona contra cuatro rivales, con cada golpe explicado y los diez combates jugados. Y <b>por qu&eacute; ser campe&oacute;n del mundo estropea el juego, y por qu&eacute; el sexto combate es el m&aacute;s f&aacute;cil</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(48737, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3838, i)} of code and {cif(44899, i)} of data "
+                          f"&middot; {cif(248, i)} routines &middot; commented "
+                          f"to <b>52.1%</b>"),
+            es=lambda i: (f"{cif(48737, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3838, i)} de c&oacute;digo y {cif(44899, i)} de datos "
+                          f"&middot; {cif(248, i)} rutinas &middot; comentado "
+                          f"al <b>52,1 %</b>"),
+        ),
+        nota=dict(
+            en="The screens, the four bouts and the three endings, drawn from the tape's data, match the game running byte by byte; the ten bouts are played with the keys.",
+            es="Las pantallas, los cuatro combates y los tres finales, dibujados con los datos de la cinta, coinciden byte a byte con el juego ejecutado; los diez combates est&aacute;n jugados con las teclas.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11106,6 +11138,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rocky-publicado", clave="rocky",
+         clase="nuevo", fecha="2026-12-26T02:01:22+01:00",
+         enlace="https://antxiko.github.io/Rocky-disassembly/",
+         titulo=dict(en="Rocky, taken apart: the world champion who breaks his own game",
+                     es="Rocky, desmontado: el campeón que estropea su propio juego"),
+         resumen=dict(
+             en="Dinamic's 1985 boxing game for the MSX, with its tape rebuilt byte for byte and the listings commented to 52.1%. All the drawings, sounds and texts are here, and the ten bouts to the title, played. And its secrets: winning the title makes the program write over its own code, the sixth opponent hardly punches because a number wraps round, and key 1 lands more than twice as often as key 0.",
+             es="El boxeo de Dinamic de 1985 para MSX, con la cinta rehecha byte a byte y los listados comentados al 52,1 %. Están todos los dibujos, sonidos y textos, y los diez combates hasta el título, jugados. Y sus secretos: al ganar el título el programa escribe encima de su propio código, el sexto rival casi no pega porque un número da la vuelta, y la tecla 1 acierta más del doble que la 0.")),
     dict(id="highway-publicado", clave="highway",
          clase="nuevo", fecha="2026-12-26T01:37:41+01:00",
          enlace="https://antxiko.github.io/HighwayEncounter-disassembly/",
