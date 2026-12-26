@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T13:48:56+01:00</updated>
+  <updated>2026-12-26T14:24:07+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/aspar-mensaje</id>
+    <title>Aspar GP Master: a message hidden in the loading screen</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/SECRETS-AND-BUGS.html"/>
+    <published>2026-12-26T14:24:07+01:00</published>
+    <updated>2026-12-26T14:24:07+01:00</updated>
+    <summary type="text">Between the two stripes under the name there are fourteen squares painted in black on black. With another ink they say DINAMIC: LA PASADA. They have been there since 1988 and are now on the page of secrets.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/comandotracer-publicado</id>
     <title>Comando Tracer, taken apart: 35 bytes short</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T05:14:36+01:00</published>
     <updated>2026-12-26T05:14:36+01:00</updated>
     <summary type="text">Dinamic's 1987 prison escape for the MSX, by Enrique Cervera, with its tape rebuilt byte for byte and the listings commented to 50.4%. Here are the 207 screens with their inhabitants, the map of the whole island, the round and the load of each guard, what every object is for and the complete escape, played with the keys. And its secrets: a curfew alarm that never goes off, a silent pistol, controls that work the wrong way round and a few lines of the program left on the tape just as they were typed.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/basketexec-publicado</id>
-    <title>Basket Master Executive Version, taken apart: the formula of the shot and a wrong bit</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMasterExecutive-disassembly/"/>
-    <published>2026-12-26T05:09:18+01:00</published>
-    <updated>2026-12-26T05:09:18+01:00</updated>
-    <summary type="text">Dinamic's 1987 second one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.6%. Here is the formula that decides whether a shot goes in, with a map of the court, the eight dunks, how the computer plays on its three levels and the play that beat it 96 times out of 96. And its secrets: three-pointers right under the hoop, a joystick the menu does not mention, and a copy of the tape that loads, shows the menu and hangs because of a single bit.</summary>
   </entry>
 </feed>

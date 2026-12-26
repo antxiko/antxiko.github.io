@@ -11970,6 +11970,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="aspar-mensaje", clave="aspar",
+         clase="actualiza", fecha="2026-12-26T14:24:07+01:00",
+         enlace="https://antxiko.github.io/AsparGPMaster-disassembly/SECRETS-AND-BUGS.html",
+         titulo=dict(en="Aspar GP Master: a message hidden in the loading screen",
+                     es="Aspar GP Master: un mensaje escondido en la pantalla de carga"),
+         resumen=dict(
+             en="Between the two stripes under the name there are fourteen squares painted in black on black. With another ink they say DINAMIC: LA PASADA. They have been there since 1988 and are now on the page of secrets.",
+             es="Entre las dos franjas de debajo del nombre hay catorce casillas pintadas de negro sobre negro. Con otra tinta dicen DINAMIC: LA PASADA. Llevan ahí desde 1988 y ya están en la página de secretos.")),
     dict(id="comandotracer-publicado", clave="comandotracer",
          clase="nuevo", fecha="2026-12-26T13:48:56+01:00",
          enlace="https://antxiko.github.io/ComandoTracer-disassembly/",

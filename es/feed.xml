@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T13:48:56+01:00</updated>
+  <updated>2026-12-26T14:24:07+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/aspar-mensaje</id>
+    <title>Aspar GP Master: un mensaje escondido en la pantalla de carga</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/SECRETS-AND-BUGS.html"/>
+    <published>2026-12-26T14:24:07+01:00</published>
+    <updated>2026-12-26T14:24:07+01:00</updated>
+    <summary type="text">Entre las dos franjas de debajo del nombre hay catorce casillas pintadas de negro sobre negro. Con otra tinta dicen DINAMIC: LA PASADA. Llevan ahí desde 1988 y ya están en la página de secretos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/comandotracer-publicado</id>
     <title>Comando Tracer, desmontado: faltan 35 bytes</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T05:14:36+01:00</published>
     <updated>2026-12-26T05:14:36+01:00</updated>
     <summary type="text">La fuga carcelaria de Dinamic de 1987 para MSX, de Enrique Cervera, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 207 pantallas con quien vive en ellas, el mapa de la isla entera, la ronda y la carga de cada guardia, para qué sirve cada objeto y la fuga completa, jugada con las teclas. Y sus secretos: una alarma de retreta que no salta nunca, una pistola silenciosa, mandos que funcionan al revés y unas líneas del programa que se quedaron en la cinta tal como se teclearon.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/basketexec-publicado</id>
-    <title>Basket Master Executive Version, desmontado: la fórmula del tiro y un bit equivocado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMasterExecutive-disassembly/"/>
-    <published>2026-12-26T05:09:18+01:00</published>
-    <updated>2026-12-26T05:09:18+01:00</updated>
-    <summary type="text">El segundo baloncesto uno contra uno de Dinamic, de 1987, para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,6 %. Está la fórmula que decide si entra un tiro, con el mapa de la pista, los ocho mates, cómo juega el ordenador en sus tres niveles y la jugada que le ganó 96 veces de 96. Y sus secretos: triples debajo del aro, un joystick del que el menú no dice nada y una copia de la cinta que carga, enseña el menú y se cuelga por un solo bit.</summary>
   </entry>
 </feed>
