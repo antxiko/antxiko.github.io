@@ -9041,6 +9041,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gameover",
+        grupo="dinamic",
+        titulo="Game Over",
+        anio=1988,
+        repo="https://github.com/antxiko/GameOver-disassembly",
+        web="https://antxiko.github.io/GameOver-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A soldier and two planets, with the 43 screens, both maps, both parts played in full and the way the game does not explain: the statue, the rock, the suit and the water. Plus <b>a code that also works as -1, a way of dying that leaves the game with no ending and a hundred points per blow that never reach the score</b>.",
+            es="Un soldado y dos planetas, con las 43 pantallas, los dos mapas, las dos partes jugadas enteras y el camino que el juego no explica: la estatua, la roca, el traje y el agua. Y <b>una clave que tambi&eacute;n vale como -1, una manera de morir que deja la partida sin final y cien puntos por golpe que no llegan al marcador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(79214, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(30125, i)} of code and {cif(49089, i)} of data "
+                          f"&middot; {cif(1295, i)} routines &middot; commented "
+                          f"to <b>48.2%</b>"),
+            es=lambda i: (f"{cif(79214, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(30125, i)} de c&oacute;digo y {cif(49089, i)} de datos "
+                          f"&middot; {cif(1295, i)} rutinas &middot; comentado "
+                          f"al <b>48,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 43 screens and the 3,175 pictures of both whole games, drawn from the tape's data, match the game running byte by byte; they are played with the keys, without touching the memory.",
+            es="Las 43 pantallas y las 3.175 im&aacute;genes de las dos partidas enteras, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute;n jugadas con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11618,6 +11650,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gameover-publicado", clave="gameover",
+         clase="nuevo", fecha="2026-12-26T07:59:20+01:00",
+         enlace="https://antxiko.github.io/GameOver-disassembly/",
+         titulo=dict(en="Game Over, taken apart: two planets and a code that is minus one",
+                     es="Game Over, desmontado: dos planetas y una clave que es menos uno"),
+         resumen=dict(
+             en="Dinamic's 1988 Game Over for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 48.2%. Here are the 43 screens, the maps of Hypsis and Sckunn, what comes out of each drum and how often, and both parts played in full, with the way the game never explains: forty shots at a statue, a rock that only opens to somebody with something spinning around them, a suit and a jump into the water. And its secrets: the code is 65535, but -1 works too; losing a life in the suit leaves the game with no ending; and the last enemy's points never reach the score.",
+             es="El Game Over de Dinamic de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 48,2 %. Están las 43 pantallas, los mapas de Hypsis y de Sckunn, qué sale de cada bidón y cuántas veces, y las dos partes jugadas enteras, con el camino que el juego no explica nunca: cuarenta disparos a una estatua, una roca que solo se abre a quien lleva algo girando alrededor, un traje y un salto al agua. Y sus secretos: la clave es 65535, pero -1 también vale; perder una vida con el traje puesto deja la partida sin final; y los puntos del último enemigo no llegan nunca al marcador.")),
     dict(id="sevilla-publicado", clave="sevilla",
          clase="nuevo", fecha="2026-12-26T07:52:27+01:00",
          enlace="https://antxiko.github.io/CapitanSevilla-disassembly/",

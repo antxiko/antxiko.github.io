@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 284 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 285 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T07:52:27+01:00</updated>
+  <updated>2026-12-26T07:59:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gameover-publicado</id>
+    <title>Game Over, taken apart: two planets and a code that is minus one</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/"/>
+    <published>2026-12-26T07:59:20+01:00</published>
+    <updated>2026-12-26T07:59:20+01:00</updated>
+    <summary type="text">Dinamic's 1988 Game Over for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 48.2%. Here are the 43 screens, the maps of Hypsis and Sckunn, what comes out of each drum and how often, and both parts played in full, with the way the game never explains: forty shots at a statue, a rock that only opens to somebody with something spinning around them, a suit and a jump into the water. And its secrets: the code is 65535, but -1 works too; losing a life in the suit leaves the game with no ending; and the last enemy's points never reach the score.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/sevilla-publicado</id>
     <title>Capitán Sevilla, taken apart: the paralysis that does not paralyse</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T22:50:37+01:00</published>
     <updated>2026-12-25T22:50:37+01:00</updated>
     <summary type="text">Artdink's railway game for MSX2, rebuilt byte for byte. You have 365 days to lay a line across the whole country and send the president's train along it before the money runs out. Here is the map, whole; the exact formulas for what a train earns, what a day costs and how a town grows; and the game won in 51 days with the keys alone. And its great secret: ten squares are painted as forest but are not forest, and without going through them there is no way from one end to the other. Half the game is written in BASIC, and pressing CTRL and P leaves you inside it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/judo-publicado</id>
-    <title>Nekketsu Judo for MSX2, taken apart: the name that makes you a champion</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NekketsuJudo-disassembly/"/>
-    <published>2026-12-25T22:29:52+01:00</published>
-    <updated>2026-12-25T22:29:52+01:00</updated>
-    <summary type="text">The MSX2 judo game, rebuilt byte for byte. You join a dojo, train, sit exams and fight your way through five tournaments up to the Olympics, and the game never tells you how the fighting works: here it is, with every number, and the eight techniques drawing by drawing. The whole career was won with the keys alone, 35 matches and 35 ippons. And its secrets: each of the four characters has a name that makes them a champion from the start; pressing C before a match wins you the tournament even if you lose; there is a set of programmers' keys behind SHIFT and F2; and the cartridge carries FM music that hardly anybody has heard, because it looks for the chip in the wrong place.</summary>
   </entry>
 </feed>

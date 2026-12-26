@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 284 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 285 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T07:52:27+01:00</updated>
+  <updated>2026-12-26T07:59:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gameover-publicado</id>
+    <title>Game Over, desmontado: dos planetas y una clave que es menos uno</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/"/>
+    <published>2026-12-26T07:59:20+01:00</published>
+    <updated>2026-12-26T07:59:20+01:00</updated>
+    <summary type="text">El Game Over de Dinamic de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 48,2 %. Están las 43 pantallas, los mapas de Hypsis y de Sckunn, qué sale de cada bidón y cuántas veces, y las dos partes jugadas enteras, con el camino que el juego no explica nunca: cuarenta disparos a una estatua, una roca que solo se abre a quien lleva algo girando alrededor, un traje y un salto al agua. Y sus secretos: la clave es 65535, pero -1 también vale; perder una vida con el traje puesto deja la partida sin final; y los puntos del último enemigo no llegan nunca al marcador.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/sevilla-publicado</id>
     <title>Capitán Sevilla, desmontado: la parálisis que no paraliza</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T22:50:37+01:00</published>
     <updated>2026-12-25T22:50:37+01:00</updated>
     <summary type="text">El juego de trenes de Artdink para MSX2, rehecho byte a byte. Tienes 365 días para tender una vía de punta a punta del país y que pase por ella el tren del presidente antes de quedarte sin dinero. Aquí está el mapa, entero; las fórmulas exactas de lo que gana un tren, lo que cuesta un día y cómo crece un pueblo; y la partida ganada en 51 días solo con las teclas. Y su gran secreto: diez casillas están pintadas de bosque y no son bosque, y sin pasar por ellas no hay camino de un extremo al otro. Medio juego está escrito en BASIC, y pulsando CTRL y P te quedas dentro.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/judo-publicado</id>
-    <title>Nekketsu Judo de MSX2, desmontado: el nombre que te hace campeón</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NekketsuJudo-disassembly/"/>
-    <published>2026-12-25T22:29:52+01:00</published>
-    <updated>2026-12-25T22:29:52+01:00</updated>
-    <summary type="text">El juego de judo para MSX2, rehecho byte a byte. Entras en un dojo, entrenas, te examinas y peleas en cinco torneos hasta los Juegos Olímpicos, y el juego nunca te cuenta cómo se pelea: aquí está, con todos los números, y las ocho llaves dibujo a dibujo. La carrera entera está ganada solo con las teclas, 35 combates y 35 ippones. Y sus secretos: cada uno de los cuatro personajes tiene un nombre que lo hace campeón desde el principio; pulsar la C antes de un combate te da el torneo aunque pierdas; hay unas teclas de los programadores detrás de SHIFT y F2; y el cartucho lleva música para el FM que casi nadie ha oído, porque busca el chip donde no es.</summary>
   </entry>
 </feed>
