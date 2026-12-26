@@ -9681,6 +9681,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hammerboy",
+        grupo="dinamic",
+        titulo="Hammer Boy",
+        anio=1991,
+        repo="https://github.com/antxiko/HammerBoy-disassembly",
+        web="https://antxiko.github.io/HammerBoy-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A fort, a galleon, a castle and a moon base, and one hammer for them all. With the four maps, each attacker's path, where to stand and when to swing. Plus <b>a joystick option that only changes the label</b>.",
+            es="Un fuerte, un gale&oacute;n, un castillo y una base lunar, y un martillo para todos. Con los cuatro mapas, el camino de cada atacante, d&oacute;nde ponerse y cu&aacute;ndo pegar. Y <b>una opci&oacute;n de joystick que solo cambia el letrero</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(97833, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12209, i)} of code and {cif(85624, i)} of data "
+                          f"&middot; {cif(640, i)} routines &middot; commented "
+                          f"to <b>47.3%</b>"),
+            es=lambda i: (f"{cif(97833, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12209, i)} de c&oacute;digo y {cif(85624, i)} de datos "
+                          f"&middot; {cif(640, i)} rutinas &middot; comentado "
+                          f"al <b>47,3 %</b>"),
+        ),
+        nota=dict(
+            en="A piece of the source code was left on the tape, comments and all. And side B carries 97 bytes of side A's program.",
+            es="En la cinta se qued&oacute; un trozo del c&oacute;digo fuente, con sus comentarios. Y la cara B lleva 97 bytes del programa de la cara A.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12258,6 +12290,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hammerboy-publicado", clave="hammerboy",
+         clase="nuevo", fecha="2026-12-26T17:16:27+01:00",
+         enlace="https://antxiko.github.io/HammerBoy-disassembly/",
+         titulo=dict(en="Hammer Boy, taken apart: a joystick for show",
+                     es="Hammer Boy, desmontado: un joystick de adorno"),
+         resumen=dict(
+             en="Dinamic's 1991 Hammer Boy for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 47.3%. The menu lets you choose the joystick, but it only changes the label: the routine that reads it is there and nobody calls it. Here too are the four maps, with each attacker's path, where to stand and the moment to swing. And what was left on the tape: a piece of the source code, with the comments its author wrote in Spanish.",
+             es="El Hammer Boy de Dinamic de 1991 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 47,3 %. El menú deja elegir el joystick, pero solo cambia el letrero: la rutina que lo lee está ahí y no la llama nadie. Están también los cuatro mapas, con el camino de cada atacante, dónde ponerse y el momento de pegar. Y lo que se quedó en la cinta: un trozo del código fuente, con los comentarios de su autor.")),
     dict(id="megaphoenix-publicado", clave="megaphoenix",
          clase="nuevo", fecha="2026-12-26T17:11:05+01:00",
          enlace="https://antxiko.github.io/MegaPhoenix-disassembly/",

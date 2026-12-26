@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 304 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 305 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T17:11:05+01:00</updated>
+  <updated>2026-12-26T17:16:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hammerboy-publicado</id>
+    <title>Hammer Boy, taken apart: a joystick for show</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HammerBoy-disassembly/"/>
+    <published>2026-12-26T17:16:27+01:00</published>
+    <updated>2026-12-26T17:16:27+01:00</updated>
+    <summary type="text">Dinamic's 1991 Hammer Boy for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 47.3%. The menu lets you choose the joystick, but it only changes the label: the routine that reads it is there and nobody calls it. Here too are the four maps, with each attacker's path, where to stand and the moment to swing. And what was left on the tape: a piece of the source code, with the comments its author wrote in Spanish.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/megaphoenix-publicado</id>
     <title>Mega Phoenix, taken apart: at 650,000 points it rains lives</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T10:46:31+01:00</published>
     <updated>2026-12-26T10:46:31+01:00</updated>
     <summary type="text">Turbo Girl for the MSX, by Gamesoft for Dinamic, 1988, with its tape rebuilt byte for byte and the listings commented to 50.7%. Here are the maps of the three stages with every wave and the 149 plates that crumble, all the drawings and the three bosses beaten without losing a life. And its secrets: almost all the enemies fly at jumping height, so on the ground they pass over you; no joystick button jumps; the three bosses fall to 24 shots, whatever their records say; the noise of the jump is the beep routine of the Spectrum's ROM; and at the end of the program a loader waits for games through the serial port.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/targetplus-publicado</id>
-    <title>Target Plus, taken apart: clay pigeons and a roast chicken</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TargetPlus-disassembly/"/>
-    <published>2026-12-26T09:04:55+01:00</published>
-    <updated>2026-12-26T09:04:55+01:00</updated>
-    <summary type="text">Dinamic's 1988 Target Plus for the MSX, by Pedro Sudon, Cubedo and Azpiri, two games for light gun, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the ten levels of clay pigeons, how each one flies and why it pays to wait; and the chicken, with the ways of the flies, the spider that eats twice as fast and the 71 lines of meat it lasts. And its secrets: you break the first pigeon and are paid for the second, a counter that seems to reward speed and always gives 85 points, a mode that ignores the second gun and a demonstration that hits three times out of ten by lot.</summary>
   </entry>
 </feed>

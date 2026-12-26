@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 304 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 305 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T17:11:05+01:00</updated>
+  <updated>2026-12-26T17:16:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hammerboy-publicado</id>
+    <title>Hammer Boy, desmontado: un joystick de adorno</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HammerBoy-disassembly/"/>
+    <published>2026-12-26T17:16:27+01:00</published>
+    <updated>2026-12-26T17:16:27+01:00</updated>
+    <summary type="text">El Hammer Boy de Dinamic de 1991 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 47,3 %. El menú deja elegir el joystick, pero solo cambia el letrero: la rutina que lo lee está ahí y no la llama nadie. Están también los cuatro mapas, con el camino de cada atacante, dónde ponerse y el momento de pegar. Y lo que se quedó en la cinta: un trozo del código fuente, con los comentarios de su autor.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/megaphoenix-publicado</id>
     <title>Mega Phoenix, desmontado: a los 650.000 puntos llueven vidas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T10:46:31+01:00</published>
     <updated>2026-12-26T10:46:31+01:00</updated>
     <summary type="text">El Turbo Girl de Gamesoft para Dinamic, de 1988, en MSX, con la cinta rehecha byte a byte y los listados comentados al 50,7 %. Están los mapas de las tres fases con cada oleada y las 149 placas que se deshacen, todos los dibujos y los tres jefes vencidos sin perder una vida. Y sus secretos: casi todos los enemigos vuelan a la altura del salto, así que por el suelo pasan por encima; ningún botón del joystick salta; los tres jefes caen con 24 balazos, diga lo que diga su ficha; el ruido del salto es la rutina de pitar de la ROM del Spectrum; y al final del programa hay un cargador que espera juegos por el puerto serie.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/targetplus-publicado</id>
-    <title>Target Plus, desmontado: platos y un pollo asado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TargetPlus-disassembly/"/>
-    <published>2026-12-26T09:04:55+01:00</published>
-    <updated>2026-12-26T09:04:55+01:00</updated>
-    <summary type="text">El Target Plus de Dinamic de 1988 para MSX, de Pedro Sudon, Cubedo y Azpiri, dos juegos para pistola de luz, con la cinta rehecha byte a byte y los listados comentados al 50,1 %. Están los diez niveles del tiro al plato, cómo vuela cada uno y por qué conviene esperar; y el pollo, con los caminos de las moscas, la araña que come el doble de deprisa y las 71 líneas de carne que dura. Y sus secretos: rompes el primer plato y te pagan el segundo, un contador que parece premiar la rapidez y da siempre 85 puntos, un juego que no hace caso de la segunda pistola y una demostración que acierta tres de cada diez veces por sorteo.</summary>
   </entry>
 </feed>
