@@ -9425,6 +9425,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="westbank",
+        grupo="dinamic",
+        titulo="West Bank",
+        anio=1989,
+        repo="https://github.com/antxiko/WestBank-disassembly",
+        web="https://antxiko.github.io/WestBank-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Twelve bank doors: the ten kinds of people who come out, how long each one takes, when to shoot and the trick for winning a life in every duel. Plus <b>a word hidden behind the score, a cheat with 255 lives that cannot be reached and a hold-up that never happens</b>.",
+            es="Las doce puertas de un banco: las diez clases de gente que sale, cu&aacute;nto tarda cada una, cu&aacute;ndo se le puede tirar y el truco para ganar una vida en cada duelo. Y <b>una palabra escondida detr&aacute;s del marcador, un truco de 255 vidas al que no se llega y un atraco que nunca ocurre</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65084, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9924, i)} of code and {cif(55160, i)} of data "
+                          f"&middot; {cif(564, i)} routines &middot; commented "
+                          f"to <b>50.6%</b>"),
+            es=lambda i: (f"{cif(65084, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9924, i)} de c&oacute;digo y {cif(55160, i)} de datos "
+                          f"&middot; {cif(564, i)} rutinas &middot; comentado "
+                          f"al <b>50,6 %</b>"),
+        ),
+        nota=dict(
+            en="The 40 figures, at the three steps of the door and in three sets of colours, match the game running dot for dot when drawn from the tape's data.",
+            es="Las 40 figuras, en los tres pasos de la puerta y con tres juegos de colores, coinciden punto a punto con el juego ejecutado al dibujarlas con los datos de la cinta.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12002,6 +12034,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="westbank-publicado", clave="westbank",
+         clase="nuevo", fecha="2026-12-26T14:59:47+01:00",
+         enlace="https://antxiko.github.io/WestBank-disassembly/",
+         titulo=dict(en="West Bank, taken apart: there is love behind the score",
+                     es="West Bank, desmontado: hay amor detrás del marcador"),
+         resumen=dict(
+             en="Dinamic's 1989 West Bank for the MSX, a conversion by Animagic with a loading screen by Snatcho, with its tape rebuilt byte for byte and the listings commented to 50.6%. Here are the ten kinds of people who come through the bank's doors, with the time each one takes and when to shoot, and the trick of the duels: firing in the half second it takes them to draw gives an extra life. And its secrets: behind the score somebody wrote AMOR, love, and the game eats the first letter when it starts; there is a cheat with 255 lives that waits for Spectrum keys; and the woman is drawn being held up, but chance never lets it happen.",
+             es="El West Bank de Dinamic de 1989 para MSX, conversión de Animagic con pantalla de carga de Snatcho, con la cinta rehecha byte a byte y los listados comentados al 50,6 %. Están las diez clases de gente que pasa por las puertas del banco, con lo que tarda cada una y cuándo se le puede tirar, y el truco de los duelos: disparar en el medio segundo que tardan en sacar da una vida extra. Y sus secretos: detrás del marcador alguien escribió AMOR, y el juego se come la primera letra al empezar; hay un truco de 255 vidas que espera teclas de un Spectrum; y la mujer está dibujada mientras la atracan, pero el azar no lo deja pasar nunca.")),
     dict(id="michel-publicado", clave="michel",
          clase="nuevo", fecha="2026-12-26T14:29:52+01:00",
          enlace="https://antxiko.github.io/MichelFutbolMaster-disassembly/",

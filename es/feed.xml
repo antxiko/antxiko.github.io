@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 296 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 297 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T14:29:52+01:00</updated>
+  <updated>2026-12-26T14:59:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/westbank-publicado</id>
+    <title>West Bank, desmontado: hay amor detrás del marcador</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WestBank-disassembly/"/>
+    <published>2026-12-26T14:59:47+01:00</published>
+    <updated>2026-12-26T14:59:47+01:00</updated>
+    <summary type="text">El West Bank de Dinamic de 1989 para MSX, conversión de Animagic con pantalla de carga de Snatcho, con la cinta rehecha byte a byte y los listados comentados al 50,6 %. Están las diez clases de gente que pasa por las puertas del banco, con lo que tarda cada una y cuándo se le puede tirar, y el truco de los duelos: disparar en el medio segundo que tardan en sacar da una vida extra. Y sus secretos: detrás del marcador alguien escribió AMOR, y el juego se come la primera letra al empezar; hay un truco de 255 vidas que espera teclas de un Spectrum; y la mujer está dibujada mientras la atracan, pero el azar no lo deja pasar nunca.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/michel-publicado</id>
     <title>Michel Fútbol Master, desmontado: escribe FAFULIN FAFULON</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T06:29:14+01:00</published>
     <updated>2026-12-26T06:29:14+01:00</updated>
     <summary type="text">El campeonato de motos de Dinamic de 1988 para MSX, con la cinta rehecha byte a byte y los listados comentados al 54,9 %. Están los siete circuitos enteros, una vuelta en cada uno, las reglas de verdad y cómo conducen las otras motos: leen el camino en el suelo, y la que sale delante corre más que la tuya. Y sus secretos: una clave que entra directa en la última carrera, la del campeón que el propio juego rechaza, una segunda pausa sin anunciar e Imola metido entre los dibujos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/freddy-publicado</id>
-    <title>Freddy Hardest, desmontado: 65 salas y unos créditos escondidos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FreddyHardest-disassembly/"/>
-    <published>2026-12-26T06:00:36+01:00</published>
-    <updated>2026-12-26T06:00:36+01:00</updated>
-    <summary type="text">El Freddy Hardest de Dinamic de 1987 para MSX, de Emilio Salgueiro y Pedro Sudon, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,2 %. Están el mapa de la superficie, las 65 salas del edificio, todas las criaturas y las dos partes jugadas de principio a fin. Y sus secretos: el reparto de una película de broma que el juego no enseña nunca, seis salas con un suelo roto que está escrito pero no se pinta, un despegue cortado y una clave que cuelga el ordenador al tercer error.</summary>
   </entry>
 </feed>
