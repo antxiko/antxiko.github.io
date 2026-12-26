@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 307 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 308 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T17:50:02+01:00</updated>
+  <updated>2026-12-26T18:09:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/avoriginal-publicado</id>
+    <title>La Aventura Original, taken apart: the tape that could not be finished</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraOriginal-disassembly/"/>
+    <published>2026-12-26T18:09:08+01:00</published>
+    <updated>2026-12-26T18:09:08+01:00</updated>
+    <summary type="text">Aventuras AD's 1989 La Aventura Original for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, but the original tape does not let you finish: the program that puts part two in its place copies four bytes too few, and DAR (to give) stops working, so nobody can pay the troll or feed the bear. There is also a portrait that the game carries inside and never shows.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/quijote-publicado</id>
     <title>Don Quijote, taken apart: the mill with nothing to say</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T11:09:45+01:00</published>
     <updated>2026-12-26T11:09:45+01:00</updated>
     <summary type="text">Dinamic's 1988 Navy Moves for the MSX, programmed by Ignacio Abril, with MSX version by Carlos Abril, graphics by Jorge Azpiri and music by Fernando Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 44.4%. Here is the plan of the submarine with its 55 places, the maps of the four stages before it, all the figures in motion and both parts played to the end. And its secrets: typing DERD at a computer, with DINAMIC SOFT as the password, gives infinite lives; to finish you have to send a message that came in an envelope with the game; in part one the joystick reads the random numbers and the dinghy drives itself; the rifle goes through walls; and there is a radar, with its code and its sound, that nobody paints.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/gameover-carga</id>
-    <title>Game Over: the loading screen, whole</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/THE-TEXTS.html"/>
-    <published>2026-12-26T10:58:49+01:00</published>
-    <updated>2026-12-26T10:58:49+01:00</updated>
-    <summary type="text">The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.</summary>
   </entry>
 </feed>

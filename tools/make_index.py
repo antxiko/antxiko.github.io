@@ -9777,6 +9777,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="avoriginal",
+        grupo="dinamic",
+        titulo="La Aventura Original",
+        anio=1989,
+        repo="https://github.com/antxiko/LaAventuraOriginal-disassembly",
+        web="https://antxiko.github.io/LaAventuraOriginal-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="The first text adventure ever, in Spanish. With <b>a map of each part to move around</b>, its 76 screens and texts in Spanish and English, the whole solution, and the reason why <b>the original tape could not be finished</b>.",
+            es="La primera aventura de texto de la historia, en espa&ntilde;ol. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 76 pantallas y sus textos en espa&ntilde;ol e ingl&eacute;s, la soluci&oacute;n entera, y por qu&eacute; <b>la cinta original no se pod&iacute;a acabar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(87005, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8054, i)} of code and {cif(78951, i)} of data "
+                          f"&middot; {cif(628, i)} routines &middot; commented "
+                          f"to <b>39.7%</b>"),
+            es=lambda i: (f"{cif(87005, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8054, i)} de c&oacute;digo y {cif(78951, i)} de datos "
+                          f"&middot; {cif(628, i)} rutinas &middot; comentado "
+                          f"al <b>39,7 %</b>"),
+        ),
+        nota=dict(
+            en="Four bytes are missing at the end of a table, and with them goes the order to give things. There is also a portrait that no screen ever shows.",
+            es="Faltan cuatro bytes al final de una tabla, y con ellos se pierde la orden de dar cosas. Hay adem&aacute;s un retrato que no sale en ninguna pantalla.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12354,6 +12386,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="avoriginal-publicado", clave="avoriginal",
+         clase="nuevo", fecha="2026-12-26T18:09:08+01:00",
+         enlace="https://antxiko.github.io/LaAventuraOriginal-disassembly/",
+         titulo=dict(en="La Aventura Original, taken apart: the tape that could not be finished",
+                     es="La Aventura Original, desmontada: la cinta que no se podía acabar"),
+         resumen=dict(
+             en="Aventuras AD's 1989 La Aventura Original for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, but the original tape does not let you finish: the program that puts part two in its place copies four bytes too few, and DAR (to give) stops working, so nobody can pay the troll or feed the bear. There is also a portrait that the game carries inside and never shows.",
+             es="La Aventura Original de Aventuras AD de 1989 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, pero la cinta original no deja acabar: el programa que pone la segunda parte en su sitio copia cuatro bytes de menos, DAR deja de funcionar y nadie puede pagar al troll ni dar de comer al oso. Y hay un retrato que el juego lleva dentro y no enseña nunca.")),
     dict(id="quijote-publicado", clave="quijote",
          clase="nuevo", fecha="2026-12-26T17:50:02+01:00",
          enlace="https://antxiko.github.io/DonQuijote-disassembly/",
