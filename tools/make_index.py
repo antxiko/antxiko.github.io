@@ -9841,6 +9841,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="templos",
+        grupo="dinamic",
+        titulo="Los Templos Sagrados",
+        anio=1991,
+        repo="https://github.com/antxiko/LosTemplosSagrados-disassembly",
+        web="https://antxiko.github.io/LosTemplosSagrados-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Moving walls, Mayan beads and a lagoon that swallows you. With <b>a map of each part to move around</b>, its 54 screens and texts in Spanish and English, the whole solution, and the reason why <b>nothing could be read on the second tape</b>.",
+            es="Muros que se mueven, cuentas mayas y una laguna que te traga. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 54 pantallas y sus textos en espa&ntilde;ol e ingl&eacute;s, la soluci&oacute;n entera, y por qu&eacute; <b>en la segunda cinta no se le&iacute;a nada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(88185, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8956, i)} of code and {cif(79229, i)} of data "
+                          f"&middot; {cif(695, i)} routines &middot; commented "
+                          f"to <b>39.6%</b>"),
+            es=lambda i: (f"{cif(88185, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8956, i)} de c&oacute;digo y {cif(79229, i)} de datos "
+                          f"&middot; {cif(695, i)} rutinas &middot; comentado "
+                          f"al <b>39,6 %</b>"),
+        ),
+        nota=dict(
+            en="Side B's loader kept side A's address: letters and pictures went to the wrong place, and the screen filled with rubbish.",
+            es="El cargador de la cara B se qued&oacute; con la direcci&oacute;n de la cara A: letras y dibujos iban a otro sitio, y la pantalla se llenaba de basura.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12418,6 +12450,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="templos-publicado", clave="templos",
+         clase="nuevo", fecha="2026-12-26T18:35:25+01:00",
+         enlace="https://antxiko.github.io/LosTemplosSagrados-disassembly/",
+         titulo=dict(en="Los Templos Sagrados, taken apart: the unreadable tape",
+                     es="Los Templos Sagrados, desmontado: la cinta que no se podía leer"),
+         resumen=dict(
+             en="Aventuras AD's 1991 Los Templos Sagrados for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, along with what each block of the moving walls does. Part two cannot be played from the tape we took apart: its loader puts the letters and the pictures where part one had them, and the screen fills with rubbish. The 1992 reissue already has the right address: it is two bytes.",
+             es="Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición de 1992 ya lleva la dirección buena: son dos bytes.")),
     dict(id="cozumel-publicado", clave="cozumel",
          clase="nuevo", fecha="2026-12-26T18:19:10+01:00",
          enlace="https://antxiko.github.io/LaDiosaDeCozumel-disassembly/",

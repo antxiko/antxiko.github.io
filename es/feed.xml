@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 309 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 310 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T18:19:10+01:00</updated>
+  <updated>2026-12-26T18:35:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/templos-publicado</id>
+    <title>Los Templos Sagrados, desmontado: la cinta que no se podía leer</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LosTemplosSagrados-disassembly/"/>
+    <published>2026-12-26T18:35:25+01:00</published>
+    <updated>2026-12-26T18:35:25+01:00</updated>
+    <summary type="text">Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición de 1992 ya lleva la dirección buena: son dos bytes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/cozumel-publicado</id>
     <title>La Diosa de Cozumel, desmontada: dos cifras cambiadas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T12:29:46+01:00</published>
     <updated>2026-12-26T12:29:46+01:00</updated>
     <summary type="text">El Bestial Warrior de Zeus Soft para Dinamic, de 1989, en MSX, con programa de Julio Santos y gráficos de Raúl López, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están los mapas de los cuatro sectores con cada enemigo y cada objeto, la solución y el juego acabado sin perder una vida. Y sus secretos: en el sector 4 una pared que se atraviesa lleva a una sala con dos coches deportivos y una vida; la cinta arrastra 259 líneas del programa original de sus autores, escrito en un Amstrad CPC, donde el menú pone MAGNUM; el fallo que le da mala fama a la cinta es solo de colores; y el récord se borra en cada partida.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/afterwar-publicado</id>
-    <title>After the War, desmontado: la carga que se borra a sí misma</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AfterTheWar-disassembly/"/>
-    <published>2026-12-26T11:46:27+01:00</published>
-    <updated>2026-12-26T11:46:27+01:00</updated>
-    <summary type="text">El After the War de Dinamic de 1989 para MSX, con programa de Enrique Cervera, versión MSX de Marcos Jourón y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 45,2 %. Están los mapas de sus dos partes con cada enemigo, todos los muñecos en movimiento y las seis fases jugadas con las teclas. Y sus secretos: la carga de la cara A copia de más y se pisa a sí misma, y un byte afortunado la salva; dos de los tres gigantes se pueden saltar; al vencer al último sale «se acabó el tiempo»; en la segunda parte se hacen 15.630 puntos sin disparar; y al piloto de los robots no se le hace nada hasta romper el lanzamisiles.</summary>
   </entry>
 </feed>

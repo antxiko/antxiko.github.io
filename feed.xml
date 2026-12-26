@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 309 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 310 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T18:19:10+01:00</updated>
+  <updated>2026-12-26T18:35:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/templos-publicado</id>
+    <title>Los Templos Sagrados, taken apart: the unreadable tape</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LosTemplosSagrados-disassembly/"/>
+    <published>2026-12-26T18:35:25+01:00</published>
+    <updated>2026-12-26T18:35:25+01:00</updated>
+    <summary type="text">Aventuras AD's 1991 Los Templos Sagrados for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, along with what each block of the moving walls does. Part two cannot be played from the tape we took apart: its loader puts the letters and the pictures where part one had them, and the screen fills with rubbish. The 1992 reissue already has the right address: it is two bytes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cozumel-publicado</id>
     <title>La Diosa de Cozumel, taken apart: two swapped digits</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T12:29:46+01:00</published>
     <updated>2026-12-26T12:29:46+01:00</updated>
     <summary type="text">Bestial Warrior for the MSX, by Zeus Soft for Dinamic, 1989, with program by Julio Santos and graphics by Raúl López, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the maps of the four sectors with every enemy and object, the solution and the game finished without losing a life. And its secrets: in sector 4 a wall that can be walked through leads to a room with two sports cars and a life; the tape carries 259 lines of the authors' original program, written on an Amstrad CPC, where the menu says MAGNUM; the bug that gives the tape its bad name is only a matter of colours; and the record is wiped in every game.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/afterwar-publicado</id>
-    <title>After the War, taken apart: the loader that wipes itself out</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AfterTheWar-disassembly/"/>
-    <published>2026-12-26T11:46:27+01:00</published>
-    <updated>2026-12-26T11:46:27+01:00</updated>
-    <summary type="text">Dinamic's 1989 After the War for the MSX, programmed by Enrique Cervera, with MSX version by Marcos Jourón and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 45.2%. Here are the maps of its two parts with every enemy, all the figures in motion and the six stages played with the keys. And its secrets: the loader on side A copies too much and overwrites itself, and one lucky byte saves it; two of the three giants can be skipped; beating the last one shows "time is up"; in part two you can make 15,630 points without firing; and the pilot of the robots cannot be hurt until the missile launcher is broken.</summary>
   </entry>
 </feed>
