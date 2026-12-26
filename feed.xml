@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 292 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 293 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T12:29:46+01:00</updated>
+  <updated>2026-12-26T12:46:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/cosmicsheriff-publicado</id>
+    <title>Cosmic Sheriff, taken apart: the game that could not be finished</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CosmicSheriff-disassembly/"/>
+    <published>2026-12-26T12:46:38+01:00</published>
+    <updated>2026-12-26T12:46:38+01:00</updated>
+    <summary type="text">Dinamic's 1989 Cosmic Sheriff for the MSX, program by Teddy and graphics by Rubens, with its tape rebuilt byte for byte and the listings commented to 56.5%. With the surviving tape the boxes that hide the bombs do not open, and the first stage has no end: the loader switches the interrupts on one step too early, and one of them writes over the very routine that counts the shots. It is mended with one byte. Here too are the maps of the three stages with every box, all the enemies, the stages played in full and the word GEMMA, which jumps to the next stage and which the game guards by resetting the MSX if anybody changes it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/bestialwarrior-publicado</id>
     <title>Bestial Warrior, taken apart: there is a car park behind the wall</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T04:17:14+01:00</published>
     <updated>2026-12-26T04:17:14+01:00</updated>
     <summary type="text">Dinamic's 1986 castle for the MSX, with its tape rebuilt byte for byte and the listings commented to 53.7%. Here are the map with its 20 skulls, the enemies and the whole game up to its rather rude message of congratulation. And its secrets: holding 0 in the menu stops you losing lives, but the same byte counts the enemies and after some minutes it breaks; the enemies come from reading the computer's BIOS, so they are always the same; and the last floor is reached by a column that hides the colour of a rope.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/phantomas2-publicado</id>
-    <title>Phantomas 2, taken apart: 95 screens and a hidden selector</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantomas2-disassembly/"/>
-    <published>2026-12-26T04:10:52+01:00</published>
-    <updated>2026-12-26T04:10:52+01:00</updated>
-    <summary type="text">Dinamic's 1987 game for the MSX, known in Britain as Vampire, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the map of the castle, its 95 screens one by one, the 24 kinds of enemies and a whole game up to the fight with Dracula. And its secrets: holding H, E and D at the start opens a screen selector, the cross and the stake are inherited from the game you lost, some rays burn twice as far as they look, and there is a tune on the tape nobody plays.</summary>
   </entry>
 </feed>

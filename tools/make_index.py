@@ -9297,6 +9297,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cosmicsheriff",
+        grupo="dinamic",
+        titulo="Cosmic Sheriff",
+        anio=1989,
+        repo="https://github.com/antxiko/CosmicSheriff-disassembly",
+        web="https://antxiko.github.io/CosmicSheriff-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A shooting gallery with 85 screens and twelve bombs, with its three maps, every box and the stages played in full. Plus <b>the bug that stops you finishing it, explained and mended with a single byte, and GEMMA, a cheat the game guards</b>.",
+            es="Una galer&iacute;a de tiro de 85 pantallas y doce bombas, con sus tres mapas, cada caja y las fases jugadas enteras. Y <b>el fallo que no deja acabarlo, explicado y arreglado con un solo byte, y GEMMA, un truco que el juego vigila</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(46592, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13508, i)} of code and {cif(33084, i)} of data "
+                          f"&middot; {cif(812, i)} routines &middot; commented "
+                          f"to <b>56.5%</b>"),
+            es=lambda i: (f"{cif(46592, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13508, i)} de c&oacute;digo y {cif(33084, i)} de datos "
+                          f"&middot; {cif(812, i)} rutinas &middot; comentado "
+                          f"al <b>56,5 %</b>"),
+        ),
+        nota=dict(
+            en="The surviving tape overwrites 26 bytes of the game when starting and the boxes no longer open. The games on the site are played with the keys and with one byte mended; the 85 screens match the game running byte by byte.",
+            es="La cinta que se conserva pisa 26 bytes del juego al arrancar y las cajas dejan de abrirse. Las partidas de la web est&aacute;n jugadas con las teclas y con un byte arreglado; las 85 pantallas coinciden byte a byte con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11874,6 +11906,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cosmicsheriff-publicado", clave="cosmicsheriff",
+         clase="nuevo", fecha="2026-12-26T12:46:38+01:00",
+         enlace="https://antxiko.github.io/CosmicSheriff-disassembly/",
+         titulo=dict(en="Cosmic Sheriff, taken apart: the game that could not be finished",
+                     es="Cosmic Sheriff, desmontado: el juego que no se podía acabar"),
+         resumen=dict(
+             en="Dinamic's 1989 Cosmic Sheriff for the MSX, program by Teddy and graphics by Rubens, with its tape rebuilt byte for byte and the listings commented to 56.5%. With the surviving tape the boxes that hide the bombs do not open, and the first stage has no end: the loader switches the interrupts on one step too early, and one of them writes over the very routine that counts the shots. It is mended with one byte. Here too are the maps of the three stages with every box, all the enemies, the stages played in full and the word GEMMA, which jumps to the next stage and which the game guards by resetting the MSX if anybody changes it.",
+             es="El Cosmic Sheriff de Dinamic de 1989 para MSX, con programa de Teddy y gráficos de Rubens, con la cinta rehecha byte a byte y los listados comentados al 56,5 %. Con la cinta que se conserva, las cajas que esconden las bombas no se abren y la primera fase no tiene final: el cargador enciende las interrupciones un paso antes de tiempo, y una de ellas escribe justo encima de la rutina que cuenta los tiros. Se arregla con un byte. Están también los mapas de las tres fases con cada caja, todos los enemigos, las fases jugadas enteras y la palabra GEMMA, que salta a la fase siguiente y que el juego vigila: si alguien la cambia, reinicia el MSX.")),
     dict(id="bestialwarrior-publicado", clave="bestialwarrior",
          clase="nuevo", fecha="2026-12-26T12:29:46+01:00",
          enlace="https://antxiko.github.io/BestialWarrior-disassembly/",

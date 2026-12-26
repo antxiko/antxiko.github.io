@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 292 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 293 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T12:29:46+01:00</updated>
+  <updated>2026-12-26T12:46:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/cosmicsheriff-publicado</id>
+    <title>Cosmic Sheriff, desmontado: el juego que no se podía acabar</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CosmicSheriff-disassembly/"/>
+    <published>2026-12-26T12:46:38+01:00</published>
+    <updated>2026-12-26T12:46:38+01:00</updated>
+    <summary type="text">El Cosmic Sheriff de Dinamic de 1989 para MSX, con programa de Teddy y gráficos de Rubens, con la cinta rehecha byte a byte y los listados comentados al 56,5 %. Con la cinta que se conserva, las cajas que esconden las bombas no se abren y la primera fase no tiene final: el cargador enciende las interrupciones un paso antes de tiempo, y una de ellas escribe justo encima de la rutina que cuenta los tiros. Se arregla con un byte. Están también los mapas de las tres fases con cada caja, todos los enemigos, las fases jugadas enteras y la palabra GEMMA, que salta a la fase siguiente y que el juego vigila: si alguien la cambia, reinicia el MSX.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/bestialwarrior-publicado</id>
     <title>Bestial Warrior, desmontado: detrás de la pared hay un aparcamiento</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T04:17:14+01:00</published>
     <updated>2026-12-26T04:17:14+01:00</updated>
     <summary type="text">El castillo de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 53,7 %. Están el mapa con sus 20 calaveras, los enemigos y la partida entera hasta su mensaje de felicitación, bastante grosero. Y sus secretos: con el 0 apretado en el menú no se pierden vidas, pero ese mismo byte cuenta los enemigos y a los pocos minutos se estropea; los enemigos salen de leer la BIOS del ordenador, así que son siempre los mismos; y a la última planta se sube por una columna que esconde el color de una cuerda.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/phantomas2-publicado</id>
-    <title>Phantomas 2, desmontado: 95 pantallas y un elector escondido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantomas2-disassembly/"/>
-    <published>2026-12-26T04:10:52+01:00</published>
-    <updated>2026-12-26T04:10:52+01:00</updated>
-    <summary type="text">El juego de Dinamic de 1987 para MSX, que en Inglaterra se llamó Vampire, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están el mapa del castillo, sus 95 pantallas una a una, las 24 clases de enemigos y una partida entera hasta el combate con Drácula. Y sus secretos: con H, E y D apretadas al empezar se abre un elector de pantalla, la cruz y la estaca se heredan de la partida que perdiste, hay rayos que queman el doble de lejos de lo que se ve y en la cinta hay una melodía que no toca nadie.</summary>
   </entry>
 </feed>
