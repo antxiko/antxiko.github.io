@@ -9905,6 +9905,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="chichen",
+        grupo="dinamic",
+        titulo="Chich&eacute;n Itz&aacute;",
+        anio=1992,
+        repo="https://github.com/antxiko/ChichenItza-disassembly",
+        web="https://antxiko.github.io/ChichenItza-disassembly/",
+        meta=dict(
+            en="Aventuras AD &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="The end of the Mayan trilogy that began in Cozumel. With <b>a map of each part to move around</b>, its 104 places and texts in Spanish and English, the whole solution, and <b>the signature hidden in the loading screen</b>.",
+            es="El final de la trilog&iacute;a maya que empez&oacute; en Cozumel. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 104 localidades y textos en espa&ntilde;ol e ingl&eacute;s, la soluci&oacute;n entera, y <b>la firma escondida en la pantalla de carga</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(91719, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8267, i)} of code and {cif(83452, i)} of data "
+                          f"&middot; {cif(654, i)} routines &middot; commented "
+                          f"to <b>41.1%</b>"),
+            es=lambda i: (f"{cif(91719, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8267, i)} de c&oacute;digo y {cif(83452, i)} de datos "
+                          f"&middot; {cif(654, i)} rutinas &middot; comentado "
+                          f"al <b>41,1 %</b>"),
+        ),
+        nota=dict(
+            en="Black on black, the loading screen says: by The Laughin' Kipper for AD. And typing WOHO brings out a message in English.",
+            es="En negro sobre negro, la pantalla de carga dice: by The Laughin' Kipper for AD. Y al escribir WOHO sale un mensaje en ingl&eacute;s.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12482,6 +12514,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="chichen-publicado", clave="chichen",
+         clase="nuevo", fecha="2026-12-26T18:58:58+01:00",
+         enlace="https://antxiko.github.io/ChichenItza-disassembly/",
+         titulo=dict(en="Chichén Itzá, taken apart: a signature in black on black",
+                     es="Chichén Itzá, desmontado: una firma en negro sobre negro"),
+         resumen=dict(
+             en="Aventuras AD's 1992 Chichén Itzá for the MSX, the end of the trilogy that began in Cozumel, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on one of its 104 places and you get its screen, its text and its ways out, which you can click too. There is also the whole solution, and what each of the eight apparitions wants. The loading screen hides a signature nobody could see: by The Laughin' Kipper for AD. And if you type WOHO, the game answers in English. With this one, all seven Aventuras AD adventures are up.",
+             es="Chichén Itzá, de Aventuras AD, de 1992 para MSX: el final de la trilogía que empezó en Cozumel, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una de sus 104 localidades y sale su pantalla, su texto y sus salidas, que también se pulsan. Está además la solución entera, y qué quiere cada una de las ocho apariciones. La pantalla de carga esconde una firma que no se podía ver: by The Laughin' Kipper for AD. Y si escribes WOHO, el juego te contesta en inglés. Con esta ya están las siete aventuras de Aventuras AD.")),
     dict(id="avespacial-publicado", clave="avespacial",
          clase="nuevo", fecha="2026-12-26T18:43:43+01:00",
          enlace="https://antxiko.github.io/LaAventuraEspacial-disassembly/",
@@ -12496,8 +12536,8 @@ NOVEDADES = [
          titulo=dict(en="Los Templos Sagrados, taken apart: the unreadable tape",
                      es="Los Templos Sagrados, desmontado: la cinta que no se podía leer"),
          resumen=dict(
-             en="Aventuras AD's 1991 Los Templos Sagrados for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, along with what each block of the moving walls does. Part two cannot be played from the tape we took apart: its loader puts the letters and the pictures where part one had them, and the screen fills with rubbish. The 1992 reissue already has the right address: it is two bytes.",
-             es="Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición de 1992 ya lleva la dirección buena: son dos bytes.")),
+             en="Aventuras AD's 1991 Los Templos Sagrados for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, along with what each block of the moving walls does. Part two cannot be played from the tape we took apart: its loader puts the letters and the pictures where part one had them, and the screen fills with rubbish. The reissue in the Pack Dinamic 92 already has the right address: it is two bytes.",
+             es="Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición del Pack Dinamic 92 ya lleva la dirección buena: son dos bytes.")),
     dict(id="cozumel-publicado", clave="cozumel",
          clase="nuevo", fecha="2026-12-26T18:19:10+01:00",
          enlace="https://antxiko.github.io/LaDiosaDeCozumel-disassembly/",

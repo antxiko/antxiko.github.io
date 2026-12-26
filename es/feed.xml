@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 311 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 312 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T18:43:43+01:00</updated>
+  <updated>2026-12-26T18:58:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/chichen-publicado</id>
+    <title>Chichén Itzá, desmontado: una firma en negro sobre negro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChichenItza-disassembly/"/>
+    <published>2026-12-26T18:58:58+01:00</published>
+    <updated>2026-12-26T18:58:58+01:00</updated>
+    <summary type="text">Chichén Itzá, de Aventuras AD, de 1992 para MSX: el final de la trilogía que empezó en Cozumel, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una de sus 104 localidades y sale su pantalla, su texto y sus salidas, que también se pulsan. Está además la solución entera, y qué quiere cada una de las ocho apariciones. La pantalla de carga esconde una firma que no se podía ver: by The Laughin' Kipper for AD. Y si escribes WOHO, el juego te contesta en inglés. Con esta ya están las siete aventuras de Aventuras AD.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/avespacial-publicado</id>
     <title>La Aventura Espacial, desmontada: el sonido que nadie oyó bien</title>
@@ -22,7 +30,7 @@
     <link rel="alternate" type="text/html" href="https://antxiko.github.io/LosTemplosSagrados-disassembly/"/>
     <published>2026-12-26T18:35:25+01:00</published>
     <updated>2026-12-26T18:35:25+01:00</updated>
-    <summary type="text">Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición de 1992 ya lleva la dirección buena: son dos bytes.</summary>
+    <summary type="text">Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición del Pack Dinamic 92 ya lleva la dirección buena: son dos bytes.</summary>
   </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/cozumel-publicado</id>
@@ -159,13 +167,5 @@
     <published>2026-12-26T13:17:34+01:00</published>
     <updated>2026-12-26T13:17:34+01:00</updated>
     <summary type="text">El Freddy Hardest in South Manhattan de Dinamic para MSX, de 1989, con la cinta rehecha byte a byte y los listados comentados al 52,5 %. Está la calle entera, 990 casillas en 33 zonas, con quién sale en cada una, qué golpe sirve con quién y las cinco fases jugadas sin perder una vida. Y sus secretos: el juego solo firma una vez, en un cartel que dice Iron Byte, Uruguay, y que se tapa en cuanto acaba la carga; un barril y una caja están puestos donde nunca se pintan; la cola de enemigos mira al lado contrario; y toda la pelea, quién está dónde y qué hace, cabe en una sola fila de bytes.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cosmicsheriff-publicado</id>
-    <title>Cosmic Sheriff, desmontado: el juego que no se podía acabar</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CosmicSheriff-disassembly/"/>
-    <published>2026-12-26T12:46:38+01:00</published>
-    <updated>2026-12-26T12:46:38+01:00</updated>
-    <summary type="text">El Cosmic Sheriff de Dinamic de 1989 para MSX, con programa de Teddy y gráficos de Rubens, con la cinta rehecha byte a byte y los listados comentados al 56,5 %. Con la cinta que se conserva, las cajas que esconden las bombas no se abren y la primera fase no tiene final: el cargador enciende las interrupciones un paso antes de tiempo, y una de ellas escribe justo encima de la rutina que cuenta los tiros. Se arregla con un byte. Están también los mapas de las tres fases con cada caja, todos los enemigos, las fases jugadas enteras y la palabra GEMMA, que salta a la fase siguiente y que el juego vigila: si alguien la cambia, reinicia el MSX.</summary>
   </entry>
 </feed>
