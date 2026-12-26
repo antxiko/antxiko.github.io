@@ -9329,6 +9329,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="freddymanhattan",
+        grupo="dinamic",
+        titulo="Freddy Hardest in South Manhattan",
+        anio=1989,
+        repo="https://github.com/antxiko/FreddyHardestManhattan-disassembly",
+        web="https://antxiko.github.io/FreddyHardestManhattan-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Freddy fights his way along the docks: the whole street with what comes out in each of its 33 zones, how to beat each enemy and the five stages played without losing a life. Plus <b>a sign from Uruguay only seen while loading, a barrel nobody has ever seen and a huge enemy whose drawing is missing</b>.",
+            es="Freddy recorre a golpes los muelles: la calle entera con lo que sale en cada una de sus 33 zonas, c&oacute;mo se tumba a cada enemigo y las cinco fases jugadas sin perder una vida. Y <b>un cartel de Uruguay que solo se ve al cargar, un barril que nadie ha visto y un enemigo enorme al que le falta el dibujo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(55529, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4141, i)} of code and {cif(51388, i)} of data "
+                          f"&middot; {cif(312, i)} routines &middot; commented "
+                          f"to <b>52.5%</b>"),
+            es=lambda i: (f"{cif(55529, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4141, i)} de c&oacute;digo y {cif(51388, i)} de datos "
+                          f"&middot; {cif(312, i)} rutinas &middot; comentado "
+                          f"al <b>52,5 %</b>"),
+        ),
+        nota=dict(
+            en="The 1,711 screens of the whole game, drawn from the tape's data, match the game running byte by byte; it is played with the keys, without touching the memory or losing a life.",
+            es="Las 1.711 pantallas de la partida entera, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria ni perder una vida.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11906,6 +11938,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="freddymanhattan-publicado", clave="freddymanhattan",
+         clase="nuevo", fecha="2026-12-26T13:17:34+01:00",
+         enlace="https://antxiko.github.io/FreddyHardestManhattan-disassembly/",
+         titulo=dict(en="Freddy Hardest in South Manhattan, taken apart: greetings from Uruguay",
+                     es="Freddy Hardest in South Manhattan, desmontado: saludos desde Uruguay"),
+         resumen=dict(
+             en="Dinamic's Freddy Hardest in South Manhattan for the MSX, from 1989, with its tape rebuilt byte for byte and the listings commented to 52.5%. Here is the whole street, 990 squares in 33 zones, with who comes out in each, which blow works on whom and the five stages played without losing a life. And its secrets: the game signs only once, on a sign that says Iron Byte, Uruguay, and is covered as soon as loading ends; a barrel and a crate are placed where they are never painted; the queue of enemies looks the wrong way; and the whole fight, who is where and doing what, fits in a single row of bytes.",
+             es="El Freddy Hardest in South Manhattan de Dinamic para MSX, de 1989, con la cinta rehecha byte a byte y los listados comentados al 52,5 %. Está la calle entera, 990 casillas en 33 zonas, con quién sale en cada una, qué golpe sirve con quién y las cinco fases jugadas sin perder una vida. Y sus secretos: el juego solo firma una vez, en un cartel que dice Iron Byte, Uruguay, y que se tapa en cuanto acaba la carga; un barril y una caja están puestos donde nunca se pintan; la cola de enemigos mira al lado contrario; y toda la pelea, quién está dónde y qué hace, cabe en una sola fila de bytes.")),
     dict(id="cosmicsheriff-publicado", clave="cosmicsheriff",
          clase="nuevo", fecha="2026-12-26T12:46:38+01:00",
          enlace="https://antxiko.github.io/CosmicSheriff-disassembly/",

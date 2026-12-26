@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 293 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 294 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T12:46:38+01:00</updated>
+  <updated>2026-12-26T13:17:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/freddymanhattan-publicado</id>
+    <title>Freddy Hardest in South Manhattan, taken apart: greetings from Uruguay</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FreddyHardestManhattan-disassembly/"/>
+    <published>2026-12-26T13:17:34+01:00</published>
+    <updated>2026-12-26T13:17:34+01:00</updated>
+    <summary type="text">Dinamic's Freddy Hardest in South Manhattan for the MSX, from 1989, with its tape rebuilt byte for byte and the listings commented to 52.5%. Here is the whole street, 990 squares in 33 zones, with who comes out in each, which blow works on whom and the five stages played without losing a life. And its secrets: the game signs only once, on a sign that says Iron Byte, Uruguay, and is covered as soon as loading ends; a barrel and a crate are placed where they are never painted; the queue of enemies looks the wrong way; and the whole fight, who is where and doing what, fits in a single row of bytes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cosmicsheriff-publicado</id>
     <title>Cosmic Sheriff, taken apart: the game that could not be finished</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T04:45:59+01:00</published>
     <updated>2026-12-26T04:45:59+01:00</updated>
     <summary type="text">Dinamic's 1987 Army Moves for the MSX, both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the seven phases with their maps, everything that moves and both parts played from beginning to end. And its secrets: the second part opens with 37215, but also with four other numbers nobody planned; the fuel gauge is a clock; a bird gives points for ever; and the whole game turns out to be written in BASIC and compiled, so the listings carry the recovered BASIC alongside the machine code.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/nonamed-publicado</id>
-    <title>Nonamed, taken apart: the cheat with 0 and why it wears off</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nonamed-disassembly/"/>
-    <published>2026-12-26T04:17:14+01:00</published>
-    <updated>2026-12-26T04:17:14+01:00</updated>
-    <summary type="text">Dinamic's 1986 castle for the MSX, with its tape rebuilt byte for byte and the listings commented to 53.7%. Here are the map with its 20 skulls, the enemies and the whole game up to its rather rude message of congratulation. And its secrets: holding 0 in the menu stops you losing lives, but the same byte counts the enemies and after some minutes it breaks; the enemies come from reading the computer's BIOS, so they are always the same; and the last floor is reached by a column that hides the colour of a rope.</summary>
   </entry>
 </feed>
