@@ -8753,6 +8753,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="nonamed",
+        grupo="dinamic",
+        titulo="Nonamed",
+        anio=1986,
+        repo="https://github.com/antxiko/Nonamed-disassembly",
+        web="https://antxiko.github.io/Nonamed-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Twenty skulls, a wizard, a dragon and a single door: the whole castle, the five enemies and the complete game. Plus <b>the cheat with 0, why it stops working after a few minutes and enemies that come from reading the MSX's own memory</b>.",
+            es="Veinte calaveras, un mago, un drag&oacute;n y una sola puerta: el castillo entero, los cinco enemigos y la partida completa. Y <b>el truco del 0, por qu&eacute; deja de funcionar a los pocos minutos y unos enemigos que salen de leer la memoria del propio MSX</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45323, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6634, i)} of code and {cif(38689, i)} of data "
+                          f"&middot; {cif(369, i)} routines &middot; commented "
+                          f"to <b>53.7%</b>"),
+            es=lambda i: (f"{cif(45323, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6634, i)} de c&oacute;digo y {cif(38689, i)} de datos "
+                          f"&middot; {cif(369, i)} rutinas &middot; comentado "
+                          f"al <b>53,7 %</b>"),
+        ),
+        nota=dict(
+            en="The 3,007 passes of a whole game, drawn from the tape's data, match the game running dot by dot; it is played with the keys, without touching the memory.",
+            es="Las 3.007 vueltas de una partida entera, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11330,6 +11362,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="nonamed-publicado", clave="nonamed",
+         clase="nuevo", fecha="2026-12-26T04:17:14+01:00",
+         enlace="https://antxiko.github.io/Nonamed-disassembly/",
+         titulo=dict(en="Nonamed, taken apart: the cheat with 0 and why it wears off",
+                     es="Nonamed, desmontado: el truco del 0 y por qué se gasta"),
+         resumen=dict(
+             en="Dinamic's 1986 castle for the MSX, with its tape rebuilt byte for byte and the listings commented to 53.7%. Here are the map with its 20 skulls, the enemies and the whole game up to its rather rude message of congratulation. And its secrets: holding 0 in the menu stops you losing lives, but the same byte counts the enemies and after some minutes it breaks; the enemies come from reading the computer's BIOS, so they are always the same; and the last floor is reached by a column that hides the colour of a rope.",
+             es="El castillo de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 53,7 %. Están el mapa con sus 20 calaveras, los enemigos y la partida entera hasta su mensaje de felicitación, bastante grosero. Y sus secretos: con el 0 apretado en el menú no se pierden vidas, pero ese mismo byte cuenta los enemigos y a los pocos minutos se estropea; los enemigos salen de leer la BIOS del ordenador, así que son siempre los mismos; y a la última planta se sube por una columna que esconde el color de una cuerda.")),
     dict(id="phantomas2-publicado", clave="phantomas2",
          clase="nuevo", fecha="2026-12-26T04:10:52+01:00",
          enlace="https://antxiko.github.io/Phantomas2-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 275 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 276 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T04:10:52+01:00</updated>
+  <updated>2026-12-26T04:17:14+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/nonamed-publicado</id>
+    <title>Nonamed, desmontado: el truco del 0 y por qué se gasta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nonamed-disassembly/"/>
+    <published>2026-12-26T04:17:14+01:00</published>
+    <updated>2026-12-26T04:17:14+01:00</updated>
+    <summary type="text">El castillo de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 53,7 %. Están el mapa con sus 20 calaveras, los enemigos y la partida entera hasta su mensaje de felicitación, bastante grosero. Y sus secretos: con el 0 apretado en el menú no se pierden vidas, pero ese mismo byte cuenta los enemigos y a los pocos minutos se estropea; los enemigos salen de leer la BIOS del ordenador, así que son siempre los mismos; y a la última planta se sube por una columna que esconde el color de una cuerda.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/phantomas2-publicado</id>
     <title>Phantomas 2, desmontado: 95 pantallas y un elector escondido</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T18:41:42+01:00</published>
     <updated>2026-12-25T18:41:42+01:00</updated>
     <summary type="text">El mahjong para MSX2 de Pony Canyon, rehecho byte a byte, con el juego explicado para quien no ha jugado nunca. Les cambiamos al azar a los rivales todo lo que no pueden ver, 2.640 veces, y nunca decidieron otra cosa: no hacen trampas. Pero las fichas no se barajan: se sortean una a una, y salen el doble de tríos de los que tocarían. El maestro que te aconseja da cabezadas. El torneo empieza en tu distrito y acaba en la galaxia, con una carta que te manda dominar la Fuerza. Y escondido entre los dibujos hay un juego de naves en el que los invasores son fichas de mahjong.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/ballblazer-publicado</id>
-    <title>Ballblazer, desmontado: una música que se compone sola y un poste que estropea el marcador</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ballblazer-disassembly/"/>
-    <published>2026-12-25T18:20:52+01:00</published>
-    <updated>2026-12-25T18:20:52+01:00</updated>
-    <summary type="text">La versión para MSX del Ballblazer de Lucasfilm, rehecha byte a byte. Los nueve droides son el mismo programa con un solo número cambiado: dice cada cuánto piensan y desde qué lejos se atreven a tirar. El campo en perspectiva no se calcula: está dibujado de antemano en veinte tiras. La música del título se arma al azar con cinco frases, y un salto escrito al revés deja dos mudas para siempre. Teclear MOYA saca a los autores. Y si un poste pasa demasiado cerca de ti, puede pintarse encima del marcador y estropear el partido.</summary>
   </entry>
 </feed>
