@@ -8785,6 +8785,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="armymoves",
+        grupo="dinamic",
+        titulo="Army Moves",
+        anio=1987,
+        repo="https://github.com/antxiko/ArmyMoves-disassembly",
+        web="https://antxiko.github.io/ArmyMoves-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A jeep, a helicopter and a soldier in seven phases, with the maps, all the drawings and both parts played from beginning to end. Plus <b>five codes that open the second part instead of one, and a whole game written in compiled BASIC, recovered statement by statement</b>.",
+            es="Un jeep, un helic&oacute;ptero y un soldado en siete fases, con los mapas, todos los dibujos y las dos partes jugadas de principio a fin. Y <b>cinco claves que abren la segunda parte en vez de una, y un juego entero escrito en BASIC compilado, recuperado orden a orden</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(88659, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(28515, i)} of code and {cif(60144, i)} of data "
+                          f"&middot; {cif(1580, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(88659, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(28515, i)} de c&oacute;digo y {cif(60144, i)} de datos "
+                          f"&middot; {cif(1580, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="Both parts played in full, 4,804 screens drawn from the tape's data, match the game running byte by byte; the memory was not touched, not even the lives.",
+            es="Las dos partes jugadas enteras, 4.804 pantallas dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; no se ha tocado la memoria, tampoco las vidas.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11362,6 +11394,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="armymoves-publicado", clave="armymoves",
+         clase="nuevo", fecha="2026-12-26T04:45:59+01:00",
+         enlace="https://antxiko.github.io/ArmyMoves-disassembly/",
+         titulo=dict(en="Army Moves, taken apart: five codes and a game in BASIC",
+                     es="Army Moves, desmontado: cinco claves y un juego en BASIC"),
+         resumen=dict(
+             en="Dinamic's 1987 Army Moves for the MSX, both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the seven phases with their maps, everything that moves and both parts played from beginning to end. And its secrets: the second part opens with 37215, but also with four other numbers nobody planned; the fuel gauge is a clock; a bird gives points for ever; and the whole game turns out to be written in BASIC and compiled, so the listings carry the recovered BASIC alongside the machine code.",
+             es="El Army Moves de Dinamic de 1987 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 51,6 %. Están las siete fases con sus mapas, todo lo que se mueve y las dos partes jugadas de principio a fin. Y sus secretos: la segunda parte se abre con 37215, pero también con otros cuatro números que nadie había previsto; el marcador de gasolina es un reloj; hay un pájaro que da puntos sin parar; y el juego entero resulta estar escrito en BASIC y compilado, así que los listados llevan el BASIC recuperado al lado del código máquina.")),
     dict(id="nonamed-publicado", clave="nonamed",
          clase="nuevo", fecha="2026-12-26T04:17:14+01:00",
          enlace="https://antxiko.github.io/Nonamed-disassembly/",

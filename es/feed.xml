@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 276 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 277 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T04:17:14+01:00</updated>
+  <updated>2026-12-26T04:45:59+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/armymoves-publicado</id>
+    <title>Army Moves, desmontado: cinco claves y un juego en BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArmyMoves-disassembly/"/>
+    <published>2026-12-26T04:45:59+01:00</published>
+    <updated>2026-12-26T04:45:59+01:00</updated>
+    <summary type="text">El Army Moves de Dinamic de 1987 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 51,6 %. Están las siete fases con sus mapas, todo lo que se mueve y las dos partes jugadas de principio a fin. Y sus secretos: la segunda parte se abre con 37215, pero también con otros cuatro números que nadie había previsto; el marcador de gasolina es un reloj; hay un pájaro que da puntos sin parar; y el juego entero resulta estar escrito en BASIC y compilado, así que los listados llevan el BASIC recuperado al lado del código máquina.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/nonamed-publicado</id>
     <title>Nonamed, desmontado: el truco del 0 y por qué se gasta</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T19:20:38+01:00</published>
     <updated>2026-12-25T19:20:38+01:00</updated>
     <summary type="text">La versión japonesa del cuarto Ultima, dos disquetes rehechos byte a byte. Con las cuentas exactas de las ocho virtudes, las 28 preguntas de la gitana, el mundo entero, lo que dicen sus 363 habitantes, las ocho mazmorras con sus 176 salas y la partida acabada, de encender al Códice, solo con teclas. Y lo que esconde: el juego busca un programa que no está en los disquetes. Es el menú de trucos de los propios autores, y sus primeros 1.024 bytes siguen ahí, borrados, con su contraseña. Si se lo devuelves, el juego te saluda con un «Bienvenido otra vez, profesor Falcon» y puedes navegar en barco por tierra firme.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/asada-publicado</id>
-    <title>El mahjong de Asada Tetsuya, desmontado: el maestro se duerme y nadie hace trampas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Asada-disassembly/"/>
-    <published>2026-12-25T18:41:42+01:00</published>
-    <updated>2026-12-25T18:41:42+01:00</updated>
-    <summary type="text">El mahjong para MSX2 de Pony Canyon, rehecho byte a byte, con el juego explicado para quien no ha jugado nunca. Les cambiamos al azar a los rivales todo lo que no pueden ver, 2.640 veces, y nunca decidieron otra cosa: no hacen trampas. Pero las fichas no se barajan: se sortean una a una, y salen el doble de tríos de los que tocarían. El maestro que te aconseja da cabezadas. El torneo empieza en tu distrito y acaba en la galaxia, con una carta que te manda dominar la Fuerza. Y escondido entre los dibujos hay un juego de naves en el que los invasores son fichas de mahjong.</summary>
   </entry>
 </feed>
