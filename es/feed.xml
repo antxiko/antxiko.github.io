@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 271 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 272 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T02:47:24+01:00</updated>
+  <updated>2026-12-26T02:58:35+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/cobrasarc-publicado</id>
+    <title>Cobra's Arc, desmontado: la aventura que habla por el altavoz de las teclas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CobrasArc-disassembly/"/>
+    <published>2026-12-26T02:58:35+01:00</published>
+    <updated>2026-12-26T02:58:35+01:00</updated>
+    <summary type="text">La aventura de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Se maneja con catorce iconos y lee en voz alta sus propios textos, con 23 sonidos que ocupan 2 KB: aquí están las 94 frases que puede decir. También el mapa de sus 68 localidades, los textos traducidos y la solución, jugada. Y sus secretos: un filósofo cuyos tres consejos son mentira, una pista cuyas iniciales son un camino, una llave encerrada detrás de la puerta que abre y un 100 % al que nadie puede llegar por dos erratas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/abusimbel-publicado</id>
     <title>Abu Simbel Profanation, desmontado: la voz que calló un byte</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T16:21:25+01:00</published>
     <updated>2026-12-25T16:21:25+01:00</updated>
     <summary type="text">La versión japonesa del segundo Ultima, rehecha byte a byte. Con las cinco épocas y los nueve planetas dibujados enteros, los dieciséis pueblos y castillos y lo que dice en ellos cada cual, las siete torres y mazmorras piso a piso, los 798 textos traducidos y la partida acabada, de encender a los créditos, con 17.013 teclas. Y lo que esconde: tres claves que se teclean como si fueran órdenes; quedarse con un número impar de TRI-LITHIUM en el depósito hace siempre perder el rumbo en el espacio; varias pistas del tabernero no sirven de nada; y Tommersville tiene plano, gente y frases, pero nadie puso su puerta en el mapa.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/skooter-publicado</id>
-    <title>Skooter, desmontado: dieciséis niveles resueltos y un corazón dentro de los bloques</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Skooter-disassembly/"/>
-    <published>2026-12-25T15:37:02+01:00</published>
-    <updated>2026-12-25T15:37:02+01:00</updated>
-    <summary type="text">El rompecabezas de The ByteBusters para MSX, en su edición japonesa de Pony Canyon, rehecho byte a byte. Aquí están los dieciséis niveles, enteros y resueltos, qué hace cada bloque y cada flecha y cómo piensa cada uno de los cuatro robots. Y sus secretos: algunos bloques esconden un corazón que te deja cazar a los robots doce segundos; con la izquierda apretada al empezar quedan puestas las teclas de los autores; la demostración pasa a ser tu partida cuando llegas al nivel 7; y el letrero que añadió Pony Canyon sale en negro en los MSX anteriores al MSX2.</summary>
   </entry>
 </feed>

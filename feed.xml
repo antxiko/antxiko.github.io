@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 271 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 272 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T02:47:24+01:00</updated>
+  <updated>2026-12-26T02:58:35+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/cobrasarc-publicado</id>
+    <title>Cobra's Arc, taken apart: the adventure that talks through the key-click speaker</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CobrasArc-disassembly/"/>
+    <published>2026-12-26T02:58:35+01:00</published>
+    <updated>2026-12-26T02:58:35+01:00</updated>
+    <summary type="text">Dinamic's 1986 adventure for the MSX, with its tape rebuilt byte for byte. It is played with fourteen icons and reads its own texts aloud, in Spanish, with 23 sounds that take 2 KB: here are the 94 sentences it can say. There is also the map of its 68 places, the texts in English and the solution, played. And its secrets: a philosopher whose three pieces of advice are lies, a clue whose initials are a path, a key locked behind the door it opens, and a 100% nobody can reach because of two misprints.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/abusimbel-publicado</id>
     <title>Abu Simbel Profanation, taken apart: the voice silenced by one byte</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T16:21:25+01:00</published>
     <updated>2026-12-25T16:21:25+01:00</updated>
     <summary type="text">The Japanese version of the second Ultima, rebuilt byte for byte. With the five ages and the nine planets drawn whole, the sixteen towns and castles and what everyone says in them, the seven towers and dungeons floor by floor, the 798 texts translated and the game finished, from power-up to the credits, with 17,013 keys. And what it hides: three passwords that are typed as if they were orders; an odd number of TRI-LITHIUM left in the tank always makes you lose your way in space; several of the innkeeper's clues are no use; and Tommersville has a plan, people and lines, but nobody put its door on the map.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/skooter-publicado</id>
-    <title>Skooter, taken apart: sixteen levels solved and a heart inside the blocks</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Skooter-disassembly/"/>
-    <published>2026-12-25T15:37:02+01:00</published>
-    <updated>2026-12-25T15:37:02+01:00</updated>
-    <summary type="text">The ByteBusters' puzzle for MSX, in its Japanese Pony Canyon edition, rebuilt byte for byte. Here are the sixteen levels, whole and solved, what each block and arrow does and how each of the four robots thinks. And its secrets: some blocks hide a heart that lets you hunt the robots for twelve seconds; holding left as you start switches on the authors' keys; the demo becomes your own game when you reach level 7; and the notice Pony Canyon added comes out black on MSX computers before the MSX2.</summary>
   </entry>
 </feed>

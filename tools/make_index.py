@@ -8625,6 +8625,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cobrasarc",
+        grupo="dinamic",
+        titulo="Cobra's Arc",
+        anio=1986,
+        repo="https://github.com/antxiko/CobrasArc-disassembly",
+        web="https://antxiko.github.io/CobrasArc-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape &middot; it talks",
+            es="Dinamic &middot; MSX &middot; cinta &middot; habla",
+        ),
+        claim=dict(
+            en="An adventure played with icons that reads its own texts aloud, with the map, the 68 places, the 94 sentences it speaks and the solution, played. Plus <b>a philosopher who always lies, a sentence that hides a path and a 100% made impossible by two misprints</b>.",
+            es="Una aventura con iconos que lee en voz alta sus propios textos, con el mapa, las 68 localidades, las 94 frases que dice y la soluci&oacute;n, jugada. Y <b>un fil&oacute;sofo que miente siempre, una frase que esconde un camino y un 100 % imposible por dos erratas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(30935, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3380, i)} of code and {cif(27555, i)} of data "
+                          f"&middot; {cif(240, i)} routines &middot; commented "
+                          f"to <b>54.0%</b> &middot; plus 360 lines of BASIC"),
+            es=lambda i: (f"{cif(30935, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3380, i)} de c&oacute;digo y {cif(27555, i)} de datos "
+                          f"&middot; {cif(240, i)} rutinas &middot; comentado "
+                          f"al <b>54,0 %</b> &middot; y 360 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="The icons were tried with all their answers in 146 situations, and the 3,368 screens drawn from the tape match the game running, dot by dot.",
+            es="Se han probado los iconos con todas sus respuestas en 146 situaciones, y las 3.368 pantallas dibujadas desde la cinta coinciden punto por punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11202,6 +11234,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cobrasarc-publicado", clave="cobrasarc",
+         clase="nuevo", fecha="2026-12-26T02:58:35+01:00",
+         enlace="https://antxiko.github.io/CobrasArc-disassembly/",
+         titulo=dict(en="Cobra's Arc, taken apart: the adventure that talks through the key-click speaker",
+                     es="Cobra's Arc, desmontado: la aventura que habla por el altavoz de las teclas"),
+         resumen=dict(
+             en="Dinamic's 1986 adventure for the MSX, with its tape rebuilt byte for byte. It is played with fourteen icons and reads its own texts aloud, in Spanish, with 23 sounds that take 2 KB: here are the 94 sentences it can say. There is also the map of its 68 places, the texts in English and the solution, played. And its secrets: a philosopher whose three pieces of advice are lies, a clue whose initials are a path, a key locked behind the door it opens, and a 100% nobody can reach because of two misprints.",
+             es="La aventura de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Se maneja con catorce iconos y lee en voz alta sus propios textos, con 23 sonidos que ocupan 2 KB: aquí están las 94 frases que puede decir. También el mapa de sus 68 localidades, los textos traducidos y la solución, jugada. Y sus secretos: un filósofo cuyos tres consejos son mentira, una pista cuyas iniciales son un camino, una llave encerrada detrás de la puerta que abre y un 100 % al que nadie puede llegar por dos erratas.")),
     dict(id="abusimbel-publicado", clave="abusimbel",
          clase="nuevo", fecha="2026-12-26T02:47:24+01:00",
          enlace="https://antxiko.github.io/AbuSimbel-disassembly/",
