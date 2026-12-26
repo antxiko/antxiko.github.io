@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 308 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 309 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T18:09:08+01:00</updated>
+  <updated>2026-12-26T18:19:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/cozumel-publicado</id>
+    <title>La Diosa de Cozumel, taken apart: two swapped digits</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaDiosaDeCozumel-disassembly/"/>
+    <published>2026-12-26T18:19:10+01:00</published>
+    <updated>2026-12-26T18:19:10+01:00</updated>
+    <summary type="text">Aventuras AD's 1990 La Diosa de Cozumel for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, played from beginning to end. For that we had to mend the second tape: where it should say C83B it says C38B, and so, as soon as the game asks you to press a key inside the temple, it prints Error 103 and starts all over again.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/avoriginal-publicado</id>
     <title>La Aventura Original, taken apart: the tape that could not be finished</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T11:46:27+01:00</published>
     <updated>2026-12-26T11:46:27+01:00</updated>
     <summary type="text">Dinamic's 1989 After the War for the MSX, programmed by Enrique Cervera, with MSX version by Marcos Jourón and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 45.2%. Here are the maps of its two parts with every enemy, all the figures in motion and the six stages played with the keys. And its secrets: the loader on side A copies too much and overwrites itself, and one lucky byte saves it; two of the three giants can be skipped; beating the last one shows "time is up"; in part two you can make 15,630 points without firing; and the pilot of the robots cannot be hurt until the missile launcher is broken.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/navymoves-publicado</id>
-    <title>Navy Moves, taken apart: type DERD</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NavyMoves-disassembly/"/>
-    <published>2026-12-26T11:09:45+01:00</published>
-    <updated>2026-12-26T11:09:45+01:00</updated>
-    <summary type="text">Dinamic's 1988 Navy Moves for the MSX, programmed by Ignacio Abril, with MSX version by Carlos Abril, graphics by Jorge Azpiri and music by Fernando Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 44.4%. Here is the plan of the submarine with its 55 places, the maps of the four stages before it, all the figures in motion and both parts played to the end. And its secrets: typing DERD at a computer, with DINAMIC SOFT as the password, gives infinite lives; to finish you have to send a message that came in an envelope with the game; in part one the joystick reads the random numbers and the dinghy drives itself; the rifle goes through walls; and there is a radar, with its code and its sound, that nobody paints.</summary>
   </entry>
 </feed>

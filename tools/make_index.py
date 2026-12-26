@@ -9809,6 +9809,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cozumel",
+        grupo="dinamic",
+        titulo="La Diosa de Cozumel",
+        anio=1990,
+        repo="https://github.com/antxiko/LaDiosaDeCozumel-disassembly",
+        web="https://antxiko.github.io/LaDiosaDeCozumel-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A castaway on a Caribbean island, and a Mayan goddess. With <b>a map of each part to move around</b>, its 50 screens and texts in Spanish and English, the whole solution, and the reason why <b>the second tape could not be finished</b>.",
+            es="Un n&aacute;ufrago en una isla del Caribe, y una diosa maya. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 50 pantallas y sus textos en espa&ntilde;ol e ingl&eacute;s, la soluci&oacute;n entera, y por qu&eacute; <b>la segunda cinta no se pod&iacute;a acabar</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(112597, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8238, i)} of code and {cif(104359, i)} of data "
+                          f"&middot; {cif(646, i)} routines &middot; commented "
+                          f"to <b>41.5%</b>"),
+            es=lambda i: (f"{cif(112597, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8238, i)} de c&oacute;digo y {cif(104359, i)} de datos "
+                          f"&middot; {cif(646, i)} rutinas &middot; comentado "
+                          f"al <b>41,5 %</b>"),
+        ),
+        nota=dict(
+            en="Light the oil lamp in the temple and the original tape goes back to the start: two digits of an address are swapped.",
+            es="Al encender el quinqu&eacute; en el templo, la cinta original vuelve al principio: tiene cambiadas dos cifras de una direcci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12386,6 +12418,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cozumel-publicado", clave="cozumel",
+         clase="nuevo", fecha="2026-12-26T18:19:10+01:00",
+         enlace="https://antxiko.github.io/LaDiosaDeCozumel-disassembly/",
+         titulo=dict(en="La Diosa de Cozumel, taken apart: two swapped digits",
+                     es="La Diosa de Cozumel, desmontada: dos cifras cambiadas"),
+         resumen=dict(
+             en="Aventuras AD's 1990 La Diosa de Cozumel for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, played from beginning to end. For that we had to mend the second tape: where it should say C83B it says C38B, and so, as soon as the game asks you to press a key inside the temple, it prints Error 103 and starts all over again.",
+             es="La Diosa de Cozumel de Aventuras AD de 1990 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, jugada de principio a fin. Para eso hubo que arreglar la segunda cinta: donde tendría que poner C83B pone C38B, y en cuanto el juego pide que pulses una tecla dentro del templo sale Error 103 y vuelve al principio.")),
     dict(id="avoriginal-publicado", clave="avoriginal",
          clase="nuevo", fecha="2026-12-26T18:09:08+01:00",
          enlace="https://antxiko.github.io/LaAventuraOriginal-disassembly/",
