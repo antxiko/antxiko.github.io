@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 272 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 273 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T02:58:35+01:00</updated>
+  <updated>2026-12-26T03:18:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/basketmaster-publicado</id>
+    <title>Fernando Martín Basket Master, taken apart: 126 to 6 and a headless dunk</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMaster-disassembly/"/>
+    <published>2026-12-26T03:18:10+01:00</published>
+    <updated>2026-12-26T03:18:10+01:00</updated>
+    <summary type="text">Dinamic's 1986 one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.1%. Here are the rules the program really applies, with a map of where shots go in from, every move of the players and the play that beats the computer every time: 126 to 6. And its secrets: a headless dunk because one byte is wrong, three-pointers right under the hoop, a player sent off for the other's fouls, and MSX-DOS messages left on the tape.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cobrasarc-publicado</id>
     <title>Cobra's Arc, taken apart: the adventure that talks through the key-click speaker</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T16:39:41+01:00</published>
     <updated>2026-12-25T16:39:41+01:00</updated>
     <summary type="text">The Japanese version of the third Ultima, a 256 KB cartridge rebuilt byte for byte. With both worlds drawn whole, the twelve towns and castles and what everyone says in them, the seven dungeons floor by floor, the 32 spells, the 669 texts translated and the game finished from power-up to the credits. And what it hides: a man in Yew says he is hungry and, if you talk to him again, that he wrote the music; Richard Garriott is in jail in Montor West; a guard teaches you to bribe the others; there is no game over; and in the gaps there is code for the Famicom, another machine, that nobody took out.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ultima2-publicado</id>
-    <title>Ultima II for MSX2, taken apart: three hidden passwords and a village with no way in</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima2-disassembly/"/>
-    <published>2026-12-25T16:21:25+01:00</published>
-    <updated>2026-12-25T16:21:25+01:00</updated>
-    <summary type="text">The Japanese version of the second Ultima, rebuilt byte for byte. With the five ages and the nine planets drawn whole, the sixteen towns and castles and what everyone says in them, the seven towers and dungeons floor by floor, the 798 texts translated and the game finished, from power-up to the credits, with 17,013 keys. And what it hides: three passwords that are typed as if they were orders; an odd number of TRI-LITHIUM left in the tank always makes you lose your way in space; several of the innkeeper's clues are no use; and Tommersville has a plan, people and lines, but nobody put its door on the map.</summary>
   </entry>
 </feed>

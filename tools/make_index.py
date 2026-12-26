@@ -8657,6 +8657,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="basketmaster",
+        grupo="dinamic",
+        titulo="Fernando Mart&iacute;n Basket Master",
+        anio=1986,
+        repo="https://github.com/antxiko/BasketMaster-disassembly",
+        web="https://antxiko.github.io/BasketMaster-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="One-on-one basketball with its real rules, the ones the program applies: a shot is a sum, with no luck in it. Plus <b>the play that wins 126 to 6, a headless dunk caused by a single byte and three-pointers under the hoop</b>.",
+            es="Baloncesto uno contra uno con sus reglas de verdad, las que aplica el programa: un tiro es una suma, sin suerte. Y <b>la jugada que gana 126 a 6, un mate sin cabeza por un solo byte y triples debajo del aro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41074, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9693, i)} of code and {cif(31381, i)} of data "
+                          f"&middot; {cif(548, i)} routines &middot; commented "
+                          f"to <b>51.1%</b>"),
+            es=lambda i: (f"{cif(41074, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9693, i)} de c&oacute;digo y {cif(31381, i)} de datos "
+                          f"&middot; {cif(548, i)} rutinas &middot; comentado "
+                          f"al <b>51,1 %</b>"),
+        ),
+        nota=dict(
+            en="More than 4,000 pictures of a whole game, drawn from the tape's data, match the game running byte by byte; the games are played with the keys.",
+            es="M&aacute;s de 4.000 im&aacute;genes de un partido entero, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; los partidos est&aacute;n jugados con las teclas.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11234,6 +11266,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="basketmaster-publicado", clave="basketmaster",
+         clase="nuevo", fecha="2026-12-26T03:18:10+01:00",
+         enlace="https://antxiko.github.io/BasketMaster-disassembly/",
+         titulo=dict(en="Fernando Martín Basket Master, taken apart: 126 to 6 and a headless dunk",
+                     es="Fernando Martín Basket Master, desmontado: 126 a 6 y un mate sin cabeza"),
+         resumen=dict(
+             en="Dinamic's 1986 one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.1%. Here are the rules the program really applies, with a map of where shots go in from, every move of the players and the play that beats the computer every time: 126 to 6. And its secrets: a headless dunk because one byte is wrong, three-pointers right under the hoop, a player sent off for the other's fouls, and MSX-DOS messages left on the tape.",
+             es="El baloncesto uno contra uno de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,1 %. Están las reglas que de verdad aplica el programa, con un mapa de desde dónde entran los tiros, todos los movimientos de los jugadores y la jugada que gana siempre al ordenador: 126 a 6. Y sus secretos: un mate sin cabeza por un byte equivocado, triples debajo del aro, un jugador expulsado por las faltas del otro y mensajes del MSX-DOS que se quedaron en la cinta.")),
     dict(id="cobrasarc-publicado", clave="cobrasarc",
          clase="nuevo", fecha="2026-12-26T02:58:35+01:00",
          enlace="https://antxiko.github.io/CobrasArc-disassembly/",
