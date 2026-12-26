@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 281 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 282 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T06:29:14+01:00</updated>
+  <updated>2026-12-26T06:35:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/phantis-publicado</id>
+    <title>Phantis, desmontado: una fase en la que no se puede morir</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantis-disassembly/"/>
+    <published>2026-12-26T06:35:27+01:00</published>
+    <updated>2026-12-26T06:35:27+01:00</updated>
+    <summary type="text">El Phantis de Dinamic de 1987 para MSX, de Carlos Abril y Javier Cubedo, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 51,6 %. Están los mapas de las cuatro fases y de los 61 sitios de la segunda parte, todo lo que se mueve y las dos partidas jugadas de principio a fin. Y sus secretos: una fase entera en la que nada puede matarte porque a alguien se le olvidó una suma, dos interruptores que quedaron de las pruebas, una tecla de borrar que no está en el teclado y lo que cambió cuando se vendió fuera como Game Over II.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/aspar-publicado</id>
     <title>Aspar GP Master, desmontado: siete circuitos y un velocímetro que miente</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:28:32+01:00</published>
     <updated>2026-12-25T21:28:32+01:00</updated>
     <summary type="text">La aventura para MSX2 del manga de Makoto Ogino, rehecha byte a byte. Un monje expulsa demonios por todo Japón, de un pueblo de pescadores al mundo de los muertos, y solo se vendió en japonés: aquí están sus 1.562 textos traducidos al castellano y al inglés, la solución paso a paso, los mapas, los 51 enemigos y lo que hace cada conjuro. Y sus secretos: señala un cartel en Izumo y aparece el propio Makoto Ogino, que tiene que entregar hoy; unas teclas al empezar saltan derechas al final; morir no acaba la partida, pero pegar cuatro veces a Ashura sí; y pasar diecisiete veces la página en la lista de conjuros cuelga el juego.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/outrun-publicado</id>
-    <title>Out Run de MSX2, desmontado: cuatro colores que hacen correr la carretera</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OutRun-disassembly/"/>
-    <published>2026-12-25T21:10:25+01:00</published>
-    <updated>2026-12-25T21:10:25+01:00</updated>
-    <summary type="text">La versión para MSX2 del juego de carreras de Sega, rehecha byte a byte. Aquí está el plano de las quince etapas, con cada curva, cada cuesta y cada señal; a qué velocidad se puede tomar cada curva; los cinco finales, alcanzados solo con las teclas; y cómo la carretera parece correr aunque no se vuelva a dibujar nada: las rayas están pintadas con cuatro colores, y se turnan para ser el blanco. Y sus secretos: mantén E, H, o F y K en el título y tendrás más tiempo, menos tiempo o ningún GAME OVER. En el cartucho quedaron además trozos del ordenador de los autores, con los nombres que daban a sus variables.</summary>
   </entry>
 </feed>

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 281 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 282 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T06:29:14+01:00</updated>
+  <updated>2026-12-26T06:35:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/phantis-publicado</id>
+    <title>Phantis, taken apart: a phase in which you cannot die</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantis-disassembly/"/>
+    <published>2026-12-26T06:35:27+01:00</published>
+    <updated>2026-12-26T06:35:27+01:00</updated>
+    <summary type="text">Dinamic's 1987 Phantis for the MSX, by Carlos Abril and Javier Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the maps of the four phases and of the 61 places of the second part, everything that moves and both games played from beginning to end. And its secrets: a whole phase in which nothing can kill you because somebody forgot a sum, two switches left over from testing, a delete key that is not on the keyboard, and what changed when it was sold abroad as Game Over II.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/aspar-publicado</id>
     <title>Aspar GP Master, taken apart: seven circuits and a speedometer that lies</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:28:32+01:00</published>
     <updated>2026-12-25T21:28:32+01:00</updated>
     <summary type="text">The MSX2 adventure from Makoto Ogino's manga, rebuilt byte for byte. A monk casts out demons across Japan, from a fishing village to the land of the dead, and it was only ever sold in Japanese: here are its 1,562 texts translated into English and Spanish, the solution step by step, the maps, the 51 enemies and what each spell does. And its secrets: point at a billboard in Izumo and Makoto Ogino himself turns up, late with his pages; some keys at the start jump straight to the ending; dying is not the end, but hitting Ashura four times is; and turning the page seventeen times in the list of spells hangs the game.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/outrun-publicado</id>
-    <title>Out Run for MSX2, taken apart: four colours that make the road run</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OutRun-disassembly/"/>
-    <published>2026-12-25T21:10:25+01:00</published>
-    <updated>2026-12-25T21:10:25+01:00</updated>
-    <summary type="text">The MSX2 version of Sega's driving game, rebuilt byte for byte. Here is the plan of the fifteen stages, with every bend, every hill and every sign; how fast you can take each bend; the five endings, reached with the keys alone; and how the road seems to run although nothing is drawn again: the stripes are painted in four colours, and they take turns to be white. And its secrets: hold E, H, or F and K on the title screen and you get more time, less time, or no game over at all. The cartridge also holds bits of the authors' computer, with the names they gave to their variables.</summary>
   </entry>
 </feed>

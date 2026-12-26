@@ -8945,6 +8945,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="phantis",
+        grupo="dinamic",
+        titulo="Phantis",
+        anio=1987,
+        repo="https://github.com/antxiko/Phantis-disassembly",
+        web="https://antxiko.github.io/Phantis-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Four phases to fly through and 60 places to explore on foot, with the maps, all the drawings and both parts played from beginning to end. Plus <b>a phase in which you cannot die because of a forgotten sum, two hidden switches and the game's other name, Game Over II</b>.",
+            es="Cuatro fases para volar y 60 sitios para recorrer a pie, con los mapas, todos los dibujos y las dos partes jugadas de principio a fin. Y <b>una fase en la que no se puede morir por una suma olvidada, dos interruptores escondidos y el otro nombre del juego, Game Over II</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(84033, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(21125, i)} of code and {cif(62908, i)} of data "
+                          f"&middot; {cif(1337, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(84033, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(21125, i)} de c&oacute;digo y {cif(62908, i)} de datos "
+                          f"&middot; {cif(1337, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="Both parts played in full, 6,891 screens drawn from the tape's data, match the game running byte by byte; only two GIFs touch the memory, and they say so.",
+            es="Las dos partes jugadas enteras, 6.891 pantallas dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; solo dos GIF tocan la memoria, y lo dicen.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11522,6 +11554,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="phantis-publicado", clave="phantis",
+         clase="nuevo", fecha="2026-12-26T06:35:27+01:00",
+         enlace="https://antxiko.github.io/Phantis-disassembly/",
+         titulo=dict(en="Phantis, taken apart: a phase in which you cannot die",
+                     es="Phantis, desmontado: una fase en la que no se puede morir"),
+         resumen=dict(
+             en="Dinamic's 1987 Phantis for the MSX, by Carlos Abril and Javier Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the maps of the four phases and of the 61 places of the second part, everything that moves and both games played from beginning to end. And its secrets: a whole phase in which nothing can kill you because somebody forgot a sum, two switches left over from testing, a delete key that is not on the keyboard, and what changed when it was sold abroad as Game Over II.",
+             es="El Phantis de Dinamic de 1987 para MSX, de Carlos Abril y Javier Cubedo, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 51,6 %. Están los mapas de las cuatro fases y de los 61 sitios de la segunda parte, todo lo que se mueve y las dos partidas jugadas de principio a fin. Y sus secretos: una fase entera en la que nada puede matarte porque a alguien se le olvidó una suma, dos interruptores que quedaron de las pruebas, una tecla de borrar que no está en el teclado y lo que cambió cuando se vendió fuera como Game Over II.")),
     dict(id="aspar-publicado", clave="aspar",
          clase="nuevo", fecha="2026-12-26T06:29:14+01:00",
          enlace="https://antxiko.github.io/AsparGPMaster-disassembly/",
