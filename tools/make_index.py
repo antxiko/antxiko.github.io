@@ -9137,6 +9137,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="targetplus",
+        grupo="dinamic",
+        titulo="Target Plus",
+        anio=1988,
+        repo="https://github.com/antxiko/TargetPlus-disassembly",
+        web="https://antxiko.github.io/TargetPlus-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape, for light gun",
+            es="Dinamic &middot; MSX &middot; cinta, para pistola de luz",
+        ),
+        claim=dict(
+            en="Two games for light gun, clay pigeon shooting and a roast chicken to be defended from the bugs, with all their rules, the ten levels and the games played with a simulated gun. Plus <b>a pigeon you break and get paid for another, a gun the game ignores and a demonstration that hits by lot</b>.",
+            es="Dos juegos para pistola de luz, el tiro al plato y un pollo asado que hay que defender de los bichos, con todas sus reglas, los diez niveles y las partidas jugadas con una pistola simulada. Y <b>un plato que rompes y te pagan otro, una pistola a la que el juego no hace caso y una demostraci&oacute;n que acierta por sorteo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(42729, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13808, i)} of code and {cif(28921, i)} of data "
+                          f"&middot; {cif(492, i)} routines &middot; commented "
+                          f"to <b>50.1%</b>"),
+            es=lambda i: (f"{cif(42729, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13808, i)} de c&oacute;digo y {cif(28921, i)} de datos "
+                          f"&middot; {cif(492, i)} rutinas &middot; comentado "
+                          f"al <b>50,1 %</b>"),
+        ),
+        nota=dict(
+            en="The gun is simulated along with the television's beam, on an emulator of ours; it has not been compared with a real one. 10,339 frames of five games, drawn from the tape's data, match the game running dot by dot.",
+            es="La pistola est&aacute; simulada junto con el haz del televisor, en un emulador nuestro; no est&aacute; comparada con una de verdad. 10.339 cuadros de cinco partidas, dibujados con los datos de la cinta, coinciden punto por punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11714,6 +11746,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="targetplus-publicado", clave="targetplus",
+         clase="nuevo", fecha="2026-12-26T09:04:55+01:00",
+         enlace="https://antxiko.github.io/TargetPlus-disassembly/",
+         titulo=dict(en="Target Plus, taken apart: clay pigeons and a roast chicken",
+                     es="Target Plus, desmontado: platos y un pollo asado"),
+         resumen=dict(
+             en="Dinamic's 1988 Target Plus for the MSX, by Pedro Sudon, Cubedo and Azpiri, two games for light gun, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the ten levels of clay pigeons, how each one flies and why it pays to wait; and the chicken, with the ways of the flies, the spider that eats twice as fast and the 71 lines of meat it lasts. And its secrets: you break the first pigeon and are paid for the second, a counter that seems to reward speed and always gives 85 points, a mode that ignores the second gun and a demonstration that hits three times out of ten by lot.",
+             es="El Target Plus de Dinamic de 1988 para MSX, de Pedro Sudon, Cubedo y Azpiri, dos juegos para pistola de luz, con la cinta rehecha byte a byte y los listados comentados al 50,1 %. Están los diez niveles del tiro al plato, cómo vuela cada uno y por qué conviene esperar; y el pollo, con los caminos de las moscas, la araña que come el doble de deprisa y las 71 líneas de carne que dura. Y sus secretos: rompes el primer plato y te pagan el segundo, un contador que parece premiar la rapidez y da siempre 85 puntos, un juego que no hace caso de la segunda pistola y una demostración que acierta tres de cada diez veces por sorteo.")),
     dict(id="mikegunner-publicado", clave="mikegunner",
          clase="nuevo", fecha="2026-12-26T08:42:41+01:00",
          enlace="https://antxiko.github.io/MikeGunner-disassembly/",
