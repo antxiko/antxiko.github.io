@@ -9009,6 +9009,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="sevilla",
+        grupo="dinamic",
+        titulo="Capit&aacute;n Sevilla",
+        anio=1988,
+        repo="https://github.com/antxiko/CapitanSevilla-disassembly",
+        web="https://antxiko.github.io/CapitanSevilla-disassembly/",
+        meta=dict(
+            en="Hi-Score and Dinamic &middot; MSX &middot; two-sided tape",
+            es="Hi-Score y Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="An ordinary man eats a black pudding and takes off, with his four powers, the 34 rooms, all the enemies and both parts played in full. Plus <b>a paralysis that does not paralyse, an ending that is never shown and a hidden dedication</b>.",
+            es="Un hombre corriente se come una morcilla y sale volando, con sus cuatro poderes, las 34 salas, todos los enemigos y las dos partes jugadas enteras. Y <b>una par&aacute;lisis que no paraliza, un final que no sale nunca y una dedicatoria escondida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(104416, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(24495, i)} of code and {cif(79921, i)} of data "
+                          f"&middot; {cif(1430, i)} routines &middot; commented "
+                          f"to <b>57.2%</b>"),
+            es=lambda i: (f"{cif(104416, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(24495, i)} de c&oacute;digo y {cif(79921, i)} de datos "
+                          f"&middot; {cif(1430, i)} rutinas &middot; comentado "
+                          f"al <b>57,2 %</b>"),
+        ),
+        nota=dict(
+            en="Both parts are played with the keys, without touching the memory or losing a life; 3,421 screens drawn from the tape's data match the game running, except for a few dots left on by a bug of its own.",
+            es="Las dos partes est&aacute;n jugadas con las teclas, sin tocar la memoria ni perder una vida; 3.421 pantallas dibujadas con los datos de la cinta coinciden con el juego ejecutado, salvo unos puntos que deja encendidos un fallo suyo.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11586,6 +11618,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sevilla-publicado", clave="sevilla",
+         clase="nuevo", fecha="2026-12-26T07:52:27+01:00",
+         enlace="https://antxiko.github.io/CapitanSevilla-disassembly/",
+         titulo=dict(en="Capitán Sevilla, taken apart: the paralysis that does not paralyse",
+                     es="Capitán Sevilla, desmontado: la parálisis que no paraliza"),
+         resumen=dict(
+             en="Capitán Sevilla, by Hi-Score and Dinamic, 1988, for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 57.2%. Here are the 34 rooms, the four powers a black pudding gives, 49 enemies and objects and both parts played in full, down to that last screen in which the programmers apologise for having run out of memory. And its secrets: a paralysis the enemies ignore because another routine wipes it out, the original ending with its Professor Torrebruno still on the tape, a game that chooses its colour from the room where you last died and a dedication nobody could see.",
+             es="Capitán Sevilla, de Hi-Score y Dinamic, de 1988, para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 57,2 %. Están las 34 salas, los cuatro poderes que da una morcilla, 49 enemigos y objetos y las dos partes jugadas enteras, hasta esa última pantalla en la que los programadores se disculpan porque se les ha acabado la memoria. Y sus secretos: una parálisis de la que los enemigos no se enteran porque otra rutina la borra, el final original con su profesor Torrebruno todavía en la cinta, un juego que elige el color según la sala donde acabaste la vez anterior y una dedicatoria que no se podía ver.")),
     dict(id="hundra-publicado", clave="hundra",
          clase="nuevo", fecha="2026-12-26T07:32:12+01:00",
          enlace="https://antxiko.github.io/Hundra-disassembly/",

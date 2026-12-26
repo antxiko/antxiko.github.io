@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 283 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 284 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T07:32:12+01:00</updated>
+  <updated>2026-12-26T07:52:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/sevilla-publicado</id>
+    <title>Capitán Sevilla, taken apart: the paralysis that does not paralyse</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CapitanSevilla-disassembly/"/>
+    <published>2026-12-26T07:52:27+01:00</published>
+    <updated>2026-12-26T07:52:27+01:00</updated>
+    <summary type="text">Capitán Sevilla, by Hi-Score and Dinamic, 1988, for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 57.2%. Here are the 34 rooms, the four powers a black pudding gives, 49 enemies and objects and both parts played in full, down to that last screen in which the programmers apologise for having run out of memory. And its secrets: a paralysis the enemies ignore because another routine wipes it out, the original ending with its Professor Torrebruno still on the tape, a game that chooses its colour from the room where you last died and a dedication nobody could see.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hundra-publicado</id>
     <title>Hundra, taken apart: 117 rooms and a spare drawing</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T22:29:52+01:00</published>
     <updated>2026-12-25T22:29:52+01:00</updated>
     <summary type="text">The MSX2 judo game, rebuilt byte for byte. You join a dojo, train, sit exams and fight your way through five tournaments up to the Olympics, and the game never tells you how the fighting works: here it is, with every number, and the eight techniques drawing by drawing. The whole career was won with the keys alone, 35 matches and 35 ippons. And its secrets: each of the four characters has a name that makes them a champion from the start; pressing C before a match wins you the tournament even if you lose; there is a set of programmers' keys behind SHIFT and F2; and the cartridge carries FM music that hardly anybody has heard, because it looks for the chip in the wrong place.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/starvirgin-publicado</id>
-    <title>Star Virgin for MSX2, taken apart: the fifth kick is worth one</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarVirgin-disassembly/"/>
-    <published>2026-12-25T21:42:48+01:00</published>
-    <updated>2026-12-25T21:42:48+01:00</updated>
-    <summary type="text">The 1988 MSX2 action game, rebuilt byte for byte. A heroine walks through a town, a village, a jungle and a secret laboratory, talking to everyone to find out where the robot is. Here are the whole maps, with every room and what each person gives; where to hit each robot, which some of the neighbours tell you; the texts translated from Japanese; a password for each stage; and the game finished with the keys alone in under 22 minutes. And its bugs: there are five kick capsules but the table only has five values, counting zero, so the fifth leaves you as you began; and when she swings the sword to the left, her legs are missing.</summary>
   </entry>
 </feed>
