@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 282 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 283 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T06:35:27+01:00</updated>
+  <updated>2026-12-26T07:32:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hundra-publicado</id>
+    <title>Hundra, desmontado: 117 habitaciones y un dibujo de recambio</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/"/>
+    <published>2026-12-26T07:32:12+01:00</published>
+    <updated>2026-12-26T07:32:12+01:00</updated>
+    <summary type="text">Hundra, de Zeus Software y Dinamic, de 1988, para MSX, con la cinta rehecha byte a byte y los listados comentados al 45,8 %. Están las 117 habitaciones en un solo mapa, el camino por las dos llaves y las tres reliquias, qué hace cada objeto y la partida entera jugada. Y sus secretos: una prueba de memoria que se carga el primer dibujo de la protagonista y una cinta que lo trae otra vez para compensarlo, un hacha que te desarma, dos puertas que vienen abiertas de fábrica y una luz de mayúsculas que parpadea con cada nota.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/phantis-publicado</id>
     <title>Phantis, desmontado: una fase en la que no se puede morir</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:42:48+01:00</published>
     <updated>2026-12-25T21:42:48+01:00</updated>
     <summary type="text">El juego de acción para MSX2 de 1988, rehecho byte a byte. Una heroína recorre una ciudad, una aldea, una selva y un laboratorio secreto, hablando con todos para saber dónde está el robot. Aquí están los mapas enteros, con todas las salas y lo que da cada persona; dónde se le da a cada robot, que algunos vecinos te lo cuentan; los textos traducidos del japonés; una clave para cada fase; y la partida acabada solo con las teclas en menos de 22 minutos. Y sus fallos: hay cinco cápsulas de patada, pero la tabla solo tiene cinco valores contando el cero, así que la quinta te deja como al principio; y cuando da un tajo hacia la izquierda, le faltan las piernas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kujakuou-publicado</id>
-    <title>Kujaku Ou de MSX2, desmontado: el autor estaba escondido en un cartel</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KujakuOu-disassembly/"/>
-    <published>2026-12-25T21:28:32+01:00</published>
-    <updated>2026-12-25T21:28:32+01:00</updated>
-    <summary type="text">La aventura para MSX2 del manga de Makoto Ogino, rehecha byte a byte. Un monje expulsa demonios por todo Japón, de un pueblo de pescadores al mundo de los muertos, y solo se vendió en japonés: aquí están sus 1.562 textos traducidos al castellano y al inglés, la solución paso a paso, los mapas, los 51 enemigos y lo que hace cada conjuro. Y sus secretos: señala un cartel en Izumo y aparece el propio Makoto Ogino, que tiene que entregar hoy; unas teclas al empezar saltan derechas al final; morir no acaba la partida, pero pegar cuatro veces a Ashura sí; y pasar diecisiete veces la página en la lista de conjuros cuelga el juego.</summary>
   </entry>
 </feed>

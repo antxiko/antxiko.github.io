@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 282 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 283 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T06:35:27+01:00</updated>
+  <updated>2026-12-26T07:32:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hundra-publicado</id>
+    <title>Hundra, taken apart: 117 rooms and a spare drawing</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/"/>
+    <published>2026-12-26T07:32:12+01:00</published>
+    <updated>2026-12-26T07:32:12+01:00</updated>
+    <summary type="text">Hundra, by Zeus Software and Dinamic, 1988, for the MSX, with its tape rebuilt byte for byte and the listings commented to 45.8%. Here are the 117 rooms on one map, the way through the two keys and the three relics, what each object does and the whole game played. And its secrets: a memory test that ruins the main character's first drawing and a tape that carries it again to make up for it, an axe that disarms you, two doors that come open from the factory and a caps light that blinks with every note.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/phantis-publicado</id>
     <title>Phantis, taken apart: a phase in which you cannot die</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:42:48+01:00</published>
     <updated>2026-12-25T21:42:48+01:00</updated>
     <summary type="text">The 1988 MSX2 action game, rebuilt byte for byte. A heroine walks through a town, a village, a jungle and a secret laboratory, talking to everyone to find out where the robot is. Here are the whole maps, with every room and what each person gives; where to hit each robot, which some of the neighbours tell you; the texts translated from Japanese; a password for each stage; and the game finished with the keys alone in under 22 minutes. And its bugs: there are five kick capsules but the table only has five values, counting zero, so the fifth leaves you as you began; and when she swings the sword to the left, her legs are missing.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/kujakuou-publicado</id>
-    <title>Kujaku Ou for MSX2, taken apart: the author was hiding in a billboard</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KujakuOu-disassembly/"/>
-    <published>2026-12-25T21:28:32+01:00</published>
-    <updated>2026-12-25T21:28:32+01:00</updated>
-    <summary type="text">The MSX2 adventure from Makoto Ogino's manga, rebuilt byte for byte. A monk casts out demons across Japan, from a fishing village to the land of the dead, and it was only ever sold in Japanese: here are its 1,562 texts translated into English and Spanish, the solution step by step, the maps, the 51 enemies and what each spell does. And its secrets: point at a billboard in Izumo and Makoto Ogino himself turns up, late with his pages; some keys at the start jump straight to the ending; dying is not the end, but hitting Ashura four times is; and turning the page seventeen times in the list of spells hangs the game.</summary>
   </entry>
 </feed>

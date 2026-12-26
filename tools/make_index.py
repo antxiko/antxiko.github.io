@@ -8977,6 +8977,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hundra",
+        grupo="dinamic",
+        titulo="Hundra",
+        anio=1988,
+        repo="https://github.com/antxiko/Hundra-disassembly",
+        web="https://antxiko.github.io/Hundra-disassembly/",
+        meta=dict(
+            en="Zeus and Dinamic &middot; MSX &middot; tape",
+            es="Zeus y Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Three relics, two keys and an imprisoned Viking king, with its 117 rooms, what each object does and the whole game played. Plus <b>a game that breaks its own drawing and brings the spare, an axe that disarms and a keyboard light that dances to the music</b>.",
+            es="Tres reliquias, dos llaves y un rey vikingo preso, con sus 117 habitaciones, qu&eacute; hace cada objeto y la partida entera. Y <b>un juego que rompe su propio dibujo y trae el recambio, un hacha que desarma y una luz del teclado que baila con la m&uacute;sica</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(48361, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10239, i)} of code and {cif(38122, i)} of data "
+                          f"&middot; {cif(457, i)} routines &middot; commented "
+                          f"to <b>45.8%</b>"),
+            es=lambda i: (f"{cif(48361, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10239, i)} de c&oacute;digo y {cif(38122, i)} de datos "
+                          f"&middot; {cif(457, i)} rutinas &middot; comentado "
+                          f"al <b>45,8 %</b>"),
+        ),
+        nota=dict(
+            en="The 117 rooms and the 6,472 pictures of the whole game, drawn from the tape's data, match the game running dot by dot; it is played with the keys, without touching the memory.",
+            es="Las 117 habitaciones y las 6.472 im&aacute;genes de la partida entera, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11554,6 +11586,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hundra-publicado", clave="hundra",
+         clase="nuevo", fecha="2026-12-26T07:32:12+01:00",
+         enlace="https://antxiko.github.io/Hundra-disassembly/",
+         titulo=dict(en="Hundra, taken apart: 117 rooms and a spare drawing",
+                     es="Hundra, desmontado: 117 habitaciones y un dibujo de recambio"),
+         resumen=dict(
+             en="Hundra, by Zeus Software and Dinamic, 1988, for the MSX, with its tape rebuilt byte for byte and the listings commented to 45.8%. Here are the 117 rooms on one map, the way through the two keys and the three relics, what each object does and the whole game played. And its secrets: a memory test that ruins the main character's first drawing and a tape that carries it again to make up for it, an axe that disarms you, two doors that come open from the factory and a caps light that blinks with every note.",
+             es="Hundra, de Zeus Software y Dinamic, de 1988, para MSX, con la cinta rehecha byte a byte y los listados comentados al 45,8 %. Están las 117 habitaciones en un solo mapa, el camino por las dos llaves y las tres reliquias, qué hace cada objeto y la partida entera jugada. Y sus secretos: una prueba de memoria que se carga el primer dibujo de la protagonista y una cinta que lo trae otra vez para compensarlo, un hacha que te desarma, dos puertas que vienen abiertas de fábrica y una luz de mayúsculas que parpadea con cada nota.")),
     dict(id="phantis-publicado", clave="phantis",
          clase="nuevo", fecha="2026-12-26T06:35:27+01:00",
          enlace="https://antxiko.github.io/Phantis-disassembly/",
