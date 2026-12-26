@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 285 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 286 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T07:59:20+01:00</updated>
+  <updated>2026-12-26T08:24:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/meganova-publicado</id>
+    <title>Meganova, taken apart: read it backwards</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Meganova-disassembly/"/>
+    <published>2026-12-26T08:24:48+01:00</published>
+    <updated>2026-12-26T08:24:48+01:00</updated>
+    <summary type="text">Dinamic's 1988 Meganova for the MSX, by Antonio Ruiz and Roberto Herrera, with both sides of its tape rebuilt byte for byte and the listings commented to 53.0%. Here are the maps of the three stages with every patrol and every capsule, all the drawings and the three stages played without losing a life. And its secrets: Sanmuloc and Hotnirebal are COLUMNAS and LABERINTOH, columns and labyrinth, written backwards; the two codes have four more that work; seven ships wait at a point on the map that does not exist; and if the first guardian gets away, the stage can no longer end.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/gameover-publicado</id>
     <title>Game Over, taken apart: two planets and a code that is minus one</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T23:11:09+01:00</published>
     <updated>2026-12-25T23:11:09+01:00</updated>
     <summary type="text">The 1991 MSX2 cartridge, rebuilt byte for byte. Eight heroes go down into the ruins of Xak Tsaroth for the Disks of Mishakal. Here is the whole map, three levels with every door, chasm, trap and monster; what each hero is really good for, because the six characteristics on their cards are used for nothing; the exact sums behind every blow; and the game won with the keys alone in under nine minutes. And its secrets: two of the healer's spells only waste charges; the staff kills the dragon even if you throw it from so far away that you never see it; and behind a question about the manual, skipped in this copy, there is an authors' menu to pick a room and become immortal.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/atrain-publicado</id>
-    <title>Take the A Train for MSX2, taken apart: the way through is hidden</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TakeTheATrain-disassembly/"/>
-    <published>2026-12-25T22:50:37+01:00</published>
-    <updated>2026-12-25T22:50:37+01:00</updated>
-    <summary type="text">Artdink's railway game for MSX2, rebuilt byte for byte. You have 365 days to lay a line across the whole country and send the president's train along it before the money runs out. Here is the map, whole; the exact formulas for what a train earns, what a day costs and how a town grows; and the game won in 51 days with the keys alone. And its great secret: ten squares are painted as forest but are not forest, and without going through them there is no way from one end to the other. Half the game is written in BASIC, and pressing CTRL and P leaves you inside it.</summary>
   </entry>
 </feed>

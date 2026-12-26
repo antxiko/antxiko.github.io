@@ -9073,6 +9073,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="meganova",
+        grupo="dinamic",
+        titulo="Meganova",
+        anio=1988,
+        repo="https://github.com/antxiko/Meganova-disassembly",
+        web="https://antxiko.github.io/Meganova-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Three stages that move by themselves, with their maps, each patrol in its place and all of them played from beginning to end. Plus <b>places whose names are written backwards, six codes instead of two and a guardian that, if it gets away, leaves the game with no way out</b>.",
+            es="Tres fases que avanzan solas, con sus mapas, cada patrulla en su sitio y todas jugadas de principio a fin. Y <b>sitios con el nombre escrito al rev&eacute;s, seis claves en vez de dos y un guardi&aacute;n que, si se escapa, deja el juego sin salida</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(74855, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11882, i)} of code and {cif(62973, i)} of data "
+                          f"&middot; {cif(678, i)} routines &middot; commented "
+                          f"to <b>53.0%</b>"),
+            es=lambda i: (f"{cif(74855, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11882, i)} de c&oacute;digo y {cif(62973, i)} de datos "
+                          f"&middot; {cif(678, i)} rutinas &middot; comentado "
+                          f"al <b>53,0 %</b>"),
+        ),
+        nota=dict(
+            en="The 5,316 pictures of the three games, drawn from the tape's data, match the game running byte by byte; they are played with the keys, without touching the memory or losing a life.",
+            es="Las 5.316 im&aacute;genes de las tres partidas, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute;n jugadas con las teclas, sin tocar la memoria ni perder una vida.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11650,6 +11682,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="meganova-publicado", clave="meganova",
+         clase="nuevo", fecha="2026-12-26T08:24:48+01:00",
+         enlace="https://antxiko.github.io/Meganova-disassembly/",
+         titulo=dict(en="Meganova, taken apart: read it backwards",
+                     es="Meganova, desmontado: léelo al revés"),
+         resumen=dict(
+             en="Dinamic's 1988 Meganova for the MSX, by Antonio Ruiz and Roberto Herrera, with both sides of its tape rebuilt byte for byte and the listings commented to 53.0%. Here are the maps of the three stages with every patrol and every capsule, all the drawings and the three stages played without losing a life. And its secrets: Sanmuloc and Hotnirebal are COLUMNAS and LABERINTOH, columns and labyrinth, written backwards; the two codes have four more that work; seven ships wait at a point on the map that does not exist; and if the first guardian gets away, the stage can no longer end.",
+             es="El Meganova de Dinamic de 1988 para MSX, de Antonio Ruiz y Roberto Herrera, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 53,0 %. Están los mapas de las tres fases con cada patrulla y cada cápsula, todos los dibujos y las tres fases jugadas sin perder una vida. Y sus secretos: Sanmuloc y Hotnirebal son COLUMNAS y LABERINTOH escritos al revés; a las dos claves les acompañan otras cuatro que valen; siete naves esperan en un punto del mapa que no existe; y si el primer guardián se escapa, la fase ya no puede acabar.")),
     dict(id="gameover-publicado", clave="gameover",
          clase="nuevo", fecha="2026-12-26T07:59:20+01:00",
          enlace="https://antxiko.github.io/GameOver-disassembly/",
