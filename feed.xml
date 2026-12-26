@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 302 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 303 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T16:07:34+01:00</updated>
+  <updated>2026-12-26T16:16:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tenis-publicado</id>
+    <title>Simulador Profesional de Tenis, taken apart: you win and the other goes through</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SimuladorProfesionalDeTenis-disassembly/"/>
+    <published>2026-12-26T16:16:20+01:00</published>
+    <updated>2026-12-26T16:16:20+01:00</updated>
+    <summary type="text">Dinamic's 1990 Simulador Profesional de Tenis for the MSX, by Alucine Soft, with its tape rebuilt byte for byte and the listings commented to 46.7%. In the tournament the loser can go through: if the match ends with the players' ends swapped, the game has to put each one's record back in its place, and one instruction written the wrong way round leaves both the same. It is avoided by turning off the change of ends. Here too are what decides where each ball goes, how the computer plays, the seven tournaments, two tunes nobody ever heard, and a tie break whose figures are drawn with the BASIC error messages.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/narco-publicado</id>
     <title>Narco Police, taken apart: type NOENEMIG</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T08:42:41+01:00</published>
     <updated>2026-12-26T08:42:41+01:00</updated>
     <summary type="text">Dinamic's 1988 Mike Gunner for the MSX, by Paco Martin and Jorge Azpiri, a game for light gun, with its tape rebuilt byte for byte and the listings commented to 50.5%. Here is how the trick works: the gun fires nothing, it only says whether it sees light, and the program blacks out the screen and lights the targets one by one to find out which you were aiming at. There is a shot forty times slower, all the targets with what they are worth and games played with a gun simulated together with the television's beam. And its secrets: stage 9 lasts an hour and twenty because somebody took one away from zero, player 2's total comes out multiplied by ten and, when you play alone, the police shoot at somebody who is not there.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/meganova-publicado</id>
-    <title>Meganova, taken apart: read it backwards</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Meganova-disassembly/"/>
-    <published>2026-12-26T08:24:48+01:00</published>
-    <updated>2026-12-26T08:24:48+01:00</updated>
-    <summary type="text">Dinamic's 1988 Meganova for the MSX, by Antonio Ruiz and Roberto Herrera, with both sides of its tape rebuilt byte for byte and the listings commented to 53.0%. Here are the maps of the three stages with every patrol and every capsule, all the drawings and the three stages played without losing a life. And its secrets: Sanmuloc and Hotnirebal are COLUMNAS and LABERINTOH, columns and labyrinth, written backwards; the two codes have four more that work; seven ships wait at a point on the map that does not exist; and if the first guardian gets away, the stage can no longer end.</summary>
   </entry>
 </feed>

@@ -9617,6 +9617,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tenis",
+        grupo="dinamic",
+        titulo="Simulador Profesional de Tenis",
+        anio=1990,
+        repo="https://github.com/antxiko/SimuladorProfesionalDeTenis-disassembly",
+        web="https://antxiko.github.io/SimuladorProfesionalDeTenis-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Tennis for up to four people, with seven tournaments and three courts. With every shot, what decides where the ball goes, how the computer plays and the season's points. Plus <b>why the loser can go through in the tournament: when both players' records are put back, one instruction leaves them the same</b>.",
+            es="Tenis para hasta cuatro personas, con siete torneos y tres pistas. Con todos los golpes, qu&eacute; decide a d&oacute;nde va la bola, c&oacute;mo juega el ordenador y los puntos de la temporada. Y <b>por qu&eacute; en el torneo puede pasar quien pierde: al devolver las fichas de los dos jugadores, una instrucci&oacute;n las deja iguales</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(56704, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(15479, i)} of code and {cif(41225, i)} of data "
+                          f"&middot; {cif(969, i)} routines &middot; commented "
+                          f"to <b>46.7%</b>"),
+            es=lambda i: (f"{cif(56704, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(15479, i)} de c&oacute;digo y {cif(41225, i)} de datos "
+                          f"&middot; {cif(969, i)} rutinas &middot; comentado "
+                          f"al <b>46,7 %</b>"),
+        ),
+        nota=dict(
+            en="In the tie break the figures are drawn with the BASIC error messages: the program looks for a Spectrum's letters where an MSX keeps something else.",
+            es="En el desempate las cifras se dibujan con los mensajes de error del BASIC: el programa busca las letras de un Spectrum donde un MSX guarda otra cosa.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12194,6 +12226,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tenis-publicado", clave="tenis",
+         clase="nuevo", fecha="2026-12-26T16:16:20+01:00",
+         enlace="https://antxiko.github.io/SimuladorProfesionalDeTenis-disassembly/",
+         titulo=dict(en="Simulador Profesional de Tenis, taken apart: you win and the other goes through",
+                     es="Simulador Profesional de Tenis, desmontado: ganas y pasa el otro"),
+         resumen=dict(
+             en="Dinamic's 1990 Simulador Profesional de Tenis for the MSX, by Alucine Soft, with its tape rebuilt byte for byte and the listings commented to 46.7%. In the tournament the loser can go through: if the match ends with the players' ends swapped, the game has to put each one's record back in its place, and one instruction written the wrong way round leaves both the same. It is avoided by turning off the change of ends. Here too are what decides where each ball goes, how the computer plays, the seven tournaments, two tunes nobody ever heard, and a tie break whose figures are drawn with the BASIC error messages.",
+             es="El Simulador Profesional de Tenis de Dinamic de 1990 para MSX, de Alucine Soft, con la cinta rehecha byte a byte y los listados comentados al 46,7 %. En el torneo puede pasar de ronda quien pierde: si el partido acaba con los jugadores cambiados de campo, el juego tiene que devolver la ficha de cada uno a su sitio, y una instrucción escrita al revés las deja iguales. Se evita quitando el cambio de campo. Están también qué decide a dónde va cada bola, cómo juega el ordenador, los siete torneos, dos músicas que nadie había oído, y un desempate cuyas cifras se dibujan con los mensajes de error del BASIC.")),
     dict(id="narco-publicado", clave="narco",
          clase="nuevo", fecha="2026-12-26T16:07:34+01:00",
          enlace="https://antxiko.github.io/NarcoPolice-disassembly/",
