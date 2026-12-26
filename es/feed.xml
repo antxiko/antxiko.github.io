@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 305 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 306 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T17:16:27+01:00</updated>
+  <updated>2026-12-26T17:43:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/jabato-publicado</id>
+    <title>Jabato, desmontado: una aventura de texto para pasear por ella</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jabato-disassembly/"/>
+    <published>2026-12-26T17:43:10+01:00</published>
+    <updated>2026-12-26T17:43:10+01:00</updated>
+    <summary type="text">El Jabato de Aventuras AD de 1989 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está además la solución entera, que los tests juegan de principio a fin, y las dos claves de la segunda parte: con el anillo de un guarda se empieza con ventaja. Y lo que sale al escribir AD: los créditos, unas pullas a los ordenadores de la época y los ingredientes de una paella.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hammerboy-publicado</id>
     <title>Hammer Boy, desmontado: un joystick de adorno</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T10:58:48+01:00</published>
     <updated>2026-12-26T10:58:48+01:00</updated>
     <summary type="text">La página de los textos enseña ya la pantalla de carga entera, dibujada con los bytes de la cinta. Hasta ahora solo salía la firma.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/turbogirl-publicado</id>
-    <title>Turbo Girl, desmontado: mejor no saltar</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TurboGirl-disassembly/"/>
-    <published>2026-12-26T10:46:31+01:00</published>
-    <updated>2026-12-26T10:46:31+01:00</updated>
-    <summary type="text">El Turbo Girl de Gamesoft para Dinamic, de 1988, en MSX, con la cinta rehecha byte a byte y los listados comentados al 50,7 %. Están los mapas de las tres fases con cada oleada y las 149 placas que se deshacen, todos los dibujos y los tres jefes vencidos sin perder una vida. Y sus secretos: casi todos los enemigos vuelan a la altura del salto, así que por el suelo pasan por encima; ningún botón del joystick salta; los tres jefes caen con 24 balazos, diga lo que diga su ficha; el ruido del salto es la rutina de pitar de la ROM del Spectrum; y al final del programa hay un cargador que espera juegos por el puerto serie.</summary>
   </entry>
 </feed>

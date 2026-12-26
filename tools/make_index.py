@@ -9713,6 +9713,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="jabato",
+        grupo="dinamic",
+        titulo="Jabato",
+        anio=1989,
+        repo="https://github.com/antxiko/Jabato-disassembly",
+        web="https://antxiko.github.io/Jabato-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="The text adventure of the Spanish comic hero. With <b>a map of each part to move around</b>, its 76 screens and texts in Spanish and English, and the whole solution, played by the tests from beginning to end.",
+            es="La aventura de texto del h&eacute;roe del tebeo. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 76 pantallas y sus textos en espa&ntilde;ol e ingl&eacute;s, y la soluci&oacute;n entera, que los tests juegan de principio a fin.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(96649, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8126, i)} of code and {cif(88523, i)} of data "
+                          f"&middot; {cif(630, i)} routines &middot; commented "
+                          f"to <b>39.8%</b>"),
+            es=lambda i: (f"{cif(96649, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8126, i)} de c&oacute;digo y {cif(88523, i)} de datos "
+                          f"&middot; {cif(630, i)} rutinas &middot; comentado "
+                          f"al <b>39,8 %</b>"),
+        ),
+        nota=dict(
+            en="The password for part two changes if you finish part one with a guard's ring. And typing AD brings out the credits, with a paella.",
+            es="La clave de la segunda parte cambia si acabas la primera con el anillo de un guarda. Y al escribir AD salen los cr&eacute;ditos, con una paella.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12290,6 +12322,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="jabato-publicado", clave="jabato",
+         clase="nuevo", fecha="2026-12-26T17:43:10+01:00",
+         enlace="https://antxiko.github.io/Jabato-disassembly/",
+         titulo=dict(en="Jabato, taken apart: a text adventure to walk around",
+                     es="Jabato, desmontado: una aventura de texto para pasear por ella"),
+         resumen=dict(
+             en="Aventuras AD's 1989 Jabato for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. There is also the whole solution, which the tests play from beginning to end, and the two passwords for part two: with a guard's ring you start with an advantage. And what comes out when you type AD: the credits, some digs at the computers of the day and the ingredients of a paella.",
+             es="El Jabato de Aventuras AD de 1989 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está además la solución entera, que los tests juegan de principio a fin, y las dos claves de la segunda parte: con el anillo de un guarda se empieza con ventaja. Y lo que sale al escribir AD: los créditos, unas pullas a los ordenadores de la época y los ingredientes de una paella.")),
     dict(id="hammerboy-publicado", clave="hammerboy",
          clase="nuevo", fecha="2026-12-26T17:16:27+01:00",
          enlace="https://antxiko.github.io/HammerBoy-disassembly/",

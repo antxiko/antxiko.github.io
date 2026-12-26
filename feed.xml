@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 305 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 306 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T17:16:27+01:00</updated>
+  <updated>2026-12-26T17:43:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/jabato-publicado</id>
+    <title>Jabato, taken apart: a text adventure to walk around</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jabato-disassembly/"/>
+    <published>2026-12-26T17:43:10+01:00</published>
+    <updated>2026-12-26T17:43:10+01:00</updated>
+    <summary type="text">Aventuras AD's 1989 Jabato for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. There is also the whole solution, which the tests play from beginning to end, and the two passwords for part two: with a guard's ring you start with an advantage. And what comes out when you type AD: the credits, some digs at the computers of the day and the ingredients of a paella.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hammerboy-publicado</id>
     <title>Hammer Boy, taken apart: a joystick for show</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T10:58:48+01:00</published>
     <updated>2026-12-26T10:58:48+01:00</updated>
     <summary type="text">The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/turbogirl-publicado</id>
-    <title>Turbo Girl, taken apart: better not to jump</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TurboGirl-disassembly/"/>
-    <published>2026-12-26T10:46:31+01:00</published>
-    <updated>2026-12-26T10:46:31+01:00</updated>
-    <summary type="text">Turbo Girl for the MSX, by Gamesoft for Dinamic, 1988, with its tape rebuilt byte for byte and the listings commented to 50.7%. Here are the maps of the three stages with every wave and the 149 plates that crumble, all the drawings and the three bosses beaten without losing a life. And its secrets: almost all the enemies fly at jumping height, so on the ground they pass over you; no joystick button jumps; the three bosses fall to 24 shots, whatever their records say; the noise of the jump is the beep routine of the Spectrum's ROM; and at the end of the program a loader waits for games through the serial port.</summary>
   </entry>
 </feed>
