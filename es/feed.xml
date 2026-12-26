@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 291 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 292 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T11:46:27+01:00</updated>
+  <updated>2026-12-26T12:29:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/bestialwarrior-publicado</id>
+    <title>Bestial Warrior, desmontado: detrás de la pared hay un aparcamiento</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BestialWarrior-disassembly/"/>
+    <published>2026-12-26T12:29:46+01:00</published>
+    <updated>2026-12-26T12:29:46+01:00</updated>
+    <summary type="text">El Bestial Warrior de Zeus Soft para Dinamic, de 1989, en MSX, con programa de Julio Santos y gráficos de Raúl López, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están los mapas de los cuatro sectores con cada enemigo y cada objeto, la solución y el juego acabado sin perder una vida. Y sus secretos: en el sector 4 una pared que se atraviesa lleva a una sala con dos coches deportivos y una vida; la cinta arrastra 259 líneas del programa original de sus autores, escrito en un Amstrad CPC, donde el menú pone MAGNUM; el fallo que le da mala fama a la cinta es solo de colores; y el récord se borra en cada partida.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/afterwar-publicado</id>
     <title>After the War, desmontado: la carga que se borra a sí misma</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T04:10:52+01:00</published>
     <updated>2026-12-26T04:10:52+01:00</updated>
     <summary type="text">El juego de Dinamic de 1987 para MSX, que en Inglaterra se llamó Vampire, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están el mapa del castillo, sus 95 pantallas una a una, las 24 clases de enemigos y una partida entera hasta el combate con Drácula. Y sus secretos: con H, E y D apretadas al empezar se abre un elector de pantalla, la cruz y la estaca se heredan de la partida que perdiste, hay rayos que queman el doble de lejos de lo que se ve y en la cinta hay una melodía que no toca nadie.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/camelot-publicado</id>
-    <title>Camelot Warriors, desmontado: la sala que se traga diez vidas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CamelotWarriors-disassembly/"/>
-    <published>2026-12-26T03:45:06+01:00</published>
-    <updated>2026-12-26T03:45:06+01:00</updated>
-    <summary type="text">El juego de plataformas de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,1 %. Están el mapa, las 30 salas con sus enemigos y la partida entera, del menú a la habitación del final, sin perder ninguna de las diez vidas. Y sus secretos: una sala que se las lleva todas seguidas, un salto por el techo que devuelve al principio, unas paredes que solo son otra clase de negro, la tecla de los programadores para quitar los choques y un bicho peludo que no vive en ninguna sala.</summary>
   </entry>
 </feed>

@@ -9265,6 +9265,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bestialwarrior",
+        grupo="dinamic",
+        titulo="Bestial Warrior",
+        anio=1989,
+        repo="https://github.com/antxiko/BestialWarrior-disassembly",
+        web="https://antxiko.github.io/BestialWarrior-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Four sectors, 130 rooms and a weapon in pieces, with the four maps, the solution and the game finished without losing a life. Plus <b>a hidden room with two sports cars, 259 lines of its authors' original program and a record that does not last</b>.",
+            es="Cuatro sectores, 130 salas y un arma por piezas, con los cuatro mapas, la soluci&oacute;n y el juego acabado sin perder una vida. Y <b>una sala escondida con dos coches deportivos, 259 l&iacute;neas del programa original de sus autores y un r&eacute;cord que no dura</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65036, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14100, i)} of code and {cif(50936, i)} of data "
+                          f"&middot; {cif(766, i)} routines &middot; commented "
+                          f"to <b>49.9%</b>"),
+            es=lambda i: (f"{cif(65036, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14100, i)} de c&oacute;digo y {cif(50936, i)} de datos "
+                          f"&middot; {cif(766, i)} rutinas &middot; comentado "
+                          f"al <b>49,9 %</b>"),
+        ),
+        nota=dict(
+            en="The 6,942 screens of the whole game, drawn from the tape's data, match the game running byte by byte; it is played with the keys, without touching the memory or losing a life.",
+            es="Las 6.942 pantallas de la partida entera, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria ni perder una vida.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11842,6 +11874,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bestialwarrior-publicado", clave="bestialwarrior",
+         clase="nuevo", fecha="2026-12-26T12:29:46+01:00",
+         enlace="https://antxiko.github.io/BestialWarrior-disassembly/",
+         titulo=dict(en="Bestial Warrior, taken apart: there is a car park behind the wall",
+                     es="Bestial Warrior, desmontado: detrás de la pared hay un aparcamiento"),
+         resumen=dict(
+             en="Bestial Warrior for the MSX, by Zeus Soft for Dinamic, 1989, with program by Julio Santos and graphics by Raúl López, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the maps of the four sectors with every enemy and object, the solution and the game finished without losing a life. And its secrets: in sector 4 a wall that can be walked through leads to a room with two sports cars and a life; the tape carries 259 lines of the authors' original program, written on an Amstrad CPC, where the menu says MAGNUM; the bug that gives the tape its bad name is only a matter of colours; and the record is wiped in every game.",
+             es="El Bestial Warrior de Zeus Soft para Dinamic, de 1989, en MSX, con programa de Julio Santos y gráficos de Raúl López, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están los mapas de los cuatro sectores con cada enemigo y cada objeto, la solución y el juego acabado sin perder una vida. Y sus secretos: en el sector 4 una pared que se atraviesa lleva a una sala con dos coches deportivos y una vida; la cinta arrastra 259 líneas del programa original de sus autores, escrito en un Amstrad CPC, donde el menú pone MAGNUM; el fallo que le da mala fama a la cinta es solo de colores; y el récord se borra en cada partida.")),
     dict(id="afterwar-publicado", clave="afterwar",
          clase="nuevo", fecha="2026-12-26T11:46:27+01:00",
          enlace="https://antxiko.github.io/AfterTheWar-disassembly/",
