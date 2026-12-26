@@ -9361,6 +9361,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="comandotracer",
+        grupo="dinamic",
+        titulo="Comando Tracer",
+        anio=1988,
+        repo="https://github.com/antxiko/ComandoTracer-disassembly",
+        web="https://antxiko.github.io/ComandoTracer-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A tank, three planets and 24 booths to fill with cylinders, with the three maps, the twelve enemies, the solution and the game finished. Plus <b>a tape that does not start for want of 35 bytes, a record that spoils the menu's music and a snow that is the computer's own memory</b>.",
+            es="Un tanque, tres planetas y 24 cabinas que llenar de cilindros, con los tres mapas, los doce enemigos, la soluci&oacute;n y el juego acabado. Y <b>una cinta que no arranca por 35 bytes, una marca que estropea la m&uacute;sica del men&uacute; y una nieve que es la memoria del propio ordenador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(53058, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13666, i)} of code and {cif(39392, i)} of data "
+                          f"&middot; {cif(691, i)} routines &middot; commented "
+                          f"to <b>49.4%</b>"),
+            es=lambda i: (f"{cif(53058, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13666, i)} de c&oacute;digo y {cif(39392, i)} de datos "
+                          f"&middot; {cif(691, i)} rutinas &middot; comentado "
+                          f"al <b>49,4 %</b>"),
+        ),
+        nota=dict(
+            en="The 25,756 screens of the whole game, drawn from the tape's data, match the game running byte by byte; it is played with the keys, without touching the memory.",
+            es="Las 25.756 pantallas de la partida entera, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11938,6 +11970,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="comandotracer-publicado", clave="comandotracer",
+         clase="nuevo", fecha="2026-12-26T13:48:56+01:00",
+         enlace="https://antxiko.github.io/ComandoTracer-disassembly/",
+         titulo=dict(en="Comando Tracer, taken apart: 35 bytes short",
+                     es="Comando Tracer, desmontado: faltan 35 bytes"),
+         resumen=dict(
+             en="Comando Tracer for the MSX, by Zeus Software for Dinamic, 1988, with program by Ricardo Puerto, graphics by Raúl López and music by Javier Cubedo, with its tape rebuilt byte for byte and the listings commented to 49.4%. The surviving tape does not start: its loader is 221 bytes long and BASIC reads 256 at a time, so it eats part of the next file and everything ends up one place out. The game behind it is whole. Here are its three planets, the twelve enemies, the solution and the game finished. And its secrets: getting into the table of records changes the first note of the menu's music; and the snow on the little screen is the memory of your own MSX.",
+             es="El Comando Tracer de Zeus Software para Dinamic, de 1988, en MSX, con programa de Ricardo Puerto, gráficos de Raúl López y música de Javier Cubedo, con la cinta rehecha byte a byte y los listados comentados al 49,4 %. La cinta que se conserva no arranca: su cargador mide 221 bytes y el BASIC lee de 256 en 256, así que se come un trozo del fichero siguiente y todo se corre un puesto. El juego de detrás está entero. Están sus tres planetas, los doce enemigos, la solución y el juego acabado. Y sus secretos: entrar en la tabla de marcas cambia la primera nota de la música del menú, y la nieve de la pantallita es la memoria de tu propio MSX.")),
     dict(id="freddymanhattan-publicado", clave="freddymanhattan",
          clase="nuevo", fecha="2026-12-26T13:17:34+01:00",
          enlace="https://antxiko.github.io/FreddyHardestManhattan-disassembly/",

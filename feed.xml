@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 294 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 295 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T13:17:34+01:00</updated>
+  <updated>2026-12-26T13:48:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/comandotracer-publicado</id>
+    <title>Comando Tracer, taken apart: 35 bytes short</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComandoTracer-disassembly/"/>
+    <published>2026-12-26T13:48:56+01:00</published>
+    <updated>2026-12-26T13:48:56+01:00</updated>
+    <summary type="text">Comando Tracer for the MSX, by Zeus Software for Dinamic, 1988, with program by Ricardo Puerto, graphics by Raúl López and music by Javier Cubedo, with its tape rebuilt byte for byte and the listings commented to 49.4%. The surviving tape does not start: its loader is 221 bytes long and BASIC reads 256 at a time, so it eats part of the next file and everything ends up one place out. The game behind it is whole. Here are its three planets, the twelve enemies, the solution and the game finished. And its secrets: getting into the table of records changes the first note of the menu's music; and the snow on the little screen is the memory of your own MSX.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/freddymanhattan-publicado</id>
     <title>Freddy Hardest in South Manhattan, taken apart: greetings from Uruguay</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T05:09:18+01:00</published>
     <updated>2026-12-26T05:09:18+01:00</updated>
     <summary type="text">Dinamic's 1987 second one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.6%. Here is the formula that decides whether a shot goes in, with a map of the court, the eight dunks, how the computer plays on its three levels and the play that beat it 96 times out of 96. And its secrets: three-pointers right under the hoop, a joystick the menu does not mention, and a copy of the tape that loads, shows the menu and hangs because of a single bit.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/armymoves-publicado</id>
-    <title>Army Moves, taken apart: five codes and a game in BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArmyMoves-disassembly/"/>
-    <published>2026-12-26T04:45:59+01:00</published>
-    <updated>2026-12-26T04:45:59+01:00</updated>
-    <summary type="text">Dinamic's 1987 Army Moves for the MSX, both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the seven phases with their maps, everything that moves and both parts played from beginning to end. And its secrets: the second part opens with 37215, but also with four other numbers nobody planned; the fuel gauge is a clock; a bird gives points for ever; and the whole game turns out to be written in BASIC and compiled, so the listings carry the recovered BASIC alongside the machine code.</summary>
   </entry>
 </feed>

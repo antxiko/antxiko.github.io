@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 294 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 295 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T13:17:34+01:00</updated>
+  <updated>2026-12-26T13:48:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/comandotracer-publicado</id>
+    <title>Comando Tracer, desmontado: faltan 35 bytes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComandoTracer-disassembly/"/>
+    <published>2026-12-26T13:48:56+01:00</published>
+    <updated>2026-12-26T13:48:56+01:00</updated>
+    <summary type="text">El Comando Tracer de Zeus Software para Dinamic, de 1988, en MSX, con programa de Ricardo Puerto, gráficos de Raúl López y música de Javier Cubedo, con la cinta rehecha byte a byte y los listados comentados al 49,4 %. La cinta que se conserva no arranca: su cargador mide 221 bytes y el BASIC lee de 256 en 256, así que se come un trozo del fichero siguiente y todo se corre un puesto. El juego de detrás está entero. Están sus tres planetas, los doce enemigos, la solución y el juego acabado. Y sus secretos: entrar en la tabla de marcas cambia la primera nota de la música del menú, y la nieve de la pantallita es la memoria de tu propio MSX.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/freddymanhattan-publicado</id>
     <title>Freddy Hardest in South Manhattan, desmontado: saludos desde Uruguay</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T05:09:18+01:00</published>
     <updated>2026-12-26T05:09:18+01:00</updated>
     <summary type="text">El segundo baloncesto uno contra uno de Dinamic, de 1987, para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,6 %. Está la fórmula que decide si entra un tiro, con el mapa de la pista, los ocho mates, cómo juega el ordenador en sus tres niveles y la jugada que le ganó 96 veces de 96. Y sus secretos: triples debajo del aro, un joystick del que el menú no dice nada y una copia de la cinta que carga, enseña el menú y se cuelga por un solo bit.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/armymoves-publicado</id>
-    <title>Army Moves, desmontado: cinco claves y un juego en BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArmyMoves-disassembly/"/>
-    <published>2026-12-26T04:45:59+01:00</published>
-    <updated>2026-12-26T04:45:59+01:00</updated>
-    <summary type="text">El Army Moves de Dinamic de 1987 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 51,6 %. Están las siete fases con sus mapas, todo lo que se mueve y las dos partes jugadas de principio a fin. Y sus secretos: la segunda parte se abre con 37215, pero también con otros cuatro números que nadie había previsto; el marcador de gasolina es un reloj; hay un pájaro que da puntos sin parar; y el juego entero resulta estar escrito en BASIC y compilado, así que los listados llevan el BASIC recuperado al lado del código máquina.</summary>
   </entry>
 </feed>
