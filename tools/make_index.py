@@ -9393,6 +9393,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="michel",
+        grupo="dinamic",
+        titulo="Michel F&uacute;tbol Master",
+        anio=1989,
+        repo="https://github.com/antxiko/MichelFutbolMaster-disassembly",
+        web="https://antxiko.github.io/MichelFutbolMaster-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A football match and five skill events: when it is a foul, where the computer shoots from, the 28 set-piece line-ups, how the tournament works and how to take a penalty nobody can save. Plus <b>the FAFULIN FAFULON cheat, 48 missing bytes that hang the game and a post that plays for the computer</b>.",
+            es="Un partido de f&uacute;tbol y cinco pruebas de habilidad: cu&aacute;ndo es falta, desde d&oacute;nde tira el ordenador, las 28 colocaciones de saque, c&oacute;mo va el campeonato y c&oacute;mo se tira un penalti que no se para. Y <b>el truco FAFULIN FAFULON, 48 bytes que faltan y cuelgan el juego y un palo que juega con el ordenador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(85425, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(35703, i)} of code and {cif(49722, i)} of data "
+                          f"&middot; {cif(1606, i)} routines &middot; commented "
+                          f"to <b>52.9%</b>"),
+            es=lambda i: (f"{cif(85425, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(35703, i)} de c&oacute;digo y {cif(49722, i)} de datos "
+                          f"&middot; {cif(1606, i)} rutinas &middot; comentado "
+                          f"al <b>52,9 %</b>"),
+        ),
+        nota=dict(
+            en="5,873 pictures drawn from the tape's data match the game running dot for dot. All 325 possible penalties were taken with the game's own routine.",
+            es="5.873 im&aacute;genes dibujadas con los datos de la cinta coinciden punto a punto con el juego ejecutado. Los 325 penaltis posibles est&aacute;n tirados con la propia rutina del juego.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11970,6 +12002,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="michel-publicado", clave="michel",
+         clase="nuevo", fecha="2026-12-26T14:29:52+01:00",
+         enlace="https://antxiko.github.io/MichelFutbolMaster-disassembly/",
+         titulo=dict(en="Michel Fútbol Master, taken apart: type FAFULIN FAFULON",
+                     es="Michel Fútbol Master, desmontado: escribe FAFULIN FAFULON"),
+         resumen=dict(
+             en="Dinamic's 1989 Michel Fútbol Master and Super Skills for the MSX, the match by Pedro Sudon and the events by Javier Fafula, with graphics by J. Cubedo and Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 52.9%. Here is everything the match decides, the tournament, the eight squads and what it takes to pass each event. And its secrets: typing FAFULIN FAFULON passes any event; the tape is missing 48 bytes, the keeper diving to the right, and that hangs the penalties; from difficulty 5 on the computer's shots against the post go in; and with the match paused the camera can be taken all over the pitch.",
+             es="El Michel Fútbol Master y Super Skills de Dinamic de 1989 para MSX, con el partido de Pedro Sudon y las pruebas de Javier Fafula, con gráficos de J. Cubedo y Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,9 %. Está todo lo que decide el partido, el campeonato, las ocho plantillas y lo que hace falta para pasar cada prueba. Y sus secretos: escribir FAFULIN FAFULON da por superada cualquier prueba; a la cinta le faltan 48 bytes, el portero estirado a la derecha, y eso cuelga los penaltis; desde la dificultad 5, los tiros del ordenador al palo entran; y con el partido parado se puede llevar la cámara por todo el campo.")),
     dict(id="aspar-mensaje", clave="aspar",
          clase="actualiza", fecha="2026-12-26T14:24:07+01:00",
          enlace="https://antxiko.github.io/AsparGPMaster-disassembly/SECRETS-AND-BUGS.html",

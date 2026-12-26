@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 295 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 296 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T14:24:07+01:00</updated>
+  <updated>2026-12-26T14:29:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/michel-publicado</id>
+    <title>Michel Fútbol Master, taken apart: type FAFULIN FAFULON</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MichelFutbolMaster-disassembly/"/>
+    <published>2026-12-26T14:29:52+01:00</published>
+    <updated>2026-12-26T14:29:52+01:00</updated>
+    <summary type="text">Dinamic's 1989 Michel Fútbol Master and Super Skills for the MSX, the match by Pedro Sudon and the events by Javier Fafula, with graphics by J. Cubedo and Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 52.9%. Here is everything the match decides, the tournament, the eight squads and what it takes to pass each event. And its secrets: typing FAFULIN FAFULON passes any event; the tape is missing 48 bytes, the keeper diving to the right, and that hangs the penalties; from difficulty 5 on the computer's shots against the post go in; and with the match paused the camera can be taken all over the pitch.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/aspar-mensaje</id>
     <title>Aspar GP Master: a message hidden in the loading screen</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T06:00:36+01:00</published>
     <updated>2026-12-26T06:00:36+01:00</updated>
     <summary type="text">Dinamic's 1987 Freddy Hardest for the MSX, by Emilio Salgueiro and Pedro Sudon, with both sides of its tape rebuilt byte for byte and the listings commented to 52.2%. Here are the map of the surface, the 65 rooms of the building, every creature and both parts played from beginning to end. And its secrets: the cast of a joke film that the game never shows, six rooms whose broken floor is written down but not painted, a take-off cut short, and a code that hangs the computer at the third mistake.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/dustin-publicado</id>
-    <title>Dustin, taken apart: 207 screens and an alarm that never sounds</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Dustin-disassembly/"/>
-    <published>2026-12-26T05:14:36+01:00</published>
-    <updated>2026-12-26T05:14:36+01:00</updated>
-    <summary type="text">Dinamic's 1987 prison escape for the MSX, by Enrique Cervera, with its tape rebuilt byte for byte and the listings commented to 50.4%. Here are the 207 screens with their inhabitants, the map of the whole island, the round and the load of each guard, what every object is for and the complete escape, played with the keys. And its secrets: a curfew alarm that never goes off, a silent pistol, controls that work the wrong way round and a few lines of the program left on the tape just as they were typed.</summary>
   </entry>
 </feed>

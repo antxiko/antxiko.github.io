@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 295 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 296 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T14:24:07+01:00</updated>
+  <updated>2026-12-26T14:29:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/michel-publicado</id>
+    <title>Michel Fútbol Master, desmontado: escribe FAFULIN FAFULON</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MichelFutbolMaster-disassembly/"/>
+    <published>2026-12-26T14:29:52+01:00</published>
+    <updated>2026-12-26T14:29:52+01:00</updated>
+    <summary type="text">El Michel Fútbol Master y Super Skills de Dinamic de 1989 para MSX, con el partido de Pedro Sudon y las pruebas de Javier Fafula, con gráficos de J. Cubedo y Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,9 %. Está todo lo que decide el partido, el campeonato, las ocho plantillas y lo que hace falta para pasar cada prueba. Y sus secretos: escribir FAFULIN FAFULON da por superada cualquier prueba; a la cinta le faltan 48 bytes, el portero estirado a la derecha, y eso cuelga los penaltis; desde la dificultad 5, los tiros del ordenador al palo entran; y con el partido parado se puede llevar la cámara por todo el campo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/aspar-mensaje</id>
     <title>Aspar GP Master: un mensaje escondido en la pantalla de carga</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T06:00:36+01:00</published>
     <updated>2026-12-26T06:00:36+01:00</updated>
     <summary type="text">El Freddy Hardest de Dinamic de 1987 para MSX, de Emilio Salgueiro y Pedro Sudon, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,2 %. Están el mapa de la superficie, las 65 salas del edificio, todas las criaturas y las dos partes jugadas de principio a fin. Y sus secretos: el reparto de una película de broma que el juego no enseña nunca, seis salas con un suelo roto que está escrito pero no se pinta, un despegue cortado y una clave que cuelga el ordenador al tercer error.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/dustin-publicado</id>
-    <title>Dustin, desmontado: 207 pantallas y una alarma que no suena</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Dustin-disassembly/"/>
-    <published>2026-12-26T05:14:36+01:00</published>
-    <updated>2026-12-26T05:14:36+01:00</updated>
-    <summary type="text">La fuga carcelaria de Dinamic de 1987 para MSX, de Enrique Cervera, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 207 pantallas con quien vive en ellas, el mapa de la isla entera, la ronda y la carga de cada guardia, para qué sirve cada objeto y la fuga completa, jugada con las teclas. Y sus secretos: una alarma de retreta que no salta nunca, una pistola silenciosa, mandos que funcionan al revés y unas líneas del programa que se quedaron en la cinta tal como se teclearon.</summary>
   </entry>
 </feed>
