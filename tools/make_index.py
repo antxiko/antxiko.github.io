@@ -9201,6 +9201,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="navymoves",
+        grupo="dinamic",
+        titulo="Navy Moves",
+        anio=1988,
+        repo="https://github.com/antxiko/NavyMoves-disassembly",
+        web="https://antxiko.github.io/NavyMoves-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Two games on one tape: reaching a submarine and blowing it up from inside. With the plan of its 55 places, the rounds of the six officers, every order for the computers and how to finish it. Plus <b>a secret order that gives infinite lives, a dinghy that drives itself with the joystick and a radar nobody sees</b>.",
+            es="Dos juegos en una cinta: llegar hasta un submarino y volarlo desde dentro. Con el plano de sus 55 sitios, las rondas de los seis oficiales, todas las &oacute;rdenes de los ordenadores y c&oacute;mo se acaba. Y <b>una orden secreta que da vidas infinitas, una lancha que con el joystick conduce sola y un radar que nadie ve</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(88853, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(34756, i)} of code and {cif(54097, i)} of data "
+                          f"&middot; {cif(2052, i)} routines &middot; commented "
+                          f"to <b>44.4%</b>"),
+            es=lambda i: (f"{cif(88853, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(34756, i)} de c&oacute;digo y {cif(54097, i)} de datos "
+                          f"&middot; {cif(2052, i)} rutinas &middot; comentado "
+                          f"al <b>44,4 %</b>"),
+        ),
+        nota=dict(
+            en="The 5,080 screens of both parts, played to the end with the keys, match the game running dot for dot when drawn from the tape's data.",
+            es="Las 5.080 pantallas de las dos partes, jugadas enteras con las teclas, coinciden punto a punto con el juego ejecutado al dibujarlas con los datos de la cinta.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11778,6 +11810,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="navymoves-publicado", clave="navymoves",
+         clase="nuevo", fecha="2026-12-26T11:09:45+01:00",
+         enlace="https://antxiko.github.io/NavyMoves-disassembly/",
+         titulo=dict(en="Navy Moves, taken apart: type DERD",
+                     es="Navy Moves, desmontado: escribe DERD"),
+         resumen=dict(
+             en="Dinamic's 1988 Navy Moves for the MSX, programmed by Ignacio Abril, with MSX version by Carlos Abril, graphics by Jorge Azpiri and music by Fernando Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 44.4%. Here is the plan of the submarine with its 55 places, the maps of the four stages before it, all the figures in motion and both parts played to the end. And its secrets: typing DERD at a computer, with DINAMIC SOFT as the password, gives infinite lives; to finish you have to send a message the game never tells you; in part one the joystick reads the random numbers and the dinghy drives itself; the rifle goes through walls; and there is a radar, with its code and its sound, that nobody paints.",
+             es="El Navy Moves de Dinamic de 1988 para MSX, con programa de Ignacio Abril, versión MSX de Carlos Abril, gráficos de Jorge Azpiri y música de Fernando Cubedo, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 44,4 %. Están el plano del submarino con sus 55 sitios, los mapas de las cuatro fases de antes, todos los muñecos en movimiento y las dos partes jugadas hasta el final. Y sus secretos: escribir DERD en un ordenador, con DINAMIC SOFT de contraseña, da vidas infinitas; para acabar hay que mandar un mensaje que el juego no cuenta en ningún sitio; en la primera parte el joystick lee los números del azar y la lancha conduce sola; el fusil atraviesa las paredes; y hay un radar, con su código y su sonido, que nadie pinta.")),
     dict(id="gameover-carga", clave="gameover",
          clase="actualiza", fecha="2026-12-26T10:58:49+01:00",
          enlace="https://antxiko.github.io/GameOver-disassembly/THE-TEXTS.html",

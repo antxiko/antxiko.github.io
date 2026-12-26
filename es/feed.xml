@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 289 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 290 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T10:58:49+01:00</updated>
+  <updated>2026-12-26T11:09:45+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/navymoves-publicado</id>
+    <title>Navy Moves, desmontado: escribe DERD</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NavyMoves-disassembly/"/>
+    <published>2026-12-26T11:09:45+01:00</published>
+    <updated>2026-12-26T11:09:45+01:00</updated>
+    <summary type="text">El Navy Moves de Dinamic de 1988 para MSX, con programa de Ignacio Abril, versión MSX de Carlos Abril, gráficos de Jorge Azpiri y música de Fernando Cubedo, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 44,4 %. Están el plano del submarino con sus 55 sitios, los mapas de las cuatro fases de antes, todos los muñecos en movimiento y las dos partes jugadas hasta el final. Y sus secretos: escribir DERD en un ordenador, con DINAMIC SOFT de contraseña, da vidas infinitas; para acabar hay que mandar un mensaje que el juego no cuenta en ningún sitio; en la primera parte el joystick lee los números del azar y la lancha conduce sola; el fusil atraviesa las paredes; y hay un radar, con su código y su sonido, que nadie pinta.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/gameover-carga</id>
     <title>Game Over: la pantalla de carga, entera</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T03:18:10+01:00</published>
     <updated>2026-12-26T03:18:10+01:00</updated>
     <summary type="text">El baloncesto uno contra uno de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,1 %. Están las reglas que de verdad aplica el programa, con un mapa de desde dónde entran los tiros, todos los movimientos de los jugadores y la jugada que gana siempre al ordenador: 126 a 6. Y sus secretos: un mate sin cabeza por un byte equivocado, triples debajo del aro, un jugador expulsado por las faltas del otro y mensajes del MSX-DOS que se quedaron en la cinta.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cobrasarc-publicado</id>
-    <title>Cobra's Arc, desmontado: la aventura que habla por el altavoz de las teclas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CobrasArc-disassembly/"/>
-    <published>2026-12-26T02:58:35+01:00</published>
-    <updated>2026-12-26T02:58:35+01:00</updated>
-    <summary type="text">La aventura de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Se maneja con catorce iconos y lee en voz alta sus propios textos, con 23 sonidos que ocupan 2 KB: aquí están las 94 frases que puede decir. También el mapa de sus 68 localidades, los textos traducidos y la solución, jugada. Y sus secretos: un filósofo cuyos tres consejos son mentira, una pista cuyas iniciales son un camino, una llave encerrada detrás de la puerta que abre y un 100 % al que nadie puede llegar por dos erratas.</summary>
   </entry>
 </feed>

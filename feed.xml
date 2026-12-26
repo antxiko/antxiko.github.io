@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 289 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 290 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T10:58:49+01:00</updated>
+  <updated>2026-12-26T11:09:45+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/navymoves-publicado</id>
+    <title>Navy Moves, taken apart: type DERD</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NavyMoves-disassembly/"/>
+    <published>2026-12-26T11:09:45+01:00</published>
+    <updated>2026-12-26T11:09:45+01:00</updated>
+    <summary type="text">Dinamic's 1988 Navy Moves for the MSX, programmed by Ignacio Abril, with MSX version by Carlos Abril, graphics by Jorge Azpiri and music by Fernando Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 44.4%. Here is the plan of the submarine with its 55 places, the maps of the four stages before it, all the figures in motion and both parts played to the end. And its secrets: typing DERD at a computer, with DINAMIC SOFT as the password, gives infinite lives; to finish you have to send a message the game never tells you; in part one the joystick reads the random numbers and the dinghy drives itself; the rifle goes through walls; and there is a radar, with its code and its sound, that nobody paints.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/gameover-carga</id>
     <title>Game Over: the loading screen, whole</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T03:18:10+01:00</published>
     <updated>2026-12-26T03:18:10+01:00</updated>
     <summary type="text">Dinamic's 1986 one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.1%. Here are the rules the program really applies, with a map of where shots go in from, every move of the players and the play that beats the computer every time: 126 to 6. And its secrets: a headless dunk because one byte is wrong, three-pointers right under the hoop, a player sent off for the other's fouls, and MSX-DOS messages left on the tape.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/cobrasarc-publicado</id>
-    <title>Cobra's Arc, taken apart: the adventure that talks through the key-click speaker</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CobrasArc-disassembly/"/>
-    <published>2026-12-26T02:58:35+01:00</published>
-    <updated>2026-12-26T02:58:35+01:00</updated>
-    <summary type="text">Dinamic's 1986 adventure for the MSX, with its tape rebuilt byte for byte. It is played with fourteen icons and reads its own texts aloud, in Spanish, with 23 sounds that take 2 KB: here are the 94 sentences it can say. There is also the map of its 68 places, the texts in English and the solution, played. And its secrets: a philosopher whose three pieces of advice are lies, a clue whose initials are a path, a key locked behind the door it opens, and a 100% nobody can reach because of two misprints.</summary>
   </entry>
 </feed>
