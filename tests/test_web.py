@@ -270,7 +270,7 @@ class TestPortada(unittest.TestCase):
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
         dinamic = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "dinamic"}
-        self.assertEqual(dinamic, {"trueno"})
+        self.assertEqual(dinamic, {"highway", "trueno"})
         bps = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bps"}
         self.assertEqual(bps, {"tetrisbps"})
         hal = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "hal"}

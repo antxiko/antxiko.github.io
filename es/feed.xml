@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 267 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 268 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-25T23:11:09+01:00</updated>
+  <updated>2026-12-26T01:37:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/highway-publicado</id>
+    <title>Highway Encounter, desmontado: 31 zonas y una página escondida</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HighwayEncounter-disassembly/"/>
+    <published>2026-12-26T01:37:41+01:00</published>
+    <updated>2026-12-26T01:37:41+01:00</updated>
+    <summary type="text">El juego de Vortex Software de 1985 en su edición de Dinamic para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 31 zonas de la carretera una a una, con cada enemigo, cada obstáculo y el final entero. Y sus secretos: una página de instrucciones en inglés completa a la que no se puede llegar, colores que el MSX no llega a enseñar, barreras invisibles y una partida a medias que se quedó grabada en la cinta.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/lance-publicado</id>
     <title>Heroes of the Lance de MSX2, desmontado: matar a un dragón que nadie vio</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T12:46:39+01:00</published>
     <updated>2026-12-25T12:46:39+01:00</updated>
     <summary type="text">El juego de Pony de 1987, rehecho byte a byte. Un monstruo se lleva a tu hijo Jimmy y lo buscas por una casa de 173 habitaciones: aquí está el mapa entero, un plano de cada fase con a dónde lleva cada agujero, los enemigos con lo que quitan y lo que aguantan, la solución y todos los textos traducidos del japonés. Y sus secretos: un truco para continuar mientras caes, once trampillas dibujadas igual que el suelo que llevan a despensas llenas de comida, y un fallo que estropea el final: si le das a Jimmy con un arma, desaparece y te quedas encerrado para siempre.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/kimengumi-publicado</id>
-    <title>High School! Kimengumi, desmontado: un diamante escondido en cada sala</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Kimengumi-disassembly/"/>
-    <published>2026-12-25T12:19:51+01:00</published>
-    <updated>2026-12-25T12:19:51+01:00</updated>
-    <summary type="text">El juego de MSX2 del manga de Motoei Shinzawa, de Sega y Pony, rehecho byte a byte. Eres Yui, y tienes que encontrar y atar a los cinco del Kimengumi en un colegio de quince salas: aquí están todas, con lo que esconde cada pupitre, para qué sirve cada cosa, la solución y los textos traducidos del japonés. Y sus secretos: hay un diamante escondido en cada sala, cada uno con su truco, y nada en el juego te lo cuenta; uno se puede sacar todas las veces que quieras y otro no se puede sacar junto con el de otra sala; y en un rincón del cartucho hay una lista de jugadores de béisbol en inglés, tablas y código de otro juego, que nadie lee.</summary>
   </entry>
 </feed>

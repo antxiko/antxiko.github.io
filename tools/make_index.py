@@ -8497,6 +8497,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="highway",
+        grupo="dinamic",
+        titulo="Highway Encounter",
+        anio=1985,
+        repo="https://github.com/antxiko/HighwayEncounter-disassembly",
+        web="https://antxiko.github.io/HighwayEncounter-disassembly/",
+        meta=dict(
+            en="Vortex Software &middot; Dinamic &middot; MSX &middot; tape",
+            es="Vortex Software &middot; Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Five robots push a weapon along a road of 31 zones, drawn here one by one with every enemy and obstacle. Plus <b>a page of instructions in English with no way to reach it, and a half-played game recorded on the tape</b>.",
+            es="Cinco robots empujan un arma por una carretera de 31 zonas, dibujadas aqu&iacute; una a una con cada enemigo y cada obst&aacute;culo. Y <b>una p&aacute;gina de instrucciones en ingl&eacute;s a la que no se puede llegar, y una partida a medias grabada en la cinta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41941, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9138, i)} of code and {cif(32803, i)} of data "
+                          f"&middot; {cif(590, i)} routines &middot; commented "
+                          f"to <b>50.4%</b>"),
+            es=lambda i: (f"{cif(41941, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9138, i)} de c&oacute;digo y {cif(32803, i)} de datos "
+                          f"&middot; {cif(590, i)} rutinas &middot; comentado "
+                          f"al <b>50,4 %</b>"),
+        ),
+        nota=dict(
+            en="The 620 passes of the demonstration, 238 played with the keys and the 417 of the ending, drawn from the tape's data, match the game running, dot by dot.",
+            es="Las 620 pasadas de la demostraci&oacute;n, 238 jugadas con las teclas y las 417 del final, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11074,6 +11106,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="highway-publicado", clave="highway",
+         clase="nuevo", fecha="2026-12-26T01:37:41+01:00",
+         enlace="https://antxiko.github.io/HighwayEncounter-disassembly/",
+         titulo=dict(en="Highway Encounter, taken apart: 31 zones and a hidden page",
+                     es="Highway Encounter, desmontado: 31 zonas y una página escondida"),
+         resumen=dict(
+             en="Vortex Software's 1985 game in its Spanish MSX edition by Dinamic, with its tape rebuilt byte for byte and the listings commented to 50.4%. The 31 zones of the road are here one by one, with every enemy, every obstacle and the whole ending. And its secrets: a complete page of instructions in English with no way to reach it, colours the MSX never gets to show, invisible barriers, and a half-played game that was recorded on the tape.",
+             es="El juego de Vortex Software de 1985 en su edición de Dinamic para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 31 zonas de la carretera una a una, con cada enemigo, cada obstáculo y el final entero. Y sus secretos: una página de instrucciones en inglés completa a la que no se puede llegar, colores que el MSX no llega a enseñar, barreras invisibles y una partida a medias que se quedó grabada en la cinta.")),
     dict(id="lance-publicado", clave="lance",
          clase="nuevo", fecha="2026-12-25T23:11:09+01:00",
          enlace="https://antxiko.github.io/HeroesOfTheLance-disassembly/",
