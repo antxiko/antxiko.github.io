@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 301 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 302 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T15:56:53+01:00</updated>
+  <updated>2026-12-26T16:07:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/narco-publicado</id>
+    <title>Narco Police, taken apart: type NOENEMIG</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NarcoPolice-disassembly/"/>
+    <published>2026-12-26T16:07:34+01:00</published>
+    <updated>2026-12-26T16:07:34+01:00</updated>
+    <summary type="text">Dinamic's 1990 Narco Police for the MSX, made by Iron Byte, with both sides of its tape rebuilt byte for byte and the listings commented to 43.7%. The men are led with typed orders, and the help lists them all, except four: MUNICION gives ammunition, NOENEMIG removes the enemies, COMENZAR brings them back and CONGRA skips the level. Three are in Spanish, inside a game in English. Here too are the ten maps of the tunnels, the shortest way through each one turn by turn, what each terminal opens, and the enemies that only fall to one kind of ammunition.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/amc-publicado</id>
     <title>A.M.C., taken apart: the password nobody asks for</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T08:24:48+01:00</published>
     <updated>2026-12-26T08:24:48+01:00</updated>
     <summary type="text">Dinamic's 1988 Meganova for the MSX, by Antonio Ruiz and Roberto Herrera, with both sides of its tape rebuilt byte for byte and the listings commented to 53.0%. Here are the maps of the three stages with every patrol and every capsule, all the drawings and the three stages played without losing a life. And its secrets: Sanmuloc and Hotnirebal are COLUMNAS and LABERINTOH, columns and labyrinth, written backwards; the two codes have four more that work; seven ships wait at a point on the map that does not exist; and if the first guardian gets away, the stage can no longer end.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/gameover-publicado</id>
-    <title>Game Over, taken apart: two planets and a code that is minus one</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/"/>
-    <published>2026-12-26T07:59:20+01:00</published>
-    <updated>2026-12-26T07:59:20+01:00</updated>
-    <summary type="text">Dinamic's 1988 Game Over for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 48.2%. Here are the 43 screens, the maps of Hypsis and Sckunn, what comes out of each drum and how often, and both parts played in full, with the way the game never explains: forty shots at a statue, a rock that only opens to somebody with something spinning around them, a suit and a jump into the water. And its secrets: the code is 65535, but -1 works too; losing a life in the suit leaves the game with no ending; and the last enemy's points never reach the score.</summary>
   </entry>
 </feed>

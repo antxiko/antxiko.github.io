@@ -9585,6 +9585,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="narco",
+        grupo="dinamic",
+        titulo="Narco Police",
+        anio=1990,
+        repo="https://github.com/antxiko/NarcoPolice-disassembly",
+        web="https://antxiko.github.io/NarcoPolice-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Three groups of men through the tunnels of an island, led with typed orders. With the ten maps, the way through each tunnel turn by turn, the weapons and the enemies. Plus <b>four orders the help does not show, three of them in Spanish inside a game in English: one gives ammunition, another removes every enemy</b>.",
+            es="Tres grupos por los t&uacute;neles de una isla, llevados con &oacute;rdenes escritas. Con los diez mapas, el camino de cada t&uacute;nel giro a giro, las armas y los enemigos. Y <b>cuatro &oacute;rdenes que la ayuda no ense&ntilde;a, tres en castellano dentro de un juego en ingl&eacute;s: una da munici&oacute;n, otra quita a todos los enemigos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(113628, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11906, i)} of code and {cif(101722, i)} of data "
+                          f"&middot; {cif(857, i)} routines &middot; commented "
+                          f"to <b>43.7%</b>"),
+            es=lambda i: (f"{cif(113628, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11906, i)} de c&oacute;digo y {cif(101722, i)} de datos "
+                          f"&middot; {cif(857, i)} rutinas &middot; comentado "
+                          f"al <b>43,7 %</b>"),
+        ),
+        nota=dict(
+            en="The game tells you to move away before the explosion, but it checks the distance in the wrong place and never complains. The windows compared match the game running dot by dot.",
+            es="El juego manda alejarse antes de la explosi&oacute;n, pero mira la distancia en el sitio equivocado y no protesta nunca. Las ventanas comparadas coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12162,6 +12194,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="narco-publicado", clave="narco",
+         clase="nuevo", fecha="2026-12-26T16:07:34+01:00",
+         enlace="https://antxiko.github.io/NarcoPolice-disassembly/",
+         titulo=dict(en="Narco Police, taken apart: type NOENEMIG",
+                     es="Narco Police, desmontado: escribe NOENEMIG"),
+         resumen=dict(
+             en="Dinamic's 1990 Narco Police for the MSX, made by Iron Byte, with both sides of its tape rebuilt byte for byte and the listings commented to 43.7%. The men are led with typed orders, and the help lists them all, except four: MUNICION gives ammunition, NOENEMIG removes the enemies, COMENZAR brings them back and CONGRA skips the level. Three are in Spanish, inside a game in English. Here too are the ten maps of the tunnels, the shortest way through each one turn by turn, what each terminal opens, and the enemies that only fall to one kind of ammunition.",
+             es="El Narco Police de Dinamic de 1990 para MSX, hecho por Iron Byte, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 43,7 %. A los hombres se les dan órdenes escritas, y la ayuda las enseña todas menos cuatro: MUNICION da munición, NOENEMIG quita a los enemigos, COMENZAR los devuelve y CONGRA se salta el nivel. Tres están en castellano, dentro de un juego en inglés. Están también los diez mapas de los túneles, el camino más corto de cada uno giro a giro, qué abre cada terminal, y los enemigos que solo caen con una munición.")),
     dict(id="amc-publicado", clave="amc",
          clase="nuevo", fecha="2026-12-26T15:56:53+01:00",
          enlace="https://antxiko.github.io/AstroMarineCorps-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 301 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 302 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T15:56:53+01:00</updated>
+  <updated>2026-12-26T16:07:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/narco-publicado</id>
+    <title>Narco Police, desmontado: escribe NOENEMIG</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/NarcoPolice-disassembly/"/>
+    <published>2026-12-26T16:07:34+01:00</published>
+    <updated>2026-12-26T16:07:34+01:00</updated>
+    <summary type="text">El Narco Police de Dinamic de 1990 para MSX, hecho por Iron Byte, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 43,7 %. A los hombres se les dan órdenes escritas, y la ayuda las enseña todas menos cuatro: MUNICION da munición, NOENEMIG quita a los enemigos, COMENZAR los devuelve y CONGRA se salta el nivel. Tres están en castellano, dentro de un juego en inglés. Están también los diez mapas de los túneles, el camino más corto de cada uno giro a giro, qué abre cada terminal, y los enemigos que solo caen con una munición.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/amc-publicado</id>
     <title>A.M.C., desmontado: la clave que nadie pide</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T08:24:48+01:00</published>
     <updated>2026-12-26T08:24:48+01:00</updated>
     <summary type="text">El Meganova de Dinamic de 1988 para MSX, de Antonio Ruiz y Roberto Herrera, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 53,0 %. Están los mapas de las tres fases con cada patrulla y cada cápsula, todos los dibujos y las tres fases jugadas sin perder una vida. Y sus secretos: Sanmuloc y Hotnirebal son COLUMNAS y LABERINTOH escritos al revés; a las dos claves les acompañan otras cuatro que valen; siete naves esperan en un punto del mapa que no existe; y si el primer guardián se escapa, la fase ya no puede acabar.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/gameover-publicado</id>
-    <title>Game Over, desmontado: dos planetas y una clave que es menos uno</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/"/>
-    <published>2026-12-26T07:59:20+01:00</published>
-    <updated>2026-12-26T07:59:20+01:00</updated>
-    <summary type="text">El Game Over de Dinamic de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 48,2 %. Están las 43 pantallas, los mapas de Hypsis y de Sckunn, qué sale de cada bidón y cuántas veces, y las dos partes jugadas enteras, con el camino que el juego no explica nunca: cuarenta disparos a una estatua, una roca que solo se abre a quien lleva algo girando alrededor, un traje y un salto al agua. Y sus secretos: la clave es 65535, pero -1 también vale; perder una vida con el traje puesto deja la partida sin final; y los puntos del último enemigo no llegan nunca al marcador.</summary>
   </entry>
 </feed>
