@@ -8689,6 +8689,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="camelot",
+        grupo="dinamic",
+        titulo="Camelot Warriors",
+        anio=1986,
+        repo="https://github.com/antxiko/CamelotWarriors-disassembly",
+        web="https://antxiko.github.io/CamelotWarriors-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A knight among light bulbs, television sets and telephones, with the map, the 30 rooms and the whole game played without losing a life. Plus <b>a room that swallows all ten lives, a jump from the castle back to the start and walls hidden in the colours</b>.",
+            es="Un caballero entre bombillas, televisores y tel&eacute;fonos, con el mapa, las 30 salas y la partida entera jugada sin perder una vida. Y <b>una sala que se traga las diez vidas, un salto que devuelve del castillo al principio y unas paredes escondidas en los colores</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41385, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8197, i)} of code and {cif(33188, i)} of data "
+                          f"&middot; {cif(469, i)} routines &middot; commented "
+                          f"to <b>50.1%</b>"),
+            es=lambda i: (f"{cif(41385, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8197, i)} de c&oacute;digo y {cif(33188, i)} de datos "
+                          f"&middot; {cif(469, i)} rutinas &middot; comentado "
+                          f"al <b>50,1 %</b>"),
+        ),
+        nota=dict(
+            en="The 30 rooms drawn from the tape's data match the game running byte by byte; the whole game is played with the keys, without touching the memory.",
+            es="Las 30 salas dibujadas con los datos de la cinta coinciden byte a byte con el juego ejecutado; la partida entera est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11266,6 +11298,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="camelot-publicado", clave="camelot",
+         clase="nuevo", fecha="2026-12-26T03:45:06+01:00",
+         enlace="https://antxiko.github.io/CamelotWarriors-disassembly/",
+         titulo=dict(en="Camelot Warriors, taken apart: the room that swallows ten lives",
+                     es="Camelot Warriors, desmontado: la sala que se traga diez vidas"),
+         resumen=dict(
+             en="Dinamic's 1986 platform game for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the map, the 30 rooms with their enemies and the whole game, from the menu to the bedroom at the end, without losing any of its ten lives. And its secrets: a room that takes all ten in a row, a jump through a ceiling that lands you back at the start, walls that are only a different kind of black, the programmers' key for switching collisions off and a hairy creature that lives in no room.",
+             es="El juego de plataformas de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,1 %. Están el mapa, las 30 salas con sus enemigos y la partida entera, del menú a la habitación del final, sin perder ninguna de las diez vidas. Y sus secretos: una sala que se las lleva todas seguidas, un salto por el techo que devuelve al principio, unas paredes que solo son otra clase de negro, la tecla de los programadores para quitar los choques y un bicho peludo que no vive en ninguna sala.")),
     dict(id="basketmaster-publicado", clave="basketmaster",
          clase="nuevo", fecha="2026-12-26T03:18:10+01:00",
          enlace="https://antxiko.github.io/BasketMaster-disassembly/",

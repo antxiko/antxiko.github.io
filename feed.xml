@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 273 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 274 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T03:18:10+01:00</updated>
+  <updated>2026-12-26T03:45:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/camelot-publicado</id>
+    <title>Camelot Warriors, taken apart: the room that swallows ten lives</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CamelotWarriors-disassembly/"/>
+    <published>2026-12-26T03:45:06+01:00</published>
+    <updated>2026-12-26T03:45:06+01:00</updated>
+    <summary type="text">Dinamic's 1986 platform game for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the map, the 30 rooms with their enemies and the whole game, from the menu to the bedroom at the end, without losing any of its ten lives. And its secrets: a room that takes all ten in a row, a jump through a ceiling that lands you back at the start, walls that are only a different kind of black, the programmers' key for switching collisions off and a hairy creature that lives in no room.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/basketmaster-publicado</id>
     <title>Fernando Martín Basket Master, taken apart: 126 to 6 and a headless dunk</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T17:27:54+01:00</published>
     <updated>2026-12-25T17:27:54+01:00</updated>
     <summary type="text">Compile's second Zanac, rebuilt byte for byte. With its twelve rounds drawn whole and what each box gives, the bases, 35 enemies with their paths, a page on what changes from the first game and the whole thing finished with the keys alone. And its secrets: keys 0 to 7 give you that weapon in the middle of the game; starting with a direction held down gives you 99 ships; five invisible faces lead from round 2 to the fortress; round 11 never ends unless you know the way out; the credits, with everybody's full name, are written in the cartridge and nothing shows them; and a slip in the sums drops you from general to lieutenant for playing too well.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ultima3-publicado</id>
-    <title>Ultima III for MSX2, taken apart: the composer was hungry in Yew</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima3-disassembly/"/>
-    <published>2026-12-25T16:39:41+01:00</published>
-    <updated>2026-12-25T16:39:41+01:00</updated>
-    <summary type="text">The Japanese version of the third Ultima, a 256 KB cartridge rebuilt byte for byte. With both worlds drawn whole, the twelve towns and castles and what everyone says in them, the seven dungeons floor by floor, the 32 spells, the 669 texts translated and the game finished from power-up to the credits. And what it hides: a man in Yew says he is hungry and, if you talk to him again, that he wrote the music; Richard Garriott is in jail in Montor West; a guard teaches you to bribe the others; there is no game over; and in the gaps there is code for the Famicom, another machine, that nobody took out.</summary>
   </entry>
 </feed>
