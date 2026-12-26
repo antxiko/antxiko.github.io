@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 299 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 300 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T15:24:47+01:00</updated>
+  <updated>2026-12-26T15:37:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/buggy-publicado</id>
+    <title>Buggy Ranger, desmontado: la vida que no llega</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BuggyRanger-disassembly/"/>
+    <published>2026-12-26T15:37:48+01:00</published>
+    <updated>2026-12-26T15:37:48+01:00</updated>
+    <summary type="text">El Buggy Ranger de Dinamic de 1990 para MSX, hecho por Iron Byte, con la cinta rehecha byte a byte y los listados comentados al 46,3 %. El programa lleva una segunda cuenta de puntos solo para regalar una vida a los 650.000, y a la primera le pone el tope en ese mismo número: la vida no llega nunca. Están también las seis zonas enteras con todo lo que sale, los enemigos y cómo se les da, los tres jefes, y los dos sitios que el juego no explica: el muro y la vía elevada se pasan soltando la torreta. Y el fallo que la echa a volar cuando nadie ha tocado una tecla.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/atlantida-publicado</id>
     <title>Rescate Atlántida, desmontado: una dedicatoria detrás de una clave</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T07:52:27+01:00</published>
     <updated>2026-12-26T07:52:27+01:00</updated>
     <summary type="text">Capitán Sevilla, de Hi-Score y Dinamic, de 1988, para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 57,2 %. Están las 34 salas, los cuatro poderes que da una morcilla, 49 enemigos y objetos y las dos partes jugadas enteras, hasta esa última pantalla en la que los programadores se disculpan porque se les ha acabado la memoria. Y sus secretos: una parálisis de la que los enemigos no se enteran porque otra rutina la borra, el final original con su profesor Torrebruno todavía en la cinta, un juego que elige el color según la sala donde acabaste la vez anterior y una dedicatoria que no se podía ver.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/hundra-publicado</id>
-    <title>Hundra, desmontado: 117 habitaciones y un dibujo de recambio</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/"/>
-    <published>2026-12-26T07:32:12+01:00</published>
-    <updated>2026-12-26T07:32:12+01:00</updated>
-    <summary type="text">Hundra, de Zeus Software y Dinamic, de 1988, para MSX, con la cinta rehecha byte a byte y los listados comentados al 45,8 %. Están las 117 habitaciones en un solo mapa, el camino por las dos llaves y las tres reliquias, qué hace cada objeto y la partida entera jugada. Y sus secretos: una prueba de memoria que se carga el primer dibujo de la protagonista y una cinta que lo trae otra vez para compensarlo, un hacha que te desarma, dos puertas que vienen abiertas de fábrica y una luz de mayúsculas que parpadea con cada nota.</summary>
   </entry>
 </feed>

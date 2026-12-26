@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 299 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 300 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T15:24:47+01:00</updated>
+  <updated>2026-12-26T15:37:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/buggy-publicado</id>
+    <title>Buggy Ranger, taken apart: the life that never comes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BuggyRanger-disassembly/"/>
+    <published>2026-12-26T15:37:48+01:00</published>
+    <updated>2026-12-26T15:37:48+01:00</updated>
+    <summary type="text">Dinamic's 1990 Buggy Ranger for the MSX, made by Iron Byte, with its tape rebuilt byte for byte and the listings commented to 46.3%. The program keeps a second score just to give a life at 650,000 points, and caps the first one at that same number: the life never comes. Here too are the six zones in full with everything on them, all the enemies and how to hit them, the three bosses, and the two places the game never explains: the wall and the elevated track are passed by releasing the turret. And the bug that makes the turret fly off when nobody has touched a key.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/atlantida-publicado</id>
     <title>Rescate Atlántida, taken apart: a dedication behind a code</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T07:52:27+01:00</published>
     <updated>2026-12-26T07:52:27+01:00</updated>
     <summary type="text">Capitán Sevilla, by Hi-Score and Dinamic, 1988, for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 57.2%. Here are the 34 rooms, the four powers a black pudding gives, 49 enemies and objects and both parts played in full, down to that last screen in which the programmers apologise for having run out of memory. And its secrets: a paralysis the enemies ignore because another routine wipes it out, the original ending with its Professor Torrebruno still on the tape, a game that chooses its colour from the room where you last died and a dedication nobody could see.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hundra-publicado</id>
-    <title>Hundra, taken apart: 117 rooms and a spare drawing</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/"/>
-    <published>2026-12-26T07:32:12+01:00</published>
-    <updated>2026-12-26T07:32:12+01:00</updated>
-    <summary type="text">Hundra, by Zeus Software and Dinamic, 1988, for the MSX, with its tape rebuilt byte for byte and the listings commented to 45.8%. Here are the 117 rooms on one map, the way through the two keys and the three relics, what each object does and the whole game played. And its secrets: a memory test that ruins the main character's first drawing and a tape that carries it again to make up for it, an axe that disarms you, two doors that come open from the factory and a caps light that blinks with every note.</summary>
   </entry>
 </feed>

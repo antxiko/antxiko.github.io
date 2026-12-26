@@ -9521,6 +9521,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="buggy",
+        grupo="dinamic",
+        titulo="Buggy Ranger",
+        anio=1990,
+        repo="https://github.com/antxiko/BuggyRanger-disassembly",
+        web="https://antxiko.github.io/BuggyRanger-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A buggy that never stops and a turret that comes off and flies. With the six zones in full, every enemy and how to hit it, the three bosses and the two places nobody gets past without releasing the turret. Plus <b>an extra life at 650,000 points that never comes, because the score is capped at that very number</b>.",
+            es="Un coche que no se para y una torreta que se suelta y vuela. Con las seis zonas enteras, cada enemigo y c&oacute;mo se le da, los tres jefes y los dos sitios que no se pasan sin soltar la torreta. Y <b>una vida extra a los 650.000 puntos que no llega nunca, porque el marcador tiene el tope en ese mismo n&uacute;mero</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(50466, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7590, i)} of code and {cif(42876, i)} of data "
+                          f"&middot; {cif(544, i)} routines &middot; commented "
+                          f"to <b>46.3%</b>"),
+            es=lambda i: (f"{cif(50466, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7590, i)} de c&oacute;digo y {cif(42876, i)} de datos "
+                          f"&middot; {cif(544, i)} rutinas &middot; comentado "
+                          f"al <b>46,3 %</b>"),
+        ),
+        nota=dict(
+            en="Some enemies are paid as others: a mine is worth 6,000 points, not the 2,500 on its sheet. The 1,200 windows compared match the game running dot by dot.",
+            es="Unos enemigos se cobran como otros: una mina vale 6.000 puntos, y no los 2.500 de su hoja. Las 1.200 ventanas comparadas coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12098,6 +12130,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="buggy-publicado", clave="buggy",
+         clase="nuevo", fecha="2026-12-26T15:37:48+01:00",
+         enlace="https://antxiko.github.io/BuggyRanger-disassembly/",
+         titulo=dict(en="Buggy Ranger, taken apart: the life that never comes",
+                     es="Buggy Ranger, desmontado: la vida que no llega"),
+         resumen=dict(
+             en="Dinamic's 1990 Buggy Ranger for the MSX, made by Iron Byte, with its tape rebuilt byte for byte and the listings commented to 46.3%. The program keeps a second score just to give a life at 650,000 points, and caps the first one at that same number: the life never comes. Here too are the six zones in full with everything on them, all the enemies and how to hit them, the three bosses, and the two places the game never explains: the wall and the elevated track are passed by releasing the turret. And the bug that makes the turret fly off when nobody has touched a key.",
+             es="El Buggy Ranger de Dinamic de 1990 para MSX, hecho por Iron Byte, con la cinta rehecha byte a byte y los listados comentados al 46,3 %. El programa lleva una segunda cuenta de puntos solo para regalar una vida a los 650.000, y a la primera le pone el tope en ese mismo número: la vida no llega nunca. Están también las seis zonas enteras con todo lo que sale, los enemigos y cómo se les da, los tres jefes, y los dos sitios que el juego no explica: el muro y la vía elevada se pasan soltando la torreta. Y el fallo que la echa a volar cuando nadie ha tocado una tecla.")),
     dict(id="atlantida-publicado", clave="atlantida",
          clase="nuevo", fecha="2026-12-26T15:24:47+01:00",
          enlace="https://antxiko.github.io/RescateAtlantida-disassembly/",
