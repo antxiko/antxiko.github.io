@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 270 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 271 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T02:17:27+01:00</updated>
+  <updated>2026-12-26T02:47:24+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/abusimbel-publicado</id>
+    <title>Abu Simbel Profanation, taken apart: the voice silenced by one byte</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AbuSimbel-disassembly/"/>
+    <published>2026-12-26T02:47:24+01:00</published>
+    <updated>2026-12-26T02:47:24+01:00</updated>
+    <summary type="text">Dinamic's 1986 classic for the MSX, with its tape rebuilt byte for byte and the listings commented to 52.7%. Here are the map, the 45 screens with their enemies, and a whole game from beginning to end without losing any of its 16 lives. And its secrets: the diamond whose colour shows the way, three programmers' cheats left disconnected, a hole that costs all 16 lives, and a voice of the title tune that never sounds because of one wrong byte: here it can be heard.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/arquimedes-publicado</id>
     <title>Arquimedes XXI, taken apart: a hole in space made of BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T15:37:02+01:00</published>
     <updated>2026-12-25T15:37:02+01:00</updated>
     <summary type="text">The ByteBusters' puzzle for MSX, in its Japanese Pony Canyon edition, rebuilt byte for byte. Here are the sixteen levels, whole and solved, what each block and arrow does and how each of the four robots thinks. And its secrets: some blocks hide a heart that lets you hunt the robots for twelve seconds; holding left as you start switches on the authors' keys; the demo becomes your own game when you reach level 7; and the notice Pony Canyon added comes out black on MSX computers before the MSX2.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/superrunner-publicado</id>
-    <title>Super Runner, taken apart: a hidden stage and a kiss that may not be yours</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperRunner-disassembly/"/>
-    <published>2026-12-25T14:14:38+01:00</published>
-    <updated>2026-12-25T14:14:38+01:00</updated>
-    <summary type="text">Pony Canyon's MSX2 race, rebuilt byte for byte. Two runners fight for a ball on a split screen, and only the one who crosses the goal with it wins: here are the twenty-one stages drawn whole, the twenty passwords, what each thing does and how the computer thinks. And its secrets: stage 21, Roma, can only be played by typing the password WATA; four key combinations during the pause fill your energy, add time, skip the stage or take you to the end; and in the ending the girl kisses whoever has more points, even if it is your rival.</summary>
   </entry>
 </feed>

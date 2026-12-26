@@ -8593,6 +8593,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="abusimbel",
+        grupo="dinamic",
+        titulo="Abu Simbel Profanation",
+        anio=1986,
+        repo="https://github.com/antxiko/AbuSimbel-disassembly",
+        web="https://antxiko.github.io/AbuSimbel-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The 45 screens of the temple, with their map, their doors and a whole game without losing a life. Plus <b>the diamond that tells you where to go, three disconnected cheats and a voice of the music silenced by a single byte</b>.",
+            es="Las 45 pantallas del templo, con su mapa, sus puertas y una partida entera sin perder una vida. Y <b>el diamante que dice por d&oacute;nde seguir, tres trucos desconectados y una voz de la m&uacute;sica callada por un solo byte</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(36580, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6582, i)} of code and {cif(29998, i)} of data "
+                          f"&middot; {cif(282, i)} routines &middot; commented "
+                          f"to <b>52.7%</b>"),
+            es=lambda i: (f"{cif(36580, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6582, i)} de c&oacute;digo y {cif(29998, i)} de datos "
+                          f"&middot; {cif(282, i)} rutinas &middot; comentado "
+                          f"al <b>52,7 %</b>"),
+        ),
+        nota=dict(
+            en="The 45 screens drawn from the tape's data match the game running, dot by dot; the whole game is played with the keys, without touching the memory.",
+            es="Las 45 pantallas dibujadas con los datos de la cinta coinciden punto por punto con el juego ejecutado; la partida entera est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11170,6 +11202,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="abusimbel-publicado", clave="abusimbel",
+         clase="nuevo", fecha="2026-12-26T02:47:24+01:00",
+         enlace="https://antxiko.github.io/AbuSimbel-disassembly/",
+         titulo=dict(en="Abu Simbel Profanation, taken apart: the voice silenced by one byte",
+                     es="Abu Simbel Profanation, desmontado: la voz que calló un byte"),
+         resumen=dict(
+             en="Dinamic's 1986 classic for the MSX, with its tape rebuilt byte for byte and the listings commented to 52.7%. Here are the map, the 45 screens with their enemies, and a whole game from beginning to end without losing any of its 16 lives. And its secrets: the diamond whose colour shows the way, three programmers' cheats left disconnected, a hole that costs all 16 lives, and a voice of the title tune that never sounds because of one wrong byte: here it can be heard.",
+             es="El clásico de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 52,7 %. Están el mapa, las 45 pantallas con sus enemigos y una partida entera de principio a fin sin perder ninguna de las 16 vidas. Y sus secretos: el diamante cuyo color marca el camino, tres trucos de los programadores que quedaron desconectados, un agujero que se lleva las 16 vidas y una voz de la música de la portada que no suena nunca por un byte equivocado: aquí se puede oír.")),
     dict(id="arquimedes-publicado", clave="arquimedes",
          clase="nuevo", fecha="2026-12-26T02:17:27+01:00",
          enlace="https://antxiko.github.io/ArquimedesXXI-disassembly/",
