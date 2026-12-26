@@ -9169,6 +9169,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="turbogirl",
+        grupo="dinamic",
+        titulo="Turbo Girl",
+        anio=1988,
+        repo="https://github.com/antxiko/TurboGirl-disassembly",
+        web="https://antxiko.github.io/TurboGirl-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A motorbike, three stages and the void below, with their maps, the plates that fall marked one by one and the three bosses beaten without losing a life. Plus <b>a jump more dangerous than the ground, bosses that ignore their own records and the Spectrum's beep inside an MSX</b>.",
+            es="Una moto, tres fases y el vac&iacute;o debajo, con sus mapas, las placas que se caen marcadas una a una y los tres jefes vencidos sin perder una vida. Y <b>un salto m&aacute;s peligroso que el suelo, unos jefes que no hacen caso de su ficha y el pitido del Spectrum dentro de un MSX</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(53452, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12216, i)} of code and {cif(41236, i)} of data "
+                          f"&middot; {cif(772, i)} routines &middot; commented "
+                          f"to <b>50.7%</b>"),
+            es=lambda i: (f"{cif(53452, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12216, i)} de c&oacute;digo y {cif(41236, i)} de datos "
+                          f"&middot; {cif(772, i)} rutinas &middot; comentado "
+                          f"al <b>50,7 %</b>"),
+        ),
+        nota=dict(
+            en="The 5,821 screens of the whole game, drawn from the tape's data, match the game running byte by byte; it is played with the keys, without touching the memory or losing a life.",
+            es="Las 5.821 pantallas de la partida entera, dibujadas con los datos de la cinta, coinciden byte a byte con el juego ejecutado; est&aacute; jugada con las teclas, sin tocar la memoria ni perder una vida.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11746,6 +11778,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="turbogirl-publicado", clave="turbogirl",
+         clase="nuevo", fecha="2026-12-26T10:46:31+01:00",
+         enlace="https://antxiko.github.io/TurboGirl-disassembly/",
+         titulo=dict(en="Turbo Girl, taken apart: better not to jump",
+                     es="Turbo Girl, desmontado: mejor no saltar"),
+         resumen=dict(
+             en="Turbo Girl for the MSX, by Gamesoft for Dinamic, 1988, with its tape rebuilt byte for byte and the listings commented to 50.7%. Here are the maps of the three stages with every wave and the 149 plates that crumble, all the drawings and the three bosses beaten without losing a life. And its secrets: almost all the enemies fly at jumping height, so on the ground they pass over you; no joystick button jumps; the three bosses fall to 24 shots, whatever their records say; the noise of the jump is the beep routine of the Spectrum's ROM; and at the end of the program a loader waits for games through the serial port.",
+             es="El Turbo Girl de Gamesoft para Dinamic, de 1988, en MSX, con la cinta rehecha byte a byte y los listados comentados al 50,7 %. Están los mapas de las tres fases con cada oleada y las 149 placas que se deshacen, todos los dibujos y los tres jefes vencidos sin perder una vida. Y sus secretos: casi todos los enemigos vuelan a la altura del salto, así que por el suelo pasan por encima; ningún botón del joystick salta; los tres jefes caen con 24 balazos, diga lo que diga su ficha; el ruido del salto es la rutina de pitar de la ROM del Spectrum; y al final del programa hay un cargador que espera juegos por el puerto serie.")),
     dict(id="targetplus-publicado", clave="targetplus",
          clase="nuevo", fecha="2026-12-26T09:04:55+01:00",
          enlace="https://antxiko.github.io/TargetPlus-disassembly/",

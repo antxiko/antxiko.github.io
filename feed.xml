@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 288 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 289 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T09:04:55+01:00</updated>
+  <updated>2026-12-26T10:46:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/turbogirl-publicado</id>
+    <title>Turbo Girl, taken apart: better not to jump</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TurboGirl-disassembly/"/>
+    <published>2026-12-26T10:46:31+01:00</published>
+    <updated>2026-12-26T10:46:31+01:00</updated>
+    <summary type="text">Turbo Girl for the MSX, by Gamesoft for Dinamic, 1988, with its tape rebuilt byte for byte and the listings commented to 50.7%. Here are the maps of the three stages with every wave and the 149 plates that crumble, all the drawings and the three bosses beaten without losing a life. And its secrets: almost all the enemies fly at jumping height, so on the ground they pass over you; no joystick button jumps; the three bosses fall to 24 shots, whatever their records say; the noise of the jump is the beep routine of the Spectrum's ROM; and at the end of the program a loader waits for games through the serial port.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/targetplus-publicado</id>
     <title>Target Plus, taken apart: clay pigeons and a roast chicken</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T02:17:27+01:00</published>
     <updated>2026-12-26T02:17:27+01:00</updated>
     <summary type="text">Dinamic's 1986 text adventure for the MSX, with its tape rebuilt byte for byte. Almost all of it is a 374-line BASIC program, and here it is explained, with the map, the 18 places, the 150 texts in English and the solution, played. And its secrets: the hole in space is the program itself painted as a picture, typing TAKE OFF never takes off, the key works without having it, and there is a room where the explosion can be waited out.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rocky-publicado</id>
-    <title>Rocky, taken apart: the world champion who breaks his own game</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Rocky-disassembly/"/>
-    <published>2026-12-26T02:01:22+01:00</published>
-    <updated>2026-12-26T02:01:22+01:00</updated>
-    <summary type="text">Dinamic's 1985 boxing game for the MSX, with its tape rebuilt byte for byte and the listings commented to 52.1%. All the drawings, sounds and texts are here, and the ten bouts to the title, played. And its secrets: winning the title makes the program write over its own code, the sixth opponent hardly punches because a number wraps round, and key 1 lands more than twice as often as key 0.</summary>
   </entry>
 </feed>
