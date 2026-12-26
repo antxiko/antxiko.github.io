@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 286 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 287 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T08:24:48+01:00</updated>
+  <updated>2026-12-26T08:42:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/mikegunner-publicado</id>
+    <title>Mike Gunner, desmontado: una pistola que no dispara</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MikeGunner-disassembly/"/>
+    <published>2026-12-26T08:42:41+01:00</published>
+    <updated>2026-12-26T08:42:41+01:00</updated>
+    <summary type="text">El Mike Gunner de Dinamic de 1988 para MSX, de Paco Martin y Jorge Azpiri, un juego para pistola de luz, con la cinta rehecha byte a byte y los listados comentados al 50,5 %. Está explicado el truco: la pistola no dispara nada, solo dice si ve luz, y el programa deja la pantalla en negro y enciende los blancos de uno en uno para saber a cuál apuntabas. Hay un disparo cuarenta veces más lento, todos los blancos con lo que valen y partidas jugadas con una pistola simulada junto con el haz del televisor. Y sus secretos: la fase 9 dura una hora y veinte porque alguien restó uno a cero, el total del jugador 2 sale multiplicado por diez y, si juegas a solas, los policías disparan a alguien que no está.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/meganova-publicado</id>
     <title>Meganova, desmontado: léelo al revés</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T01:37:41+01:00</published>
     <updated>2026-12-26T01:37:41+01:00</updated>
     <summary type="text">El juego de Vortex Software de 1985 en su edición de Dinamic para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 31 zonas de la carretera una a una, con cada enemigo, cada obstáculo y el final entero. Y sus secretos: una página de instrucciones en inglés completa a la que no se puede llegar, colores que el MSX no llega a enseñar, barreras invisibles y una partida a medias que se quedó grabada en la cinta.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/lance-publicado</id>
-    <title>Heroes of the Lance de MSX2, desmontado: matar a un dragón que nadie vio</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeroesOfTheLance-disassembly/"/>
-    <published>2026-12-25T23:11:09+01:00</published>
-    <updated>2026-12-25T23:11:09+01:00</updated>
-    <summary type="text">El cartucho de MSX2 de 1991, rehecho byte a byte. Ocho héroes bajan a las ruinas de Xak Tsaroth a por los Discos de Mishakal. Aquí está el mapa entero, tres niveles con cada puerta, sima, trampa y monstruo; para qué sirve de verdad cada héroe, porque las seis características de su ficha no se usan para nada; las cuentas exactas de cada golpe; y la partida ganada solo con las teclas en menos de nueve minutos. Y sus secretos: dos conjuros de la sanadora solo gastan cargas; el bastón mata al dragón aunque lo lances desde tan lejos que no llegues a verlo; y detrás de una pregunta sobre el manual, saltada en esta copia, hay un menú de los autores para elegir sala y hacerse inmortal.</summary>
   </entry>
 </feed>

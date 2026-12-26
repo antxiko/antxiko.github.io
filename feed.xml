@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 286 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 287 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T08:24:48+01:00</updated>
+  <updated>2026-12-26T08:42:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/mikegunner-publicado</id>
+    <title>Mike Gunner, taken apart: a gun that does not fire</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MikeGunner-disassembly/"/>
+    <published>2026-12-26T08:42:41+01:00</published>
+    <updated>2026-12-26T08:42:41+01:00</updated>
+    <summary type="text">Dinamic's 1988 Mike Gunner for the MSX, by Paco Martin and Jorge Azpiri, a game for light gun, with its tape rebuilt byte for byte and the listings commented to 50.5%. Here is how the trick works: the gun fires nothing, it only says whether it sees light, and the program blacks out the screen and lights the targets one by one to find out which you were aiming at. There is a shot forty times slower, all the targets with what they are worth and games played with a gun simulated together with the television's beam. And its secrets: stage 9 lasts an hour and twenty because somebody took one away from zero, player 2's total comes out multiplied by ten and, when you play alone, the police shoot at somebody who is not there.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/meganova-publicado</id>
     <title>Meganova, taken apart: read it backwards</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T01:37:41+01:00</published>
     <updated>2026-12-26T01:37:41+01:00</updated>
     <summary type="text">Vortex Software's 1985 game in its Spanish MSX edition by Dinamic, with its tape rebuilt byte for byte and the listings commented to 50.4%. The 31 zones of the road are here one by one, with every enemy, every obstacle and the whole ending. And its secrets: a complete page of instructions in English with no way to reach it, colours the MSX never gets to show, invisible barriers, and a half-played game that was recorded on the tape.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/lance-publicado</id>
-    <title>Heroes of the Lance for MSX2, taken apart: killing a dragon nobody saw</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeroesOfTheLance-disassembly/"/>
-    <published>2026-12-25T23:11:09+01:00</published>
-    <updated>2026-12-25T23:11:09+01:00</updated>
-    <summary type="text">The 1991 MSX2 cartridge, rebuilt byte for byte. Eight heroes go down into the ruins of Xak Tsaroth for the Disks of Mishakal. Here is the whole map, three levels with every door, chasm, trap and monster; what each hero is really good for, because the six characteristics on their cards are used for nothing; the exact sums behind every blow; and the game won with the keys alone in under nine minutes. And its secrets: two of the healer's spells only waste charges; the staff kills the dragon even if you throw it from so far away that you never see it; and behind a question about the manual, skipped in this copy, there is an authors' menu to pick a room and become immortal.</summary>
   </entry>
 </feed>

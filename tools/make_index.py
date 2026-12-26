@@ -9105,6 +9105,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mikegunner",
+        grupo="dinamic",
+        titulo="Mike Gunner",
+        anio=1988,
+        repo="https://github.com/antxiko/MikeGunner-disassembly",
+        web="https://antxiko.github.io/MikeGunner-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape, for light gun",
+            es="Dinamic &middot; MSX &middot; cinta, para pistola de luz",
+        ),
+        claim=dict(
+            en="A game for light gun and the explanation of how one works, step by step, with all the targets, what they are worth and the games played with a simulated gun. Plus <b>a stage that lasts an hour and twenty from taking one away from zero, a player 2 with ten times more points and a police force that shoots at a ghost</b>.",
+            es="Un juego para pistola de luz y la explicaci&oacute;n de c&oacute;mo funciona una, paso a paso, con todos los blancos, lo que valen y las partidas jugadas con una pistola simulada. Y <b>una fase que dura una hora y veinte por restar uno a cero, un jugador 2 con diez veces m&aacute;s puntos y unos polic&iacute;as que disparan a un fantasma</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(42715, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16434, i)} of code and {cif(26281, i)} of data "
+                          f"&middot; {cif(704, i)} routines &middot; commented "
+                          f"to <b>50.5%</b>"),
+            es=lambda i: (f"{cif(42715, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16434, i)} de c&oacute;digo y {cif(26281, i)} de datos "
+                          f"&middot; {cif(704, i)} rutinas &middot; comentado "
+                          f"al <b>50,5 %</b>"),
+        ),
+        nota=dict(
+            en="The gun is simulated along with the television's beam, on an emulator of ours; it has not been compared with a real one. 10,504 passes over six stages, drawn from the tape's data, match the game running dot by dot.",
+            es="La pistola est&aacute; simulada junto con el haz del televisor, en un emulador nuestro; no est&aacute; comparada con una de verdad. 10.504 vueltas de seis fases, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11682,6 +11714,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mikegunner-publicado", clave="mikegunner",
+         clase="nuevo", fecha="2026-12-26T08:42:41+01:00",
+         enlace="https://antxiko.github.io/MikeGunner-disassembly/",
+         titulo=dict(en="Mike Gunner, taken apart: a gun that does not fire",
+                     es="Mike Gunner, desmontado: una pistola que no dispara"),
+         resumen=dict(
+             en="Dinamic's 1988 Mike Gunner for the MSX, by Paco Martin and Jorge Azpiri, a game for light gun, with its tape rebuilt byte for byte and the listings commented to 50.5%. Here is how the trick works: the gun fires nothing, it only says whether it sees light, and the program blacks out the screen and lights the targets one by one to find out which you were aiming at. There is a shot forty times slower, all the targets with what they are worth and games played with a gun simulated together with the television's beam. And its secrets: stage 9 lasts an hour and twenty because somebody took one away from zero, player 2's total comes out multiplied by ten and, when you play alone, the police shoot at somebody who is not there.",
+             es="El Mike Gunner de Dinamic de 1988 para MSX, de Paco Martin y Jorge Azpiri, un juego para pistola de luz, con la cinta rehecha byte a byte y los listados comentados al 50,5 %. Está explicado el truco: la pistola no dispara nada, solo dice si ve luz, y el programa deja la pantalla en negro y enciende los blancos de uno en uno para saber a cuál apuntabas. Hay un disparo cuarenta veces más lento, todos los blancos con lo que valen y partidas jugadas con una pistola simulada junto con el haz del televisor. Y sus secretos: la fase 9 dura una hora y veinte porque alguien restó uno a cero, el total del jugador 2 sale multiplicado por diez y, si juegas a solas, los policías disparan a alguien que no está.")),
     dict(id="meganova-publicado", clave="meganova",
          clase="nuevo", fecha="2026-12-26T08:24:48+01:00",
          enlace="https://antxiko.github.io/Meganova-disassembly/",
