@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 277 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 278 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T04:45:59+01:00</updated>
+  <updated>2026-12-26T05:09:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/basketexec-publicado</id>
+    <title>Basket Master Executive Version, taken apart: the formula of the shot and a wrong bit</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMasterExecutive-disassembly/"/>
+    <published>2026-12-26T05:09:18+01:00</published>
+    <updated>2026-12-26T05:09:18+01:00</updated>
+    <summary type="text">Dinamic's 1987 second one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.6%. Here is the formula that decides whether a shot goes in, with a map of the court, the eight dunks, how the computer plays on its three levels and the play that beat it 96 times out of 96. And its secrets: three-pointers right under the hoop, a joystick the menu does not mention, and a copy of the tape that loads, shows the menu and hangs because of a single bit.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/armymoves-publicado</id>
     <title>Army Moves, taken apart: five codes and a game in BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T19:29:58+01:00</published>
     <updated>2026-12-25T19:29:58+01:00</updated>
     <summary type="text">You switch on, it asks for a password, and nobody tells you what the game is. The MSX2 version of Hacker, rebuilt byte for byte, with everything it keeps quiet: where the tunnels really go (the map on screen is wrong), what each of the ten spies wants and what each one sells. We tried every combination: only one works. It costs 22,700 of your 22,800 dollars and takes the 173 steps allowed, not one more. And its secrets: a password that goes straight to the ending, a screen saver after 73 minutes, and a name the game asks you for, tries to print in the newspaper, and never shows.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ultima4-publicado</id>
-    <title>Ultima IV for MSX2, taken apart: welcome back, Professor Falcon</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima4-disassembly/"/>
-    <published>2026-12-25T19:20:38+01:00</published>
-    <updated>2026-12-25T19:20:38+01:00</updated>
-    <summary type="text">The Japanese version of the fourth Ultima, two disks rebuilt byte for byte. With the exact sums of the eight virtues, the gypsy's 28 questions, the whole world, what its 363 inhabitants say, the eight dungeons with their 176 rooms and the game finished from power-up to the Codex with the keys alone. And what it hides: the game looks for a program that is not on the disks. It is the authors' own cheat menu, and its first 1,024 bytes are still there, erased, with its password. If you put it back, the game greets you with "Welcome back, Prof. Falcon" and you can sail a ship over dry land.</summary>
   </entry>
 </feed>

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 277 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 278 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T04:45:59+01:00</updated>
+  <updated>2026-12-26T05:09:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/basketexec-publicado</id>
+    <title>Basket Master Executive Version, desmontado: la fórmula del tiro y un bit equivocado</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMasterExecutive-disassembly/"/>
+    <published>2026-12-26T05:09:18+01:00</published>
+    <updated>2026-12-26T05:09:18+01:00</updated>
+    <summary type="text">El segundo baloncesto uno contra uno de Dinamic, de 1987, para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,6 %. Está la fórmula que decide si entra un tiro, con el mapa de la pista, los ocho mates, cómo juega el ordenador en sus tres niveles y la jugada que le ganó 96 veces de 96. Y sus secretos: triples debajo del aro, un joystick del que el menú no dice nada y una copia de la cinta que carga, enseña el menú y se cuelga por un solo bit.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/armymoves-publicado</id>
     <title>Army Moves, desmontado: cinco claves y un juego en BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T19:29:58+01:00</published>
     <updated>2026-12-25T19:29:58+01:00</updated>
     <summary type="text">Enciendes, te pide una clave, y nadie te dice a qué se juega. La versión de Hacker para MSX2, rehecha byte a byte, con todo lo que calla: por dónde van de verdad los túneles (el mapa de la pantalla engaña), qué quiere cada uno de los diez espías y qué vende. Hemos probado todas las combinaciones: solo vale una. Cuesta 22.700 de tus 22.800 dólares y gasta los 173 pasos permitidos, ni uno más. Y sus secretos: una clave que lleva derecho al final, un protector de pantalla a los 73 minutos, y un nombre que el juego te pide, intenta escribir en el periódico y nunca sale.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/ultima4-publicado</id>
-    <title>Ultima IV de MSX2, desmontado: bienvenido otra vez, profesor Falcon</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ultima4-disassembly/"/>
-    <published>2026-12-25T19:20:38+01:00</published>
-    <updated>2026-12-25T19:20:38+01:00</updated>
-    <summary type="text">La versión japonesa del cuarto Ultima, dos disquetes rehechos byte a byte. Con las cuentas exactas de las ocho virtudes, las 28 preguntas de la gitana, el mundo entero, lo que dicen sus 363 habitantes, las ocho mazmorras con sus 176 salas y la partida acabada, de encender al Códice, solo con teclas. Y lo que esconde: el juego busca un programa que no está en los disquetes. Es el menú de trucos de los propios autores, y sus primeros 1.024 bytes siguen ahí, borrados, con su contraseña. Si se lo devuelves, el juego te saluda con un «Bienvenido otra vez, profesor Falcon» y puedes navegar en barco por tierra firme.</summary>
   </entry>
 </feed>

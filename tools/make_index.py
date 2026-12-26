@@ -8817,6 +8817,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="basketexec",
+        grupo="dinamic",
+        titulo="Basket Master Executive Version",
+        anio=1987,
+        repo="https://github.com/antxiko/BasketMasterExecutive-disassembly",
+        web="https://antxiko.github.io/BasketMasterExecutive-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Dinamic's second one-on-one basketball, with the formula that decides whether a shot goes in and the play that comes out of it: 96 matches, 96 won. Plus <b>three-pointers under the hoop, a hidden way out and a tape that will not let you play because of a single bit</b>.",
+            es="El segundo baloncesto uno contra uno de Dinamic, con la f&oacute;rmula que decide si entra un tiro y la jugada que sale de ella: 96 partidos, 96 ganados. Y <b>triples debajo del aro, una salida escondida y una cinta que no deja jugar por un solo bit</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(48266, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12659, i)} of code and {cif(35607, i)} of data "
+                          f"&middot; {cif(818, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(48266, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12659, i)} de c&oacute;digo y {cif(35607, i)} de datos "
+                          f"&middot; {cif(818, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="More than 2,400 pictures drawn from the tape's data match the game running byte by byte; the matches are played with the keys, after correcting the one wrong bit of this copy.",
+            es="M&aacute;s de 2.400 im&aacute;genes dibujadas con los datos de la cinta coinciden byte a byte con el juego ejecutado; los partidos est&aacute;n jugados con las teclas, despu&eacute;s de corregir el &uacute;nico bit equivocado de esta copia.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11394,6 +11426,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="basketexec-publicado", clave="basketexec",
+         clase="nuevo", fecha="2026-12-26T05:09:18+01:00",
+         enlace="https://antxiko.github.io/BasketMasterExecutive-disassembly/",
+         titulo=dict(en="Basket Master Executive Version, taken apart: the formula of the shot and a wrong bit",
+                     es="Basket Master Executive Version, desmontado: la fórmula del tiro y un bit equivocado"),
+         resumen=dict(
+             en="Dinamic's 1987 second one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.6%. Here is the formula that decides whether a shot goes in, with a map of the court, the eight dunks, how the computer plays on its three levels and the play that beat it 96 times out of 96. And its secrets: three-pointers right under the hoop, a joystick the menu does not mention, and a copy of the tape that loads, shows the menu and hangs because of a single bit.",
+             es="El segundo baloncesto uno contra uno de Dinamic, de 1987, para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,6 %. Está la fórmula que decide si entra un tiro, con el mapa de la pista, los ocho mates, cómo juega el ordenador en sus tres niveles y la jugada que le ganó 96 veces de 96. Y sus secretos: triples debajo del aro, un joystick del que el menú no dice nada y una copia de la cinta que carga, enseña el menú y se cuelga por un solo bit.")),
     dict(id="armymoves-publicado", clave="armymoves",
          clase="nuevo", fecha="2026-12-26T04:45:59+01:00",
          enlace="https://antxiko.github.io/ArmyMoves-disassembly/",
