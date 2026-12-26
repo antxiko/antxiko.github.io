@@ -6,8 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T10:46:31+01:00</updated>
+  <updated>2026-12-26T10:58:49+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gameover-carga</id>
+    <title>Game Over: the loading screen, whole</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-26T10:58:49+01:00</published>
+    <updated>2026-12-26T10:58:49+01:00</updated>
+    <summary type="text">The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hundra-carga</id>
+    <title>Hundra: the loading screen, whole</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-26T10:58:48+01:00</published>
+    <updated>2026-12-26T10:58:48+01:00</updated>
+    <summary type="text">The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/turbogirl-publicado</id>
     <title>Turbo Girl, taken apart: better not to jump</title>
@@ -151,21 +167,5 @@
     <published>2026-12-26T02:58:35+01:00</published>
     <updated>2026-12-26T02:58:35+01:00</updated>
     <summary type="text">Dinamic's 1986 adventure for the MSX, with its tape rebuilt byte for byte. It is played with fourteen icons and reads its own texts aloud, in Spanish, with 23 sounds that take 2 KB: here are the 94 sentences it can say. There is also the map of its 68 places, the texts in English and the solution, played. And its secrets: a philosopher whose three pieces of advice are lies, a clue whose initials are a path, a key locked behind the door it opens, and a 100% nobody can reach because of two misprints.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/abusimbel-publicado</id>
-    <title>Abu Simbel Profanation, taken apart: the voice silenced by one byte</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AbuSimbel-disassembly/"/>
-    <published>2026-12-26T02:47:24+01:00</published>
-    <updated>2026-12-26T02:47:24+01:00</updated>
-    <summary type="text">Dinamic's 1986 classic for the MSX, with its tape rebuilt byte for byte and the listings commented to 52.7%. Here are the map, the 45 screens with their enemies, and a whole game from beginning to end without losing any of its 16 lives. And its secrets: the diamond whose colour shows the way, three programmers' cheats left disconnected, a hole that costs all 16 lives, and a voice of the title tune that never sounds because of one wrong byte: here it can be heard.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/arquimedes-publicado</id>
-    <title>Arquimedes XXI, taken apart: a hole in space made of BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArquimedesXXI-disassembly/"/>
-    <published>2026-12-26T02:17:27+01:00</published>
-    <updated>2026-12-26T02:17:27+01:00</updated>
-    <summary type="text">Dinamic's 1986 text adventure for the MSX, with its tape rebuilt byte for byte. Almost all of it is a 374-line BASIC program, and here it is explained, with the map, the 18 places, the 150 texts in English and the solution, played. And its secrets: the hole in space is the program itself painted as a picture, typing TAKE OFF never takes off, the key works without having it, and there is a room where the explosion can be waited out.</summary>
   </entry>
 </feed>

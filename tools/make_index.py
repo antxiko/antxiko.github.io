@@ -11778,6 +11778,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gameover-carga", clave="gameover",
+         clase="actualiza", fecha="2026-12-26T10:58:49+01:00",
+         enlace="https://antxiko.github.io/GameOver-disassembly/THE-TEXTS.html",
+         titulo=dict(en="Game Over: the loading screen, whole",
+                     es="Game Over: la pantalla de carga, entera"),
+         resumen=dict(
+             en="The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.",
+             es="La página de los textos enseña ya la pantalla de carga entera, dibujada con los bytes de la cinta. Hasta ahora solo salía la firma.")),
+    dict(id="hundra-carga", clave="hundra",
+         clase="actualiza", fecha="2026-12-26T10:58:48+01:00",
+         enlace="https://antxiko.github.io/Hundra-disassembly/THE-TEXTS.html",
+         titulo=dict(en="Hundra: the loading screen, whole",
+                     es="Hundra: la pantalla de carga, entera"),
+         resumen=dict(
+             en="The page of the texts now shows the whole loading screen, drawn from the bytes on the tape. Until now it only showed the signature.",
+             es="La página de los textos enseña ya la pantalla de carga entera, dibujada con los bytes de la cinta. Hasta ahora solo salía la firma.")),
     dict(id="turbogirl-publicado", clave="turbogirl",
          clase="nuevo", fecha="2026-12-26T10:46:31+01:00",
          enlace="https://antxiko.github.io/TurboGirl-disassembly/",

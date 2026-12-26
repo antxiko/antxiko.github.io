@@ -6,8 +6,24 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T10:46:31+01:00</updated>
+  <updated>2026-12-26T10:58:49+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gameover-carga</id>
+    <title>Game Over: la pantalla de carga, entera</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GameOver-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-26T10:58:49+01:00</published>
+    <updated>2026-12-26T10:58:49+01:00</updated>
+    <summary type="text">La página de los textos enseña ya la pantalla de carga entera, dibujada con los bytes de la cinta. Hasta ahora solo salía la firma.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hundra-carga</id>
+    <title>Hundra: la pantalla de carga, entera</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hundra-disassembly/THE-TEXTS.html"/>
+    <published>2026-12-26T10:58:48+01:00</published>
+    <updated>2026-12-26T10:58:48+01:00</updated>
+    <summary type="text">La página de los textos enseña ya la pantalla de carga entera, dibujada con los bytes de la cinta. Hasta ahora solo salía la firma.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/turbogirl-publicado</id>
     <title>Turbo Girl, desmontado: mejor no saltar</title>
@@ -151,21 +167,5 @@
     <published>2026-12-26T02:58:35+01:00</published>
     <updated>2026-12-26T02:58:35+01:00</updated>
     <summary type="text">La aventura de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Se maneja con catorce iconos y lee en voz alta sus propios textos, con 23 sonidos que ocupan 2 KB: aquí están las 94 frases que puede decir. También el mapa de sus 68 localidades, los textos traducidos y la solución, jugada. Y sus secretos: un filósofo cuyos tres consejos son mentira, una pista cuyas iniciales son un camino, una llave encerrada detrás de la puerta que abre y un 100 % al que nadie puede llegar por dos erratas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/abusimbel-publicado</id>
-    <title>Abu Simbel Profanation, desmontado: la voz que calló un byte</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AbuSimbel-disassembly/"/>
-    <published>2026-12-26T02:47:24+01:00</published>
-    <updated>2026-12-26T02:47:24+01:00</updated>
-    <summary type="text">El clásico de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 52,7 %. Están el mapa, las 45 pantallas con sus enemigos y una partida entera de principio a fin sin perder ninguna de las 16 vidas. Y sus secretos: el diamante cuyo color marca el camino, tres trucos de los programadores que quedaron desconectados, un agujero que se lleva las 16 vidas y una voz de la música de la portada que no suena nunca por un byte equivocado: aquí se puede oír.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/arquimedes-publicado</id>
-    <title>Arquimedes XXI, desmontado: un agujero espacial hecho de BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArquimedesXXI-disassembly/"/>
-    <published>2026-12-26T02:17:27+01:00</published>
-    <updated>2026-12-26T02:17:27+01:00</updated>
-    <summary type="text">La aventura de texto de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Casi todo es un programa en BASIC de 374 líneas, y aquí está explicado, con el mapa, las 18 localidades, los 150 textos y la solución, jugada. Y sus secretos: el agujero espacial es el propio programa pintado como un dibujo, DESPEGAR NAVE no despega nunca, la llave funciona sin tenerla y hay una sala donde esperar a que pase la explosión.</summary>
   </entry>
 </feed>
