@@ -9649,6 +9649,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="megaphoenix",
+        grupo="dinamic",
+        titulo="Mega Phoenix",
+        anio=1991,
+        repo="https://github.com/antxiko/MegaPhoenix-disassembly",
+        web="https://antxiko.github.io/MegaPhoenix-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Birds, eagles that hatch from eggs, the MegaPhoenix and a mothership with its pilot inside. With the six waves in full, the points, the four ships and what changes on each level. Plus <b>the target that wraps round at 650,000 points and gives a life for every bird</b>.",
+            es="P&aacute;jaros, &aacute;guilas que salen de huevos, el MegaPhoenix y una nave nodriza con el piloto dentro. Con las seis oleadas enteras, los puntos, las cuatro naves y lo que cambia en cada nivel. Y <b>el tope que da la vuelta a los 650.000 puntos y regala una vida por cada p&aacute;jaro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(33086, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12733, i)} of code and {cif(20353, i)} of data "
+                          f"&middot; {cif(611, i)} routines &middot; commented "
+                          f"to <b>42.5%</b>"),
+            es=lambda i: (f"{cif(33086, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12733, i)} de c&oacute;digo y {cif(20353, i)} de datos "
+                          f"&middot; {cif(611, i)} rutinas &middot; comentado "
+                          f"al <b>42,5 %</b>"),
+        ),
+        nota=dict(
+            en="There is a dump marked as faulty because of rubbish on the first MSX machines: the program is the same in both, and it is the game that writes to video memory too fast.",
+            es="Hay un volcado marcado como defectuoso porque sale basura en los primeros MSX: el programa es el mismo en los dos, y es el juego el que escribe demasiado deprisa en la memoria de v&iacute;deo.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12226,6 +12258,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="megaphoenix-publicado", clave="megaphoenix",
+         clase="nuevo", fecha="2026-12-26T17:11:05+01:00",
+         enlace="https://antxiko.github.io/MegaPhoenix-disassembly/",
+         titulo=dict(en="Mega Phoenix, taken apart: at 650,000 points it rains lives",
+                     es="Mega Phoenix, desmontado: a los 650.000 puntos llueven vidas"),
+         resumen=dict(
+             en="Dinamic's 1991 Mega Phoenix for the MSX, with its tape rebuilt byte for byte and the listings commented to 42.5%. There is a life every 50,000 points, but after the one at 650,000 the next target does not fit in its number and wraps round: from then on every bird gives a life. Here too are the six waves in full, the points, the four ships, and why the mothership is worth more the lower you let it come. And the reason one dump of the tape is marked as faulty: the game writes to video memory too fast for the first MSX machines, whichever copy you load.",
+             es="El Mega Phoenix de Dinamic de 1991 para MSX, con la cinta rehecha byte a byte y los listados comentados al 42,5 %. Hay una vida cada 50.000 puntos, pero tras la de 650.000 el tope siguiente no cabe en su número y da la vuelta: desde ahí cada pájaro da una vida. Están también las seis oleadas enteras, los puntos, las cuatro naves y por qué la nave nodriza vale más cuanto más abajo la dejas llegar. Y el motivo de que un volcado de la cinta esté marcado como defectuoso: el juego escribe en la memoria de vídeo demasiado deprisa para los primeros MSX, sea cual sea la copia que se cargue.")),
     dict(id="tenis-publicado", clave="tenis",
          clase="nuevo", fecha="2026-12-26T16:16:20+01:00",
          enlace="https://antxiko.github.io/SimuladorProfesionalDeTenis-disassembly/",

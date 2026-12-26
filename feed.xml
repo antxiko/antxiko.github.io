@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 303 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 304 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T16:16:20+01:00</updated>
+  <updated>2026-12-26T17:11:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/megaphoenix-publicado</id>
+    <title>Mega Phoenix, taken apart: at 650,000 points it rains lives</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MegaPhoenix-disassembly/"/>
+    <published>2026-12-26T17:11:05+01:00</published>
+    <updated>2026-12-26T17:11:05+01:00</updated>
+    <summary type="text">Dinamic's 1991 Mega Phoenix for the MSX, with its tape rebuilt byte for byte and the listings commented to 42.5%. There is a life every 50,000 points, but after the one at 650,000 the next target does not fit in its number and wraps round: from then on every bird gives a life. Here too are the six waves in full, the points, the four ships, and why the mothership is worth more the lower you let it come. And the reason one dump of the tape is marked as faulty: the game writes to video memory too fast for the first MSX machines, whichever copy you load.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tenis-publicado</id>
     <title>Simulador Profesional de Tenis, taken apart: you win and the other goes through</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T09:04:55+01:00</published>
     <updated>2026-12-26T09:04:55+01:00</updated>
     <summary type="text">Dinamic's 1988 Target Plus for the MSX, by Pedro Sudon, Cubedo and Azpiri, two games for light gun, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the ten levels of clay pigeons, how each one flies and why it pays to wait; and the chicken, with the ways of the flies, the spider that eats twice as fast and the 71 lines of meat it lasts. And its secrets: you break the first pigeon and are paid for the second, a counter that seems to reward speed and always gives 85 points, a mode that ignores the second gun and a demonstration that hits three times out of ten by lot.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/mikegunner-publicado</id>
-    <title>Mike Gunner, taken apart: a gun that does not fire</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MikeGunner-disassembly/"/>
-    <published>2026-12-26T08:42:41+01:00</published>
-    <updated>2026-12-26T08:42:41+01:00</updated>
-    <summary type="text">Dinamic's 1988 Mike Gunner for the MSX, by Paco Martin and Jorge Azpiri, a game for light gun, with its tape rebuilt byte for byte and the listings commented to 50.5%. Here is how the trick works: the gun fires nothing, it only says whether it sees light, and the program blacks out the screen and lights the targets one by one to find out which you were aiming at. There is a shot forty times slower, all the targets with what they are worth and games played with a gun simulated together with the television's beam. And its secrets: stage 9 lasts an hour and twenty because somebody took one away from zero, player 2's total comes out multiplied by ten and, when you play alone, the police shoot at somebody who is not there.</summary>
   </entry>
 </feed>
