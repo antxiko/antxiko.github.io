@@ -9489,6 +9489,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="atlantida",
+        grupo="dinamic",
+        titulo="Rescate Atl&aacute;ntida",
+        anio=1989,
+        repo="https://github.com/antxiko/RescateAtlantida-disassembly",
+        web="https://antxiko.github.io/RescateAtlantida-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Atlantis is a ship, and an alien comes by submarine to take it home. With the three maps in full, every object and enemy, and the solution step by step. Plus <b>a dedication hidden behind a code, with personal details we have covered</b>.",
+            es="La Atl&aacute;ntida es una nave, y un extraterrestre viene en submarino a llev&aacute;rsela a casa. Con los tres mapas enteros, cada objeto y cada enemigo, y la soluci&oacute;n paso a paso. Y <b>una dedicatoria escondida detr&aacute;s de una clave, con datos personales que hemos tapado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(119586, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(18995, i)} of code and {cif(100591, i)} of data "
+                          f"&middot; {cif(1063, i)} routines &middot; commented "
+                          f"to <b>49.4%</b>"),
+            es=lambda i: (f"{cif(119586, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(18995, i)} de c&oacute;digo y {cif(100591, i)} de datos "
+                          f"&middot; {cif(1063, i)} rutinas &middot; comentado "
+                          f"al <b>49,4 %</b>"),
+        ),
+        nota=dict(
+            en="The code that ends each stage records a basket full of oil, but typing it in loses the basket. The 3,571 screens of the fifty scenes match the game running dot by dot.",
+            es="La clave que da cada fase apunta si el cesto va lleno de petr&oacute;leo, pero al escribirla el cesto se pierde. Las 3.571 pantallas de las cincuenta escenas coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12066,6 +12098,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="atlantida-publicado", clave="atlantida",
+         clase="nuevo", fecha="2026-12-26T15:24:47+01:00",
+         enlace="https://antxiko.github.io/RescateAtlantida-disassembly/",
+         titulo=dict(en="Rescate Atlántida, taken apart: a dedication behind a code",
+                     es="Rescate Atlántida, desmontado: una dedicatoria detrás de una clave"),
+         resumen=dict(
+             en="Rescate Atlántida, made by Creepsoft for Dinamic and released for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 49.4%. Here are the three stages mapped in full, every object and what it is for, every enemy, and the solution step by step: the bone that opens the galleon, the treasure melted into a laser charge, the amulet that finishes Korx. There is also a code that leads to no stage: it shows a joking dedication to a friend, which ends by giving that person's address. We tell the joke and cover the details.",
+             es="El Rescate Atlántida que Creepsoft hizo para Dinamic, en MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 49,4 %. Están las tres fases con su mapa entero, cada objeto y para qué sirve, cada enemigo, y la solución paso a paso: el hueso que abre el galeón, el tesoro que se funde en una carga de láser, el amuleto que acaba con Korx. Y hay una clave que no lleva a ninguna fase: enseña una dedicatoria en broma a una amiga, que acaba dando su dirección. Contamos la broma y tapamos los datos.")),
     dict(id="satan-publicado", clave="satan",
          clase="nuevo", fecha="2026-12-26T15:06:22+01:00",
          enlace="https://antxiko.github.io/Satan-disassembly/",

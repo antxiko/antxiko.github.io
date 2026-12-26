@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 298 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 299 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T15:06:22+01:00</updated>
+  <updated>2026-12-26T15:24:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/atlantida-publicado</id>
+    <title>Rescate Atlántida, taken apart: a dedication behind a code</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateAtlantida-disassembly/"/>
+    <published>2026-12-26T15:24:47+01:00</published>
+    <updated>2026-12-26T15:24:47+01:00</updated>
+    <summary type="text">Rescate Atlántida, made by Creepsoft for Dinamic and released for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 49.4%. Here are the three stages mapped in full, every object and what it is for, every enemy, and the solution step by step: the bone that opens the galleon, the treasure melted into a laser charge, the amulet that finishes Korx. There is also a code that leads to no stage: it shows a joking dedication to a friend, which ends by giving that person's address. We tell the joke and cover the details.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/satan-publicado</id>
     <title>Satan, taken apart: twenty, nineteen, twenty, nineteen</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T07:32:12+01:00</published>
     <updated>2026-12-26T07:32:12+01:00</updated>
     <summary type="text">Hundra, by Zeus Software and Dinamic, 1988, for the MSX, with its tape rebuilt byte for byte and the listings commented to 45.8%. Here are the 117 rooms on one map, the way through the two keys and the three relics, what each object does and the whole game played. And its secrets: a memory test that ruins the main character's first drawing and a tape that carries it again to make up for it, an axe that disarms you, two doors that come open from the factory and a caps light that blinks with every note.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/phantis-publicado</id>
-    <title>Phantis, taken apart: a phase in which you cannot die</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantis-disassembly/"/>
-    <published>2026-12-26T06:35:27+01:00</published>
-    <updated>2026-12-26T06:35:27+01:00</updated>
-    <summary type="text">Dinamic's 1987 Phantis for the MSX, by Carlos Abril and Javier Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the maps of the four phases and of the 61 places of the second part, everything that moves and both games played from beginning to end. And its secrets: a whole phase in which nothing can kill you because somebody forgot a sum, two switches left over from testing, a delete key that is not on the keyboard, and what changed when it was sold abroad as Game Over II.</summary>
   </entry>
 </feed>
