@@ -8721,6 +8721,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="phantomas2",
+        grupo="dinamic",
+        titulo="Phantomas 2",
+        anio=1987,
+        repo="https://github.com/antxiko/Phantomas2-disassembly",
+        web="https://antxiko.github.io/Phantomas2-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A castle of 95 screens with Dracula at the top: the map, every screen, the 24 enemies and the whole game. Plus <b>three keys that open a screen selector, a cross inherited from the previous game and a tune that never plays</b>.",
+            es="Un castillo de 95 pantallas con Dr&aacute;cula en lo alto: el mapa, cada pantalla, los 24 enemigos y la partida entera. Y <b>tres teclas que abren un elector de pantalla, una cruz que se hereda de la partida anterior y una melod&iacute;a que no suena nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(44845, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7997, i)} of code and {cif(36848, i)} of data "
+                          f"&middot; {cif(405, i)} routines &middot; commented "
+                          f"to <b>49.9%</b>"),
+            es=lambda i: (f"{cif(44845, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7997, i)} de c&oacute;digo y {cif(36848, i)} de datos "
+                          f"&middot; {cif(405, i)} rutinas &middot; comentado "
+                          f"al <b>49,9 %</b>"),
+        ),
+        nota=dict(
+            en="The 95 screens drawn from the tape's data match the game running, dot by dot, and our own version of the rules agrees with it on all 15,135 passes of a whole game.",
+            es="Las 95 pantallas dibujadas con los datos de la cinta coinciden punto por punto con el juego ejecutado, y nuestras reglas escritas aparte dan lo mismo en las 15.135 vueltas de una partida entera.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11298,6 +11330,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="phantomas2-publicado", clave="phantomas2",
+         clase="nuevo", fecha="2026-12-26T04:10:52+01:00",
+         enlace="https://antxiko.github.io/Phantomas2-disassembly/",
+         titulo=dict(en="Phantomas 2, taken apart: 95 screens and a hidden selector",
+                     es="Phantomas 2, desmontado: 95 pantallas y un elector escondido"),
+         resumen=dict(
+             en="Dinamic's 1987 game for the MSX, known in Britain as Vampire, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the map of the castle, its 95 screens one by one, the 24 kinds of enemies and a whole game up to the fight with Dracula. And its secrets: holding H, E and D at the start opens a screen selector, the cross and the stake are inherited from the game you lost, some rays burn twice as far as they look, and there is a tune on the tape nobody plays.",
+             es="El juego de Dinamic de 1987 para MSX, que en Inglaterra se llamó Vampire, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están el mapa del castillo, sus 95 pantallas una a una, las 24 clases de enemigos y una partida entera hasta el combate con Drácula. Y sus secretos: con H, E y D apretadas al empezar se abre un elector de pantalla, la cruz y la estaca se heredan de la partida que perdiste, hay rayos que queman el doble de lejos de lo que se ve y en la cinta hay una melodía que no toca nadie.")),
     dict(id="camelot-publicado", clave="camelot",
          clase="nuevo", fecha="2026-12-26T03:45:06+01:00",
          enlace="https://antxiko.github.io/CamelotWarriors-disassembly/",

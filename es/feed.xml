@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 274 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 275 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T03:45:06+01:00</updated>
+  <updated>2026-12-26T04:10:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/phantomas2-publicado</id>
+    <title>Phantomas 2, desmontado: 95 pantallas y un elector escondido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantomas2-disassembly/"/>
+    <published>2026-12-26T04:10:52+01:00</published>
+    <updated>2026-12-26T04:10:52+01:00</updated>
+    <summary type="text">El juego de Dinamic de 1987 para MSX, que en Inglaterra se llamó Vampire, con la cinta rehecha byte a byte y los listados comentados al 49,9 %. Están el mapa del castillo, sus 95 pantallas una a una, las 24 clases de enemigos y una partida entera hasta el combate con Drácula. Y sus secretos: con H, E y D apretadas al empezar se abre un elector de pantalla, la cruz y la estaca se heredan de la partida que perdiste, hay rayos que queman el doble de lejos de lo que se ve y en la cinta hay una melodía que no toca nadie.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/camelot-publicado</id>
     <title>Camelot Warriors, desmontado: la sala que se traga diez vidas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T18:20:52+01:00</published>
     <updated>2026-12-25T18:20:52+01:00</updated>
     <summary type="text">La versión para MSX del Ballblazer de Lucasfilm, rehecha byte a byte. Los nueve droides son el mismo programa con un solo número cambiado: dice cada cuánto piensan y desde qué lejos se atreven a tirar. El campo en perspectiva no se calcula: está dibujado de antemano en veinte tiras. La música del título se arma al azar con cinco frases, y un salto escrito al revés deja dos mudas para siempre. Teclear MOYA saca a los autores. Y si un poste pasa demasiado cerca de ti, puede pintarse encima del marcador y estropear el partido.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/zanac2-publicado</id>
-    <title>Zanac 2nd Version, desmontado: si aciertas demasiado, te degradan</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac2-disassembly/"/>
-    <published>2026-12-25T17:27:54+01:00</published>
-    <updated>2026-12-25T17:27:54+01:00</updated>
-    <summary type="text">El segundo Zanac de Compile, rehecho byte a byte. Con sus doce rondas dibujadas enteras y lo que da cada caja, las bases, 35 enemigos con su ruta, una página con lo que cambia respecto al primero y el juego acabado solo con teclas. Y sus secretos: las teclas del 0 al 7 te ponen esa arma en plena partida; empezar con una dirección apretada te da 99 naves; cinco caras invisibles llevan de la ronda 2 a la fortaleza; la ronda 11 no se acaba si no conoces la salida; los créditos, con el nombre entero de cada uno, están escritos en el cartucho y nada los enseña; y un descuido en la cuenta te baja de general a teniente por jugar demasiado bien.</summary>
   </entry>
 </feed>

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 274 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 275 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T03:45:06+01:00</updated>
+  <updated>2026-12-26T04:10:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/phantomas2-publicado</id>
+    <title>Phantomas 2, taken apart: 95 screens and a hidden selector</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Phantomas2-disassembly/"/>
+    <published>2026-12-26T04:10:52+01:00</published>
+    <updated>2026-12-26T04:10:52+01:00</updated>
+    <summary type="text">Dinamic's 1987 game for the MSX, known in Britain as Vampire, with its tape rebuilt byte for byte and the listings commented to 49.9%. Here are the map of the castle, its 95 screens one by one, the 24 kinds of enemies and a whole game up to the fight with Dracula. And its secrets: holding H, E and D at the start opens a screen selector, the cross and the stake are inherited from the game you lost, some rays burn twice as far as they look, and there is a tune on the tape nobody plays.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/camelot-publicado</id>
     <title>Camelot Warriors, taken apart: the room that swallows ten lives</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T18:20:52+01:00</published>
     <updated>2026-12-25T18:20:52+01:00</updated>
     <summary type="text">The MSX version of Lucasfilm's Ballblazer, rebuilt byte for byte. The nine droids are the same program with a single number changed: it says how often they think and how far away they dare to shoot. The field in perspective is not calculated: it is drawn beforehand in twenty strips. The title music is put together at random from five phrases, and a jump written the wrong way round leaves two of them silent for ever. Typing MOYA brings out the authors. And if a goalpost passes too close to you, it can be drawn on top of the score and ruin the match.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zanac2-publicado</id>
-    <title>Zanac 2nd Version, taken apart: hit too much and you are demoted</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zanac2-disassembly/"/>
-    <published>2026-12-25T17:27:54+01:00</published>
-    <updated>2026-12-25T17:27:54+01:00</updated>
-    <summary type="text">Compile's second Zanac, rebuilt byte for byte. With its twelve rounds drawn whole and what each box gives, the bases, 35 enemies with their paths, a page on what changes from the first game and the whole thing finished with the keys alone. And its secrets: keys 0 to 7 give you that weapon in the middle of the game; starting with a direction held down gives you 99 ships; five invisible faces lead from round 2 to the fortress; round 11 never ends unless you know the way out; the credits, with everybody's full name, are written in the cartridge and nothing shows them; and a slip in the sums drops you from general to lieutenant for playing too well.</summary>
   </entry>
 </feed>
