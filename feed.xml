@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 297 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 298 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T14:59:47+01:00</updated>
+  <updated>2026-12-26T15:06:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/satan-publicado</id>
+    <title>Satan, taken apart: twenty, nineteen, twenty, nineteen</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Satan-disassembly/"/>
+    <published>2026-12-26T15:06:22+01:00</published>
+    <updated>2026-12-26T15:06:22+01:00</updated>
+    <summary type="text">Dinamic's 1989 Satan for the MSX, program by Anjana Soft and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 50.7%. With the surviving tape, part two has no ending: when the seventh demon dies a count of twenty turns begins, and the game sets it back to twenty on every one of them. The English edition has it mended. Here too are the maps of both parts, all the enemies, the boss who has to be shot crouching, the shop with its prices and the shield that brings down a demon in three blows. And, left inside the tape, the file list of the disk of whoever made it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/westbank-publicado</id>
     <title>West Bank, taken apart: there is love behind the score</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T06:35:27+01:00</published>
     <updated>2026-12-26T06:35:27+01:00</updated>
     <summary type="text">Dinamic's 1987 Phantis for the MSX, by Carlos Abril and Javier Cubedo, with both sides of its tape rebuilt byte for byte and the listings commented to 51.6%. Here are the maps of the four phases and of the 61 places of the second part, everything that moves and both games played from beginning to end. And its secrets: a whole phase in which nothing can kill you because somebody forgot a sum, two switches left over from testing, a delete key that is not on the keyboard, and what changed when it was sold abroad as Game Over II.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/aspar-publicado</id>
-    <title>Aspar GP Master, taken apart: seven circuits and a speedometer that lies</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/"/>
-    <published>2026-12-26T06:29:14+01:00</published>
-    <updated>2026-12-26T06:29:14+01:00</updated>
-    <summary type="text">Dinamic's 1988 motorcycle championship for the MSX, with its tape rebuilt byte for byte and the listings commented to 54.9%. Here are the seven circuits in full, a lap of each, the real rules and how the other bikes ride: they read the way on the ground, and the one that starts in front runs faster than yours. And its secrets: a code that gets straight into the last race, the champion's one that the game itself turns down, a second pause nobody announced and Imola tucked in among the drawings.</summary>
   </entry>
 </feed>

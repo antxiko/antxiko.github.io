@@ -9457,6 +9457,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="satan",
+        grupo="dinamic",
+        titulo="Satan",
+        anio=1989,
+        repo="https://github.com/antxiko/Satan-disassembly",
+        web="https://antxiko.github.io/Satan-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Two games: eight stages of jumps and shots, and a hunt for seven demons that carry prisoners to an altar. With both maps in full, the enemies, the boss, the shop and its prices. Plus <b>why part two cannot be finished with the surviving tape, and the file list of the programmer's disk, left inside it</b>.",
+            es="Dos juegos: ocho fases de saltos y disparos, y la caza de siete demonios que llevan prisioneros a un altar. Con los dos mapas enteros, los enemigos, el jefe, la tienda y sus precios. Y <b>por qu&eacute; la segunda parte no se puede acabar con la cinta que se conserva, y la lista de ficheros del disquete de quien lo hizo, que se qued&oacute; dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(102595, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(20647, i)} of code and {cif(81948, i)} of data "
+                          f"&middot; {cif(1176, i)} routines &middot; commented "
+                          f"to <b>50.7%</b>"),
+            es=lambda i: (f"{cif(102595, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(20647, i)} de c&oacute;digo y {cif(81948, i)} de datos "
+                          f"&middot; {cif(1176, i)} rutinas &middot; comentado "
+                          f"al <b>50,7 %</b>"),
+        ),
+        nota=dict(
+            en="The surviving tape sets the countdown to the final message back to 20 on every turn, and it never comes up. The English edition has it mended. The 2,390 pictures of the fifty scenes match the game running byte by byte.",
+            es="La cinta que se conserva vuelve a poner a 20 en cada vuelta la cuenta del mensaje final, y no sale nunca. La edici&oacute;n inglesa lo lleva arreglado. Las 2.390 im&aacute;genes de las cincuenta escenas coinciden byte a byte con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12034,6 +12066,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="satan-publicado", clave="satan",
+         clase="nuevo", fecha="2026-12-26T15:06:22+01:00",
+         enlace="https://antxiko.github.io/Satan-disassembly/",
+         titulo=dict(en="Satan, taken apart: twenty, nineteen, twenty, nineteen",
+                     es="Satan, desmontado: veinte, diecinueve, veinte, diecinueve"),
+         resumen=dict(
+             en="Dinamic's 1989 Satan for the MSX, program by Anjana Soft and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 50.7%. With the surviving tape, part two has no ending: when the seventh demon dies a count of twenty turns begins, and the game sets it back to twenty on every one of them. The English edition has it mended. Here too are the maps of both parts, all the enemies, the boss who has to be shot crouching, the shop with its prices and the shield that brings down a demon in three blows. And, left inside the tape, the file list of the disk of whoever made it.",
+             es="El Satan de Dinamic de 1989 para MSX, con programa de Anjana Soft y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 50,7 %. Con la cinta que se conserva, la segunda parte no tiene final: al morir el séptimo demonio empieza una cuenta de veinte vueltas, y el juego la vuelve a poner a veinte en cada una. La edición inglesa lo lleva arreglado. Están también los mapas de las dos partes, todos los enemigos, el jefe al que hay que disparar agachado, la tienda con sus precios y el escudo que tumba a un demonio en tres golpes. Y, olvidada dentro de la cinta, la lista de ficheros del disquete de quien lo hizo.")),
     dict(id="westbank-publicado", clave="westbank",
          clase="nuevo", fecha="2026-12-26T14:59:47+01:00",
          enlace="https://antxiko.github.io/WestBank-disassembly/",
