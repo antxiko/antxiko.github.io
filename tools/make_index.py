@@ -9745,6 +9745,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="quijote",
+        grupo="dinamic",
+        titulo="Don Quijote",
+        anio=1987,
+        repo="https://github.com/antxiko/DonQuijote-disassembly",
+        web="https://antxiko.github.io/DonQuijote-disassembly/",
+        meta=dict(
+            en="Aventuras AD / Dinamic &middot; MSX &middot; two-sided tape",
+            es="Aventuras AD / Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="The text adventure of the knight of La Mancha, written in BASIC. With <b>a map of each part to move around</b>, its 66 screens, the whole solution and every text, translated.",
+            es="La aventura de texto del hidalgo de La Mancha, escrita en BASIC. Con <b>el mapa de cada parte para moverse por &eacute;l</b>, sus 66 pantallas, la soluci&oacute;n entera y todos los textos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(96989, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4558, i)} of code and {cif(92431, i)} of data "
+                          f"&middot; {cif(370, i)} routines &middot; commented "
+                          f"to <b>56.0%</b>"),
+            es=lambda i: (f"{cif(96989, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4558, i)} de c&oacute;digo y {cif(92431, i)} de datos "
+                          f"&middot; {cif(370, i)} rutinas &middot; comentado "
+                          f"al <b>56,0 %</b>"),
+        ),
+        nota=dict(
+            en="On entering the mill only a full stop comes out: its description stayed behind on the tape. And part two opens if you type LA SOPA.",
+            es="Al entrar en el molino solo sale un punto: su descripci&oacute;n se qued&oacute; en la cinta. Y la segunda parte se abre escribiendo LA SOPA.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12322,6 +12354,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="quijote-publicado", clave="quijote",
+         clase="nuevo", fecha="2026-12-26T17:50:02+01:00",
+         enlace="https://antxiko.github.io/DonQuijote-disassembly/",
+         titulo=dict(en="Don Quijote, taken apart: the mill with nothing to say",
+                     es="Don Quijote, desmontado: el molino que no dice nada"),
+         resumen=dict(
+             en="Aventuras AD's 1987 Don Quijote for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte and the machine code commented to 56.0%. The adventure is a BASIC program, and its pictures are made by asking BASIC itself for lines and circles, which is why you can watch them being drawn. The site has a map of each part to walk around, the whole solution and all its texts. And its bugs: on entering the mill only a full stop comes out, because its description never leaves the tape, and the second part opens with the words LA SOPA, the soup.",
+             es="El Don Quijote de Aventuras AD de 1987 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte y el código máquina comentado al 56,0 %. La aventura es un programa en BASIC, y los dibujos se hacen pidiéndole al propio BASIC líneas y círculos: por eso se ve cómo se dibujan. La web trae el mapa de cada parte para pasear por él, la solución entera y todos los textos. Y sus fallos: al entrar en el molino solo sale un punto, porque su descripción no llega a salir de la cinta, y la segunda parte se abre diciendo LA SOPA.")),
     dict(id="jabato-publicado", clave="jabato",
          clase="nuevo", fecha="2026-12-26T17:43:10+01:00",
          enlace="https://antxiko.github.io/Jabato-disassembly/",
