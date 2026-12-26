@@ -9553,6 +9553,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="amc",
+        grupo="dinamic",
+        titulo="A.M.C. - Astro Marine Corps",
+        anio=1989,
+        repo="https://github.com/antxiko/AstroMarineCorps-disassembly",
+        web="https://antxiko.github.io/AstroMarineCorps-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="A marine across two planets, up to a giant with a mace and a beast that takes 35 shots. With both maps in full, the way through the doors of the base and where to hit each enemy. Plus <b>five names that cheat when typed into the high-score table, and a password the game gives and never asks for</b>.",
+            es="Un marine por dos planetas, hasta un gigante con maza y una bestia que aguanta 35 disparos. Con los dos mapas enteros, el camino por las puertas de la base y d&oacute;nde hay que dar a cada enemigo. Y <b>cinco nombres que hacen trampas al escribirlos en la tabla de marcas, y una clave que el juego da y nunca pide</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(87624, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(25297, i)} of code and {cif(62327, i)} of data "
+                          f"&middot; {cif(1511, i)} routines &middot; commented "
+                          f"to <b>42.0%</b>"),
+            es=lambda i: (f"{cif(87624, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(25297, i)} de c&oacute;digo y {cif(62327, i)} de datos "
+                          f"&middot; {cif(1511, i)} rutinas &middot; comentado "
+                          f"al <b>42,0 %</b>"),
+        ),
+        nota=dict(
+            en="The English edition is the Spanish one with the texts changed and three easier numbers: more lives, energy and time. The screens compared match the game running dot by dot.",
+            es="La edici&oacute;n inglesa es la espa&ntilde;ola con los textos cambiados y tres n&uacute;meros m&aacute;s f&aacute;ciles: m&aacute;s vidas, energ&iacute;a y tiempo. Las pantallas comparadas coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -12130,6 +12162,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="amc-publicado", clave="amc",
+         clase="nuevo", fecha="2026-12-26T15:56:53+01:00",
+         enlace="https://antxiko.github.io/AstroMarineCorps-disassembly/",
+         titulo=dict(en="A.M.C., taken apart: the password nobody asks for",
+                     es="A.M.C., desmontado: la clave que nadie pide"),
+         resumen=dict(
+             en="Dinamic's Astro Marine Corps for the MSX, by Creepsoft, with program and graphics by Pablo Ariza and music by Jose A. Martin: both sides of its tape rebuilt byte for byte and the listings commented to 42.0%. Part one ends by giving a password, DAGOBAH, and part two never asks for it: you choose to play and it starts. What does work are five names typed into the high-score table: CREEP makes the enemies unable to touch you, and others give lives, energy or time, or choose the sector. Here too are both maps in full, the way through the doors of the base, and how to beat the giant and the beast.",
+             es="El Astro Marine Corps de Dinamic para MSX, de Creepsoft, con programa y gráficos de Pablo Ariza y música de Jose A. Martin: las dos caras de la cinta rehechas byte a byte y los listados comentados al 42,0 %. La primera parte acaba dando una clave, DAGOBAH, y la segunda no la pide nunca: se elige jugar y empieza. Lo que sí funciona son cinco nombres escritos en la tabla de marcas: con CREEP los enemigos no te tocan, y otros dan vidas, energía o tiempo, o eligen el tramo. Están también los dos mapas enteros, el camino por las puertas de la base, y cómo se tumba al gigante y a la bestia.")),
     dict(id="buggy-publicado", clave="buggy",
          clase="nuevo", fecha="2026-12-26T15:37:48+01:00",
          enlace="https://antxiko.github.io/BuggyRanger-disassembly/",

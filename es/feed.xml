@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 300 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 301 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T15:37:48+01:00</updated>
+  <updated>2026-12-26T15:56:53+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/amc-publicado</id>
+    <title>A.M.C., desmontado: la clave que nadie pide</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AstroMarineCorps-disassembly/"/>
+    <published>2026-12-26T15:56:53+01:00</published>
+    <updated>2026-12-26T15:56:53+01:00</updated>
+    <summary type="text">El Astro Marine Corps de Dinamic para MSX, de Creepsoft, con programa y gráficos de Pablo Ariza y música de Jose A. Martin: las dos caras de la cinta rehechas byte a byte y los listados comentados al 42,0 %. La primera parte acaba dando una clave, DAGOBAH, y la segunda no la pide nunca: se elige jugar y empieza. Lo que sí funciona son cinco nombres escritos en la tabla de marcas: con CREEP los enemigos no te tocan, y otros dan vidas, energía o tiempo, o eligen el tramo. Están también los dos mapas enteros, el camino por las puertas de la base, y cómo se tumba al gigante y a la bestia.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/buggy-publicado</id>
     <title>Buggy Ranger, desmontado: la vida que no llega</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T07:59:20+01:00</published>
     <updated>2026-12-26T07:59:20+01:00</updated>
     <summary type="text">El Game Over de Dinamic de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 48,2 %. Están las 43 pantallas, los mapas de Hypsis y de Sckunn, qué sale de cada bidón y cuántas veces, y las dos partes jugadas enteras, con el camino que el juego no explica nunca: cuarenta disparos a una estatua, una roca que solo se abre a quien lleva algo girando alrededor, un traje y un salto al agua. Y sus secretos: la clave es 65535, pero -1 también vale; perder una vida con el traje puesto deja la partida sin final; y los puntos del último enemigo no llegan nunca al marcador.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/sevilla-publicado</id>
-    <title>Capitán Sevilla, desmontado: la parálisis que no paraliza</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CapitanSevilla-disassembly/"/>
-    <published>2026-12-26T07:52:27+01:00</published>
-    <updated>2026-12-26T07:52:27+01:00</updated>
-    <summary type="text">Capitán Sevilla, de Hi-Score y Dinamic, de 1988, para MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 57,2 %. Están las 34 salas, los cuatro poderes que da una morcilla, 49 enemigos y objetos y las dos partes jugadas enteras, hasta esa última pantalla en la que los programadores se disculpan porque se les ha acabado la memoria. Y sus secretos: una parálisis de la que los enemigos no se enteran porque otra rutina la borra, el final original con su profesor Torrebruno todavía en la cinta, un juego que elige el color según la sala donde acabaste la vez anterior y una dedicatoria que no se podía ver.</summary>
   </entry>
 </feed>
