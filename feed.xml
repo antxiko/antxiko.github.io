@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 278 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 279 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T05:09:18+01:00</updated>
+  <updated>2026-12-26T05:14:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dustin-publicado</id>
+    <title>Dustin, taken apart: 207 screens and an alarm that never sounds</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Dustin-disassembly/"/>
+    <published>2026-12-26T05:14:36+01:00</published>
+    <updated>2026-12-26T05:14:36+01:00</updated>
+    <summary type="text">Dinamic's 1987 prison escape for the MSX, by Enrique Cervera, with its tape rebuilt byte for byte and the listings commented to 50.4%. Here are the 207 screens with their inhabitants, the map of the whole island, the round and the load of each guard, what every object is for and the complete escape, played with the keys. And its secrets: a curfew alarm that never goes off, a silent pistol, controls that work the wrong way round and a few lines of the program left on the tape just as they were typed.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/basketexec-publicado</id>
     <title>Basket Master Executive Version, taken apart: the formula of the shot and a wrong bit</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T19:57:46+01:00</published>
     <updated>2026-12-25T19:57:46+01:00</updated>
     <summary type="text">The 1988 MSX2 chess cartridge, rebuilt byte for byte. You can play with ordinary pieces, with tanks and planes, or with knights against monsters. Here is how it thinks, what each piece is worth to it and what the levels really change: only the time. We beat all seven; the hardest one took seven and a half hours of MSX. And its secrets: a sound test that opens by holding UP on the title, three levels the menu will not let you choose, one of them of fifteen hours a move, and a bug that sometimes makes it forget its best move and give the queen away.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hacker-publicado</id>
-    <title>Hacker for MSX2, taken apart: one way to win, and not a step to spare</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Hacker-disassembly/"/>
-    <published>2026-12-25T19:29:58+01:00</published>
-    <updated>2026-12-25T19:29:58+01:00</updated>
-    <summary type="text">You switch on, it asks for a password, and nobody tells you what the game is. The MSX2 version of Hacker, rebuilt byte for byte, with everything it keeps quiet: where the tunnels really go (the map on screen is wrong), what each of the ten spies wants and what each one sells. We tried every combination: only one works. It costs 22,700 of your 22,800 dollars and takes the 173 steps allowed, not one more. And its secrets: a password that goes straight to the ending, a screen saver after 73 minutes, and a name the game asks you for, tries to print in the newspaper, and never shows.</summary>
   </entry>
 </feed>

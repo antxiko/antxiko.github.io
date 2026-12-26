@@ -8849,6 +8849,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dustin",
+        grupo="dinamic",
+        titulo="Dustin",
+        anio=1987,
+        repo="https://github.com/antxiko/Dustin-disassembly",
+        web="https://antxiko.github.io/Dustin-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="An escape from an island prison, with its 207 screens, the whole map, what each guard carries, what each prisoner swaps and the complete solution. Plus <b>a curfew alarm that never sounds, controls that work the wrong way round and a jungle that changes with the computer</b>.",
+            es="La fuga de un penal en una isla, con sus 207 pantallas, el mapa entero, qu&eacute; lleva cada guardia, qu&eacute; cambia cada preso y la soluci&oacute;n completa. Y <b>una alarma de retreta que no suena nunca, mandos que funcionan al rev&eacute;s y una selva que cambia seg&uacute;n el ordenador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(46409, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9928, i)} of code and {cif(36481, i)} of data "
+                          f"&middot; {cif(604, i)} routines &middot; commented "
+                          f"to <b>50.4%</b>"),
+            es=lambda i: (f"{cif(46409, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9928, i)} de c&oacute;digo y {cif(36481, i)} de datos "
+                          f"&middot; {cif(604, i)} rutinas &middot; comentado "
+                          f"al <b>50,4 %</b>"),
+        ),
+        nota=dict(
+            en="The 207 screens and the 3,267 passes of the solution, drawn from the tape's data, match the game running dot by dot; the solution is played with the keys, without touching the memory.",
+            es="Las 207 pantallas y las 3.267 vueltas de la soluci&oacute;n, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado; la soluci&oacute;n est&aacute; jugada con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11426,6 +11458,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dustin-publicado", clave="dustin",
+         clase="nuevo", fecha="2026-12-26T05:14:36+01:00",
+         enlace="https://antxiko.github.io/Dustin-disassembly/",
+         titulo=dict(en="Dustin, taken apart: 207 screens and an alarm that never sounds",
+                     es="Dustin, desmontado: 207 pantallas y una alarma que no suena"),
+         resumen=dict(
+             en="Dinamic's 1987 prison escape for the MSX, by Enrique Cervera, with its tape rebuilt byte for byte and the listings commented to 50.4%. Here are the 207 screens with their inhabitants, the map of the whole island, the round and the load of each guard, what every object is for and the complete escape, played with the keys. And its secrets: a curfew alarm that never goes off, a silent pistol, controls that work the wrong way round and a few lines of the program left on the tape just as they were typed.",
+             es="La fuga carcelaria de Dinamic de 1987 para MSX, de Enrique Cervera, con la cinta rehecha byte a byte y los listados comentados al 50,4 %. Están las 207 pantallas con quien vive en ellas, el mapa de la isla entera, la ronda y la carga de cada guardia, para qué sirve cada objeto y la fuga completa, jugada con las teclas. Y sus secretos: una alarma de retreta que no salta nunca, una pistola silenciosa, mandos que funcionan al revés y unas líneas del programa que se quedaron en la cinta tal como se teclearon.")),
     dict(id="basketexec-publicado", clave="basketexec",
          clase="nuevo", fecha="2026-12-26T05:09:18+01:00",
          enlace="https://antxiko.github.io/BasketMasterExecutive-disassembly/",
