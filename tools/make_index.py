@@ -9233,6 +9233,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="afterwar",
+        grupo="dinamic",
+        titulo="After the War",
+        anio=1989,
+        repo="https://github.com/antxiko/AfterTheWar-disassembly",
+        web="https://antxiko.github.io/AfterTheWar-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; two-sided tape",
+            es="Dinamic &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Two games on one tape, one with your fists and one with a heavy weapon, with their maps, every enemy in its place and the six stages played from beginning to end. Plus <b>a loader that wipes itself out and carries on, fighters who learn if you take too long and an ending that says \"time is up\" to the winner</b>.",
+            es="Dos juegos en una cinta, uno a golpes y otro con un arma pesada, con sus mapas, cada enemigo en su sitio y las seis fases jugadas de principio a fin. Y <b>una carga que se borra a s&iacute; misma y sigue, luchadores que aprenden si se tarda y un final que dice &laquo;se acab&oacute; el tiempo&raquo; a quien gana</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(87635, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16401, i)} of code and {cif(71234, i)} of data "
+                          f"&middot; {cif(1019, i)} routines &middot; commented "
+                          f"to <b>45.2%</b>"),
+            es=lambda i: (f"{cif(87635, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16401, i)} de c&oacute;digo y {cif(71234, i)} de datos "
+                          f"&middot; {cif(1019, i)} rutinas &middot; comentado "
+                          f"al <b>45,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 3,115 screens of both parts, played to the end with the keys, match the game running byte by byte when drawn from the tape's data.",
+            es="Las 3.115 pantallas de las dos partes, jugadas enteras con las teclas, coinciden byte a byte con el juego ejecutado al dibujarlas con los datos de la cinta.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11810,6 +11842,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="afterwar-publicado", clave="afterwar",
+         clase="nuevo", fecha="2026-12-26T11:46:27+01:00",
+         enlace="https://antxiko.github.io/AfterTheWar-disassembly/",
+         titulo=dict(en="After the War, taken apart: the loader that wipes itself out",
+                     es="After the War, desmontado: la carga que se borra a sí misma"),
+         resumen=dict(
+             en="Dinamic's 1989 After the War for the MSX, programmed by Enrique Cervera, with MSX version by Marcos Jourón and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 45.2%. Here are the maps of its two parts with every enemy, all the figures in motion and the six stages played with the keys. And its secrets: the loader on side A copies too much and overwrites itself, and one lucky byte saves it; two of the three giants can be skipped; beating the last one shows \"time is up\"; in part two you can make 15,630 points without firing; and the pilot of the robots cannot be hurt until the missile launcher is broken.",
+             es="El After the War de Dinamic de 1989 para MSX, con programa de Enrique Cervera, versión MSX de Marcos Jourón y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 45,2 %. Están los mapas de sus dos partes con cada enemigo, todos los muñecos en movimiento y las seis fases jugadas con las teclas. Y sus secretos: la carga de la cara A copia de más y se pisa a sí misma, y un byte afortunado la salva; dos de los tres gigantes se pueden saltar; al vencer al último sale «se acabó el tiempo»; en la segunda parte se hacen 15.630 puntos sin disparar; y al piloto de los robots no se le hace nada hasta romper el lanzamisiles.")),
     dict(id="navymoves-publicado", clave="navymoves",
          clase="nuevo", fecha="2026-12-26T11:09:45+01:00",
          enlace="https://antxiko.github.io/NavyMoves-disassembly/",

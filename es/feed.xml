@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 290 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 291 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T11:09:45+01:00</updated>
+  <updated>2026-12-26T11:46:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/afterwar-publicado</id>
+    <title>After the War, desmontado: la carga que se borra a sí misma</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AfterTheWar-disassembly/"/>
+    <published>2026-12-26T11:46:27+01:00</published>
+    <updated>2026-12-26T11:46:27+01:00</updated>
+    <summary type="text">El After the War de Dinamic de 1989 para MSX, con programa de Enrique Cervera, versión MSX de Marcos Jourón y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 45,2 %. Están los mapas de sus dos partes con cada enemigo, todos los muñecos en movimiento y las seis fases jugadas con las teclas. Y sus secretos: la carga de la cara A copia de más y se pisa a sí misma, y un byte afortunado la salva; dos de los tres gigantes se pueden saltar; al vencer al último sale «se acabó el tiempo»; en la segunda parte se hacen 15.630 puntos sin disparar; y al piloto de los robots no se le hace nada hasta romper el lanzamisiles.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/navymoves-publicado</id>
     <title>Navy Moves, desmontado: escribe DERD</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T03:45:06+01:00</published>
     <updated>2026-12-26T03:45:06+01:00</updated>
     <summary type="text">El juego de plataformas de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,1 %. Están el mapa, las 30 salas con sus enemigos y la partida entera, del menú a la habitación del final, sin perder ninguna de las diez vidas. Y sus secretos: una sala que se las lleva todas seguidas, un salto por el techo que devuelve al principio, unas paredes que solo son otra clase de negro, la tecla de los programadores para quitar los choques y un bicho peludo que no vive en ninguna sala.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/basketmaster-publicado</id>
-    <title>Fernando Martín Basket Master, desmontado: 126 a 6 y un mate sin cabeza</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMaster-disassembly/"/>
-    <published>2026-12-26T03:18:10+01:00</published>
-    <updated>2026-12-26T03:18:10+01:00</updated>
-    <summary type="text">El baloncesto uno contra uno de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 51,1 %. Están las reglas que de verdad aplica el programa, con un mapa de desde dónde entran los tiros, todos los movimientos de los jugadores y la jugada que gana siempre al ordenador: 126 a 6. Y sus secretos: un mate sin cabeza por un byte equivocado, triples debajo del aro, un jugador expulsado por las faltas del otro y mensajes del MSX-DOS que se quedaron en la cinta.</summary>
   </entry>
 </feed>

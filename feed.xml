@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 290 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 291 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T11:09:45+01:00</updated>
+  <updated>2026-12-26T11:46:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/afterwar-publicado</id>
+    <title>After the War, taken apart: the loader that wipes itself out</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AfterTheWar-disassembly/"/>
+    <published>2026-12-26T11:46:27+01:00</published>
+    <updated>2026-12-26T11:46:27+01:00</updated>
+    <summary type="text">Dinamic's 1989 After the War for the MSX, programmed by Enrique Cervera, with MSX version by Marcos Jourón and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 45.2%. Here are the maps of its two parts with every enemy, all the figures in motion and the six stages played with the keys. And its secrets: the loader on side A copies too much and overwrites itself, and one lucky byte saves it; two of the three giants can be skipped; beating the last one shows "time is up"; in part two you can make 15,630 points without firing; and the pilot of the robots cannot be hurt until the missile launcher is broken.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/navymoves-publicado</id>
     <title>Navy Moves, taken apart: type DERD</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T03:45:06+01:00</published>
     <updated>2026-12-26T03:45:06+01:00</updated>
     <summary type="text">Dinamic's 1986 platform game for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.1%. Here are the map, the 30 rooms with their enemies and the whole game, from the menu to the bedroom at the end, without losing any of its ten lives. And its secrets: a room that takes all ten in a row, a jump through a ceiling that lands you back at the start, walls that are only a different kind of black, the programmers' key for switching collisions off and a hairy creature that lives in no room.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/basketmaster-publicado</id>
-    <title>Fernando Martín Basket Master, taken apart: 126 to 6 and a headless dunk</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BasketMaster-disassembly/"/>
-    <published>2026-12-26T03:18:10+01:00</published>
-    <updated>2026-12-26T03:18:10+01:00</updated>
-    <summary type="text">Dinamic's 1986 one-on-one basketball for the MSX, with its tape rebuilt byte for byte and the listings commented to 51.1%. Here are the rules the program really applies, with a map of where shots go in from, every move of the players and the play that beats the computer every time: 126 to 6. And its secrets: a headless dunk because one byte is wrong, three-pointers right under the hoop, a player sent off for the other's fouls, and MSX-DOS messages left on the tape.</summary>
   </entry>
 </feed>
