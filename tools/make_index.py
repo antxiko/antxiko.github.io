@@ -8913,6 +8913,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="aspar",
+        grupo="dinamic",
+        titulo="Aspar GP Master",
+        anio=1988,
+        repo="https://github.com/antxiko/AsparGPMaster-disassembly",
+        web="https://antxiko.github.io/AsparGPMaster-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape",
+            es="Dinamic &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The 80 cc world championship, with its seven circuits in full, a championship played from beginning to end and the real rules: the bike that starts in front runs faster than yours. Plus <b>the code that gets into the last race, the champion's one that does not work and a speedometer that does not measure the speed</b>.",
+            es="El campeonato del mundo de 80 c.c., con sus siete circuitos enteros, un campeonato jugado de principio a fin y las reglas de verdad: la moto que sale delante corre m&aacute;s que la tuya. Y <b>la clave que entra en la &uacute;ltima carrera, la del campe&oacute;n que no vale y un veloc&iacute;metro que no mide la velocidad</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(46577, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17983, i)} of code and {cif(28594, i)} of data "
+                          f"&middot; {cif(993, i)} routines &middot; commented "
+                          f"to <b>54.9%</b>"),
+            es=lambda i: (f"{cif(46577, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17983, i)} de c&oacute;digo y {cif(28594, i)} de datos "
+                          f"&middot; {cif(993, i)} rutinas &middot; comentado "
+                          f"al <b>54,9 %</b>"),
+        ),
+        nota=dict(
+            en="19,239 pictures of a whole championship, drawn from the tape's data, match the game running dot by dot; it is played with the keys, without touching the memory.",
+            es="19.239 im&aacute;genes de un campeonato entero, dibujadas con los datos de la cinta, coinciden punto por punto con el juego ejecutado; est&aacute; jugado con las teclas, sin tocar la memoria.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11490,6 +11522,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="aspar-publicado", clave="aspar",
+         clase="nuevo", fecha="2026-12-26T06:29:14+01:00",
+         enlace="https://antxiko.github.io/AsparGPMaster-disassembly/",
+         titulo=dict(en="Aspar GP Master, taken apart: seven circuits and a speedometer that lies",
+                     es="Aspar GP Master, desmontado: siete circuitos y un velocímetro que miente"),
+         resumen=dict(
+             en="Dinamic's 1988 motorcycle championship for the MSX, with its tape rebuilt byte for byte and the listings commented to 54.9%. Here are the seven circuits in full, a lap of each, the real rules and how the other bikes ride: they read the way on the ground, and the one that starts in front runs faster than yours. And its secrets: a code that gets straight into the last race, the champion's one that the game itself turns down, a second pause nobody announced and Imola tucked in among the drawings.",
+             es="El campeonato de motos de Dinamic de 1988 para MSX, con la cinta rehecha byte a byte y los listados comentados al 54,9 %. Están los siete circuitos enteros, una vuelta en cada uno, las reglas de verdad y cómo conducen las otras motos: leen el camino en el suelo, y la que sale delante corre más que la tuya. Y sus secretos: una clave que entra directa en la última carrera, la del campeón que el propio juego rechaza, una segunda pausa sin anunciar e Imola metido entre los dibujos.")),
     dict(id="freddy-publicado", clave="freddy",
          clase="nuevo", fecha="2026-12-26T06:00:36+01:00",
          enlace="https://antxiko.github.io/FreddyHardest-disassembly/",

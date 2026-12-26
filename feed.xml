@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 280 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 281 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-26T06:00:36+01:00</updated>
+  <updated>2026-12-26T06:29:14+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/aspar-publicado</id>
+    <title>Aspar GP Master, taken apart: seven circuits and a speedometer that lies</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/"/>
+    <published>2026-12-26T06:29:14+01:00</published>
+    <updated>2026-12-26T06:29:14+01:00</updated>
+    <summary type="text">Dinamic's 1988 motorcycle championship for the MSX, with its tape rebuilt byte for byte and the listings commented to 54.9%. Here are the seven circuits in full, a lap of each, the real rules and how the other bikes ride: they read the way on the ground, and the one that starts in front runs faster than yours. And its secrets: a code that gets straight into the last race, the champion's one that the game itself turns down, a second pause nobody announced and Imola tucked in among the drawings.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/freddy-publicado</id>
     <title>Freddy Hardest, taken apart: 65 rooms and some hidden credits</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:10:25+01:00</published>
     <updated>2026-12-25T21:10:25+01:00</updated>
     <summary type="text">The MSX2 version of Sega's driving game, rebuilt byte for byte. Here is the plan of the fifteen stages, with every bend, every hill and every sign; how fast you can take each bend; the five endings, reached with the keys alone; and how the road seems to run although nothing is drawn again: the stripes are painted in four colours, and they take turns to be white. And its secrets: hold E, H, or F and K on the title screen and you get more time, less time, or no game over at all. The cartridge also holds bits of the authors' computer, with the names they gave to their variables.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/shinan2-publicado</id>
-    <title>Shougi Shinan II, taken apart: 60 problems solved and a key to skip them all</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi2-disassembly/"/>
-    <published>2026-12-25T20:14:53+01:00</published>
-    <updated>2026-12-25T20:14:53+01:00</updated>
-    <summary type="text">The second part of Kouji Tanigawa's shogi lessons, for MSX2, rebuilt byte for byte. This time there is a ladder of five rivals: a monk, a king, a general, a hermit and the master, who you must beat in a best of five. Here are the seven games that do it, the 40 mate problems and the 20 next-move ones solved, how the computer thinks and everything it knows by heart. And its secrets: press P, O, N and Y together and you are the champion; five figures stand on the title screen, painted the same colour as the sky, and you only see them when lightning strikes; and the keywords it gives you as a prize are of no use anywhere in the cartridge.</summary>
   </entry>
 </feed>

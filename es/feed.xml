@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 280 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 281 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T06:00:36+01:00</updated>
+  <updated>2026-12-26T06:29:14+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/aspar-publicado</id>
+    <title>Aspar GP Master, desmontado: siete circuitos y un velocímetro que miente</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/"/>
+    <published>2026-12-26T06:29:14+01:00</published>
+    <updated>2026-12-26T06:29:14+01:00</updated>
+    <summary type="text">El campeonato de motos de Dinamic de 1988 para MSX, con la cinta rehecha byte a byte y los listados comentados al 54,9 %. Están los siete circuitos enteros, una vuelta en cada uno, las reglas de verdad y cómo conducen las otras motos: leen el camino en el suelo, y la que sale delante corre más que la tuya. Y sus secretos: una clave que entra directa en la última carrera, la del campeón que el propio juego rechaza, una segunda pausa sin anunciar e Imola metido entre los dibujos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/freddy-publicado</id>
     <title>Freddy Hardest, desmontado: 65 salas y unos créditos escondidos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T21:10:25+01:00</published>
     <updated>2026-12-25T21:10:25+01:00</updated>
     <summary type="text">La versión para MSX2 del juego de carreras de Sega, rehecha byte a byte. Aquí está el plano de las quince etapas, con cada curva, cada cuesta y cada señal; a qué velocidad se puede tomar cada curva; los cinco finales, alcanzados solo con las teclas; y cómo la carretera parece correr aunque no se vuelva a dibujar nada: las rayas están pintadas con cuatro colores, y se turnan para ser el blanco. Y sus secretos: mantén E, H, o F y K en el título y tendrás más tiempo, menos tiempo o ningún GAME OVER. En el cartucho quedaron además trozos del ordenador de los autores, con los nombres que daban a sus variables.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/shinan2-publicado</id>
-    <title>Shougi Shinan II, desmontado: 60 problemas resueltos y una clave para saltárselos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TanigawaShougi2-disassembly/"/>
-    <published>2026-12-25T20:14:53+01:00</published>
-    <updated>2026-12-25T20:14:53+01:00</updated>
-    <summary type="text">La segunda parte de las lecciones de shogi de Kouji Tanigawa, para MSX2, rehecha byte a byte. Esta vez hay una escalera de cinco rivales: un monje, un rey, un general, un ermitaño y el maestro, al que hay que ganar al mejor de cinco. Aquí están las siete partidas que lo consiguen, los 40 mates y los 20 problemas de la siguiente jugada resueltos, cómo piensa el ordenador y todo lo que se sabe de memoria. Y sus secretos: pulsa P, O, N e Y a la vez y eres campeón; en la portada hay cinco figuras pintadas del color del cielo, que solo se ven cuando cae un rayo; y las palabras clave que te da de premio no sirven para nada en el cartucho.</summary>
   </entry>
 </feed>
