@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 269 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 270 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-26T02:01:22+01:00</updated>
+  <updated>2026-12-26T02:17:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/arquimedes-publicado</id>
+    <title>Arquimedes XXI, desmontado: un agujero espacial hecho de BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ArquimedesXXI-disassembly/"/>
+    <published>2026-12-26T02:17:27+01:00</published>
+    <updated>2026-12-26T02:17:27+01:00</updated>
+    <summary type="text">La aventura de texto de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Casi todo es un programa en BASIC de 374 líneas, y aquí está explicado, con el mapa, las 18 localidades, los 150 textos y la solución, jugada. Y sus secretos: el agujero espacial es el propio programa pintado como un dibujo, DESPEGAR NAVE no despega nunca, la llave funciona sin tenerla y hay una sala donde esperar a que pase la explosión.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/rocky-publicado</id>
     <title>Rocky, desmontado: el campeón que estropea su propio juego</title>
@@ -159,13 +167,5 @@
     <published>2026-12-25T14:14:38+01:00</published>
     <updated>2026-12-25T14:14:38+01:00</updated>
     <summary type="text">La carrera para MSX2 de Pony Canyon, rehecha byte a byte. Dos corredores se disputan una pelota a pantalla partida, y solo gana quien cruza la meta con ella: aquí están las veintiuna etapas dibujadas enteras, las veinte claves, qué hace cada objeto y cómo piensa el ordenador. Y sus secretos: la etapa 21, Roma, solo se juega tecleando la clave WATA; cuatro combinaciones de teclas durante la pausa llenan la energía, dan tiempo, saltan la etapa o llevan al final; y en el final la chica besa a quien tenga más puntos, aunque sea tu rival.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/projecta2-publicado</id>
-    <title>Project A2, desmontado: teclas secretas, y una de ellas para jugar dos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ProjectA2-disassembly/"/>
-    <published>2026-12-25T13:26:48+01:00</published>
-    <updated>2026-12-25T13:26:48+01:00</updated>
-    <summary type="text">La aventura de kung-fu para MSX2 de 1987, rehecha byte a byte. Han secuestrado a la hija del jefe de policía, y Dragon la busca por un Hong Kong de ocho calles y 32 edificios en el que cada conversación abre una puerta en otro sitio: aquí está la ciudad entera, cuánto aguanta cada enemigo, la solución paso a paso y todos los diálogos traducidos del japonés. Y sus secretos: con dos teclas a la vez se llena la fuerza, con otras dos se abren todas las puertas, y con otras dos un amigo pasa a manejar a los enemigos con el segundo mando; y hay un luchador que no sale nunca y hace un chiste sobre otro juego de la casa.</summary>
   </entry>
 </feed>

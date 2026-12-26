@@ -8561,6 +8561,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="arquimedes",
+        grupo="dinamic",
+        titulo="Arquimedes XXI",
+        anio=1986,
+        repo="https://github.com/antxiko/ArquimedesXXI-disassembly",
+        web="https://antxiko.github.io/ArquimedesXXI-disassembly/",
+        meta=dict(
+            en="Dinamic &middot; MSX &middot; tape &middot; in BASIC",
+            es="Dinamic &middot; MSX &middot; cinta &middot; en BASIC",
+        ),
+        claim=dict(
+            en="A text adventure in a space base about to blow up, with the map, the 18 places, every text translated and the solution, played. Plus <b>a hole in space that is the program itself painted on the screen, and a ship that will not take off when told to</b>.",
+            es="Una aventura de texto en una base espacial a punto de explotar, con el mapa, las 18 localidades, todos los textos y la soluci&oacute;n, jugada. Y <b>un agujero espacial que es el propio programa pintado en la pantalla, y una nave que no despega cuando se lo pides</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(27759, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1113, i)} of code and {cif(26646, i)} of data "
+                          f"&middot; {cif(59, i)} routines &middot; commented "
+                          f"to <b>51.2%</b> &middot; plus 374 lines of BASIC"),
+            es=lambda i: (f"{cif(27759, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1113, i)} de c&oacute;digo y {cif(26646, i)} de datos "
+                          f"&middot; {cif(59, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b> &middot; y 374 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Every command the game knows was typed in 87 situations, 9,309 in all, and the screens drawn from the tape match the game running, dot by dot.",
+            es="Se han escrito todas las &oacute;rdenes que conoce el juego en 87 situaciones, 9.309 en total, y las pantallas dibujadas desde la cinta coinciden punto por punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="trueno",
         grupo="dinamic",
         titulo="El Capit&aacute;n Trueno",
@@ -11138,6 +11170,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="arquimedes-publicado", clave="arquimedes",
+         clase="nuevo", fecha="2026-12-26T02:17:27+01:00",
+         enlace="https://antxiko.github.io/ArquimedesXXI-disassembly/",
+         titulo=dict(en="Arquimedes XXI, taken apart: a hole in space made of BASIC",
+                     es="Arquimedes XXI, desmontado: un agujero espacial hecho de BASIC"),
+         resumen=dict(
+             en="Dinamic's 1986 text adventure for the MSX, with its tape rebuilt byte for byte. Almost all of it is a 374-line BASIC program, and here it is explained, with the map, the 18 places, the 150 texts in English and the solution, played. And its secrets: the hole in space is the program itself painted as a picture, typing TAKE OFF never takes off, the key works without having it, and there is a room where the explosion can be waited out.",
+             es="La aventura de texto de Dinamic de 1986 para MSX, con la cinta rehecha byte a byte. Casi todo es un programa en BASIC de 374 líneas, y aquí está explicado, con el mapa, las 18 localidades, los 150 textos y la solución, jugada. Y sus secretos: el agujero espacial es el propio programa pintado como un dibujo, DESPEGAR NAVE no despega nunca, la llave funciona sin tenerla y hay una sala donde esperar a que pase la explosión.")),
     dict(id="rocky-publicado", clave="rocky",
          clase="nuevo", fecha="2026-12-26T02:01:22+01:00",
          enlace="https://antxiko.github.io/Rocky-disassembly/",
