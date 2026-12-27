@@ -7206,6 +7206,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="cosanostra",
+        grupo="opera",
+        titulo="Cosa Nostra",
+        anio=1986,
+        repo="https://github.com/antxiko/CosaNostra-disassembly",
+        web="https://antxiko.github.io/CosaNostra-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole city on one map: 90 rooms, where each of the five Mafia bosses hides and the shortest way to finish them all. Plus <b>the word you type before loading so that lives and bullets never run out, a character who is drawn but never appears and pieces of MS-DOS left behind on the tape</b>.",
+            es="La ciudad entera en un mapa: 90 salas, d&oacute;nde se esconde cada uno de los cinco jefes de la mafia y el camino m&aacute;s corto para acabar con todos. Y <b>la palabra que se teclea antes de cargar para que no se acaben las vidas ni las balas, un personaje dibujado que no sale nunca y trozos de MS-DOS olvidados en la cinta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41474, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9530, i)} of code and {cif(31944, i)} of data "
+                          f"&middot; {cif(547, i)} routines &middot; commented "
+                          f"to <b>50.9%</b>"),
+            es=lambda i: (f"{cif(41474, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9530, i)} de c&oacute;digo y {cif(31944, i)} de datos "
+                          f"&middot; {cif(547, i)} rutinas &middot; comentado "
+                          f"al <b>50,9 %</b>"),
+        ),
+        nota=dict(
+            en="The 90 rooms, drawn from the tape's data, match the game running dot for dot.",
+            es="Las 90 salas, dibujadas con los datos de la cinta, coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12514,6 +12546,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="cosanostra-publicado", clave="cosanostra",
+         clase="nuevo", fecha="2026-12-27T12:53:07+01:00",
+         enlace="https://antxiko.github.io/CosaNostra-disassembly/",
+         titulo=dict(en="Cosa Nostra, taken apart: type OPERA and you cannot die",
+                     es="Cosa Nostra, desmontado: teclea OPERA y no hay quien te mate"),
+         resumen=dict(
+             en="Opera Soft's 1986 Cosa Nostra for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.9%. Here is the city on one map, all 90 rooms with who waits in each, where the five bosses hide and the shortest way to take them all out. And its secrets: if the word OPERA is on the top line of the screen when loading ends, neither the last life nor the bullets run out; one character has all his drawings and no room asks for him; and the tape, whose game is recorded backwards, still carries pieces of the MS-DOS of the computer it was made on.",
+             es="El Cosa Nostra de Opera Soft de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,9 %. Está la ciudad en un mapa, las 90 salas con quien espera en cada una, dónde se esconden los cinco jefes y el camino más corto para acabar con todos. Y sus secretos: si la palabra OPERA está en la primera línea de la pantalla al terminar la carga, no se acaban ni la última vida ni las balas; hay un personaje con todos sus dibujos al que ninguna sala llama; y la cinta, que lleva el juego grabado al revés, aún guarda trozos del MS-DOS del ordenador donde se hizo.")),
     dict(id="chichen-publicado", clave="chichen",
          clase="nuevo", fecha="2026-12-26T18:58:58+01:00",
          enlace="https://antxiko.github.io/ChichenItza-disassembly/",
