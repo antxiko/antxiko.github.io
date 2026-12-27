@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 315 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 316 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T15:00:10+01:00</updated>
+  <updated>2026-12-27T15:17:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/goody-publicado</id>
+    <title>Goody, taken apart: twelve digits, and the manual says thirteen</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Goody-disassembly/"/>
+    <published>2026-12-27T15:17:51+01:00</published>
+    <updated>2026-12-27T15:17:51+01:00</updated>
+    <summary type="text">Opera Soft's 1987 Goody for the MSX, with its tape rebuilt byte for byte and the listings commented to 100.0%. Here is the whole robbery on one map: 82 rooms, where the safe's digits, the bags of money and the beers are, and which tool opens each door of the bank. And its secrets: hold G, O, D and Y on the title and you never run out of lives; the game draws thirteen digits, as the manual says, but there are only twelve to pick up and the safe only looks at twelve; and among the leftovers in memory there is a piece of an earlier version and a program for recording the game onto tape.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/abadia-planos</id>
     <title>La Abadía del Crimen: the plans, corrected</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:24:47+01:00</published>
     <updated>2026-12-26T15:24:47+01:00</updated>
     <summary type="text">Rescate Atlántida, made by Creepsoft for Dinamic and released for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 49.4%. Here are the three stages mapped in full, every object and what it is for, every enemy, and the solution step by step: the bone that opens the galleon, the treasure melted into a laser charge, the amulet that finishes Korx. There is also a code that leads to no stage: it shows a joking dedication to a friend, which ends by giving that person's address. We tell the joke and cover the details.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/satan-publicado</id>
-    <title>Satan, taken apart: twenty, nineteen, twenty, nineteen</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Satan-disassembly/"/>
-    <published>2026-12-26T15:06:22+01:00</published>
-    <updated>2026-12-26T15:06:22+01:00</updated>
-    <summary type="text">Dinamic's 1989 Satan for the MSX, program by Anjana Soft and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 50.7%. With the surviving tape, part two has no ending: when the seventh demon dies a count of twenty turns begins, and the game sets it back to twenty on every one of them. The English edition has it mended. Here too are the maps of both parts, all the enemies, the boss who has to be shot crouching, the shop with its prices and the shield that brings down a demon in three blows. And, left inside the tape, the file list of the disk of whoever made it.</summary>
   </entry>
 </feed>

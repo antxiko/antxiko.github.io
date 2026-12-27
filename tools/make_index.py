@@ -7302,6 +7302,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="goody",
+        grupo="opera",
+        titulo="Goody",
+        anio=1987,
+        repo="https://github.com/antxiko/Goody-disassembly",
+        web="https://antxiko.github.io/Goody-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole robbery on one map: 82 rooms, the twelve digits of the safe, the nine bags of money and the tool for each door. Plus <b>the G, O, D, Y cheat, the thirteenth digit the manual promises and the game never hides, and the very program Opera recorded tapes with, forgotten inside the game</b>.",
+            es="El golpe entero en un mapa: 82 salas, las doce cifras de la caja, las nueve bolsas de dinero y la herramienta de cada puerta. Y <b>el truco de G, O, D, Y, la decimotercera cifra que promete el manual y el juego no esconde, y el programa con el que Opera grababa cintas, olvidado dentro del juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(49664, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14138, i)} of code and {cif(35526, i)} of data "
+                          f"&middot; {cif(798, i)} routines &middot; commented "
+                          f"to <b>100.0%</b>"),
+            es=lambda i: (f"{cif(49664, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14138, i)} de c&oacute;digo y {cif(35526, i)} de datos "
+                          f"&middot; {cif(798, i)} rutinas &middot; comentado "
+                          f"al <b>100,0 %</b>"),
+        ),
+        nota=dict(
+            en="The backdrops of its 85 rooms, drawn from the tape's data, match the game running dot for dot.",
+            es="Los decorados de sus 85 salas, dibujados con los datos de la cinta, coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12610,6 +12642,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="goody-publicado", clave="goody",
+         clase="nuevo", fecha="2026-12-27T15:17:51+01:00",
+         enlace="https://antxiko.github.io/Goody-disassembly/",
+         titulo=dict(en="Goody, taken apart: twelve digits, and the manual says thirteen",
+                     es="Goody, desmontado: doce cifras, y el manual dice trece"),
+         resumen=dict(
+             en="Opera Soft's 1987 Goody for the MSX, with its tape rebuilt byte for byte and the listings commented to 100.0%. Here is the whole robbery on one map: 82 rooms, where the safe's digits, the bags of money and the beers are, and which tool opens each door of the bank. And its secrets: hold G, O, D and Y on the title and you never run out of lives; the game draws thirteen digits, as the manual says, but there are only twelve to pick up and the safe only looks at twelve; and among the leftovers in memory there is a piece of an earlier version and a program for recording the game onto tape.",
+             es="El Goody de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y los listados comentados al 100,0 %. Está el golpe entero en un mapa: 82 salas, dónde están las cifras de la caja, las bolsas de dinero y las jarras, y qué herramienta abre cada puerta del banco. Y sus secretos: con G, O, D e Y apretadas en el título no se acaban las vidas; el juego sortea trece cifras, como dice el manual, pero solo hay doce que recoger y la caja solo mira doce; y entre los restos de la memoria hay un trozo de una versión anterior y un programa para grabar el juego en cinta.")),
     dict(id="abadia-planos", clave="abadia",
          clase="actualiza", fecha="2026-12-27T15:00:10+01:00",
          enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-MAP.html",

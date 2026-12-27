@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 315 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 316 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T15:00:10+01:00</updated>
+  <updated>2026-12-27T15:17:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/goody-publicado</id>
+    <title>Goody, desmontado: doce cifras, y el manual dice trece</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Goody-disassembly/"/>
+    <published>2026-12-27T15:17:51+01:00</published>
+    <updated>2026-12-27T15:17:51+01:00</updated>
+    <summary type="text">El Goody de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y los listados comentados al 100,0 %. Está el golpe entero en un mapa: 82 salas, dónde están las cifras de la caja, las bolsas de dinero y las jarras, y qué herramienta abre cada puerta del banco. Y sus secretos: con G, O, D e Y apretadas en el título no se acaban las vidas; el juego sortea trece cifras, como dice el manual, pero solo hay doce que recoger y la caja solo mira doce; y entre los restos de la memoria hay un trozo de una versión anterior y un programa para grabar el juego en cinta.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/abadia-planos</id>
     <title>La Abadía del Crimen: los planos, corregidos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:24:47+01:00</published>
     <updated>2026-12-26T15:24:47+01:00</updated>
     <summary type="text">El Rescate Atlántida que Creepsoft hizo para Dinamic, en MSX, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 49,4 %. Están las tres fases con su mapa entero, cada objeto y para qué sirve, cada enemigo, y la solución paso a paso: el hueso que abre el galeón, el tesoro que se funde en una carga de láser, el amuleto que acaba con Korx. Y hay una clave que no lleva a ninguna fase: enseña una dedicatoria en broma a una amiga, que acaba dando su dirección. Contamos la broma y tapamos los datos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/satan-publicado</id>
-    <title>Satan, desmontado: veinte, diecinueve, veinte, diecinueve</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Satan-disassembly/"/>
-    <published>2026-12-26T15:06:22+01:00</published>
-    <updated>2026-12-26T15:06:22+01:00</updated>
-    <summary type="text">El Satan de Dinamic de 1989 para MSX, con programa de Anjana Soft y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 50,7 %. Con la cinta que se conserva, la segunda parte no tiene final: al morir el séptimo demonio empieza una cuenta de veinte vueltas, y el juego la vuelve a poner a veinte en cada una. La edición inglesa lo lleva arreglado. Están también los mapas de las dos partes, todos los enemigos, el jefe al que hay que disparar agachado, la tienda con sus precios y el escudo que tumba a un demonio en tres golpes. Y, olvidada dentro de la cinta, la lista de ficheros del disquete de quien lo hizo.</summary>
   </entry>
 </feed>
