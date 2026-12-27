@@ -12610,6 +12610,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="abadia-persecucion", clave="abadia",
+         clase="actualiza", fecha="2026-12-27T14:28:03+01:00",
+         enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-SEVEN-DAYS.html",
+         titulo=dict(en="La Abadía del Crimen: how to catch Jorge in the dark",
+                     es="La Abadía del Crimen: cómo alcanzar a Jorge a oscuras"),
+         resumen=dict(
+             en="The final chase, step by step and with its plan: the truly dark stretch is only two steps left, forty-six right and nine left, and your footsteps sound only when you move. The labyrinth's white line has been corrected too, and walked in the game with nothing but the keys.",
+             es="La persecución final, paso a paso y con su plano: lo que de verdad va a oscuras son solo dos pasos a la izquierda, cuarenta y seis a la derecha y nueve a la izquierda, y los pasos solo suenan si avanzas. También se ha corregido la línea blanca del laberinto, que ya está andada en el juego solo con las teclas.")),
     dict(id="abadia-publicado", clave="abadia",
          clase="nuevo", fecha="2026-12-27T14:11:12+01:00",
          enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/",
