@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T14:28:03+01:00</updated>
+  <updated>2026-12-27T15:00:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/abadia-planos</id>
+    <title>La Abadía del Crimen: the plans, corrected</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-MAP.html"/>
+    <published>2026-12-27T15:00:10+01:00</published>
+    <updated>2026-12-27T15:00:10+01:00</updated>
+    <summary type="text">The white line on the plans was drawn half a square off and seemed to run over the walls. It now follows the middle of William. In the library it has been walked again with the keys, from below staircase D to the Finis Africae.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/abadia-persecucion</id>
     <title>La Abadía del Crimen: how to catch Jorge in the dark</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:06:22+01:00</published>
     <updated>2026-12-26T15:06:22+01:00</updated>
     <summary type="text">Dinamic's 1989 Satan for the MSX, program by Anjana Soft and graphics by Snatcho, with both sides of its tape rebuilt byte for byte and the listings commented to 50.7%. With the surviving tape, part two has no ending: when the seventh demon dies a count of twenty turns begins, and the game sets it back to twenty on every one of them. The English edition has it mended. Here too are the maps of both parts, all the enemies, the boss who has to be shot crouching, the shop with its prices and the shield that brings down a demon in three blows. And, left inside the tape, the file list of the disk of whoever made it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/westbank-publicado</id>
-    <title>West Bank, taken apart: there is love behind the score</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WestBank-disassembly/"/>
-    <published>2026-12-26T14:59:47+01:00</published>
-    <updated>2026-12-26T14:59:47+01:00</updated>
-    <summary type="text">Dinamic's 1989 West Bank for the MSX, a conversion by Animagic with a loading screen by Snatcho, with its tape rebuilt byte for byte and the listings commented to 50.6%. Here are the ten kinds of people who come through the bank's doors, with the time each one takes and when to shoot, and the trick of the duels: firing in the half second it takes them to draw gives an extra life. And its secrets: behind the score somebody wrote AMOR, love, and the game eats the first letter when it starts; there is a cheat with 255 lives that waits for Spectrum keys; and the woman is drawn being held up, but chance never lets it happen.</summary>
   </entry>
 </feed>

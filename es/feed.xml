@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T14:28:03+01:00</updated>
+  <updated>2026-12-27T15:00:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/abadia-planos</id>
+    <title>La Abadía del Crimen: los planos, corregidos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-MAP.html"/>
+    <published>2026-12-27T15:00:10+01:00</published>
+    <updated>2026-12-27T15:00:10+01:00</updated>
+    <summary type="text">La línea blanca de los planos estaba dibujada media casilla fuera de su sitio y parecía pisar los muros. Ahora va por el centro de Guillermo. En la biblioteca se ha vuelto a andar con las teclas, desde debajo de la escalera D hasta el Finis Africae.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/abadia-persecucion</id>
     <title>La Abadía del Crimen: cómo alcanzar a Jorge a oscuras</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:06:22+01:00</published>
     <updated>2026-12-26T15:06:22+01:00</updated>
     <summary type="text">El Satan de Dinamic de 1989 para MSX, con programa de Anjana Soft y gráficos de Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 50,7 %. Con la cinta que se conserva, la segunda parte no tiene final: al morir el séptimo demonio empieza una cuenta de veinte vueltas, y el juego la vuelve a poner a veinte en cada una. La edición inglesa lo lleva arreglado. Están también los mapas de las dos partes, todos los enemigos, el jefe al que hay que disparar agachado, la tienda con sus precios y el escudo que tumba a un demonio en tres golpes. Y, olvidada dentro de la cinta, la lista de ficheros del disquete de quien lo hizo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/westbank-publicado</id>
-    <title>West Bank, desmontado: hay amor detrás del marcador</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WestBank-disassembly/"/>
-    <published>2026-12-26T14:59:47+01:00</published>
-    <updated>2026-12-26T14:59:47+01:00</updated>
-    <summary type="text">El West Bank de Dinamic de 1989 para MSX, conversión de Animagic con pantalla de carga de Snatcho, con la cinta rehecha byte a byte y los listados comentados al 50,6 %. Están las diez clases de gente que pasa por las puertas del banco, con lo que tarda cada una y cuándo se le puede tirar, y el truco de los duelos: disparar en el medio segundo que tardan en sacar da una vida extra. Y sus secretos: detrás del marcador alguien escribió AMOR, y el juego se come la primera letra al empezar; hay un truco de 255 vidas que espera teclas de un Spectrum; y la mujer está dibujada mientras la atracan, pero el azar no lo deja pasar nunca.</summary>
   </entry>
 </feed>

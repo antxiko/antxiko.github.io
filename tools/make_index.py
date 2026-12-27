@@ -12610,6 +12610,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="abadia-planos", clave="abadia",
+         clase="actualiza", fecha="2026-12-27T15:00:10+01:00",
+         enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-MAP.html",
+         titulo=dict(en="La Abadía del Crimen: the plans, corrected",
+                     es="La Abadía del Crimen: los planos, corregidos"),
+         resumen=dict(
+             en="The white line on the plans was drawn half a square off and seemed to run over the walls. It now follows the middle of William. In the library it has been walked again with the keys, from below staircase D to the Finis Africae.",
+             es="La línea blanca de los planos estaba dibujada media casilla fuera de su sitio y parecía pisar los muros. Ahora va por el centro de Guillermo. En la biblioteca se ha vuelto a andar con las teclas, desde debajo de la escalera D hasta el Finis Africae.")),
     dict(id="abadia-persecucion", clave="abadia",
          clase="actualiza", fecha="2026-12-27T14:28:03+01:00",
          enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-SEVEN-DAYS.html",
