@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 316 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 317 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T15:17:51+01:00</updated>
+  <updated>2026-12-27T15:41:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lastmission-publicado</id>
+    <title>The Last Mission, taken apart: OPERA makes you immortal</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheLastMission-disassembly/"/>
+    <published>2026-12-27T15:41:48+01:00</published>
+    <updated>2026-12-27T15:41:48+01:00</updated>
+    <summary type="text">Opera Soft's 1987 The Last Mission for the MSX, with its tape rebuilt byte for byte. Here is the whole climb on one map: 69 rooms underground and 22 on the surface, all fitting together. And its secrets: hold O, P, E, R and A while playing and dying does nothing; the laser does not notice anything when it meets a solid line, so from the ground you cannot hit your own carrier; keep firing with the laser red-hot and all ten lives go one after another; and one of the tape copies going around is misread and spoils a room on the surface.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/goody-publicado</id>
     <title>Goody, taken apart: twelve digits, and the manual says thirteen</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:37:48+01:00</published>
     <updated>2026-12-26T15:37:48+01:00</updated>
     <summary type="text">Dinamic's 1990 Buggy Ranger for the MSX, made by Iron Byte, with its tape rebuilt byte for byte and the listings commented to 46.3%. The program keeps a second score just to give a life at 650,000 points, and caps the first one at that same number: the life never comes. Here too are the six zones in full with everything on them, all the enemies and how to hit them, the three bosses, and the two places the game never explains: the wall and the elevated track are passed by releasing the turret. And the bug that makes the turret fly off when nobody has touched a key.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/atlantida-publicado</id>
-    <title>Rescate Atlántida, taken apart: a dedication behind a code</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateAtlantida-disassembly/"/>
-    <published>2026-12-26T15:24:47+01:00</published>
-    <updated>2026-12-26T15:24:47+01:00</updated>
-    <summary type="text">Rescate Atlántida, made by Creepsoft for Dinamic and released for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 49.4%. Here are the three stages mapped in full, every object and what it is for, every enemy, and the solution step by step: the bone that opens the galleon, the treasure melted into a laser charge, the amulet that finishes Korx. There is also a code that leads to no stage: it shows a joking dedication to a friend, which ends by giving that person's address. We tell the joke and cover the details.</summary>
   </entry>
 </feed>

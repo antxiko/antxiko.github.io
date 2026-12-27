@@ -7334,6 +7334,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lastmission",
+        grupo="opera",
+        titulo="The Last Mission",
+        anio=1987,
+        repo="https://github.com/antxiko/TheLastMission-disassembly",
+        web="https://antxiko.github.io/TheLastMission-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole climb on one map: 69 rooms underground and 22 on the surface, all fitting together. Plus <b>the five keys that spell OPERA and make you immortal, a laser that passes over solid lines without noticing and the trap that takes all ten lives at once</b>.",
+            es="La subida entera en un mapa: 69 salas bajo tierra y 22 en la superficie, y todas encajan. Y <b>las cinco teclas que dicen OPERA y te hacen inmortal, un l&aacute;ser que pasa por las l&iacute;neas macizas sin enterarse y la trampa que se lleva las diez vidas de golpe</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(40690, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9153, i)} of code and {cif(31537, i)} of data "
+                          f"&middot; {cif(504, i)} routines &middot; commented "
+                          f"to <b>100.0%</b>"),
+            es=lambda i: (f"{cif(40690, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9153, i)} de c&oacute;digo y {cif(31537, i)} de datos "
+                          f"&middot; {cif(504, i)} rutinas &middot; comentado "
+                          f"al <b>100,0 %</b>"),
+        ),
+        nota=dict(
+            en="The 92 backdrops, drawn from the tape's data, match the game running dot for dot.",
+            es="Los 92 decorados, dibujados con los datos de la cinta, coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12642,6 +12674,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lastmission-publicado", clave="lastmission",
+         clase="nuevo", fecha="2026-12-27T15:41:48+01:00",
+         enlace="https://antxiko.github.io/TheLastMission-disassembly/",
+         titulo=dict(en="The Last Mission, taken apart: OPERA makes you immortal",
+                     es="The Last Mission, desmontado: OPERA te hace inmortal"),
+         resumen=dict(
+             en="Opera Soft's 1987 The Last Mission for the MSX, with its tape rebuilt byte for byte. Here is the whole climb on one map: 69 rooms underground and 22 on the surface, all fitting together. And its secrets: hold O, P, E, R and A while playing and dying does nothing; the laser does not notice anything when it meets a solid line, so from the ground you cannot hit your own carrier; keep firing with the laser red-hot and all ten lives go one after another; and one of the tape copies going around is misread and spoils a room on the surface.",
+             es="El The Last Mission de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte. Está la subida entera en un mapa: 69 salas bajo tierra y 22 en la superficie, y todas encajan. Y sus secretos: con O, P, E, R y A apretadas mientras juegas, morir no hace nada; el láser no se entera cuando topa con una línea maciza, y por eso desde el suelo no puedes darle a tu propia base; si sigues disparando con el láser al rojo, se van las diez vidas una detrás de otra; y una de las copias de la cinta que circulan está mal leída y estropea una sala de la superficie.")),
     dict(id="goody-publicado", clave="goody",
          clase="nuevo", fecha="2026-12-27T15:17:51+01:00",
          enlace="https://antxiko.github.io/Goody-disassembly/",
