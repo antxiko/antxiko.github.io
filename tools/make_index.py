@@ -7526,6 +7526,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="solnegro",
+        grupo="opera",
+        titulo="Sol Negro",
+        anio=1989,
+        repo="https://github.com/antxiko/SolNegro-disassembly",
+        web="https://antxiko.github.io/SolNegro-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, two phases",
+            es="Opera Soft &middot; MSX &middot; cinta, dos fases",
+        ),
+        claim=dict(
+            en="Both levels whole, with every character in place, and the ending. Plus <b>the code for phase two (2414520), a cheat with F5, 1, 6, 9 and STOP, and a programmers' shortcut: POKE&amp;HFCBC,79 before loading side B and it goes straight to the ending</b>.",
+            es="Los dos niveles enteros, con cada personaje en su sitio, y el final. Y <b>el c&oacute;digo de la segunda fase (2414520), un truco con F5, 1, 6, 9 y STOP, y un atajo de los programadores: POKE&amp;HFCBC,79 antes de cargar la cara B y se va derecho al final</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(123137, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(28296, i)} of code and {cif(94841, i)} of data "
+                          f"&middot; {cif(1561, i)} routines &middot; commented "
+                          f"to <b>86.9%</b>"),
+            es=lambda i: (f"{cif(123137, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(28296, i)} de c&oacute;digo y {cif(94841, i)} de datos "
+                          f"&middot; {cif(1561, i)} rutinas &middot; comentado "
+                          f"al <b>86,9 %</b>"),
+        ),
+        nota=dict(
+            en="Both backgrounds, drawn from the tape's data, match what the game paints, pixel for pixel.",
+            es="Los dos fondos, dibujados con los datos de la cinta, coinciden punto a punto con lo que pinta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12834,6 +12866,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="solnegro-publicado", clave="solnegro",
+         clase="nuevo", fecha="2026-12-27T18:39:35+01:00",
+         enlace="https://antxiko.github.io/SolNegro-disassembly/",
+         titulo=dict(en="Sol Negro, taken apart: the hawk, the fish and a shortcut to the ending",
+                     es="Sol Negro, desmontado: el halcón, el pez y un atajo al final"),
+         resumen=dict(
+             en="Opera Soft's 1989 Sol Negro for the MSX, with both sides of its tape rebuilt byte for byte and both levels drawn whole. And its secrets: the code for phase two is 2414520, and three wrong tries hang the machine; F5, 1, 6, 9 and STOP held together make you untouchable; shoot a dolphin and three harpoons come for you; and the programmers left a shortcut in: type POKE&HFCBC,79 before loading side B, enter the code, and it goes straight to the ending.",
+             es="El Sol Negro de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el código de la segunda fase es 2414520, y a los tres intentos malos se cuelga el ordenador; F5, 1, 6, 9 y STOP apretadas a la vez hacen que no te den; si disparas a un delfín, vienen tres arpones a por ti; y los programadores se dejaron un atajo: escribe POKE&HFCBC,79 antes de cargar la cara B, mete el código y se va derecho al final.")),
     dict(id="mot-publicado", clave="mot",
          clase="nuevo", fecha="2026-12-27T18:05:27+01:00",
          enlace="https://antxiko.github.io/Mot-disassembly/",
