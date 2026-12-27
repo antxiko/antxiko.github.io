@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 313 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 314 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T12:53:07+01:00</updated>
+  <updated>2026-12-27T13:13:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/livingstone-publicado</id>
+    <title>Livingstone Supongo, taken apart: and the doctor says no</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongo-disassembly/"/>
+    <published>2026-12-27T13:13:12+01:00</published>
+    <updated>2026-12-27T13:13:12+01:00</updated>
+    <summary type="text">Opera Soft's 1986 Livingstone Supongo for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.2%. Here is the whole journey on one map, 61 rooms from the jungle to the caves, with the five gems and the idol that will not let you through without them. And its secrets: type OPERA before loading and one byte changes, so the game reads your lives from the computer's own ROM and there are always 194; when the third gem is missing, the idol drops you on the very edge of its room and you slip into the next one; and at the end, asked whether he is Livingstone, the man answers NO.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/cosanostra-publicado</id>
     <title>Cosa Nostra, taken apart: type OPERA and you cannot die</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T14:24:07+01:00</published>
     <updated>2026-12-26T14:24:07+01:00</updated>
     <summary type="text">Between the two stripes under the name there are fourteen squares painted in black on black. With another ink they say DINAMIC: LA PASADA. They have been there since 1988 and are now on the page of secrets.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/comandotracer-publicado</id>
-    <title>Comando Tracer, taken apart: 35 bytes short</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ComandoTracer-disassembly/"/>
-    <published>2026-12-26T13:48:56+01:00</published>
-    <updated>2026-12-26T13:48:56+01:00</updated>
-    <summary type="text">Comando Tracer for the MSX, by Zeus Software for Dinamic, 1988, with program by Ricardo Puerto, graphics by Raúl López and music by Javier Cubedo, with its tape rebuilt byte for byte and the listings commented to 49.4%. The surviving tape does not start: its loader is 221 bytes long and BASIC reads 256 at a time, so it eats part of the next file and everything ends up one place out. The game behind it is whole. Here are its three planets, the twelve enemies, the solution and the game finished. And its secrets: getting into the table of records changes the first note of the menu's music; and the snow on the little screen is the memory of your own MSX.</summary>
   </entry>
 </feed>

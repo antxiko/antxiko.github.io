@@ -7238,6 +7238,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="livingstone",
+        grupo="opera",
+        titulo="Livingstone Supongo",
+        anio=1986,
+        repo="https://github.com/antxiko/LivingstoneSupongo-disassembly",
+        web="https://antxiko.github.io/LivingstoneSupongo-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole journey on one map: 61 rooms, where the five gems are and where the idol sends you if one is missing. Plus <b>the word that turns seven lives into 194 by changing a single byte, an idol that puts you one room off and what Livingstone really answers at the end</b>.",
+            es="El viaje entero en un mapa: 61 salas, d&oacute;nde est&aacute;n las cinco gemas y ad&oacute;nde te manda el &iacute;dolo si falta una. Y <b>la palabra que convierte siete vidas en 194 cambiando un solo byte, un &iacute;dolo que te deja una sala m&aacute;s all&aacute; y lo que contesta Livingstone de verdad al final</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41218, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11850, i)} of code and {cif(29368, i)} of data "
+                          f"&middot; {cif(691, i)} routines &middot; commented "
+                          f"to <b>50.2%</b>"),
+            es=lambda i: (f"{cif(41218, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11850, i)} de c&oacute;digo y {cif(29368, i)} de datos "
+                          f"&middot; {cif(691, i)} rutinas &middot; comentado "
+                          f"al <b>50,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 62 backdrops, drawn from the tape's data, match the game running dot for dot.",
+            es="Los 62 decorados, dibujados con los datos de la cinta, coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12546,6 +12578,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="livingstone-publicado", clave="livingstone",
+         clase="nuevo", fecha="2026-12-27T13:13:12+01:00",
+         enlace="https://antxiko.github.io/LivingstoneSupongo-disassembly/",
+         titulo=dict(en="Livingstone Supongo, taken apart: and the doctor says no",
+                     es="Livingstone Supongo, desmontado: y el doctor dice que no"),
+         resumen=dict(
+             en="Opera Soft's 1986 Livingstone Supongo for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.2%. Here is the whole journey on one map, 61 rooms from the jungle to the caves, with the five gems and the idol that will not let you through without them. And its secrets: type OPERA before loading and one byte changes, so the game reads your lives from the computer's own ROM and there are always 194; when the third gem is missing, the idol drops you on the very edge of its room and you slip into the next one; and at the end, asked whether he is Livingstone, the man answers NO.",
+             es="El Livingstone Supongo de Opera Soft de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,2 %. Está el viaje entero en un mapa, 61 salas de la selva a las cuevas, con las cinco gemas y el ídolo que no deja pasar sin ellas. Y sus secretos: si se teclea OPERA antes de cargar cambia un byte, el juego lee las vidas de la ROM del ordenador y siempre quedan 194; cuando falta la tercera gema, el ídolo te deja en el mismo borde de su sala y te cuelas en la siguiente; y al final, cuando le preguntan si es Livingstone, el hombre contesta que NO.")),
     dict(id="cosanostra-publicado", clave="cosanostra",
          clase="nuevo", fecha="2026-12-27T12:53:07+01:00",
          enlace="https://antxiko.github.io/CosaNostra-disassembly/",
