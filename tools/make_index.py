@@ -7494,6 +7494,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mot",
+        grupo="opera",
+        titulo="Mot",
+        anio=1989,
+        repo="https://github.com/antxiko/Mot-disassembly",
+        web="https://antxiko.github.io/Mot-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, four programs",
+            es="Opera Soft &middot; MSX &middot; cinta, cuatro programas",
+        ),
+        claim=dict(
+            en="The whole opening comic and the maps of the house, the jungle and the base. Plus <b>the cheat for each phase (M, O, T and its number), how many enemies each jungle zone wants, and the jump into nowhere when you win phase one in one of the editions</b>.",
+            es="El c&oacute;mic de la presentaci&oacute;n, entero, y los mapas de la casa, la selva y la base. Y <b>el truco de cada fase (M, O, T y su n&uacute;mero), a cu&aacute;ntos hay que vencer en cada zona de la selva, y el salto al vac&iacute;o que da una de las ediciones al ganar la primera fase</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(180225, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(40094, i)} of code and {cif(140131, i)} of data "
+                          f"&middot; {cif(2250, i)} routines &middot; commented "
+                          f"to <b>91.1%</b>"),
+            es=lambda i: (f"{cif(180225, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(40094, i)} de c&oacute;digo y {cif(140131, i)} de datos "
+                          f"&middot; {cif(2250, i)} rutinas &middot; comentado "
+                          f"al <b>91,1 %</b>"),
+        ),
+        nota=dict(
+            en="The three levels, drawn from the tape's data, match the tile maps the game builds, tile for tile.",
+            es="Los tres niveles, dibujados con los datos de la cinta, coinciden loseta a loseta con lo que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12802,6 +12834,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mot-publicado", clave="mot",
+         clase="nuevo", fecha="2026-12-27T18:05:27+01:00",
+         enlace="https://antxiko.github.io/Mot-disassembly/",
+         titulo=dict(en="Mot, taken apart: the comic, three cheats and a jump into nowhere",
+                     es="Mot, desmontado: el cómic, tres trucos y un salto al vacío"),
+         resumen=dict(
+             en="Opera Soft's 1989 Mot for the MSX: four programs on two tape sides, rebuilt byte for byte, with the whole opening comic and the maps of the house, the jungle and the space base. And its secrets: M, O, T and the number of the phase stop your energy from running out; each of the thirteen jungle zones asks for a fixed number of each enemy, and here is the list; and in one of the two editions, winning phase one jumps to an address where there is nothing. The other edition fixes it.",
+             es="El Mot de Opera Soft de 1989 para MSX: cuatro programas en dos caras de cinta, rehechos byte a byte, con el cómic de la presentación entero y los mapas de la casa, la selva y la base espacial. Y sus secretos: M, O, T y el número de la fase hacen que no se gaste la energía; cada una de las trece zonas de la selva pide un número fijo de cada enemigo, y aquí está la lista; y en una de las dos ediciones, al ganar la primera fase se salta a una dirección donde no hay nada. La otra edición lo arregla.")),
     dict(id="livingstone2-publicado", clave="livingstone2",
          clase="nuevo", fecha="2026-12-27T17:29:16+01:00",
          enlace="https://antxiko.github.io/LivingstoneSupongoII-disassembly/",

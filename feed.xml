@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 321 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 322 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T17:29:16+01:00</updated>
+  <updated>2026-12-27T18:05:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/mot-publicado</id>
+    <title>Mot, taken apart: the comic, three cheats and a jump into nowhere</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mot-disassembly/"/>
+    <published>2026-12-27T18:05:27+01:00</published>
+    <updated>2026-12-27T18:05:27+01:00</updated>
+    <summary type="text">Opera Soft's 1989 Mot for the MSX: four programs on two tape sides, rebuilt byte for byte, with the whole opening comic and the maps of the house, the jungle and the space base. And its secrets: M, O, T and the number of the phase stop your energy from running out; each of the thirteen jungle zones asks for a fixed number of each enemy, and here is the list; and in one of the two editions, winning phase one jumps to an address where there is nothing. The other edition fixes it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/livingstone2-publicado</id>
     <title>Livingstone Supongo II, taken apart: the idol, the code and a forgotten tool</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T17:16:27+01:00</published>
     <updated>2026-12-26T17:16:27+01:00</updated>
     <summary type="text">Dinamic's 1991 Hammer Boy for the MSX, with both sides of its tape rebuilt byte for byte and the listings commented to 47.3%. The menu lets you choose the joystick, but it only changes the label: the routine that reads it is there and nobody calls it. Here too are the four maps, with each attacker's path, where to stand and the moment to swing. And what was left on the tape: a piece of the source code, with the comments its author wrote in Spanish.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/megaphoenix-publicado</id>
-    <title>Mega Phoenix, taken apart: at 650,000 points it rains lives</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MegaPhoenix-disassembly/"/>
-    <published>2026-12-26T17:11:05+01:00</published>
-    <updated>2026-12-26T17:11:05+01:00</updated>
-    <summary type="text">Dinamic's 1991 Mega Phoenix for the MSX, with its tape rebuilt byte for byte and the listings commented to 42.5%. There is a life every 50,000 points, but after the one at 650,000 the next target does not fit in its number and wraps round: from then on every bird gives a life. Here too are the six waves in full, the points, the four ships, and why the mothership is worth more the lower you let it come. And the reason one dump of the tape is marked as faulty: the game writes to video memory too fast for the first MSX machines, whichever copy you load.</summary>
   </entry>
 </feed>
