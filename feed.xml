@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 317 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 318 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T15:41:48+01:00</updated>
+  <updated>2026-12-27T16:11:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/corsarios-publicado</id>
+    <title>Corsarios, taken apart: two parts, two cheats and two endings</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Corsarios-disassembly/"/>
+    <published>2026-12-27T16:11:12+01:00</published>
+    <updated>2026-12-27T16:11:12+01:00</updated>
+    <summary type="text">Opera Soft's 1989 Corsarios for the MSX, with both sides of its tape rebuilt byte for byte. Here are the two whole levels, with everybody in place: the fortress, the jungle and the harbour, and then the galleon. And its secrets: E and V held together fill up your energy in part one; C, A, R, L, E and S give you endless lives in part two; reach the lady and you carry her off, but run out of lives and a pirate pushes her overboard, where a shark is waiting; and inside the loader there are messages from the MSX-DOS they worked with.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/lastmission-publicado</id>
     <title>The Last Mission, taken apart: OPERA makes you immortal</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:56:53+01:00</published>
     <updated>2026-12-26T15:56:53+01:00</updated>
     <summary type="text">Dinamic's Astro Marine Corps for the MSX, by Creepsoft, with program and graphics by Pablo Ariza and music by Jose A. Martin: both sides of its tape rebuilt byte for byte and the listings commented to 42.0%. Part one ends by giving a password, DAGOBAH, and part two never asks for it: you choose to play and it starts. What does work are five names typed into the high-score table: CREEP makes the enemies unable to touch you, and others give lives, energy or time, or choose the sector. Here too are both maps in full, the way through the doors of the base, and how to beat the giant and the beast.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/buggy-publicado</id>
-    <title>Buggy Ranger, taken apart: the life that never comes</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BuggyRanger-disassembly/"/>
-    <published>2026-12-26T15:37:48+01:00</published>
-    <updated>2026-12-26T15:37:48+01:00</updated>
-    <summary type="text">Dinamic's 1990 Buggy Ranger for the MSX, made by Iron Byte, with its tape rebuilt byte for byte and the listings commented to 46.3%. The program keeps a second score just to give a life at 650,000 points, and caps the first one at that same number: the life never comes. Here too are the six zones in full with everything on them, all the enemies and how to hit them, the three bosses, and the two places the game never explains: the wall and the elevated track are passed by releasing the turret. And the bug that makes the turret fly off when nobody has touched a key.</summary>
   </entry>
 </feed>

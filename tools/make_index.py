@@ -7366,6 +7366,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="corsarios",
+        grupo="opera",
+        titulo="Corsarios",
+        anio=1989,
+        repo="https://github.com/antxiko/Corsarios-disassembly",
+        web="https://antxiko.github.io/Corsarios-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, two parts",
+            es="Opera Soft &middot; MSX &middot; cinta, dos partes",
+        ),
+        claim=dict(
+            en="Both levels whole: from the fortress courtyard to the harbour, and the galleon from stern to figurehead. Plus <b>two keyboard cheats, one of them spelling CARLES, two endings &mdash; one with a shark &mdash; and scraps of MSX-DOS forgotten in the loader</b>.",
+            es="Los dos niveles enteros: del patio de la fortaleza al puerto, y el gale&oacute;n de popa a mascar&oacute;n. Y <b>dos trucos de teclado, uno con las letras de CARLES, dos finales, uno con tibur&oacute;n, y trozos de MSX-DOS olvidados en el cargador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(24815, i)} of code and {cif(65810, i)} of data "
+                          f"&middot; {cif(1341, i)} routines &middot; commented "
+                          f"to <b>92.2%</b>"),
+            es=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(24815, i)} de c&oacute;digo y {cif(65810, i)} de datos "
+                          f"&middot; {cif(1341, i)} rutinas &middot; comentado "
+                          f"al <b>92,2 %</b>"),
+        ),
+        nota=dict(
+            en="Both levels, drawn from the tape's data, match the tile map the game builds, tile for tile.",
+            es="Los dos niveles, dibujados con los datos de la cinta, coinciden loseta a loseta con lo que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12674,6 +12706,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="corsarios-publicado", clave="corsarios",
+         clase="nuevo", fecha="2026-12-27T16:11:12+01:00",
+         enlace="https://antxiko.github.io/Corsarios-disassembly/",
+         titulo=dict(en="Corsarios, taken apart: two parts, two cheats and two endings",
+                     es="Corsarios, desmontado: dos partes, dos trucos y dos finales"),
+         resumen=dict(
+             en="Opera Soft's 1989 Corsarios for the MSX, with both sides of its tape rebuilt byte for byte. Here are the two whole levels, with everybody in place: the fortress, the jungle and the harbour, and then the galleon. And its secrets: E and V held together fill up your energy in part one; C, A, R, L, E and S give you endless lives in part two; reach the lady and you carry her off, but run out of lives and a pirate pushes her overboard, where a shark is waiting; and inside the loader there are messages from the MSX-DOS they worked with.",
+             es="El Corsarios de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte. Están los dos niveles enteros, con cada uno en su sitio: la fortaleza, la selva y el puerto, y después el galeón. Y sus secretos: E y V apretadas a la vez te llenan la energía en la primera parte; C, A, R, L, E y S te dan vidas infinitas en la segunda; si llegas hasta la dama te la llevas en brazos, pero si te quedas sin vidas un pirata la tira por la borda y sale un tiburón; y dentro del cargador hay mensajes del MSX-DOS con el que trabajaban.")),
     dict(id="lastmission-publicado", clave="lastmission",
          clase="nuevo", fecha="2026-12-27T15:41:48+01:00",
          enlace="https://antxiko.github.io/TheLastMission-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 317 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 318 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T15:41:48+01:00</updated>
+  <updated>2026-12-27T16:11:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/corsarios-publicado</id>
+    <title>Corsarios, desmontado: dos partes, dos trucos y dos finales</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Corsarios-disassembly/"/>
+    <published>2026-12-27T16:11:12+01:00</published>
+    <updated>2026-12-27T16:11:12+01:00</updated>
+    <summary type="text">El Corsarios de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte. Están los dos niveles enteros, con cada uno en su sitio: la fortaleza, la selva y el puerto, y después el galeón. Y sus secretos: E y V apretadas a la vez te llenan la energía en la primera parte; C, A, R, L, E y S te dan vidas infinitas en la segunda; si llegas hasta la dama te la llevas en brazos, pero si te quedas sin vidas un pirata la tira por la borda y sale un tiburón; y dentro del cargador hay mensajes del MSX-DOS con el que trabajaban.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/lastmission-publicado</id>
     <title>The Last Mission, desmontado: OPERA te hace inmortal</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T15:56:53+01:00</published>
     <updated>2026-12-26T15:56:53+01:00</updated>
     <summary type="text">El Astro Marine Corps de Dinamic para MSX, de Creepsoft, con programa y gráficos de Pablo Ariza y música de Jose A. Martin: las dos caras de la cinta rehechas byte a byte y los listados comentados al 42,0 %. La primera parte acaba dando una clave, DAGOBAH, y la segunda no la pide nunca: se elige jugar y empieza. Lo que sí funciona son cinco nombres escritos en la tabla de marcas: con CREEP los enemigos no te tocan, y otros dan vidas, energía o tiempo, o eligen el tramo. Están también los dos mapas enteros, el camino por las puertas de la base, y cómo se tumba al gigante y a la bestia.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/buggy-publicado</id>
-    <title>Buggy Ranger, desmontado: la vida que no llega</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BuggyRanger-disassembly/"/>
-    <published>2026-12-26T15:37:48+01:00</published>
-    <updated>2026-12-26T15:37:48+01:00</updated>
-    <summary type="text">El Buggy Ranger de Dinamic de 1990 para MSX, hecho por Iron Byte, con la cinta rehecha byte a byte y los listados comentados al 46,3 %. El programa lleva una segunda cuenta de puntos solo para regalar una vida a los 650.000, y a la primera le pone el tope en ese mismo número: la vida no llega nunca. Están también las seis zonas enteras con todo lo que sale, los enemigos y cómo se les da, los tres jefes, y los dos sitios que el juego no explica: el muro y la vía elevada se pasan soltando la torreta. Y el fallo que la echa a volar cuando nadie ha tocado una tecla.</summary>
   </entry>
 </feed>
