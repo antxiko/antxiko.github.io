@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 320 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 321 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T16:58:41+01:00</updated>
+  <updated>2026-12-27T17:29:16+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/livingstone2-publicado</id>
+    <title>Livingstone Supongo II, desmontado: el ídolo, la clave y una herramienta olvidada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongoII-disassembly/"/>
+    <published>2026-12-27T17:29:16+01:00</published>
+    <updated>2026-12-27T17:29:16+01:00</updated>
+    <summary type="text">El Livingstone Supongo II de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el ídolo del final de la primera parte solo da la clave, 15215, si llevas las cinco joyas, y te mata si falta alguna; J y C apretadas a la vez dan vidas infinitas, y en la segunda parte son O, P, E, R y A; y dentro de la primera sigue un visor con el que los programadores repasaban los 34 tipos de personaje, que nadie llama y que ya no va bien.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/guillermotell-publicado</id>
     <title>Guillermo Tell, desmontado: cómo sabe un juego de pistola a qué le has dado</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T17:11:05+01:00</published>
     <updated>2026-12-26T17:11:05+01:00</updated>
     <summary type="text">El Mega Phoenix de Dinamic de 1991 para MSX, con la cinta rehecha byte a byte y los listados comentados al 42,5 %. Hay una vida cada 50.000 puntos, pero tras la de 650.000 el tope siguiente no cabe en su número y da la vuelta: desde ahí cada pájaro da una vida. Están también las seis oleadas enteras, los puntos, las cuatro naves y por qué la nave nodriza vale más cuanto más abajo la dejas llegar. Y el motivo de que un volcado de la cinta esté marcado como defectuoso: el juego escribe en la memoria de vídeo demasiado deprisa para los primeros MSX, sea cual sea la copia que se cargue.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tenis-publicado</id>
-    <title>Simulador Profesional de Tenis, desmontado: ganas y pasa el otro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SimuladorProfesionalDeTenis-disassembly/"/>
-    <published>2026-12-26T16:16:20+01:00</published>
-    <updated>2026-12-26T16:16:20+01:00</updated>
-    <summary type="text">El Simulador Profesional de Tenis de Dinamic de 1990 para MSX, de Alucine Soft, con la cinta rehecha byte a byte y los listados comentados al 46,7 %. En el torneo puede pasar de ronda quien pierde: si el partido acaba con los jugadores cambiados de campo, el juego tiene que devolver la ficha de cada uno a su sitio, y una instrucción escrita al revés las deja iguales. Se evita quitando el cambio de campo. Están también qué decide a dónde va cada bola, cómo juega el ordenador, los siete torneos, dos músicas que nadie había oído, y un desempate cuyas cifras se dibujan con los mensajes de error del BASIC.</summary>
   </entry>
 </feed>

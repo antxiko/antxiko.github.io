@@ -7462,6 +7462,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="livingstone2",
+        grupo="opera",
+        titulo="Livingstone Supongo II",
+        anio=1989,
+        repo="https://github.com/antxiko/LivingstoneSupongoII-disassembly",
+        web="https://antxiko.github.io/LivingstoneSupongoII-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, two parts",
+            es="Opera Soft &middot; MSX &middot; cinta, dos partes",
+        ),
+        claim=dict(
+            en="Both levels whole, with every character in place. Plus <b>the code for part two (15215), a character viewer the programmers left inside the tape, and two cheats: J and C in part one, and O, P, E, R, A in part two</b>.",
+            es="Los dos niveles enteros, con cada personaje en su sitio. Y <b>la clave de la segunda parte (15215), un visor de personajes que los programadores se dejaron en la cinta, y dos trucos: J y C en la primera, y O, P, E, R, A en la segunda</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(27147, i)} of code and {cif(63478, i)} of data "
+                          f"&middot; {cif(1545, i)} routines &middot; commented "
+                          f"to <b>92.0%</b>"),
+            es=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(27147, i)} de c&oacute;digo y {cif(63478, i)} de datos "
+                          f"&middot; {cif(1545, i)} rutinas &middot; comentado "
+                          f"al <b>92,0 %</b>"),
+        ),
+        nota=dict(
+            en="Both levels, drawn from the tape's data, match the tile map the game builds, tile for tile.",
+            es="Los dos niveles, dibujados con los datos de la cinta, coinciden loseta a loseta con lo que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12770,6 +12802,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="livingstone2-publicado", clave="livingstone2",
+         clase="nuevo", fecha="2026-12-27T17:29:16+01:00",
+         enlace="https://antxiko.github.io/LivingstoneSupongoII-disassembly/",
+         titulo=dict(en="Livingstone Supongo II, taken apart: the idol, the code and a forgotten tool",
+                     es="Livingstone Supongo II, desmontado: el ídolo, la clave y una herramienta olvidada"),
+         resumen=dict(
+             en="Opera Soft's 1989 Livingstone Supongo II for the MSX, with both sides of its tape rebuilt byte for byte and both levels drawn whole. And its secrets: the idol at the end of part one only gives the code, 15215, if you bring the five gems, and kills you if any is missing; J and C held together give endless lives, and in part two it is O, P, E, R and A; and inside part one there is still a viewer the programmers used to flip through the 34 kinds of character, which nothing calls and which no longer works properly.",
+             es="El Livingstone Supongo II de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el ídolo del final de la primera parte solo da la clave, 15215, si llevas las cinco joyas, y te mata si falta alguna; J y C apretadas a la vez dan vidas infinitas, y en la segunda parte son O, P, E, R y A; y dentro de la primera sigue un visor con el que los programadores repasaban los 34 tipos de personaje, que nadie llama y que ya no va bien.")),
     dict(id="guillermotell-publicado", clave="guillermotell",
          clase="nuevo", fecha="2026-12-27T16:58:41+01:00",
          enlace="https://antxiko.github.io/GuillermoTell-disassembly/",
