@@ -7590,6 +7590,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="trigger",
+        grupo="opera",
+        titulo="Trigger",
+        anio=1989,
+        repo="https://github.com/antxiko/Trigger-disassembly",
+        web="https://antxiko.github.io/Trigger-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, light gun",
+            es="Opera Soft &middot; MSX &middot; cinta, pistola de luz",
+        ),
+        claim=dict(
+            en="The whole park, the back-and-forth route through it and what everyone is worth. Plus <b>the soldiers who come back as children, what comes out of the raincoat, the machine gun that falls every 56 seconds, and how the gun knows who it hit</b>.",
+            es="El parque entero, el camino de ida y vuelta que se hace por &eacute;l y lo que vale cada uno. Y <b>los soldados que vuelven convertidos en ni&ntilde;os, lo que sale de la gabardina, la ametralladora que cae cada 56 segundos y c&oacute;mo sabe la pistola a qui&eacute;n le ha dado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9292, i)} of code and {cif(36533, i)} of data "
+                          f"&middot; {cif(549, i)} routines &middot; commented "
+                          f"to <b>90.7%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9292, i)} de c&oacute;digo y {cif(36533, i)} de datos "
+                          f"&middot; {cif(549, i)} rutinas &middot; comentado "
+                          f"al <b>90,7 %</b>"),
+        ),
+        nota=dict(
+            en="The park, drawn from the tape's data, matches the tile map the game builds, tile for tile.",
+            es="El parque, dibujado con los datos de la cinta, coincide loseta a loseta con el que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12898,6 +12930,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="trigger-publicado", clave="trigger",
+         clase="nuevo", fecha="2026-12-27T19:12:08+01:00",
+         enlace="https://antxiko.github.io/Trigger-disassembly/",
+         titulo=dict(en="Trigger, taken apart: a park, two light guns and soldiers who turn into children",
+                     es="Trigger, desmontado: un parque, dos pistolas y soldados que se vuelven niños"),
+         resumen=dict(
+             en="Opera Soft's 1989 Trigger for the MSX, played with a light gun, with its tape rebuilt byte for byte and the whole park drawn. And its secrets: one time in four, where a soldier hid a child comes up, and hitting it costs 500 points; the man in the raincoat cannot be shot, and it is chance that decides whether a goblin worth 500 or a little girl you must not touch comes out from under it; the park is crossed back and forth, along a list of thirteen stretches; and if two players hit at once, the leftover points are lost. An automatic shooter finishes the game, which takes it twenty minutes.",
+             es="El Trigger de Opera Soft de 1989 para MSX, que se juega con pistola de luz, con la cinta rehecha byte a byte y el parque entero dibujado. Y sus secretos: una de cada cuatro veces, donde se escondió un soldado sale un niño, y darle quita 500 puntos; al de la gabardina no se le puede dar, y es el azar quien decide si de debajo sale un duende que vale 500 o una nena a la que no hay que tocar; el parque se cruza yendo y viniendo, con una lista de trece tramos; y si aciertan los dos jugadores a la vez, los puntos que sobran se pierden. Un tirador automático se termina el juego, y tarda veinte minutos.")),
     dict(id="solo-publicado", clave="solo",
          clase="nuevo", fecha="2026-12-27T18:51:52+01:00",
          enlace="https://antxiko.github.io/Solo-disassembly/",
