@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 325 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 326 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T19:12:08+01:00</updated>
+  <updated>2026-12-27T19:32:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ulises-publicado</id>
+    <title>Ulises, taken apart: twelve statues, a hammer and a cheat on a rope</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ulises-disassembly/"/>
+    <published>2026-12-27T19:32:11+01:00</published>
+    <updated>2026-12-27T19:32:11+01:00</updated>
+    <summary type="text">Opera Soft's 1989 Ulises for the MSX, with its tape rebuilt byte for byte and its four zones drawn whole, with all twelve statues in place. And its secrets: if you press E and V together while hanging from a rope, you stop losing lives; the warriors turn into pigs every sixteen steps, and back again; the third zone is crossed from right to left; and an Italian magazine put the same game out under the name Lilius.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/trigger-publicado</id>
     <title>Trigger, taken apart: a park, two light guns and soldiers who turn into children</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T18:19:10+01:00</published>
     <updated>2026-12-26T18:19:10+01:00</updated>
     <summary type="text">Aventuras AD's 1990 La Diosa de Cozumel for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, played from beginning to end. For that we had to mend the second tape: where it should say C83B it says C38B, and so, as soon as the game asks you to press a key inside the temple, it prints Error 103 and starts all over again.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/avoriginal-publicado</id>
-    <title>La Aventura Original, taken apart: the tape that could not be finished</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraOriginal-disassembly/"/>
-    <published>2026-12-26T18:09:08+01:00</published>
-    <updated>2026-12-26T18:09:08+01:00</updated>
-    <summary type="text">Aventuras AD's 1989 La Aventura Original for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, but the original tape does not let you finish: the program that puts part two in its place copies four bytes too few, and DAR (to give) stops working, so nobody can pay the troll or feed the bear. There is also a portrait that the game carries inside and never shows.</summary>
   </entry>
 </feed>

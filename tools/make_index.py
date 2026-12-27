@@ -7622,6 +7622,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ulises",
+        grupo="opera",
+        titulo="Ulises",
+        anio=1989,
+        repo="https://github.com/antxiko/Ulises-disassembly",
+        web="https://antxiko.github.io/Ulises-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The four whole zones with their twelve statues, and the ropes that join them. Plus <b>a cheat that only works while hanging from a rope, warriors who turn into pigs and back, and the Italian magazine that put it out under another name</b>.",
+            es="Las cuatro zonas enteras con sus doce estatuas, y las cuerdas que las unen. Y <b>un truco que solo funciona colgado de una cuerda, guerreros que se vuelven cerdos y al rev&eacute;s, y la revista italiana que lo sac&oacute; con otro nombre</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10438, i)} of code and {cif(35387, i)} of data "
+                          f"&middot; {cif(605, i)} routines &middot; commented "
+                          f"to <b>90.6%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10438, i)} de c&oacute;digo y {cif(35387, i)} de datos "
+                          f"&middot; {cif(605, i)} rutinas &middot; comentado "
+                          f"al <b>90,6 %</b>"),
+        ),
+        nota=dict(
+            en="The four zones, drawn from the tape's data, match the tile map the game builds, tile for tile.",
+            es="Las cuatro zonas, dibujadas con los datos de la cinta, coinciden loseta a loseta con las que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12930,6 +12962,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ulises-publicado", clave="ulises",
+         clase="nuevo", fecha="2026-12-27T19:32:11+01:00",
+         enlace="https://antxiko.github.io/Ulises-disassembly/",
+         titulo=dict(en="Ulises, taken apart: twelve statues, a hammer and a cheat on a rope",
+                     es="Ulises, desmontado: doce estatuas, un martillo y un truco en una cuerda"),
+         resumen=dict(
+             en="Opera Soft's 1989 Ulises for the MSX, with its tape rebuilt byte for byte and its four zones drawn whole, with all twelve statues in place. And its secrets: if you press E and V together while hanging from a rope, you stop losing lives; the warriors turn into pigs every sixteen steps, and back again; the third zone is crossed from right to left; and an Italian magazine put the same game out under the name Lilius.",
+             es="El Ulises de Opera Soft de 1989 para MSX, con la cinta rehecha byte a byte y las cuatro zonas dibujadas enteras, con las doce estatuas en su sitio. Y sus secretos: si pulsas E y V a la vez colgado de una cuerda, dejas de perder vidas; los guerreros se vuelven cerdos cada dieciséis pasos, y al revés; la tercera zona se cruza de derecha a izquierda; y una revista italiana sacó el mismo juego con el nombre de Lilius.")),
     dict(id="trigger-publicado", clave="trigger",
          clase="nuevo", fecha="2026-12-27T19:12:08+01:00",
          enlace="https://antxiko.github.io/Trigger-disassembly/",
