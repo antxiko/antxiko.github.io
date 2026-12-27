@@ -7430,6 +7430,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="guillermotell",
+        grupo="opera",
+        titulo="Guillermo Tell",
+        anio=1989,
+        repo="https://github.com/antxiko/GuillermoTell-disassembly",
+        web="https://antxiko.github.io/GuillermoTell-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, light gun",
+            es="Opera Soft &middot; MSX &middot; cinta, pistola de luz",
+        ),
+        claim=dict(
+            en="William Tell, played with a light gun and nothing else. The whole level, from the forest to the apple on his son's head. Plus <b>how the MSX finds out what you shot: everything goes black and the targets light up one by one</b>, and two cheats spelled as names, <b>CARLES and ROMAN</b>.",
+            es="Solo se juega con la pistola de luz. El nivel entero, del bosque a la manzana del hijo. Y <b>c&oacute;mo averigua el MSX a qu&eacute; has disparado: lo apaga todo y enciende los blancos de uno en uno</b>, y dos trucos con nombre de persona, <b>CARLES y ROMAN</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12418, i)} of code and {cif(33407, i)} of data "
+                          f"&middot; {cif(670, i)} routines &middot; commented "
+                          f"to <b>91.0%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12418, i)} de c&oacute;digo y {cif(33407, i)} de datos "
+                          f"&middot; {cif(670, i)} rutinas &middot; comentado "
+                          f"al <b>91,0 %</b>"),
+        ),
+        nota=dict(
+            en="A program that does nothing but shoot plays it from the title to THE END in about three minutes, on our emulator with a simulated gun.",
+            es="Un programa que solo dispara lo juega del t&iacute;tulo a THE END en unos tres minutos, en nuestro emulador con la pistola simulada.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12738,6 +12770,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="guillermotell-publicado", clave="guillermotell",
+         clase="nuevo", fecha="2026-12-27T16:58:41+01:00",
+         enlace="https://antxiko.github.io/GuillermoTell-disassembly/",
+         titulo=dict(en="Guillermo Tell, taken apart: how a light gun game knows what you hit",
+                     es="Guillermo Tell, desmontado: cómo sabe un juego de pistola a qué le has dado"),
+         resumen=dict(
+             en="Opera Soft's 1989 Guillermo Tell for the MSX, played only with a light gun, with its tape rebuilt byte for byte. The whole level is here, from the forest to the apple on his son's head, and what each hit is worth. And its secrets: on each shot the game paints every character black, checks that the gun sees no light, and lights them white one at a time; C, A, R, L, E and S held together stop arrows running out, and R, O, M, A and N do the same with lives; and with fewer than 500 points, hitting the dove costs nothing.",
+             es="El Guillermo Tell de Opera Soft de 1989 para MSX, que solo se juega con pistola de luz, con la cinta rehecha byte a byte. Está el nivel entero, del bosque a la manzana del hijo, y lo que vale cada blanco. Y sus secretos: en cada disparo el juego pinta de negro a todos los personajes, comprueba que la pistola no ve luz y los enciende en blanco de uno en uno; C, A, R, L, E y S apretadas a la vez hacen que no se gasten las flechas, y R, O, M, A y N que no se acaben las vidas; y con menos de 500 puntos, darle a la paloma no cuesta nada.")),
     dict(id="gonzzalezz-publicado", clave="gonzzalezz",
          clase="nuevo", fecha="2026-12-27T16:40:51+01:00",
          enlace="https://antxiko.github.io/Gonzzalezz-disassembly/",
