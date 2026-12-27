@@ -7654,6 +7654,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mythos",
+        grupo="opera",
+        titulo="Mythos",
+        anio=1990,
+        repo="https://github.com/antxiko/Mythos-disassembly",
+        web="https://antxiko.github.io/Mythos-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole level in its five zones, and how to get past every danger. Plus <b>the three stones of the dragon, a cheat for nine lives, and the authors' ID numbers, hidden inside the tape since 1990</b>.",
+            es="El nivel entero en sus cinco zonas, y c&oacute;mo se pasa cada peligro. Y <b>las tres piedras del drag&oacute;n, un truco de nueve vidas y los DNI de los autores, escondidos dentro de la cinta desde 1990</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10794, i)} of code and {cif(35031, i)} of data "
+                          f"&middot; {cif(584, i)} routines &middot; commented "
+                          f"to <b>92.1%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10794, i)} de c&oacute;digo y {cif(35031, i)} de datos "
+                          f"&middot; {cif(584, i)} rutinas &middot; comentado "
+                          f"al <b>92,1 %</b>"),
+        ),
+        nota=dict(
+            en="The background, drawn from the tape's data, matches what the game builds, pixel for pixel.",
+            es="El fondo, dibujado con los datos de la cinta, coincide punto a punto con el que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12962,6 +12994,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mythos-publicado", clave="mythos",
+         clase="nuevo", fecha="2026-12-27T19:53:15+01:00",
+         enlace="https://antxiko.github.io/Mythos-disassembly/",
+         titulo=dict(en="Mythos, taken apart: a centauress, a dragon and a hidden signature",
+                     es="Mythos, desmontado: una centaura, un dragón y una firma escondida"),
+         resumen=dict(
+             en="Opera Soft's 1990 Mythos for the MSX, with its tape rebuilt byte for byte and the whole level drawn. And its secrets: the dragon spits stones at three heights, and each one is dodged in a different way; E and V together give you nine lives; the last coin is the one that ends the game; and the authors, who signed as Comix, left their national ID numbers written inside the tape, where nothing reads them. We tell the story, but not the numbers.",
+             es="El Mythos de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte y el nivel entero dibujado. Y sus secretos: el dragón escupe piedras a tres alturas, y cada una se esquiva de una manera; E y V a la vez dan nueve vidas; la última moneda es la que acaba el juego; y los autores, que firmaban como Comix, dejaron escritos sus DNI dentro de la cinta, donde nadie los lee. Contamos que están, pero no los números.")),
     dict(id="ulises-publicado", clave="ulises",
          clase="nuevo", fecha="2026-12-27T19:32:11+01:00",
          enlace="https://antxiko.github.io/Ulises-disassembly/",
