@@ -7398,6 +7398,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gonzzalezz",
+        grupo="opera",
+        titulo="Gonzzalezz",
+        anio=1989,
+        repo="https://github.com/antxiko/Gonzzalezz-disassembly",
+        web="https://antxiko.github.io/Gonzzalezz-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, two parts",
+            es="Opera Soft &middot; MSX &middot; cinta, dos partes",
+        ),
+        claim=dict(
+            en="The nightmare and the trip across Mexico, whole, with the church, the saloon and the Indian tent inside. Plus <b>the three keys that spell PAZ and give endless lives, a clock that keeps real time from 05:12 to 06:00 and the peace pipe nobody tells you about</b>.",
+            es="La pesadilla y el viaje por M&eacute;xico, enteros, con la iglesia, la cantina y la tienda india por dentro. Y <b>las tres teclas de la PAZ que dan vidas infinitas, un reloj que va en hora de las 05:12 a las 06:00 y la pipa de la paz que nadie te cuenta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(25543, i)} of code and {cif(65082, i)} of data "
+                          f"&middot; {cif(1564, i)} routines &middot; commented "
+                          f"to <b>90.7%</b>"),
+            es=lambda i: (f"{cif(90625, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(25543, i)} de c&oacute;digo y {cif(65082, i)} de datos "
+                          f"&middot; {cif(1564, i)} rutinas &middot; comentado "
+                          f"al <b>90,7 %</b>"),
+        ),
+        nota=dict(
+            en="Both levels and the three buildings, drawn from the tape's data, match the tile map the game builds, tile for tile.",
+            es="Los dos niveles y los tres locales, dibujados con los datos de la cinta, coinciden loseta a loseta con lo que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12706,6 +12738,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gonzzalezz-publicado", clave="gonzzalezz",
+         clase="nuevo", fecha="2026-12-27T16:40:51+01:00",
+         enlace="https://antxiko.github.io/Gonzzalezz-disassembly/",
+         titulo=dict(en="Gonzzalezz, taken apart: the siesta, the clock and the peace pipe",
+                     es="Gonzzalezz, desmontado: la siesta, el reloj y la pipa de la paz"),
+         resumen=dict(
+             en="Opera Soft's 1989 Gonzzalezz for the MSX, with both sides of its tape rebuilt byte for byte. Here are the whole nightmare and the whole trip across Mexico. And its secrets: P, A and Z held together give endless lives in both parts; the clock in part one keeps real time, and at six the alarm ends the game; the pipe from the church, smoked in the Indian tent, makes the Indians stop throwing knives; the pockets are changed with keys the game never mentions; and in the loader there is a piece of MSX-DOS 1.11.",
+             es="El Gonzzalezz de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte. Están la pesadilla y el viaje por México, enteros. Y sus secretos: P, A y Z apretadas a la vez dan vidas infinitas en las dos partes; el reloj de la primera va en hora, y a las seis suena el despertador y se acaba la partida; la pipa de la iglesia, fumada en la tienda india, hace que los indios dejen de tirar cuchillos; los bolsillos se cambian con unas teclas que el juego no dice; y en el cargador hay un trozo de MSX-DOS 1.11.")),
     dict(id="corsarios-publicado", clave="corsarios",
          clase="nuevo", fecha="2026-12-27T16:11:12+01:00",
          enlace="https://antxiko.github.io/Corsarios-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 318 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 319 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T16:11:12+01:00</updated>
+  <updated>2026-12-27T16:40:51+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gonzzalezz-publicado</id>
+    <title>Gonzzalezz, taken apart: the siesta, the clock and the peace pipe</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gonzzalezz-disassembly/"/>
+    <published>2026-12-27T16:40:51+01:00</published>
+    <updated>2026-12-27T16:40:51+01:00</updated>
+    <summary type="text">Opera Soft's 1989 Gonzzalezz for the MSX, with both sides of its tape rebuilt byte for byte. Here are the whole nightmare and the whole trip across Mexico. And its secrets: P, A and Z held together give endless lives in both parts; the clock in part one keeps real time, and at six the alarm ends the game; the pipe from the church, smoked in the Indian tent, makes the Indians stop throwing knives; the pockets are changed with keys the game never mentions; and in the loader there is a piece of MSX-DOS 1.11.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/corsarios-publicado</id>
     <title>Corsarios, taken apart: two parts, two cheats and two endings</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T16:07:34+01:00</published>
     <updated>2026-12-26T16:07:34+01:00</updated>
     <summary type="text">Dinamic's 1990 Narco Police for the MSX, made by Iron Byte, with both sides of its tape rebuilt byte for byte and the listings commented to 43.7%. The men are led with typed orders, and the help lists them all, except four: MUNICION gives ammunition, NOENEMIG removes the enemies, COMENZAR brings them back and CONGRA skips the level. Three are in Spanish, inside a game in English. Here too are the ten maps of the tunnels, the shortest way through each one turn by turn, what each terminal opens, and the enemies that only fall to one kind of ammunition.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/amc-publicado</id>
-    <title>A.M.C., taken apart: the password nobody asks for</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AstroMarineCorps-disassembly/"/>
-    <published>2026-12-26T15:56:53+01:00</published>
-    <updated>2026-12-26T15:56:53+01:00</updated>
-    <summary type="text">Dinamic's Astro Marine Corps for the MSX, by Creepsoft, with program and graphics by Pablo Ariza and music by Jose A. Martin: both sides of its tape rebuilt byte for byte and the listings commented to 42.0%. Part one ends by giving a password, DAGOBAH, and part two never asks for it: you choose to play and it starts. What does work are five names typed into the high-score table: CREEP makes the enemies unable to touch you, and others give lives, energy or time, or choose the sector. Here too are both maps in full, the way through the doors of the base, and how to beat the giant and the beast.</summary>
   </entry>
 </feed>
