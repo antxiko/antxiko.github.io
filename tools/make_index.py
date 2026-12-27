@@ -7270,6 +7270,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="abadia",
+        grupo="opera",
+        titulo="La Abad&iacute;a del Crimen",
+        anio=1987,
+        repo="https://github.com/antxiko/LaAbadiaDelCrimen-disassembly",
+        web="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole abbey on a plan, floor by floor, with the way through the labyrinth, and what every monk does at every hour of the seven days. Plus <b>a piece of the original source code left on the tape, the programmers' secret keys and the note table that makes the music sound too high</b>.",
+            es="La abad&iacute;a entera en plano, planta por planta, con la salida del laberinto, y qu&eacute; hace cada monje a cada hora de los siete d&iacute;as. Y <b>un trozo del c&oacute;digo fuente original que se qued&oacute; en la cinta, las teclas secretas de los programadores y la tabla de notas que hace sonar la m&uacute;sica m&aacute;s aguda</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(94854, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22401, i)} of code and {cif(72453, i)} of data "
+                          f"&middot; {cif(1933, i)} routines &middot; commented "
+                          f"to <b>100.0%</b>"),
+            es=lambda i: (f"{cif(94854, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22401, i)} de c&oacute;digo y {cif(72453, i)} de datos "
+                          f"&middot; {cif(1933, i)} rutinas &middot; comentado "
+                          f"al <b>100,0 %</b>"),
+        ),
+        nota=dict(
+            en="All 92 screens, drawn from the tape's data, match the game running dot for dot. Every instruction is commented.",
+            es="Las 92 pantallas, dibujadas con los datos de la cinta, coinciden punto a punto con el juego ejecutado. Todas las instrucciones est&aacute;n comentadas.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12578,6 +12610,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="abadia-publicado", clave="abadia",
+         clase="nuevo", fecha="2026-12-27T14:11:12+01:00",
+         enlace="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/",
+         titulo=dict(en="La Abadía del Crimen, taken apart: and there was source code inside",
+                     es="La Abadía del Crimen, desmontada: y dentro había código fuente"),
+         resumen=dict(
+             en="Opera Soft's 1987 La Abadía del Crimen for the MSX, with its tape rebuilt byte for byte and every one of its instructions commented. Here is the whole abbey on a plan, with the labyrinth and the way through it, and what each monk does at every hour of the seven days. There are pages on the little language that draws each screen in 92 bytes on average and on how it all fits in 64 KB. And its secrets: in a gap on the tape there is a piece of the original source code, with the programmers' comments; one changed byte brings back the key they used to skip hours; the poisoned book is in plain sight from the first day; and the music sounds about ten semitones too high, because the note table is the Amstrad's.",
+             es="La Abadía del Crimen de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y todas sus instrucciones comentadas. Está la abadía entera en plano, con el laberinto y su salida, y lo que hace cada monje a cada hora de los siete días. Hay páginas para el pequeño lenguaje que dibuja cada pantalla en 92 bytes de media y para cómo cabe todo en 64 KB. Y sus secretos: en un hueco de la cinta quedó un trozo del código fuente original, con los comentarios de los programadores; cambiando un byte vuelve la tecla con la que pasaban de hora; el libro envenenado está a la vista desde el primer día; y la música suena unos diez semitonos más aguda, porque la tabla de notas es la del Amstrad.")),
     dict(id="livingstone-publicado", clave="livingstone",
          clase="nuevo", fecha="2026-12-27T13:13:12+01:00",
          enlace="https://antxiko.github.io/LivingstoneSupongo-disassembly/",

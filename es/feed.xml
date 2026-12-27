@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 314 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 315 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T13:13:12+01:00</updated>
+  <updated>2026-12-27T14:11:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/abadia-publicado</id>
+    <title>La Abadía del Crimen, desmontada: y dentro había código fuente</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/"/>
+    <published>2026-12-27T14:11:12+01:00</published>
+    <updated>2026-12-27T14:11:12+01:00</updated>
+    <summary type="text">La Abadía del Crimen de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y todas sus instrucciones comentadas. Está la abadía entera en plano, con el laberinto y su salida, y lo que hace cada monje a cada hora de los siete días. Hay páginas para el pequeño lenguaje que dibuja cada pantalla en 92 bytes de media y para cómo cabe todo en 64 KB. Y sus secretos: en un hueco de la cinta quedó un trozo del código fuente original, con los comentarios de los programadores; cambiando un byte vuelve la tecla con la que pasaban de hora; el libro envenenado está a la vista desde el primer día; y la música suena unos diez semitonos más aguda, porque la tabla de notas es la del Amstrad.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/livingstone-publicado</id>
     <title>Livingstone Supongo, desmontado: y el doctor dice que no</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T14:29:52+01:00</published>
     <updated>2026-12-26T14:29:52+01:00</updated>
     <summary type="text">El Michel Fútbol Master y Super Skills de Dinamic de 1989 para MSX, con el partido de Pedro Sudon y las pruebas de Javier Fafula, con gráficos de J. Cubedo y Snatcho, con las dos caras de la cinta rehechas byte a byte y los listados comentados al 52,9 %. Está todo lo que decide el partido, el campeonato, las ocho plantillas y lo que hace falta para pasar cada prueba. Y sus secretos: escribir FAFULIN FAFULON da por superada cualquier prueba; a la cinta le faltan 48 bytes, el portero estirado a la derecha, y eso cuelga los penaltis; desde la dificultad 5, los tiros del ordenador al palo entran; y con el partido parado se puede llevar la cámara por todo el campo.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/aspar-mensaje</id>
-    <title>Aspar GP Master: un mensaje escondido en la pantalla de carga</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AsparGPMaster-disassembly/SECRETS-AND-BUGS.html"/>
-    <published>2026-12-26T14:24:07+01:00</published>
-    <updated>2026-12-26T14:24:07+01:00</updated>
-    <summary type="text">Entre las dos franjas de debajo del nombre hay catorce casillas pintadas de negro sobre negro. Con otra tinta dicen DINAMIC: LA PASADA. Llevan ahí desde 1988 y ya están en la página de secretos.</summary>
   </entry>
 </feed>

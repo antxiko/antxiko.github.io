@@ -266,7 +266,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(namcot, {"bosconian", "barunba", "pacman", "digdug", "galaga", "galaxian", "kingballoon", "mappy", "rallyx", "tankbattalion", "warpwarp", "minigolf", "towerofdruaga", "dragonbuster", "returnofishtar", "xevious", "pacmania", "familystadium", "homeruncontest", "xvm", "diskng1", "shm", "diskng2", "f1douchuuki"})
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
         opera = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "opera"}
-        self.assertEqual(opera, {"livingstone", "cosanostra", "mutanzone"})
+        self.assertEqual(opera, {"abadia", "livingstone", "cosanostra", "mutanzone"})
         self.assertEqual(bit2, {"quinpl", "nyancle"})
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
@@ -730,7 +730,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
                 # otros -los bytes explicados, o lo que se come la interrupcion-
                 # y no son densidad de comentario
                 for crudo in re.findall(
-                        r"(?:comentado al|commented (?:to|at))\s*<b>(\d{1,2}[.,]\d)\s*%</b>",
+                        r"(?:comentado al|commented (?:to|at))\s*<b>(\d{1,3}[.,]\d)\s*%</b>",
                         texto):
                     publicado = float(crudo.replace(",", "."))
                     if abs(publicado - pct) >= 0.05:
@@ -757,7 +757,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
                 continue
             for idioma in ("en", "es"):
                 texto = ficha["datos"][idioma](idioma)
-                if not re.search(r"(?:comentado al|commented (?:to|at))\s*<b>\d{1,2}[.,]\d\s*%</b>",
+                if not re.search(r"(?:comentado al|commented (?:to|at))\s*<b>\d{1,3}[.,]\d\s*%</b>",
                                  texto):
                     sin.append("%s (%s)" % (ficha["clave"], idioma))
         self.assertEqual(sin, [], "fichas sin densidad: %s" % ", ".join(sin))
