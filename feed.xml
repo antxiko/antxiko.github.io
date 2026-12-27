@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 323 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 324 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T18:39:35+01:00</updated>
+  <updated>2026-12-27T18:51:52+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/solo-publicado</id>
+    <title>Solo, taken apart: a street, two light guns and a disguise</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Solo-disassembly/"/>
+    <published>2026-12-27T18:51:52+01:00</published>
+    <updated>2026-12-27T18:51:52+01:00</updated>
+    <summary type="text">Opera Soft's 1989 Solo for the MSX, one of the few that can only be played with a light gun, with its tape rebuilt byte for byte and the whole street drawn. And its secrets: shooting the lady at the window costs 200 points, but every so often she throws off the disguise and is a soldier; the street only moves on when nobody who blocks it is in view; and there is still a mode inside for walking the street back and forth with O and P, which nothing can turn on. Our emulator simulates the gun, and an automatic shooter finishes the game.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/solnegro-publicado</id>
     <title>Sol Negro, taken apart: the hawk, the fish and a shortcut to the ending</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T17:50:02+01:00</published>
     <updated>2026-12-26T17:50:02+01:00</updated>
     <summary type="text">Aventuras AD's 1987 Don Quijote for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte and the machine code commented to 56.0%. The adventure is a BASIC program, and its pictures are made by asking BASIC itself for lines and circles, which is why you can watch them being drawn. The site has a map of each part to walk around, the whole solution and all its texts. And its bugs: on entering the mill only a full stop comes out, because its description never leaves the tape, and the second part opens with the words LA SOPA, the soup.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/jabato-publicado</id>
-    <title>Jabato, taken apart: a text adventure to walk around</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jabato-disassembly/"/>
-    <published>2026-12-26T17:43:10+01:00</published>
-    <updated>2026-12-26T17:43:10+01:00</updated>
-    <summary type="text">Aventuras AD's 1989 Jabato for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. There is also the whole solution, which the tests play from beginning to end, and the two passwords for part two: with a guard's ring you start with an advantage. And what comes out when you type AD: the credits, some digs at the computers of the day and the ingredients of a paella.</summary>
   </entry>
 </feed>

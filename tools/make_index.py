@@ -7558,6 +7558,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="solo",
+        grupo="opera",
+        titulo="Solo",
+        anio=1989,
+        repo="https://github.com/antxiko/Solo-disassembly",
+        web="https://antxiko.github.io/Solo-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape, light gun",
+            es="Opera Soft &middot; MSX &middot; cinta, pistola de luz",
+        ),
+        claim=dict(
+            en="The whole street and what everyone in it is worth. Plus <b>the lady at the window who is sometimes a soldier in disguise, a programmers' mode for walking the street with O and P that nothing can turn on, and how the gun knows who it hit</b>.",
+            es="La calle entera y lo que vale cada uno. Y <b>la dama de la ventana que a veces es un soldado disfrazado, un modo de los programadores para recorrer la calle con O y P que nadie puede poner, y c&oacute;mo sabe la pistola a qui&eacute;n le ha dado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10393, i)} of code and {cif(35432, i)} of data "
+                          f"&middot; {cif(602, i)} routines &middot; commented "
+                          f"to <b>91.0%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10393, i)} de c&oacute;digo y {cif(35432, i)} de datos "
+                          f"&middot; {cif(602, i)} rutinas &middot; comentado "
+                          f"al <b>91,0 %</b>"),
+        ),
+        nota=dict(
+            en="The street, drawn from the tape's data, matches the tile map the game builds, tile for tile.",
+            es="La calle, dibujada con los datos de la cinta, coincide loseta a loseta con la que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12866,6 +12898,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="solo-publicado", clave="solo",
+         clase="nuevo", fecha="2026-12-27T18:51:52+01:00",
+         enlace="https://antxiko.github.io/Solo-disassembly/",
+         titulo=dict(en="Solo, taken apart: a street, two light guns and a disguise",
+                     es="Solo, desmontado: una calle, dos pistolas y un disfraz"),
+         resumen=dict(
+             en="Opera Soft's 1989 Solo for the MSX, one of the few that can only be played with a light gun, with its tape rebuilt byte for byte and the whole street drawn. And its secrets: shooting the lady at the window costs 200 points, but every so often she throws off the disguise and is a soldier; the street only moves on when nobody who blocks it is in view; and there is still a mode inside for walking the street back and forth with O and P, which nothing can turn on. Our emulator simulates the gun, and an automatic shooter finishes the game.",
+             es="El Solo de Opera Soft de 1989 para MSX, uno de los pocos que solo se juegan con pistola de luz, con la cinta rehecha byte a byte y la calle entera dibujada. Y sus secretos: disparar a la dama de la ventana quita 200 puntos, pero de vez en cuando se quita el disfraz y es un soldado; la calle solo avanza cuando no queda a la vista nadie que la bloquee; y dentro sigue un modo para recorrerla con O y P, que nadie puede poner. Nuestro emulador simula la pistola, y un tirador automático se termina el juego.")),
     dict(id="solnegro-publicado", clave="solnegro",
          clase="nuevo", fecha="2026-12-27T18:39:35+01:00",
          enlace="https://antxiko.github.io/SolNegro-disassembly/",
