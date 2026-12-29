@@ -12340,6 +12340,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ram",
+        grupo="topo",
+        titulo="R.A.M.",
+        anio=1990,
+        repo="https://github.com/antxiko/RAM-disassembly",
+        web="https://antxiko.github.io/RAM-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="One soldier against a whole army, by land and air. The tape has <b>pieces of its original source code</b> stuck in it, comments and all, and the names its author gave to things fit the disassembly one by one.",
+            es="Un soldado contra un ej&eacute;rcito entero, por tierra y por aire. La cinta lleva pegados <b>trozos de su c&oacute;digo fuente original</b>, con comentarios y todo, y los nombres que les puso su autor encajan uno a uno en el desensamblado.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65466, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17332, i)} of code and {cif(48134, i)} of data "
+                          f"&middot; {cif(1042, i)} routines &middot; commented "
+                          f"to <b>83.9%</b>"),
+            es=lambda i: (f"{cif(65466, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17332, i)} de c&oacute;digo y {cif(48134, i)} de datos "
+                          f"&middot; {cif(1042, i)} rutinas &middot; comentado "
+                          f"al <b>83,9 %</b>"),
+        ),
+        nota=dict(
+            en="The whole map, clickable, and how to finish it.",
+            es="El mapa entero, pulsable, y c&oacute;mo se acaba.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14147,6 +14179,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ram-publicado", clave="ram",
+         clase="nuevo", fecha="2026-12-30T00:27:29+01:00",
+         enlace="https://antxiko.github.io/RAM-disassembly/",
+         titulo=dict(en="R.A.M., taken apart: its tape carries pieces of the original source code",
+                     es="R.A.M., desmontado: la cinta lleva trozos del código fuente original"),
+         resumen=dict(
+             en="Topo Soft's 1990 war game for the MSX, with its tape rebuilt byte for byte. In the gaps the game uses as scratch memory there are four pieces of its source code, with the author's comments, and they match the finished program. The site also has the whole map, ninety screens long, and how to finish the game: only the lorry gets you out, and it needs the fuel from all five crates.",
+             es="El juego de guerra de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. En los huecos que el juego usa como memoria de trabajo hay cuatro trozos de su código fuente, con los comentarios del autor, y casan con el programa acabado. En la web están también el mapa entero, de noventa pantallas de largo, y cómo se acaba el juego: solo se sale con el camión, y necesita el combustible de las cinco cajas.")),
     dict(id="madmix2-publicado", clave="madmix2",
          clase="nuevo", fecha="2026-12-29T23:51:13+01:00",
          enlace="https://antxiko.github.io/MadMix2-disassembly/",
