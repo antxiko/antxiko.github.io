@@ -12308,6 +12308,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="madmix2",
+        grupo="topo",
+        titulo="Mad Mix 2",
+        anio=1990,
+        repo="https://github.com/antxiko/MadMix2-disassembly",
+        web="https://antxiko.github.io/MadMix2-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The bad-tempered muncher goes 3D and learns to jump. <b>Typing SPABILAO on the credits gives infinite lives</b>, and right after the lives counter the authors left a note for whoever was peeking: AQUI PILLIN, \"here, you rascal\".",
+            es="El comecocos con mala leche se pasa a las tres dimensiones y aprende a saltar. <b>Teclear SPABILAO en los cr&eacute;ditos da vidas infinitas</b>, y justo detr&aacute;s del contador de vidas los autores dejaron una nota para el que estuviera husmeando: AQUI PILLIN.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(72682, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14939, i)} of code and {cif(57743, i)} of data "
+                          f"&middot; {cif(840, i)} routines &middot; commented "
+                          f"to <b>80.9%</b>"),
+            es=lambda i: (f"{cif(72682, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14939, i)} de c&oacute;digo y {cif(57743, i)} de datos "
+                          f"&middot; {cif(840, i)} rutinas &middot; comentado "
+                          f"al <b>80,9 %</b>"),
+        ),
+        nota=dict(
+            en="All nine mazes, whole.",
+            es="Los nueve laberintos, enteros.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14115,6 +14147,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="madmix2-publicado", clave="madmix2",
+         clase="nuevo", fecha="2026-12-29T23:51:13+01:00",
+         enlace="https://antxiko.github.io/MadMix2-disassembly/",
+         titulo=dict(en="Mad Mix 2, taken apart: a word for infinite lives",
+                     es="Mad Mix 2, desmontado: una palabra para las vidas infinitas"),
+         resumen=dict(
+             en="Topo Soft's 1990 isometric maze game for the MSX, with its tape rebuilt byte for byte. Type SPABILAO on the credits and lives never run out. The more games you play, the longer your power lasts. And if you die on stage 4 or later, the next game says STAGE 1 but drops you in another maze. The site has all nine mazes whole.",
+             es="El comecocos isométrico de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. Tecleando SPABILAO en los créditos las vidas no se acaban. Cuantas más partidas juegas, más te dura el poder. Y si mueres del nivel 4 en adelante, la partida siguiente dice STAGE 1 pero te mete en otro laberinto. En la web están los nueve laberintos enteros.")),
     dict(id="lorna-publicado", clave="lorna",
          clase="nuevo", fecha="2026-12-29T23:37:58+01:00",
          enlace="https://antxiko.github.io/Lorna-disassembly/",

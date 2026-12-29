@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 362 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 363 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T23:37:58+01:00</updated>
+  <updated>2026-12-29T23:51:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/madmix2-publicado</id>
+    <title>Mad Mix 2, taken apart: a word for infinite lives</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadMix2-disassembly/"/>
+    <published>2026-12-29T23:51:13+01:00</published>
+    <updated>2026-12-29T23:51:13+01:00</updated>
+    <summary type="text">Topo Soft's 1990 isometric maze game for the MSX, with its tape rebuilt byte for byte. Type SPABILAO on the credits and lives never run out. The more games you play, the longer your power lasts. And if you die on stage 4 or later, the next game says STAGE 1 but drops you in another maze. The site has all nine mazes whole.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/lorna-publicado</id>
     <title>Lorna, taken apart: a secret screen that asks for nine keys at once</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T17:50:34+01:00</published>
     <updated>2026-12-29T17:50:34+01:00</updated>
     <summary type="text">Topo Soft's 1988 gangster game for the MSX, played on a theatre stage where every life is a spectator in the seats, with its tape rebuilt byte for byte. The site has the four streets from end to end and a cheat left in by its authors: H and V together, and lives never run out. There is also a bug to blame for some deaths: the game moves eight bullets and draws seven, so the gangsters' fourth one kills without being seen. And the English tape was made easier.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/blackbeard-publicado</id>
-    <title>Black Beard, taken apart: the ship was in colour</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BlackBeard-disassembly/"/>
-    <published>2026-12-29T17:33:29+01:00</published>
-    <updated>2026-12-29T17:33:29+01:00</updated>
-    <summary type="text">Topo Soft's 1988 pirate game for the MSX, with its tape rebuilt byte for byte. The ship is shown in black and white, but the tape carries the colours of every plank and the program works them out on every turn without sending them to the screen: the site has the four decks in colour. Also, four keys at once give infinite lives, and picking up the fourteenth pistol can end the game with thirty bullets in hand.</summary>
   </entry>
 </feed>
