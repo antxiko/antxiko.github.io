@@ -11604,6 +11604,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="survivor",
+        grupo="topo",
+        titulo="Survivor",
+        anio=1987,
+        repo="https://github.com/antxiko/Survivor-disassembly",
+        web="https://antxiko.github.io/Survivor-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="You are the monster: ten pods to lay in a spaceship, and a crew to eat. <b>The whole ship, room by room, and the tenth nest, in an area the map does not show</b>.",
+            es="El monstruo eres t&uacute;: diez vainas que dejar en una nave y una tripulaci&oacute;n que comerte. <b>La nave entera, sala a sala, y el d&eacute;cimo nido, en una zona que no sale en el mapa</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(50001, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11206, i)} of code and {cif(38795, i)} of data "
+                          f"&middot; {cif(719, i)} routines &middot; commented "
+                          f"to <b>75.8%</b>"),
+            es=lambda i: (f"{cif(50001, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11206, i)} de c&oacute;digo y {cif(38795, i)} de datos "
+                          f"&middot; {cif(719, i)} rutinas &middot; comentado "
+                          f"al <b>75,8 %</b>"),
+        ),
+        nota=dict(
+            en="Every room was built by the game itself.",
+            es="Cada sala la ha montado el propio juego.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13411,6 +13443,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="survivor-publicado", clave="survivor",
+         clase="nuevo", fecha="2026-12-29T17:10:42+01:00",
+         enlace="https://antxiko.github.io/Survivor-disassembly/",
+         titulo=dict(en="Survivor, taken apart: the monster's whole ship",
+                     es="Survivor, desmontado: la nave entera del monstruo"),
+         resumen=dict(
+             en="Topo Soft's 1987 game for the MSX where you play the monster, with its tape rebuilt byte for byte. The site has the plan of the whole ship, all 140 rooms, each built by the game itself. You need ten pods, but the map only has nine nests: the tenth is in a hidden area, behind squares that look empty. And the text of the ending was stored in code, so nobody could read it by poking through the tape.",
+             es="El juego de Topo Soft de 1987 para MSX en el que tú eres el monstruo, con la cinta rehecha byte a byte. En la web está el plano de la nave entera, las 140 salas, cada una montada por el propio juego. Hacen falta diez vainas, pero en el mapa solo hay nueve nidos: el décimo está en una zona oculta, detrás de casillas que parecen vacías. Y el texto del final estaba cifrado, para que nadie lo leyera curioseando la cinta.")),
     dict(id="desperado-publicado", clave="desperado",
          clase="nuevo", fecha="2026-12-29T16:49:28+01:00",
          enlace="https://antxiko.github.io/Desperado-disassembly/",

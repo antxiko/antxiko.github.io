@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 340 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 341 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T16:49:28+01:00</updated>
+  <updated>2026-12-29T17:10:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/survivor-publicado</id>
+    <title>Survivor, taken apart: the monster's whole ship</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Survivor-disassembly/"/>
+    <published>2026-12-29T17:10:42+01:00</published>
+    <updated>2026-12-29T17:10:42+01:00</updated>
+    <summary type="text">Topo Soft's 1987 game for the MSX where you play the monster, with its tape rebuilt byte for byte. The site has the plan of the whole ship, all 140 rooms, each built by the game itself. You need ten pods, but the map only has nine nests: the tenth is in a hidden area, behind squares that look empty. And the text of the ending was stored in code, so nobody could read it by poking through the tape.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/desperado-publicado</id>
     <title>Desperado, taken apart: a tune nobody has ever heard</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T18:05:27+01:00</published>
     <updated>2026-12-27T18:05:27+01:00</updated>
     <summary type="text">Opera Soft's 1989 Mot for the MSX: four programs on two tape sides, rebuilt byte for byte, with the whole opening comic and the maps of the house, the jungle and the space base. And its secrets: M, O, T and the number of the phase stop your energy from running out; each of the thirteen jungle zones asks for a fixed number of each enemy, and here is the list; and in one of the two editions, winning phase one jumps to an address where there is nothing. The other edition fixes it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/livingstone2-publicado</id>
-    <title>Livingstone Supongo II, taken apart: the idol, the code and a forgotten tool</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongoII-disassembly/"/>
-    <published>2026-12-27T17:29:16+01:00</published>
-    <updated>2026-12-27T17:29:16+01:00</updated>
-    <summary type="text">Opera Soft's 1989 Livingstone Supongo II for the MSX, with both sides of its tape rebuilt byte for byte and both levels drawn whole. And its secrets: the idol at the end of part one only gives the code, 15215, if you bring the five gems, and kills you if any is missing; J and C held together give endless lives, and in part two it is O, P, E, R and A; and inside part one there is still a viewer the programmers used to flip through the 34 kinds of character, which nothing calls and which no longer works properly.</summary>
   </entry>
 </feed>
