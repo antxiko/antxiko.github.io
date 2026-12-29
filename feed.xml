@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 331 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 332 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T12:09:29+01:00</updated>
+  <updated>2026-12-29T12:33:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/rescate-publicado</id>
+    <title>Rescate en el Golfo, taken apart: its own source code was on the tape</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateEnElGolfo-disassembly/"/>
+    <published>2026-12-29T12:33:36+01:00</published>
+    <updated>2026-12-29T12:33:36+01:00</updated>
+    <summary type="text">A 1990 MSX game by True Soft, published by Opera Soft, with both sides of its tape rebuilt byte for byte. In the memory it saves without meaning to there are nearly three hundred lines of its own source code, with the authors' comments and labels: the TV static between scenes is called PONMIERDA. It also hides two key cheats: R, O, S and A give endless lives, and I, R, A and K take you to the ending. And if you typed the second level's password wrong, it let you play anyway, with a bomb that never could be defused.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/polidiaz-publicado</id>
     <title>Poli Díaz, taken apart: hold down D, A, G, O and N</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T14:11:12+01:00</published>
     <updated>2026-12-27T14:11:12+01:00</updated>
     <summary type="text">Opera Soft's 1987 La Abadía del Crimen for the MSX, with its tape rebuilt byte for byte and every one of its instructions commented. Here is the whole abbey on a plan, with the labyrinth and the way through it, and what each monk does at every hour of the seven days. There are pages on the little language that draws each screen in 92 bytes on average and on how it all fits in 64 KB. And its secrets: in a gap on the tape there is a piece of the original source code, with the programmers' comments; one changed byte brings back the key they used to skip hours; the poisoned book is in plain sight from the first day; and the music sounds about ten semitones too high, because the note table is the Amstrad's.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/livingstone-publicado</id>
-    <title>Livingstone Supongo, taken apart: and the doctor says no</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongo-disassembly/"/>
-    <published>2026-12-27T13:13:12+01:00</published>
-    <updated>2026-12-27T13:13:12+01:00</updated>
-    <summary type="text">Opera Soft's 1986 Livingstone Supongo for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.2%. Here is the whole journey on one map, 61 rooms from the jungle to the caves, with the five gems and the idol that will not let you through without them. And its secrets: type OPERA before loading and one byte changes, so the game reads your lives from the computer's own ROM and there are always 194; when the third gem is missing, the idol drops you on the very edge of its room and you slip into the next one; and at the end, asked whether he is Livingstone, the man answers NO.</summary>
   </entry>
 </feed>

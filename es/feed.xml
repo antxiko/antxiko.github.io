@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 331 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 332 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T12:09:29+01:00</updated>
+  <updated>2026-12-29T12:33:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/rescate-publicado</id>
+    <title>Rescate en el Golfo, desmontado: su propio código fuente estaba en la cinta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateEnElGolfo-disassembly/"/>
+    <published>2026-12-29T12:33:36+01:00</published>
+    <updated>2026-12-29T12:33:36+01:00</updated>
+    <summary type="text">Un juego de 1990 de True Soft, publicado por Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. En la memoria que guarda sin querer hay casi trescientas líneas de su propio código fuente, con los comentarios y las etiquetas de sus autores: a la nieve de la tele la llaman PONMIERDA. También esconde dos trucos de teclas: R, O, S y A dan vidas infinitas, e I, R, A y K llevan al final. Y si escribías mal el código de la segunda fase, te dejaba jugar igual, con una bomba que no se podía desactivar.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/polidiaz-publicado</id>
     <title>Poli Díaz, desmontado: mantén pulsadas D, A, G, O y N</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T14:11:12+01:00</published>
     <updated>2026-12-27T14:11:12+01:00</updated>
     <summary type="text">La Abadía del Crimen de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y todas sus instrucciones comentadas. Está la abadía entera en plano, con el laberinto y su salida, y lo que hace cada monje a cada hora de los siete días. Hay páginas para el pequeño lenguaje que dibuja cada pantalla en 92 bytes de media y para cómo cabe todo en 64 KB. Y sus secretos: en un hueco de la cinta quedó un trozo del código fuente original, con los comentarios de los programadores; cambiando un byte vuelve la tecla con la que pasaban de hora; el libro envenenado está a la vista desde el primer día; y la música suena unos diez semitonos más aguda, porque la tabla de notas es la del Amstrad.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/livingstone-publicado</id>
-    <title>Livingstone Supongo, desmontado: y el doctor dice que no</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongo-disassembly/"/>
-    <published>2026-12-27T13:13:12+01:00</published>
-    <updated>2026-12-27T13:13:12+01:00</updated>
-    <summary type="text">El Livingstone Supongo de Opera Soft de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,2 %. Está el viaje entero en un mapa, 61 salas de la selva a las cuevas, con las cinco gemas y el ídolo que no deja pasar sin ellas. Y sus secretos: si se teclea OPERA antes de cargar cambia un byte, el juego lee las vidas de la ROM del ordenador y siempre quedan 194; cuando falta la tercera gema, el ídolo te deja en el mismo borde de su sala y te cuelas en la siguiente; y al final, cuando le preguntan si es Livingstone, el hombre contesta que NO.</summary>
   </entry>
 </feed>

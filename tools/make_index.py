@@ -7814,6 +7814,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rescate",
+        grupo="opera",
+        titulo="Rescate en el Golfo",
+        anio=1990,
+        repo="https://github.com/antxiko/RescateEnElGolfo-disassembly",
+        web="https://antxiko.github.io/RescateEnElGolfo-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Nearly three hundred lines of the original source code were left on the tape, comments and all. Plus <b>both levels mapped, two key cheats and a bomb you cannot defuse if you typed the password wrong</b>.",
+            es="En la cinta se quedaron casi trescientas l&iacute;neas del c&oacute;digo fuente original, con sus comentarios. Y <b>las dos fases en mapa, dos trucos de teclas y una bomba que no se desactiva si escribiste mal el c&oacute;digo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(152225, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29374, i)} of code and {cif(122851, i)} of data "
+                          f"&middot; {cif(1214, i)} routines &middot; commented "
+                          f"to <b>78.8%</b>"),
+            es=lambda i: (f"{cif(152225, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29374, i)} de c&oacute;digo y {cif(122851, i)} de datos "
+                          f"&middot; {cif(1214, i)} rutinas &middot; comentado "
+                          f"al <b>78,8 %</b>"),
+        ),
+        nota=dict(
+            en="Both sides rebuilt byte for byte, and the scenery checked against the one the game puts together.",
+            es="Las dos caras, rehechas byte a byte, y el decorado, contrastado con el que monta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13122,6 +13154,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rescate-publicado", clave="rescate",
+         clase="nuevo", fecha="2026-12-29T12:33:36+01:00",
+         enlace="https://antxiko.github.io/RescateEnElGolfo-disassembly/",
+         titulo=dict(en="Rescate en el Golfo, taken apart: its own source code was on the tape",
+                     es="Rescate en el Golfo, desmontado: su propio código fuente estaba en la cinta"),
+         resumen=dict(
+             en="A 1990 MSX game by True Soft, published by Opera Soft, with both sides of its tape rebuilt byte for byte. In the memory it saves without meaning to there are nearly three hundred lines of its own source code, with the authors' comments and labels: the TV static between scenes is called PONMIERDA. It also hides two key cheats: R, O, S and A give endless lives, and I, R, A and K take you to the ending. And if you typed the second level's password wrong, it let you play anyway, with a bomb that never could be defused.",
+             es="Un juego de 1990 de True Soft, publicado por Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. En la memoria que guarda sin querer hay casi trescientas líneas de su propio código fuente, con los comentarios y las etiquetas de sus autores: a la nieve de la tele la llaman PONMIERDA. También esconde dos trucos de teclas: R, O, S y A dan vidas infinitas, e I, R, A y K llevan al final. Y si escribías mal el código de la segunda fase, te dejaba jugar igual, con una bomba que no se podía desactivar.")),
     dict(id="polidiaz-publicado", clave="polidiaz",
          clase="nuevo", fecha="2026-12-29T12:09:29+01:00",
          enlace="https://antxiko.github.io/PoliDiaz-disassembly/",
