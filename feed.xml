@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 343 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 344 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T17:33:29+01:00</updated>
+  <updated>2026-12-29T17:50:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/chicago-publicado</id>
+    <title>Chicago 30's, taken apart: the bullet you cannot see</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Chicago30s-disassembly/"/>
+    <published>2026-12-29T17:50:34+01:00</published>
+    <updated>2026-12-29T17:50:34+01:00</updated>
+    <summary type="text">Topo Soft's 1988 gangster game for the MSX, played on a theatre stage where every life is a spectator in the seats, with its tape rebuilt byte for byte. The site has the four streets from end to end and a cheat left in by its authors: H and V together, and lives never run out. There is also a bug to blame for some deaths: the game moves eight bullets and draws seven, so the gangsters' fourth one kills without being seen. And the English tape was made easier.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/blackbeard-publicado</id>
     <title>Black Beard, taken apart: the ship was in colour</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T19:12:08+01:00</published>
     <updated>2026-12-27T19:12:08+01:00</updated>
     <summary type="text">Opera Soft's 1989 Trigger for the MSX, played with a light gun, with its tape rebuilt byte for byte and the whole park drawn. And its secrets: one time in four, where a soldier hid a child comes up, and hitting it costs 500 points; the man in the raincoat cannot be shot, and it is chance that decides whether a goblin worth 500 or a little girl you must not touch comes out from under it; the park is crossed back and forth, along a list of thirteen stretches; and if two players hit at once, the leftover points are lost. An automatic shooter finishes the game, which takes it twenty minutes.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/solo-publicado</id>
-    <title>Solo, taken apart: a street, two light guns and a disguise</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Solo-disassembly/"/>
-    <published>2026-12-27T18:51:52+01:00</published>
-    <updated>2026-12-27T18:51:52+01:00</updated>
-    <summary type="text">Opera Soft's 1989 Solo for the MSX, one of the few that can only be played with a light gun, with its tape rebuilt byte for byte and the whole street drawn. And its secrets: shooting the lady at the window costs 200 points, but every so often she throws off the disguise and is a soldier; the street only moves on when nobody who blocks it is in view; and there is still a mode inside for walking the street back and forth with O and P, which nothing can turn on. Our emulator simulates the gun, and an automatic shooter finishes the game.</summary>
   </entry>
 </feed>

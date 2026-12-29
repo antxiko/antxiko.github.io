@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 343 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 344 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T17:33:29+01:00</updated>
+  <updated>2026-12-29T17:50:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/chicago-publicado</id>
+    <title>Chicago 30's, desmontado: la bala que no se ve</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Chicago30s-disassembly/"/>
+    <published>2026-12-29T17:50:34+01:00</published>
+    <updated>2026-12-29T17:50:34+01:00</updated>
+    <summary type="text">El juego de gánsteres de Topo Soft de 1988 para MSX, que se juega en el escenario de un teatro donde cada vida es un espectador en su butaca, con la cinta rehecha byte a byte. En la web están las cuatro calles de punta a punta y un truco que dejaron sus autores: H y V a la vez, y las vidas no se acaban. También hay un fallo al que echarle la culpa de algunas muertes: el juego mueve ocho balas y dibuja siete, así que la cuarta de los gánsteres mata sin verse. Y la cinta inglesa la hicieron más fácil.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/blackbeard-publicado</id>
     <title>Black Beard, desmontado: el barco estaba en color</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T19:12:08+01:00</published>
     <updated>2026-12-27T19:12:08+01:00</updated>
     <summary type="text">El Trigger de Opera Soft de 1989 para MSX, que se juega con pistola de luz, con la cinta rehecha byte a byte y el parque entero dibujado. Y sus secretos: una de cada cuatro veces, donde se escondió un soldado sale un niño, y darle quita 500 puntos; al de la gabardina no se le puede dar, y es el azar quien decide si de debajo sale un duende que vale 500 o una nena a la que no hay que tocar; el parque se cruza yendo y viniendo, con una lista de trece tramos; y si aciertan los dos jugadores a la vez, los puntos que sobran se pierden. Un tirador automático se termina el juego, y tarda veinte minutos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/solo-publicado</id>
-    <title>Solo, desmontado: una calle, dos pistolas y un disfraz</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Solo-disassembly/"/>
-    <published>2026-12-27T18:51:52+01:00</published>
-    <updated>2026-12-27T18:51:52+01:00</updated>
-    <summary type="text">El Solo de Opera Soft de 1989 para MSX, uno de los pocos que solo se juegan con pistola de luz, con la cinta rehecha byte a byte y la calle entera dibujada. Y sus secretos: disparar a la dama de la ventana quita 200 puntos, pero de vez en cuando se quita el disfraz y es un soldado; la calle solo avanza cuando no queda a la vista nadie que la bloquee; y dentro sigue un modo para recorrerla con O y P, que nadie puede poner. Nuestro emulador simula la pistola, y un tirador automático se termina el juego.</summary>
   </entry>
 </feed>

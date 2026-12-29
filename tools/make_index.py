@@ -11700,6 +11700,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="chicago",
+        grupo="topo",
+        titulo="Chicago 30's",
+        anio=1988,
+        repo="https://github.com/antxiko/Chicago30s-disassembly",
+        web="https://antxiko.github.io/Chicago30s-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Gangsters on a theatre stage, where your lives are the audience. <b>The four streets, whole, the infinite lives cheat and a bullet that kills unseen</b>.",
+            es="G&aacute;nsteres en el escenario de un teatro, donde tus vidas son los espectadores. <b>Las cuatro calles enteras, el truco de las vidas infinitas y una bala que mata sin verse</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(52022, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11442, i)} of code and {cif(40580, i)} of data "
+                          f"&middot; {cif(705, i)} routines &middot; commented "
+                          f"to <b>88.8%</b>"),
+            es=lambda i: (f"{cif(52022, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11442, i)} de c&oacute;digo y {cif(40580, i)} de datos "
+                          f"&middot; {cif(705, i)} rutinas &middot; comentado "
+                          f"al <b>88,8 %</b>"),
+        ),
+        nota=dict(
+            en="Checked against the English tape.",
+            es="Comparado con la cinta inglesa.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13507,6 +13539,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="chicago-publicado", clave="chicago",
+         clase="nuevo", fecha="2026-12-29T17:50:34+01:00",
+         enlace="https://antxiko.github.io/Chicago30s-disassembly/",
+         titulo=dict(en="Chicago 30's, taken apart: the bullet you cannot see",
+                     es="Chicago 30's, desmontado: la bala que no se ve"),
+         resumen=dict(
+             en="Topo Soft's 1988 gangster game for the MSX, played on a theatre stage where every life is a spectator in the seats, with its tape rebuilt byte for byte. The site has the four streets from end to end and a cheat left in by its authors: H and V together, and lives never run out. There is also a bug to blame for some deaths: the game moves eight bullets and draws seven, so the gangsters' fourth one kills without being seen. And the English tape was made easier.",
+             es="El juego de gánsteres de Topo Soft de 1988 para MSX, que se juega en el escenario de un teatro donde cada vida es un espectador en su butaca, con la cinta rehecha byte a byte. En la web están las cuatro calles de punta a punta y un truco que dejaron sus autores: H y V a la vez, y las vidas no se acaban. También hay un fallo al que echarle la culpa de algunas muertes: el juego mueve ocho balas y dibuja siete, así que la cuarta de los gánsteres mata sin verse. Y la cinta inglesa la hicieron más fácil.")),
     dict(id="blackbeard-publicado", clave="blackbeard",
          clase="nuevo", fecha="2026-12-29T17:33:29+01:00",
          enlace="https://antxiko.github.io/BlackBeard-disassembly/",
