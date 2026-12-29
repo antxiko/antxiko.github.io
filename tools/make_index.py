@@ -7319,13 +7319,13 @@ DESENSAMBLADOS = [
         datos=dict(
             en=lambda i: (f"{cif(49664, i)} bytes &middot; <b>0</b> unexplained "
                           f"&middot; reassembles <b>byte for byte</b> &middot; "
-                          f"{cif(14138, i)} of code and {cif(35526, i)} of data "
-                          f"&middot; {cif(798, i)} routines &middot; commented "
+                          f"{cif(14293, i)} of code and {cif(35371, i)} of data "
+                          f"&middot; {cif(810, i)} routines &middot; commented "
                           f"to <b>100.0%</b>"),
             es=lambda i: (f"{cif(49664, i)} bytes &middot; <b>0</b> sin explicar "
                           f"&middot; reensambla <b>byte a byte</b> &middot; "
-                          f"{cif(14138, i)} de c&oacute;digo y {cif(35526, i)} de datos "
-                          f"&middot; {cif(798, i)} rutinas &middot; comentado "
+                          f"{cif(14293, i)} de c&oacute;digo y {cif(35371, i)} de datos "
+                          f"&middot; {cif(810, i)} rutinas &middot; comentado "
                           f"al <b>100,0 %</b>"),
         ),
         nota=dict(
