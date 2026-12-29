@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 353 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 354 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T20:22:22+01:00</updated>
+  <updated>2026-12-29T20:43:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/wellsfargo-publicado</id>
+    <title>Wells &amp; Fargo, taken apart: hold W, E, S and T</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WellsFargo-disassembly/"/>
+    <published>2026-12-29T20:43:41+01:00</published>
+    <updated>2026-12-29T20:43:41+01:00</updated>
+    <summary type="text">Topo Soft's 1988 stagecoach game for the MSX, its tape rebuilt byte for byte. The site has all four stages, screen by screen, and the saloon that waits at the end of the tape. Holding W, E, S and T while playing gives infinite lives, and the H key hangs the game. After the ending there are 1,649 bytes of an earlier version that nobody wiped.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tuareg-publicado</id>
     <title>Tuareg, taken apart: when the informers lie, you are close</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T14:08:08+01:00</published>
     <updated>2026-12-29T14:08:08+01:00</updated>
     <summary type="text">Opera Soft's 1990 jai alai game for the MSX, with its tape rebuilt byte for byte. Quit a championship match with BS and the game says you won it: seven times and you are champion. But the ninth championship match since loading never starts, because it runs out of referees. And the clothes you choose for player 1 are worn by player 2.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/soviet-publicado</id>
-    <title>Soviet, taken apart: it could not be finished</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Soviet-disassembly/"/>
-    <published>2026-12-29T13:45:05+01:00</published>
-    <updated>2026-12-29T13:45:05+01:00</updated>
-    <summary type="text">A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. To finish a map every one of its 60 hostages has to come out, but the last one only has 48, so the original can never be completed. It also failed to show the side B password at the end of side A: three scribbles came out instead of REDWOLF. The ending is on the tape all the same, and there is a hidden way in: holding F, S, E and R together on the second phase's title screen.</summary>
   </entry>
 </feed>

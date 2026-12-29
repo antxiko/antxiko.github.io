@@ -12020,6 +12020,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="wellsfargo",
+        grupo="topo",
+        titulo="Wells & Fargo",
+        anio=1988,
+        repo="https://github.com/antxiko/WellsFargo-disassembly",
+        web="https://antxiko.github.io/WellsFargo-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A stagecoach, a driver and a gunman on the roof. <b>Hold W, E, S and T while playing and lives never run out.</b>",
+            es="Una diligencia, un cochero y un pistolero en el techo. <b>Pulsa W, E, S y T jugando y las vidas no se gastan.</b>",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(63358, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12342, i)} of code and {cif(51016, i)} of data "
+                          f"&middot; {cif(698, i)} routines &middot; commented "
+                          f"to <b>85.9%</b>"),
+            es=lambda i: (f"{cif(63358, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12342, i)} de c&oacute;digo y {cif(51016, i)} de datos "
+                          f"&middot; {cif(698, i)} rutinas &middot; comentado "
+                          f"al <b>85,9 %</b>"),
+        ),
+        nota=dict(
+            en="All four stages, screen by screen.",
+            es="Las cuatro fases, pantalla a pantalla.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13827,6 +13859,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="wellsfargo-publicado", clave="wellsfargo",
+         clase="nuevo", fecha="2026-12-29T20:43:41+01:00",
+         enlace="https://antxiko.github.io/WellsFargo-disassembly/",
+         titulo=dict(en="Wells & Fargo, taken apart: hold W, E, S and T",
+                     es="Wells & Fargo, desmontado: pulsa W, E, S y T"),
+         resumen=dict(
+             en="Topo Soft's 1988 stagecoach game for the MSX, its tape rebuilt byte for byte. The site has all four stages, screen by screen, and the saloon that waits at the end of the tape. Holding W, E, S and T while playing gives infinite lives, and the H key hangs the game. After the ending there are 1,649 bytes of an earlier version that nobody wiped.",
+             es="El juego de la diligencia de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web están las cuatro fases, pantalla a pantalla, y la taberna que espera al final de la cinta. Pulsar W, E, S y T jugando da vidas infinitas, y la tecla H cuelga el juego. Detrás del final hay 1.649 bytes de una versión anterior que nadie borró.")),
     dict(id="tuareg-publicado", clave="tuareg",
          clase="nuevo", fecha="2026-12-29T20:22:22+01:00",
          enlace="https://antxiko.github.io/Tuareg-disassembly/",
