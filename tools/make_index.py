@@ -12180,6 +12180,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="perico",
+        grupo="topo",
+        titulo="Perico Delgado Maillot Amarillo",
+        anio=1989,
+        repo="https://github.com/antxiko/PericoDelgado-disassembly",
+        web="https://antxiko.github.io/PericoDelgado-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="One day of cycling in four events: flat, climb, descent and arrival. <b>On the descent, pressing fire hangs the game</b>: the tape went out with a development exit still inside, and the re-release quietly took it out.",
+            es="Una etapa ciclista en cuatro pruebas: llano, puerto, bajada y llegada. <b>En la bajada, pulsar el fuego cuelga el juego</b>: la cinta sali&oacute; con una salida de desarrollo dentro, y la reedici&oacute;n la quit&oacute; sin decir nada.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(151200, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22616, i)} of code and {cif(128584, i)} of data "
+                          f"&middot; {cif(1125, i)} routines &middot; commented "
+                          f"to <b>77.3%</b>"),
+            es=lambda i: (f"{cif(151200, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22616, i)} de c&oacute;digo y {cif(128584, i)} de datos "
+                          f"&middot; {cif(1125, i)} rutinas &middot; comentado "
+                          f"al <b>77,3 %</b>"),
+        ),
+        nota=dict(
+            en="The whole courses, drawn from the tape.",
+            es="Los recorridos enteros, dibujados desde la cinta.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13987,6 +14019,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="perico-publicado", clave="perico",
+         clase="nuevo", fecha="2026-12-29T22:31:42+01:00",
+         enlace="https://antxiko.github.io/PericoDelgado-disassembly/",
+         titulo=dict(en="Perico Delgado Maillot Amarillo, taken apart: do not press fire going downhill",
+                     es="Perico Delgado Maillot Amarillo, desmontado: no toques el fuego cuesta abajo"),
+         resumen=dict(
+             en="Topo Soft's 1989 cycling game for the MSX, with both sides of its tape rebuilt byte for byte and its courses drawn whole. On the mountain descent the fire button hangs the machine: it was the programmers' way out, together with a cable monitor that talked to another computer. The Serie Leyenda re-release removed both. The other riders' times are made up, and the races play in complete silence.",
+             es="El juego de ciclismo de Topo Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los recorridos dibujados enteros. En la bajada, el botón de fuego cuelga el ordenador: era la salida de los programadores, junto a un monitor por cable que hablaba con otra máquina. La reedición de la Serie Leyenda quitó las dos cosas. Los tiempos de los jugadores que faltan son inventados, y las carreras se corren en completo silencio.")),
     dict(id="espada-publicado", clave="espada",
          clase="nuevo", fecha="2026-12-29T22:24:36+01:00",
          enlace="https://antxiko.github.io/LaEspadaSagrada-disassembly/",

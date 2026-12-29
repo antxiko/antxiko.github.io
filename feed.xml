@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 358 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 359 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T22:24:36+01:00</updated>
+  <updated>2026-12-29T22:31:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/perico-publicado</id>
+    <title>Perico Delgado Maillot Amarillo, taken apart: do not press fire going downhill</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PericoDelgado-disassembly/"/>
+    <published>2026-12-29T22:31:42+01:00</published>
+    <updated>2026-12-29T22:31:42+01:00</updated>
+    <summary type="text">Topo Soft's 1989 cycling game for the MSX, with both sides of its tape rebuilt byte for byte and its courses drawn whole. On the mountain descent the fire button hangs the machine: it was the programmers' way out, together with a cable monitor that talked to another computer. The Serie Leyenda re-release removed both. The other riders' times are made up, and the races play in complete silence.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/espada-publicado</id>
     <title>La Espada Sagrada, taken apart: a greeting hidden in the menu since 1990</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T16:49:28+01:00</published>
     <updated>2026-12-29T16:49:28+01:00</updated>
     <summary type="text">Topo Soft's 1987 western for the MSX, sold in English as GunSmoke, with its tape rebuilt byte for byte. The menu music plays only two of its three voices, because an address is two bytes off, and behind it sits another whole tune that never plays: both can be heard on the site. The loader also takes cheats typed in BASIC, for infinite lives and level select. And the five maps are there, whole.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/lastmissionmsx2-publicado</id>
-    <title>The Last Mission for MSX2, taken apart: somebody left their icons on the disk</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LastMissionMSX2-disassembly/"/>
-    <published>2026-12-29T15:04:05+01:00</published>
-    <updated>2026-12-29T15:04:05+01:00</updated>
-    <summary type="text">The disk version of Opera Soft's The Last Mission for the MSX2, rebuilt byte for byte: the same 91 rooms as the tape, in 256 colours. Saved with it, at the bottom of the video memory, is a strip of icons that are not from the game: arrows, a T for text, a STOP sign, most likely from the program used to draw it. The O, P, E, R, A cheat still makes you immortal. The recorded demo has no ending, so the game reads its own program as keys until it stumbles on an ESC. And several bugs from the tape are gone: the laser now hits the carrier from the ground, and the final message really is repeated.</summary>
   </entry>
 </feed>
