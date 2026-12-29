@@ -7974,6 +7974,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="livingstonemsx2",
+        grupo="opera",
+        titulo="Livingstone Supongo (MSX2)",
+        anio=1986,
+        repo="https://github.com/antxiko/LivingstoneSupongoMSX2-disassembly",
+        web="https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX2 &middot; disk",
+            es="Opera Soft &middot; MSX2 &middot; disco",
+        ),
+        claim=dict(
+            en="Livingstone in 256 colours. <b>A hidden cheat, spelled out step by step, gives endless lives and freezes 17 kinds of enemies</b>; and the disk holds English signs that never appear.",
+            es="Livingstone a 256 colores. <b>Un truco escondido, contado paso a paso, da vidas sin fin y deja paradas a 17 clases de enemigos</b>; y en el disco hay letreros en ingl&eacute;s que no salen nunca.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(33280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12098, i)} of code and {cif(21182, i)} of data "
+                          f"&middot; {cif(705, i)} routines &middot; commented "
+                          f"to <b>87.9%</b>"),
+            es=lambda i: (f"{cif(33280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12098, i)} de c&oacute;digo y {cif(21182, i)} de datos "
+                          f"&middot; {cif(705, i)} rutinas &middot; comentado "
+                          f"al <b>87,9 %</b>"),
+        ),
+        nota=dict(
+            en="All 61 rooms on one map, compared with the MSX1 tape.",
+            es="Las 61 salas en un mapa, comparadas con la cinta de MSX1.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13282,6 +13314,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="livingstonemsx2-publicado", clave="livingstonemsx2",
+         clase="nuevo", fecha="2026-12-29T14:36:17+01:00",
+         enlace="https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/",
+         titulo=dict(en="Livingstone Supongo for MSX2, taken apart",
+                     es="Livingstone Supongo para MSX2, desmontado"),
+         resumen=dict(
+             en="The disk version of Opera Soft's game for the MSX2, rebuilt byte for byte. It is the same journey as the tape, redrawn in 256 colours: the same 62 rooms, joined the same way. The site explains a hidden cheat, with every step: three lines of BASIC before starting the disk give you endless lives and freeze 17 kinds of enemies. The disk also holds three signs in English that nothing ever shows, and a bug from the tape, where the idol sent you to the wrong room, is gone.",
+             es="La versión en disco del juego de Opera Soft para MSX2, rehecha byte a byte. Es el mismo viaje que el de la cinta, vuelto a dibujar en 256 colores: las mismas 62 salas, unidas igual. En la web está explicado un truco escondido, con todos los pasos: tres líneas de BASIC antes de arrancar el disco dan vidas sin fin y dejan paradas a 17 clases de enemigos. En el disco hay además tres letreros en inglés que no salen nunca, y un fallo de la cinta, el del ídolo que te mandaba a otra sala, aquí está arreglado.")),
     dict(id="poogaboo-publicado", clave="poogaboo",
          clase="nuevo", fecha="2026-12-29T14:15:06+01:00",
          enlace="https://antxiko.github.io/Poogaboo-disassembly/",

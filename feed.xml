@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 336 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 337 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T14:15:06+01:00</updated>
+  <updated>2026-12-29T14:36:17+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/livingstonemsx2-publicado</id>
+    <title>Livingstone Supongo for MSX2, taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/"/>
+    <published>2026-12-29T14:36:17+01:00</published>
+    <updated>2026-12-29T14:36:17+01:00</updated>
+    <summary type="text">The disk version of Opera Soft's game for the MSX2, rebuilt byte for byte. It is the same journey as the tape, redrawn in 256 colours: the same 62 rooms, joined the same way. The site explains a hidden cheat, with every step: three lines of BASIC before starting the disk give you endless lives and freeze 17 kinds of enemies. The disk also holds three signs in English that nothing ever shows, and a bug from the tape, where the idol sent you to the wrong room, is gone.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/poogaboo-publicado</id>
     <title>Poogaboo, taken apart: nine colours nobody saw</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T16:11:12+01:00</published>
     <updated>2026-12-27T16:11:12+01:00</updated>
     <summary type="text">Opera Soft's 1989 Corsarios for the MSX, with both sides of its tape rebuilt byte for byte. Here are the two whole levels, with everybody in place: the fortress, the jungle and the harbour, and then the galleon. And its secrets: E and V held together fill up your energy in part one; C, A, R, L, E and S give you endless lives in part two; reach the lady and you carry her off, but run out of lives and a pirate pushes her overboard, where a shark is waiting; and inside the loader there are messages from the MSX-DOS they worked with.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/lastmission-publicado</id>
-    <title>The Last Mission, taken apart: OPERA makes you immortal</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheLastMission-disassembly/"/>
-    <published>2026-12-27T15:41:48+01:00</published>
-    <updated>2026-12-27T15:41:48+01:00</updated>
-    <summary type="text">Opera Soft's 1987 The Last Mission for the MSX, with its tape rebuilt byte for byte. Here is the whole climb on one map: 69 rooms underground and 22 on the surface, all fitting together. And its secrets: hold O, P, E, R and A while playing and dying does nothing; the laser does not notice anything when it meets a solid line, so from the ground you cannot hit your own carrier; keep firing with the laser red-hot and all ten lives go one after another; and one of the tape copies going around is misread and spoils a room on the surface.</summary>
   </entry>
 </feed>
