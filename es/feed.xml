@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 351 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 352 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T19:51:06+01:00</updated>
+  <updated>2026-12-29T20:04:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/titanic-publicado</id>
+    <title>Titanic, desmontado: la cena está servida</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Titanic-disassembly/"/>
+    <published>2026-12-29T20:04:47+01:00</published>
+    <updated>2026-12-29T20:04:47+01:00</updated>
+    <summary type="text">El juego de buceo de Topo Soft de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte. En la web están los dos mapas, pantalla a pantalla, con el camino nadado tecla a tecla. La cara B pide una clave, SUSIE, y pulsar 2, 3, 5 y 8 jugando da vidas infinitas. El tesoro de la caja fuerte es una invitación a cenar: pescado con patatas en inglés, pulpo y pez espada en español.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/silentshadow-publicado</id>
     <title>Silent Shadow, desmontado: la bomba del segundo puntúa para el primero</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T13:13:43+01:00</published>
     <updated>2026-12-29T13:13:43+01:00</updated>
     <summary type="text">Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Tiene dos finales: si vences al mago con cinco de los seis objetos del castillo, el que sale bajo la luz es el héroe; con cualquier otra cantidad, sale el mago. Nadie te lo dice: los dos acaban en GAME OVER. El desensamblado explica también por qué los tres últimos objetos no se ven en el marcador, pintados de negro sobre negro, y por qué los puntos se pierden entre fases: la rutina que los guarda está en la cinta, pero nadie la llama.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/rescate-publicado</id>
-    <title>Rescate en el Golfo, desmontado: su propio código fuente estaba en la cinta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateEnElGolfo-disassembly/"/>
-    <published>2026-12-29T12:33:36+01:00</published>
-    <updated>2026-12-29T12:33:36+01:00</updated>
-    <summary type="text">Un juego de 1990 de True Soft, publicado por Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. En la memoria que guarda sin querer hay casi trescientas líneas de su propio código fuente, con los comentarios y las etiquetas de sus autores: a la nieve de la tele la llaman PONMIERDA. También esconde dos trucos de teclas: R, O, S y A dan vidas infinitas, e I, R, A y K llevan al final. Y si escribías mal el código de la segunda fase, te dejaba jugar igual, con una bomba que no se podía desactivar.</summary>
   </entry>
 </feed>

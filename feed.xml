@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 351 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 352 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T19:51:06+01:00</updated>
+  <updated>2026-12-29T20:04:47+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/titanic-publicado</id>
+    <title>Titanic, taken apart: dinner is served</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Titanic-disassembly/"/>
+    <published>2026-12-29T20:04:47+01:00</published>
+    <updated>2026-12-29T20:04:47+01:00</updated>
+    <summary type="text">Topo Soft's 1988 diving game for the MSX, with both sides of its tape rebuilt byte for byte. The site has the two maps, screen by screen, with the way through swum key by key. Side B asks for a key, SUSIE, and holding 2, 3, 5 and 8 while playing gives infinite lives. The treasure in the safe is a dinner invitation: fish and chips in English, octopus and swordfish in Spanish.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/silentshadow-publicado</id>
     <title>Silent Shadow, taken apart: player 2's bomb scores for player 1</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T13:13:43+01:00</published>
     <updated>2026-12-29T13:13:43+01:00</updated>
     <summary type="text">A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. It has two endings: beat the wizard with five of the castle's six items and the hero steps into the light; beat him with any other number and the wizard does. Neither tells you: both end in GAME OVER. The disassembly also explains why the last three items never show on the scoreboard, painted black on black, and why your score is lost between phases: the routine that saves it is on the tape, but nothing ever calls it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rescate-publicado</id>
-    <title>Rescate en el Golfo, taken apart: its own source code was on the tape</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RescateEnElGolfo-disassembly/"/>
-    <published>2026-12-29T12:33:36+01:00</published>
-    <updated>2026-12-29T12:33:36+01:00</updated>
-    <summary type="text">A 1990 MSX game by True Soft, published by Opera Soft, with both sides of its tape rebuilt byte for byte. In the memory it saves without meaning to there are nearly three hundred lines of its own source code, with the authors' comments and labels: the TV static between scenes is called PONMIERDA. It also hides two key cheats: R, O, S and A give endless lives, and I, R, A and K take you to the ending. And if you typed the second level's password wrong, it let you play anyway, with a bomb that never could be defused.</summary>
   </entry>
 </feed>

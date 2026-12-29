@@ -11956,6 +11956,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="titanic",
+        grupo="topo",
+        titulo="Titanic",
+        anio=1988,
+        repo="https://github.com/antxiko/Titanic-disassembly",
+        web="https://antxiko.github.io/Titanic-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape, two sides",
+            es="Topo Soft &middot; MSX &middot; cinta, dos caras",
+        ),
+        claim=dict(
+            en="A diver crosses a cave to the Titanic and blows open its safe. <b>Hold 2, 3, 5 and 8 while playing and lives never run out.</b>",
+            es="Un buzo cruza una cueva hasta el Titanic y revienta su caja fuerte. <b>Pulsa 2, 3, 5 y 8 jugando y las vidas no se gastan.</b>",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(81116, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16272, i)} of code and {cif(64844, i)} of data "
+                          f"&middot; {cif(946, i)} routines &middot; commented "
+                          f"to <b>85.7%</b>"),
+            es=lambda i: (f"{cif(81116, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16272, i)} de c&oacute;digo y {cif(64844, i)} de datos "
+                          f"&middot; {cif(946, i)} rutinas &middot; comentado "
+                          f"al <b>85,7 %</b>"),
+        ),
+        nota=dict(
+            en="Both maps, screen by screen, solved.",
+            es="Los dos mapas, pantalla a pantalla, resueltos.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13763,6 +13795,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="titanic-publicado", clave="titanic",
+         clase="nuevo", fecha="2026-12-29T20:04:47+01:00",
+         enlace="https://antxiko.github.io/Titanic-disassembly/",
+         titulo=dict(en="Titanic, taken apart: dinner is served",
+                     es="Titanic, desmontado: la cena está servida"),
+         resumen=dict(
+             en="Topo Soft's 1988 diving game for the MSX, with both sides of its tape rebuilt byte for byte. The site has the two maps, screen by screen, with the way through swum key by key. Side B asks for a key, SUSIE, and holding 2, 3, 5 and 8 while playing gives infinite lives. The treasure in the safe is a dinner invitation: fish and chips in English, octopus and swordfish in Spanish.",
+             es="El juego de buceo de Topo Soft de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte. En la web están los dos mapas, pantalla a pantalla, con el camino nadado tecla a tecla. La cara B pide una clave, SUSIE, y pulsar 2, 3, 5 y 8 jugando da vidas infinitas. El tesoro de la caja fuerte es una invitación a cenar: pescado con patatas en inglés, pulpo y pez espada en español.")),
     dict(id="silentshadow-publicado", clave="silentshadow",
          clase="nuevo", fecha="2026-12-29T19:51:06+01:00",
          enlace="https://antxiko.github.io/SilentShadow-disassembly/",
