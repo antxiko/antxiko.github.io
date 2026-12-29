@@ -11490,7 +11490,7 @@ DESENSAMBLADOS = [
     ),
     dict(
         clave="colt36",
-        grupo="msx-exclusive",
+        grupo="topo",
         titulo="Colt 36",
         anio=1987,
         repo="https://github.com/antxiko/Colt36-disassembly",
@@ -11572,8 +11572,40 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="desperado",
+        grupo="topo",
+        titulo="Desperado",
+        anio=1987,
+        repo="https://github.com/antxiko/Desperado-disassembly",
+        web="https://antxiko.github.io/Desperado-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Bounty hunting in the Old West, sold in English as GunSmoke. <b>A whole tune inside that never plays, a menu song missing its third voice</b>, and a loader that takes cheats from BASIC.",
+            es="Cazarrecompensas en el Oeste, que en ingl&eacute;s se llam&oacute; GunSmoke. <b>Una canci&oacute;n entera que no suena nunca, la del men&uacute; sin su tercera voz</b> y un cargador que admite trucos desde el BASIC.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(162667, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(21262, i)} of code and {cif(141405, i)} of data "
+                          f"&middot; {cif(1204, i)} routines &middot; commented "
+                          f"to <b>83.3%</b>"),
+            es=lambda i: (f"{cif(162667, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(21262, i)} de c&oacute;digo y {cif(141405, i)} de datos "
+                          f"&middot; {cif(1204, i)} rutinas &middot; comentado "
+                          f"al <b>83,3 %</b>"),
+        ),
+        nota=dict(
+            en="The five maps, drawn from the tape and checked against the game.",
+            es="Los cinco mapas, dibujados desde la cinta y comparados con el juego.",
+        ),
+    ),
+    dict(
         clave="stardust",
-        grupo="ports",
+        grupo="topo",
         titulo="Stardust",
         anio=1987,
         repo="https://github.com/antxiko/Stardust-MSX-disassembly",
@@ -11610,7 +11642,7 @@ DESENSAMBLADOS = [
     ),
     dict(
         clave="temptations",
-        grupo="msx-exclusive",
+        grupo="topo",
         titulo="Temptations",
         anio=1988,
         repo="https://github.com/antxiko/temptations-disassembly",
@@ -11648,7 +11680,7 @@ DESENSAMBLADOS = [
     ),
     dict(
         clave="alehop",
-        grupo="msx-exclusive",
+        grupo="topo",
         titulo="Ale Hop!",
         anio=1988,
         repo="https://github.com/antxiko/AleHop-disassembly",
@@ -12447,6 +12479,7 @@ GRUPOS = [
     dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
+    dict(id="topo", titulo=dict(en="Topo Soft", es="Topo Soft")),
     dict(id="zigurat", titulo=dict(en="Zigurat", es="Zigurat")),
     dict(id="dinamic", titulo=dict(en="Dinamic", es="Dinamic")),
     dict(id="bps", titulo=dict(en="Bullet-Proof Software", es="Bullet-Proof Software")),
@@ -13378,6 +13411,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="desperado-publicado", clave="desperado",
+         clase="nuevo", fecha="2026-12-29T16:49:28+01:00",
+         enlace="https://antxiko.github.io/Desperado-disassembly/",
+         titulo=dict(en="Desperado, taken apart: a tune nobody has ever heard",
+                     es="Desperado, desmontado: una canción que nadie ha oído"),
+         resumen=dict(
+             en="Topo Soft's 1987 western for the MSX, sold in English as GunSmoke, with its tape rebuilt byte for byte. The menu music plays only two of its three voices, because an address is two bytes off, and behind it sits another whole tune that never plays: both can be heard on the site. The loader also takes cheats typed in BASIC, for infinite lives and level select. And the five maps are there, whole.",
+             es="El western de Topo Soft de 1987 para MSX, que en inglés se llamó GunSmoke, con la cinta rehecha byte a byte. La música del menú toca solo dos de sus tres voces, por una dirección equivocada en dos bytes, y detrás hay otra canción entera que no suena nunca: las dos se pueden oír en la web. El cargador, además, admite trucos tecleados en el BASIC: vidas infinitas y elegir fase. Y están los cinco mapas, enteros.")),
     dict(id="lastmissionmsx2-publicado", clave="lastmissionmsx2",
          clase="nuevo", fecha="2026-12-29T15:04:05+01:00",
          enlace="https://antxiko.github.io/LastMissionMSX2-disassembly/",

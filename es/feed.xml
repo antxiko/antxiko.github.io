@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 339 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 340 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T15:04:05+01:00</updated>
+  <updated>2026-12-29T16:49:28+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/desperado-publicado</id>
+    <title>Desperado, desmontado: una canción que nadie ha oído</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Desperado-disassembly/"/>
+    <published>2026-12-29T16:49:28+01:00</published>
+    <updated>2026-12-29T16:49:28+01:00</updated>
+    <summary type="text">El western de Topo Soft de 1987 para MSX, que en inglés se llamó GunSmoke, con la cinta rehecha byte a byte. La música del menú toca solo dos de sus tres voces, por una dirección equivocada en dos bytes, y detrás hay otra canción entera que no suena nunca: las dos se pueden oír en la web. El cargador, además, admite trucos tecleados en el BASIC: vidas infinitas y elegir fase. Y están los cinco mapas, enteros.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/lastmissionmsx2-publicado</id>
     <title>The Last Mission para MSX2, desmontado: alguien se dejó los iconos en el disco</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T17:29:16+01:00</published>
     <updated>2026-12-27T17:29:16+01:00</updated>
     <summary type="text">El Livingstone Supongo II de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el ídolo del final de la primera parte solo da la clave, 15215, si llevas las cinco joyas, y te mata si falta alguna; J y C apretadas a la vez dan vidas infinitas, y en la segunda parte son O, P, E, R y A; y dentro de la primera sigue un visor con el que los programadores repasaban los 34 tipos de personaje, que nadie llama y que ya no va bien.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/guillermotell-publicado</id>
-    <title>Guillermo Tell, desmontado: cómo sabe un juego de pistola a qué le has dado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GuillermoTell-disassembly/"/>
-    <published>2026-12-27T16:58:41+01:00</published>
-    <updated>2026-12-27T16:58:41+01:00</updated>
-    <summary type="text">El Guillermo Tell de Opera Soft de 1989 para MSX, que solo se juega con pistola de luz, con la cinta rehecha byte a byte. Está el nivel entero, del bosque a la manzana del hijo, y lo que vale cada blanco. Y sus secretos: en cada disparo el juego pinta de negro a todos los personajes, comprueba que la pistola no ve luz y los enciende en blanco de uno en uno; C, A, R, L, E y S apretadas a la vez hacen que no se gasten las flechas, y R, O, M, A y N que no se acaben las vidas; y con menos de 500 puntos, darle a la paloma no cuesta nada.</summary>
   </entry>
 </feed>

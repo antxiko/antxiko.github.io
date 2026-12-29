@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
+                         ["konami", "konami-disco", "konami-otros", "compile", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
                           "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
@@ -245,7 +245,7 @@ class TestPortada(unittest.TestCase):
         konami = {p["clave"] for p in mi.DESENSAMBLADOS
                   if p["meta"]["en"].startswith("Konami")} - otros - discos
         exclusivos = {"3dgolf", "holeinone", "holeinonepro",
-                      "alehop", "temptations", "colt36", "demonia",
+                      "demonia",
                       "descubrimiento", "bomberman", "dunkshot", "choroq", "vaxol"}
         self.assertEqual(por_grupo["konami"], konami)
         self.assertEqual(por_grupo["konami-disco"], discos)
@@ -267,6 +267,8 @@ class TestPortada(unittest.TestCase):
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
         opera = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "opera"}
         self.assertEqual(opera, {"lastmissionmsx2", "goodymsx2", "livingstonemsx2", "poogaboo", "jaialai", "soviet", "sirwood", "rescate", "polidiaz", "mundialfutbol", "goldenbasket", "angelnieto", "mythos", "ulises", "trigger", "solo", "solnegro", "mot", "livingstone2", "guillermotell", "gonzzalezz", "corsarios", "lastmission", "goody", "abadia", "livingstone", "cosanostra", "mutanzone"})
+        topo = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "topo"}
+        self.assertEqual(topo, {"desperado", "stardust", "temptations", "alehop", "colt36"})
         self.assertEqual(bit2, {"quinpl", "nyancle"})
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
@@ -284,7 +286,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(packinvideo, {"rambo"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho - namcot - bit2 - opera - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi
