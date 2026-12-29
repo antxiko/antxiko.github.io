@@ -12244,6 +12244,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gremlins2",
+        grupo="topo",
+        titulo="Gremlins 2",
+        anio=1990,
+        repo="https://github.com/antxiko/Gremlins2-disassembly",
+        web="https://antxiko.github.io/Gremlins2-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A building overrun by gremlins, in four stages. <b>There is a two-minute tune on the tape that nobody hears</b>: it only plays if one byte in memory holds the letter M, and the tape never puts it there.",
+            es="Un edificio tomado por los gremlins, en cuatro fases. <b>En la cinta hay una m&uacute;sica de m&aacute;s de dos minutos que nadie oye</b>: solo suena si un byte de la memoria lleva una letra M, y la cinta nunca la pone.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(193541, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(41314, i)} of code and {cif(152227, i)} of data "
+                          f"&middot; {cif(2248, i)} routines &middot; commented "
+                          f"to <b>84.0%</b>"),
+            es=lambda i: (f"{cif(193541, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(41314, i)} de c&oacute;digo y {cif(152227, i)} de datos "
+                          f"&middot; {cif(2248, i)} rutinas &middot; comentado "
+                          f"al <b>84,0 %</b>"),
+        ),
+        nota=dict(
+            en="The four whole maps, and how to finish it.",
+            es="Los cuatro mapas enteros, y c&oacute;mo acabarlo.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14051,6 +14083,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gremlins2-publicado", clave="gremlins2",
+         clase="nuevo", fecha="2026-12-29T23:20:13+01:00",
+         enlace="https://antxiko.github.io/Gremlins2-disassembly/",
+         titulo=dict(en="Gremlins 2, taken apart: a tune on the tape that nobody has heard",
+                     es="Gremlins 2, desmontado: una música en la cinta que nadie oye"),
+         resumen=dict(
+             en="Topo Soft's 1990 Gremlins 2 for the MSX, with its tape rebuilt byte for byte. It carries a two-minute tune, in the menu and in all four stages, that only plays if a byte in memory holds the letter M; the tape leaves a 1 there and the game stays silent. We have played it. Typing AMBLIN on the credits screen stops anything from killing you, and the joystick option does not work. The site has the four whole maps with every item, all the gremlins, the 80-shot spider and the ending.",
+             es="El Gremlins 2 de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. Lleva una música de más de dos minutos, en el menú y en las cuatro fases, que solo suena si un byte de la memoria tiene la letra M; la cinta deja ahí un 1 y el juego se queda callado. La hemos hecho sonar. Escribir AMBLIN en los créditos hace que nada te mate, y la opción de joystick no funciona. En la web están los cuatro mapas enteros con cada objeto, todos los gremlins, la araña de los 80 disparos y el final.")),
     dict(id="icebreaker-publicado", clave="icebreaker",
          clase="nuevo", fecha="2026-12-29T23:04:00+01:00",
          enlace="https://antxiko.github.io/IceBreaker-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 360 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 361 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T23:04:00+01:00</updated>
+  <updated>2026-12-29T23:20:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/gremlins2-publicado</id>
+    <title>Gremlins 2, taken apart: a tune on the tape that nobody has heard</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gremlins2-disassembly/"/>
+    <published>2026-12-29T23:20:13+01:00</published>
+    <updated>2026-12-29T23:20:13+01:00</updated>
+    <summary type="text">Topo Soft's 1990 Gremlins 2 for the MSX, with its tape rebuilt byte for byte. It carries a two-minute tune, in the menu and in all four stages, that only plays if a byte in memory holds the letter M; the tape leaves a 1 there and the game stays silent. We have played it. Typing AMBLIN on the credits screen stops anything from killing you, and the joystick option does not work. The site has the four whole maps with every item, all the gremlins, the 80-shot spider and the ending.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/icebreaker-publicado</id>
     <title>Ice Breaker, taken apart: a tune that cannot keep time with itself</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T17:18:55+01:00</published>
     <updated>2026-12-29T17:18:55+01:00</updated>
     <summary type="text">Topo Soft's 1987 wizard adventure for the MSX, with its tape rebuilt byte for byte, the whole map of 87 rooms and every lever and trap. One byte on the tape is wrong: when the eagle reaches that point of its route it starts reading the computer's own ROM as if it were directions, and flies through walls and floors. And hidden in the program there is another signature: Abaco Soft, 1986.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/survivor-publicado</id>
-    <title>Survivor, taken apart: the monster's whole ship</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Survivor-disassembly/"/>
-    <published>2026-12-29T17:10:42+01:00</published>
-    <updated>2026-12-29T17:10:42+01:00</updated>
-    <summary type="text">Topo Soft's 1987 game for the MSX where you play the monster, with its tape rebuilt byte for byte. The site has the plan of the whole ship, all 140 rooms, each built by the game itself. You need ten pods, but the map only has nine nests: the tenth is in a hidden area, behind squares that look empty. And the text of the ending was stored in code, so nobody could read it by poking through the tape.</summary>
   </entry>
 </feed>
