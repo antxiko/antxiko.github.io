@@ -8038,6 +8038,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lastmissionmsx2",
+        grupo="opera",
+        titulo="The Last Mission (MSX2)",
+        anio=1987,
+        repo="https://github.com/antxiko/LastMissionMSX2-disassembly",
+        web="https://antxiko.github.io/LastMissionMSX2-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX2 &middot; disk",
+            es="Opera Soft &middot; MSX2 &middot; disco",
+        ),
+        claim=dict(
+            en="The whole climb, redrawn in 256 colours, and what changes from the tape. Plus <b>the five keys that make you immortal, the drawing program's icons left on the disk and a demo that ends by reading its own program as keys</b>.",
+            es="La subida entera, redibujada con 256 colores, y en qu&eacute; cambia de la cinta. Y <b>las cinco teclas que te hacen inmortal, los iconos del programa de dibujo que quedaron en el disco y una demostraci&oacute;n que acaba leyendo su propio programa como si fueran teclas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(33280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9009, i)} of code and {cif(24271, i)} of data "
+                          f"&middot; {cif(501, i)} routines &middot; commented "
+                          f"to <b>92.8%</b>"),
+            es=lambda i: (f"{cif(33280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9009, i)} de c&oacute;digo y {cif(24271, i)} de datos "
+                          f"&middot; {cif(501, i)} rutinas &middot; comentado "
+                          f"al <b>92,8 %</b>"),
+        ),
+        nota=dict(
+            en="All 92 rooms, drawn from the disk's data, match the game running dot for dot.",
+            es="Las 92 salas, dibujadas con los datos del disco, coinciden punto a punto con el juego ejecutado.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13346,6 +13378,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lastmissionmsx2-publicado", clave="lastmissionmsx2",
+         clase="nuevo", fecha="2026-12-29T15:04:05+01:00",
+         enlace="https://antxiko.github.io/LastMissionMSX2-disassembly/",
+         titulo=dict(en="The Last Mission for MSX2, taken apart: somebody left their icons on the disk",
+                     es="The Last Mission para MSX2, desmontado: alguien se dejó los iconos en el disco"),
+         resumen=dict(
+             en="The disk version of Opera Soft's The Last Mission for the MSX2, rebuilt byte for byte: the same 91 rooms as the tape, in 256 colours. Saved with it, at the bottom of the video memory, is a strip of icons that are not from the game: arrows, a T for text, a STOP sign, most likely from the program used to draw it. The O, P, E, R, A cheat still makes you immortal. The recorded demo has no ending, so the game reads its own program as keys until it stumbles on an ESC. And several bugs from the tape are gone: the laser now hits the carrier from the ground, and the final message really is repeated.",
+             es="La versión en disco de The Last Mission, de Opera Soft, para MSX2, rehecha byte a byte: las mismas 91 salas de la cinta, con 256 colores. Al fondo de la memoria de video se grabó con ella una tira de iconos que no son del juego: flechas, una T de texto, un STOP, seguramente del programa con el que lo dibujaron. El truco de O, P, E, R y A te sigue haciendo inmortal. A la demostración grabada le falta el final, y el juego lee su propio programa como si fueran teclas hasta que tropieza con un ESC. Y varios fallos de la cinta ya no están: el láser le da a la base también desde el suelo, y el mensaje final se repite de verdad.")),
     dict(id="goodymsx2-publicado", clave="goodymsx2",
          clase="nuevo", fecha="2026-12-29T14:51:47+01:00",
          enlace="https://antxiko.github.io/GoodyMSX2-disassembly/",

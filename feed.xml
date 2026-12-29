@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 338 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 339 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T14:51:47+01:00</updated>
+  <updated>2026-12-29T15:04:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lastmissionmsx2-publicado</id>
+    <title>The Last Mission for MSX2, taken apart: somebody left their icons on the disk</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LastMissionMSX2-disassembly/"/>
+    <published>2026-12-29T15:04:05+01:00</published>
+    <updated>2026-12-29T15:04:05+01:00</updated>
+    <summary type="text">The disk version of Opera Soft's The Last Mission for the MSX2, rebuilt byte for byte: the same 91 rooms as the tape, in 256 colours. Saved with it, at the bottom of the video memory, is a strip of icons that are not from the game: arrows, a T for text, a STOP sign, most likely from the program used to draw it. The O, P, E, R, A cheat still makes you immortal. The recorded demo has no ending, so the game reads its own program as keys until it stumbles on an ESC. And several bugs from the tape are gone: the laser now hits the carrier from the ground, and the final message really is repeated.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/goodymsx2-publicado</id>
     <title>Goody for MSX2, taken apart: the disk that carries its own recorder</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T16:58:41+01:00</published>
     <updated>2026-12-27T16:58:41+01:00</updated>
     <summary type="text">Opera Soft's 1989 Guillermo Tell for the MSX, played only with a light gun, with its tape rebuilt byte for byte. The whole level is here, from the forest to the apple on his son's head, and what each hit is worth. And its secrets: on each shot the game paints every character black, checks that the gun sees no light, and lights them white one at a time; C, A, R, L, E and S held together stop arrows running out, and R, O, M, A and N do the same with lives; and with fewer than 500 points, hitting the dove costs nothing.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/gonzzalezz-publicado</id>
-    <title>Gonzzalezz, taken apart: the siesta, the clock and the peace pipe</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gonzzalezz-disassembly/"/>
-    <published>2026-12-27T16:40:51+01:00</published>
-    <updated>2026-12-27T16:40:51+01:00</updated>
-    <summary type="text">Opera Soft's 1989 Gonzzalezz for the MSX, with both sides of its tape rebuilt byte for byte. Here are the whole nightmare and the whole trip across Mexico. And its secrets: P, A and Z held together give endless lives in both parts; the clock in part one keeps real time, and at six the alarm ends the game; the pipe from the church, smoked in the Indian tent, makes the Indians stop throwing knives; the pockets are changed with keys the game never mentions; and in the loader there is a piece of MSX-DOS 1.11.</summary>
   </entry>
 </feed>
