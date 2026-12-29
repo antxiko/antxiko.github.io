@@ -11668,6 +11668,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="blackbeard",
+        grupo="topo",
+        titulo="Black Beard",
+        anio=1988,
+        repo="https://github.com/antxiko/BlackBeard-disassembly",
+        web="https://antxiko.github.io/BlackBeard-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A pirate ship shown in black and white. <b>All its colours are on the tape, and the game works them out on every turn without ever showing them</b>. Here are the four decks in colour.",
+            es="Un barco pirata que se ve en blanco y negro. <b>Todos sus colores est&aacute;n en la cinta, y el juego los calcula en cada vuelta sin ense&ntilde;arlos nunca</b>. Aqu&iacute; est&aacute;n las cuatro plantas en color.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(56161, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11438, i)} of code and {cif(44723, i)} of data "
+                          f"&middot; {cif(654, i)} routines &middot; commented "
+                          f"to <b>81.5%</b>"),
+            es=lambda i: (f"{cif(56161, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11438, i)} de c&oacute;digo y {cif(44723, i)} de datos "
+                          f"&middot; {cif(654, i)} rutinas &middot; comentado "
+                          f"al <b>81,5 %</b>"),
+        ),
+        nota=dict(
+            en="The four decks, drawn from the tape and checked against the game.",
+            es="Las cuatro plantas, dibujadas desde la cinta y comparadas con el juego.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13475,6 +13507,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="blackbeard-publicado", clave="blackbeard",
+         clase="nuevo", fecha="2026-12-29T17:33:29+01:00",
+         enlace="https://antxiko.github.io/BlackBeard-disassembly/",
+         titulo=dict(en="Black Beard, taken apart: the ship was in colour",
+                     es="Black Beard, desmontado: el barco estaba en color"),
+         resumen=dict(
+             en="Topo Soft's 1988 pirate game for the MSX, with its tape rebuilt byte for byte. The ship is shown in black and white, but the tape carries the colours of every plank and the program works them out on every turn without sending them to the screen: the site has the four decks in colour. Also, four keys at once give infinite lives, and picking up the fourteenth pistol can end the game with thirty bullets in hand.",
+             es="El juego de piratas de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. El barco se ve en blanco y negro, pero la cinta lleva los colores de cada tabla y el programa los calcula en cada vuelta sin mandarlos a la pantalla: en la web están las cuatro plantas en color. Además, cuatro teclas a la vez dan vidas infinitas, y coger la pistola número catorce puede acabar la partida con treinta balas en la mano.")),
     dict(id="spirits-publicado", clave="spirits",
          clase="nuevo", fecha="2026-12-29T17:18:55+01:00",
          enlace="https://antxiko.github.io/Spirits-disassembly/",

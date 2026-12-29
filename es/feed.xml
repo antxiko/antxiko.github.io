@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 342 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 343 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T17:18:55+01:00</updated>
+  <updated>2026-12-29T17:33:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/blackbeard-publicado</id>
+    <title>Black Beard, desmontado: el barco estaba en color</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BlackBeard-disassembly/"/>
+    <published>2026-12-29T17:33:29+01:00</published>
+    <updated>2026-12-29T17:33:29+01:00</updated>
+    <summary type="text">El juego de piratas de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. El barco se ve en blanco y negro, pero la cinta lleva los colores de cada tabla y el programa los calcula en cada vuelta sin mandarlos a la pantalla: en la web están las cuatro plantas en color. Además, cuatro teclas a la vez dan vidas infinitas, y coger la pistola número catorce puede acabar la partida con treinta balas en la mano.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/spirits-publicado</id>
     <title>Spirits, desmontado: el águila que atraviesa las paredes</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T18:51:52+01:00</published>
     <updated>2026-12-27T18:51:52+01:00</updated>
     <summary type="text">El Solo de Opera Soft de 1989 para MSX, uno de los pocos que solo se juegan con pistola de luz, con la cinta rehecha byte a byte y la calle entera dibujada. Y sus secretos: disparar a la dama de la ventana quita 200 puntos, pero de vez en cuando se quita el disfraz y es un soldado; la calle solo avanza cuando no queda a la vista nadie que la bloquee; y dentro sigue un modo para recorrerla con O y P, que nadie puede poner. Nuestro emulador simula la pistola, y un tirador automático se termina el juego.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/solnegro-publicado</id>
-    <title>Sol Negro, desmontado: el halcón, el pez y un atajo al final</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SolNegro-disassembly/"/>
-    <published>2026-12-27T18:39:35+01:00</published>
-    <updated>2026-12-27T18:39:35+01:00</updated>
-    <summary type="text">El Sol Negro de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el código de la segunda fase es 2414520, y a los tres intentos malos se cuelga el ordenador; F5, 1, 6, 9 y STOP apretadas a la vez hacen que no te den; si disparas a un delfín, vienen tres arpones a por ti; y los programadores se dejaron un atajo: escribe POKE&amp;HFCBC,79 antes de cargar la cara B, mete el código y se va derecho al final.</summary>
   </entry>
 </feed>
