@@ -7846,6 +7846,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="sirwood",
+        grupo="opera",
+        titulo="Sirwood",
+        anio=1990,
+        repo="https://github.com/antxiko/Sirwood-disassembly",
+        web="https://antxiko.github.io/Sirwood-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Two endings nobody tells you about, three scoreboard slots painted black on black and a score that never makes it to side B. Plus <b>every level mapped, with who carries each of the eighteen items</b>.",
+            es="Dos finales de los que nadie te avisa, tres huecos del marcador pintados de negro sobre negro y unos puntos que nunca llegan a la cara B. Y <b>todas las fases en mapa, con qui&eacute;n lleva cada uno de los dieciocho objetos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(175108, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(41070, i)} of code and {cif(134038, i)} of data "
+                          f"&middot; {cif(2451, i)} routines &middot; commented "
+                          f"to <b>91.8%</b>"),
+            es=lambda i: (f"{cif(175108, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(41070, i)} de c&oacute;digo y {cif(134038, i)} de datos "
+                          f"&middot; {cif(2451, i)} rutinas &middot; comentado "
+                          f"al <b>91,8 %</b>"),
+        ),
+        nota=dict(
+            en="Four programs on one tape, both sides rebuilt byte for byte.",
+            es="Cuatro programas en una cinta, con las dos caras rehechas byte a byte.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13154,6 +13186,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sirwood-publicado", clave="sirwood",
+         clase="nuevo", fecha="2026-12-29T13:13:43+01:00",
+         enlace="https://antxiko.github.io/Sirwood-disassembly/",
+         titulo=dict(en="Sirwood, taken apart: it has two endings",
+                     es="Sirwood, desmontado: tiene dos finales"),
+         resumen=dict(
+             en="A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. It has two endings: beat the wizard with five of the castle's six items and the hero steps into the light; beat him with any other number and the wizard does. Neither tells you: both end in GAME OVER. The disassembly also explains why the last three items never show on the scoreboard, painted black on black, and why your score is lost between phases: the routine that saves it is on the tape, but nothing ever calls it.",
+             es="Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Tiene dos finales: si vences al mago con cinco de los seis objetos del castillo, el que sale bajo la luz es el héroe; con cualquier otra cantidad, sale el mago. Nadie te lo dice: los dos acaban en GAME OVER. El desensamblado explica también por qué los tres últimos objetos no se ven en el marcador, pintados de negro sobre negro, y por qué los puntos se pierden entre fases: la rutina que los guarda está en la cinta, pero nadie la llama.")),
     dict(id="rescate-publicado", clave="rescate",
          clase="nuevo", fecha="2026-12-29T12:33:36+01:00",
          enlace="https://antxiko.github.io/RescateEnElGolfo-disassembly/",
