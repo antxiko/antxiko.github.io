@@ -12148,6 +12148,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="espada",
+        grupo="topo",
+        titulo="La Espada Sagrada",
+        anio=1990,
+        repo="https://github.com/antxiko/LaEspadaSagrada-disassembly",
+        web="https://antxiko.github.io/LaEspadaSagrada-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A jungle, a cave and a palace, in search of a sword. <b>Hold down the right letters on the menu and the programmers say hello</b>: they were hiding infinite lives and both passwords.",
+            es="Una selva, una cueva y un palacio, en busca de una espada. <b>Con las letras justas en el men&uacute;, los programadores te saludan</b>: ah&iacute; estaban las vidas infinitas y las dos claves.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(108488, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(25704, i)} of code and {cif(82784, i)} of data "
+                          f"&middot; {cif(1326, i)} routines &middot; commented "
+                          f"to <b>81.3%</b>"),
+            es=lambda i: (f"{cif(108488, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(25704, i)} de c&oacute;digo y {cif(82784, i)} de datos "
+                          f"&middot; {cif(1326, i)} rutinas &middot; comentado "
+                          f"al <b>81,3 %</b>"),
+        ),
+        nota=dict(
+            en="Clickable plans, and how to finish it.",
+            es="Planos pulsables, y c&oacute;mo pasarlo.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13955,6 +13987,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="espada-publicado", clave="espada",
+         clase="nuevo", fecha="2026-12-29T22:24:36+01:00",
+         enlace="https://antxiko.github.io/LaEspadaSagrada-disassembly/",
+         titulo=dict(en="La Espada Sagrada, taken apart: a greeting hidden in the menu since 1990",
+                     es="La Espada Sagrada, desmontada: un saludo escondido en el menú desde 1990"),
+         resumen=dict(
+             en="Topo Soft's 1990 adventure for the MSX, with its tape rebuilt byte for byte, five compressed blocks included. Hold A, I, L, N and T on the menu and it answers \"hello, long time no see\"; a second set of keys shows infinite lives and both passwords, but because of a table one byte too short it also needs the HOME key. The site has clickable plans of the first two stages, the plank bridge, the animal that guards the key and what each gate asks for.",
+             es="La aventura de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte, incluidos sus cinco bloques comprimidos. Si en el menú aprietas A, I, L, N y T a la vez, contesta «hola, cuánto tiempo»; una segunda combinación enseña las vidas infinitas y las dos claves, pero por una tabla que se queda corta un byte hace falta también la tecla HOME. En la web están los planos pulsables de las dos primeras fases, el puente de tablas, el animal que guarda la llave y qué pide cada verja.")),
     dict(id="viaje-publicado", clave="viaje",
          clase="nuevo", fecha="2026-12-29T21:44:59+01:00",
          enlace="https://antxiko.github.io/ViajeAlCentroDeLaTierra-disassembly/",

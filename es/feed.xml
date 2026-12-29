@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 357 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 358 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T21:44:59+01:00</updated>
+  <updated>2026-12-29T22:24:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/espada-publicado</id>
+    <title>La Espada Sagrada, desmontada: un saludo escondido en el menú desde 1990</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaEspadaSagrada-disassembly/"/>
+    <published>2026-12-29T22:24:36+01:00</published>
+    <updated>2026-12-29T22:24:36+01:00</updated>
+    <summary type="text">La aventura de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte, incluidos sus cinco bloques comprimidos. Si en el menú aprietas A, I, L, N y T a la vez, contesta «hola, cuánto tiempo»; una segunda combinación enseña las vidas infinitas y las dos claves, pero por una tabla que se queda corta un byte hace falta también la tecla HOME. En la web están los planos pulsables de las dos primeras fases, el puente de tablas, el animal que guarda la llave y qué pide cada verja.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/viaje-publicado</id>
     <title>Viaje al Centro de la Tierra, desmontado: una cueva de 237 salas y claves con nombre de grupo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T15:04:05+01:00</published>
     <updated>2026-12-29T15:04:05+01:00</updated>
     <summary type="text">La versión en disco de The Last Mission, de Opera Soft, para MSX2, rehecha byte a byte: las mismas 91 salas de la cinta, con 256 colores. Al fondo de la memoria de video se grabó con ella una tira de iconos que no son del juego: flechas, una T de texto, un STOP, seguramente del programa con el que lo dibujaron. El truco de O, P, E, R y A te sigue haciendo inmortal. A la demostración grabada le falta el final, y el juego lee su propio programa como si fueran teclas hasta que tropieza con un ESC. Y varios fallos de la cinta ya no están: el láser le da a la base también desde el suelo, y el mensaje final se repite de verdad.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/goodymsx2-publicado</id>
-    <title>Goody para MSX2, desmontado: el disquete que lleva dentro a quien lo grabó</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GoodyMSX2-disassembly/"/>
-    <published>2026-12-29T14:51:47+01:00</published>
-    <updated>2026-12-29T14:51:47+01:00</updated>
-    <summary type="text">La versión de MSX2 de Goody, de Opera Soft en 1988, con el disquete rehecho byte a byte. Aprieta RETURN y abajo a la vez y el ladrón cruza las paredes, no puede morir y tiene 800 para gastar: una trampa que no está en la cinta de 1987. Al final del disquete hay 256 bytes que nadie ejecuta: el programa con el que Opera grababa los discos. Lo hemos ejecutado con un disquete vacío, y el que sale es idéntico. En la web están el mapa entero con 256 colores, las trece cifras de la caja y todo lo que cambia entre las dos versiones.</summary>
   </entry>
 </feed>

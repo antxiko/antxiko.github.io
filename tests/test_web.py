@@ -268,7 +268,7 @@ class TestPortada(unittest.TestCase):
         opera = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "opera"}
         self.assertEqual(opera, {"lastmissionmsx2", "goodymsx2", "livingstonemsx2", "poogaboo", "jaialai", "soviet", "sirwood", "rescate", "polidiaz", "mundialfutbol", "goldenbasket", "angelnieto", "mythos", "ulises", "trigger", "solo", "solnegro", "mot", "livingstone2", "guillermotell", "gonzzalezz", "corsarios", "lastmission", "goody", "abadia", "livingstone", "cosanostra", "mutanzone"})
         topo = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "topo"}
-        self.assertEqual(topo, {"viaje", "metropolis", "drazen", "wellsfargo", "tuareg", "titanic", "silentshadow", "score3020", "mundoperdido", "rocknroller", "butragueno", "madmix", "coliseum", "chicago", "blackbeard", "spirits", "survivor", "desperado", "stardust", "temptations", "alehop", "colt36"})
+        self.assertEqual(topo, {"espada", "viaje", "metropolis", "drazen", "wellsfargo", "tuareg", "titanic", "silentshadow", "score3020", "mundoperdido", "rocknroller", "butragueno", "madmix", "coliseum", "chicago", "blackbeard", "spirits", "survivor", "desperado", "stardust", "temptations", "alehop", "colt36"})
         self.assertEqual(bit2, {"quinpl", "nyancle"})
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
