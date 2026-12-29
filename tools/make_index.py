@@ -7686,6 +7686,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="angelnieto",
+        grupo="opera",
+        titulo="&Aacute;ngel Nieto Pole 500",
+        anio=1990,
+        repo="https://github.com/antxiko/AngelNietoPole500-disassembly",
+        web="https://antxiko.github.io/AngelNietoPole500-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="All sixteen circuits with their plans, which tyres to choose and how the rivals race. Plus <b>a cheat to skip circuits, a gearbox option that only makes you slower, and a second place that always goes to the same rider</b>.",
+            es="Los diecis&eacute;is circuitos con su plano, qu&eacute; neum&aacute;ticos llevar y c&oacute;mo corren los rivales. Y <b>un truco para saltar de circuito, una opci&oacute;n de cambio que solo sirve para correr menos y un segundo puesto que es siempre para el mismo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(68097, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13621, i)} of code and {cif(54476, i)} of data "
+                          f"&middot; {cif(703, i)} routines &middot; commented "
+                          f"to <b>92.9%</b>"),
+            es=lambda i: (f"{cif(68097, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13621, i)} de c&oacute;digo y {cif(54476, i)} de datos "
+                          f"&middot; {cif(703, i)} rutinas &middot; comentado "
+                          f"al <b>92,9 %</b>"),
+        ),
+        nota=dict(
+            en="The plans of the sixteen circuits match what the game draws, point for point.",
+            es="Los planos de los diecis&eacute;is circuitos coinciden punto a punto con los que dibuja el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -12994,6 +13026,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="angelnieto-publicado", clave="angelnieto",
+         clase="nuevo", fecha="2026-12-29T10:44:00+01:00",
+         enlace="https://antxiko.github.io/AngelNietoPole500-disassembly/",
+         titulo=dict(en="Ángel Nieto Pole 500, taken apart: if you win, second place is already decided",
+                     es="Ángel Nieto Pole 500, desmontado: si ganas, el segundo ya está decidido"),
+         resumen=dict(
+             en="Opera Soft's 1990 motorcycle game for the MSX, with its tape rebuilt byte for byte and its sixteen circuits drawn. The race stops the moment you finish, and everyone still on track is given a time in a fixed order: win, and Gardner is always second. The short gear ratio was meant to accelerate harder, but because of a bug it only takes 19 km/h off you. Rivals behind you accelerate four times as hard. And holding 0, 1, 2 and 3 in a colour list skips to the next circuit.",
+             es="El juego de motos de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte y sus dieciséis circuitos dibujados. La carrera se corta en cuanto llegas, y a los que siguen en la pista se les pone el tiempo en un orden fijo: si ganas, el segundo es siempre Gardner. La relación de cambio corta tenía que acelerar más, pero por un fallo solo te quita 19 km/h. Los rivales que van por detrás aceleran cuatro veces más. Y con 0, 1, 2 y 3 a la vez en una lista de colores se salta al circuito siguiente.")),
     dict(id="mythos-publicado", clave="mythos",
          clase="nuevo", fecha="2026-12-27T19:53:15+01:00",
          enlace="https://antxiko.github.io/Mythos-disassembly/",

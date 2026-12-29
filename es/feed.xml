@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 327 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 328 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-27T19:53:15+01:00</updated>
+  <updated>2026-12-29T10:44:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/angelnieto-publicado</id>
+    <title>Ángel Nieto Pole 500, desmontado: si ganas, el segundo ya está decidido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AngelNietoPole500-disassembly/"/>
+    <published>2026-12-29T10:44:00+01:00</published>
+    <updated>2026-12-29T10:44:00+01:00</updated>
+    <summary type="text">El juego de motos de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte y sus dieciséis circuitos dibujados. La carrera se corta en cuanto llegas, y a los que siguen en la pista se les pone el tiempo en un orden fijo: si ganas, el segundo es siempre Gardner. La relación de cambio corta tenía que acelerar más, pero por un fallo solo te quita 19 km/h. Los rivales que van por detrás aceleran cuatro veces más. Y con 0, 1, 2 y 3 a la vez en una lista de colores se salta al circuito siguiente.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/mythos-publicado</id>
     <title>Mythos, desmontado: una centaura, un dragón y una firma escondida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T18:43:43+01:00</published>
     <updated>2026-12-26T18:43:43+01:00</updated>
     <summary type="text">La Aventura Espacial de Aventuras AD de 1990 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. Es una aventura de texto que se juega con menús: se viaja en una nave por cuatro planetas, y luego se dirige a cuatro compañeros dentro de otra. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera. Y el sonido: uno de cada dos bytes de sus datos sobra, así que nunca sonó como debía. Se puede oír como viene en la cinta y como tendría que haber sido.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/templos-publicado</id>
-    <title>Los Templos Sagrados, desmontado: la cinta que no se podía leer</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LosTemplosSagrados-disassembly/"/>
-    <published>2026-12-26T18:35:25+01:00</published>
-    <updated>2026-12-26T18:35:25+01:00</updated>
-    <summary type="text">Los Templos Sagrados de Aventuras AD de 1991 para MSX, publicado por Dinamic, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera, y qué hace cada bloque de los muros que se mueven. La segunda parte no se puede jugar con la cinta que hemos desmontado: el cargador pone la letra y los dibujos donde iban los de la primera, y la pantalla se llena de basura. La reedición del Pack Dinamic 92 ya lleva la dirección buena: son dos bytes.</summary>
   </entry>
 </feed>

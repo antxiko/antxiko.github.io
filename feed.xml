@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 327 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 328 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-27T19:53:15+01:00</updated>
+  <updated>2026-12-29T10:44:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/angelnieto-publicado</id>
+    <title>Ángel Nieto Pole 500, taken apart: if you win, second place is already decided</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AngelNietoPole500-disassembly/"/>
+    <published>2026-12-29T10:44:00+01:00</published>
+    <updated>2026-12-29T10:44:00+01:00</updated>
+    <summary type="text">Opera Soft's 1990 motorcycle game for the MSX, with its tape rebuilt byte for byte and its sixteen circuits drawn. The race stops the moment you finish, and everyone still on track is given a time in a fixed order: win, and Gardner is always second. The short gear ratio was meant to accelerate harder, but because of a bug it only takes 19 km/h off you. Rivals behind you accelerate four times as hard. And holding 0, 1, 2 and 3 in a colour list skips to the next circuit.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/mythos-publicado</id>
     <title>Mythos, taken apart: a centauress, a dragon and a hidden signature</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T18:43:43+01:00</published>
     <updated>2026-12-26T18:43:43+01:00</updated>
     <summary type="text">Aventuras AD's 1990 La Aventura Espacial for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. It is a text adventure played with menus: you fly a ship to four planets and then lead four companions inside an enemy one. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there. And the sound: every other byte of its data is rubbish, so it never played as intended. You can listen to it as it is on the tape and as it should have been.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/templos-publicado</id>
-    <title>Los Templos Sagrados, taken apart: the unreadable tape</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LosTemplosSagrados-disassembly/"/>
-    <published>2026-12-26T18:35:25+01:00</published>
-    <updated>2026-12-26T18:35:25+01:00</updated>
-    <summary type="text">Aventuras AD's 1991 Los Templos Sagrados for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there, along with what each block of the moving walls does. Part two cannot be played from the tape we took apart: its loader puts the letters and the pictures where part one had them, and the screen fills with rubbish. The reissue in the Pack Dinamic 92 already has the right address: it is two bytes.</summary>
   </entry>
 </feed>
