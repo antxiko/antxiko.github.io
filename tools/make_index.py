@@ -8006,6 +8006,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="goodymsx2",
+        grupo="opera",
+        titulo="Goody (MSX2)",
+        anio=1988,
+        repo="https://github.com/antxiko/GoodyMSX2-disassembly",
+        web="https://antxiko.github.io/GoodyMSX2-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX2 &middot; disk",
+            es="Opera Soft &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="The robbery of the Great Bank, redrawn in 256 colours: the whole map, the thirteen digits and what changes from the 1987 tape. Plus <b>two keys that take away walls and death, and the program Opera used to record the disks, still able to make an identical copy</b>.",
+            es="El golpe al Gran Banco, redibujado con 256 colores: el mapa entero, las trece cifras y en qu&eacute; cambia de la cinta de 1987. Y <b>dos teclas que quitan las paredes y la muerte, y el programa con el que Opera grababa los discos, que todav&iacute;a saca una copia id&eacute;ntica</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45824, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14562, i)} of code and {cif(31262, i)} of data "
+                          f"&middot; {cif(820, i)} routines &middot; commented "
+                          f"to <b>99.4%</b>"),
+            es=lambda i: (f"{cif(45824, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14562, i)} de c&oacute;digo y {cif(31262, i)} de datos "
+                          f"&middot; {cif(820, i)} rutinas &middot; comentado "
+                          f"al <b>99,4 %</b>"),
+        ),
+        nota=dict(
+            en="RETURN and down together: no walls, no deaths and 800 in the pocket.",
+            es="RETURN y abajo a la vez: sin paredes, sin muertes y con 800 en el bolsillo.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13314,6 +13346,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="goodymsx2-publicado", clave="goodymsx2",
+         clase="nuevo", fecha="2026-12-29T14:51:47+01:00",
+         enlace="https://antxiko.github.io/GoodyMSX2-disassembly/",
+         titulo=dict(en="Goody for MSX2, taken apart: the disk that carries its own recorder",
+                     es="Goody para MSX2, desmontado: el disquete que lleva dentro a quien lo grabó"),
+         resumen=dict(
+             en="The 1988 MSX2 version of Opera Soft's Goody, with its disk rebuilt byte for byte. Press RETURN and down together and the thief walks through walls, cannot die and gets 800 to spend: a cheat that is not on the 1987 tape. At the end of the disk there are 256 bytes nobody runs: the program Opera used to record the disks. We ran it with an empty disk, and what comes out is identical. The site has the whole map in 256 colours, the thirteen digits of the safe and everything that changes between the two versions.",
+             es="La versión de MSX2 de Goody, de Opera Soft en 1988, con el disquete rehecho byte a byte. Aprieta RETURN y abajo a la vez y el ladrón cruza las paredes, no puede morir y tiene 800 para gastar: una trampa que no está en la cinta de 1987. Al final del disquete hay 256 bytes que nadie ejecuta: el programa con el que Opera grababa los discos. Lo hemos ejecutado con un disquete vacío, y el que sale es idéntico. En la web están el mapa entero con 256 colores, las trece cifras de la caja y todo lo que cambia entre las dos versiones.")),
     dict(id="livingstonemsx2-publicado", clave="livingstonemsx2",
          clase="nuevo", fecha="2026-12-29T14:36:17+01:00",
          enlace="https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/",
