@@ -12372,6 +12372,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="desperado2",
+        grupo="topo",
+        titulo="Desperado 2",
+        anio=1991,
+        repo="https://github.com/antxiko/Desperado2-disassembly",
+        web="https://antxiko.github.io/Desperado2-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A street full of gunmen, then a saloon where ten wanted men stand up one by one. <b>The password for stage two is the Spanish word for \"password\"</b>, typing FREUD makes you untouchable, and only the tenth man has to die for the law to win.",
+            es="Una calle llena de pistoleros y luego un sal&oacute;n donde diez buscados se van levantando. <b>La clave de la segunda fase es CLAVE</b>, teclear FREUD te hace intocable, y para que gane la ley basta con matar al d&eacute;cimo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(100605, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14617, i)} of code and {cif(85988, i)} of data "
+                          f"&middot; {cif(766, i)} routines &middot; commented "
+                          f"to <b>84.3%</b>"),
+            es=lambda i: (f"{cif(100605, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14617, i)} de c&oacute;digo y {cif(85988, i)} de datos "
+                          f"&middot; {cif(766, i)} rutinas &middot; comentado "
+                          f"al <b>84,3 %</b>"),
+        ),
+        nota=dict(
+            en="The whole street, enemy by enemy.",
+            es="La calle entera, enemigo a enemigo.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14179,6 +14211,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="desperado2-publicado", clave="desperado2",
+         clase="nuevo", fecha="2026-12-30T00:36:12+01:00",
+         enlace="https://antxiko.github.io/Desperado2-disassembly/",
+         titulo=dict(en="Desperado 2, taken apart: the password is PASSWORD",
+                     es="Desperado 2, desmontado: la clave es CLAVE"),
+         resumen=dict(
+             en="Topo Soft's 1991 western for the MSX, with its tape rebuilt byte for byte. Finish the street and it tells you the password for the saloon: CLAVE, which is just Spanish for password. Type FREUD on the menu and nobody can hurt you. In the saloon, only the tenth wanted man counts.",
+             es="El western de Topo Soft de 1991 para MSX, con la cinta rehecha byte a byte. Al acabar la calle te dice la clave del salón: CLAVE. Tecleando FREUD en el menú nadie puede hacerte daño. En el salón solo cuenta el décimo buscado.")),
     dict(id="ram-publicado", clave="ram",
          clase="nuevo", fecha="2026-12-30T00:27:29+01:00",
          enlace="https://antxiko.github.io/RAM-disassembly/",
