@@ -11796,6 +11796,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="butragueno",
+        grupo="topo",
+        titulo="Emilio Butrague&ntilde;o F&uacute;tbol",
+        anio=1988,
+        repo="https://github.com/antxiko/EmilioButraguenoFutbol-disassembly",
+        web="https://antxiko.github.io/EmilioButraguenoFutbol-disassembly/",
+        meta=dict(
+            en="Topo Soft / Ocean &middot; MSX &middot; tape",
+            es="Topo Soft / Ocean &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Football from above. <b>The map of arrows the computer follows, the strip every shot goes over from and the Butrague&ntilde;o goal you never see playing alone</b>.",
+            es="F&uacute;tbol desde arriba. <b>El mapa de flechas que sigue el ordenador, la franja desde la que todo tiro se va alto y el gol de Butrague&ntilde;o que no ver&aacute;s jugando solo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(58066, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14404, i)} of code and {cif(43662, i)} of data "
+                          f"&middot; {cif(837, i)} routines &middot; commented "
+                          f"to <b>81.9%</b>"),
+            es=lambda i: (f"{cif(58066, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14404, i)} de c&oacute;digo y {cif(43662, i)} de datos "
+                          f"&middot; {cif(837, i)} rutinas &middot; comentado "
+                          f"al <b>81,9 %</b>"),
+        ),
+        nota=dict(
+            en="Checked against two Italian magazine copies.",
+            es="Comparado con dos copias italianas de revista.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13603,6 +13635,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="butragueno-publicado", clave="butragueno",
+         clase="nuevo", fecha="2026-12-29T18:31:30+01:00",
+         enlace="https://antxiko.github.io/EmilioButraguenoFutbol-disassembly/",
+         titulo=dict(en="Emilio Butragueño Fútbol, taken apart: whose side is Butragueño on?",
+                     es="Emilio Butragueño Fútbol, desmontado: ¿con quién juega Butragueño?"),
+         resumen=dict(
+             en="Topo Soft and Ocean's 1988 football game for the MSX, with its tape rebuilt byte for byte. The site has the whole pitch, everyone's zone and the map of arrows the computer follows when it has the ball. There is also a sign, 'goal by Butragueño', that you never get when playing alone: with one player, the program gives it to the computer's number 9. And a strip around the edge of the area from which every straight shot goes over the bar, a fifteen-minute clock that takes nineteen, and a hidden signature: C, U and P together.",
+             es="El fútbol de Topo Soft y Ocean de 1988 para MSX, con la cinta rehecha byte a byte. En la web están el campo entero, la zona de cada jugador y el mapa de flechas que sigue el ordenador cuando tiene el balón. También un letrero, «gol de Butragueño», que nunca sale si juegas solo: con un jugador, el programa se lo da al 9 del ordenador. Y una franja junto al área desde la que todo tiro recto se va alto, un reloj de quince minutos que tarda diecinueve y una firma escondida: C, U y P a la vez.")),
     dict(id="madmix-publicado", clave="madmix",
          clase="nuevo", fecha="2026-12-29T18:29:02+01:00",
          enlace="https://antxiko.github.io/MadMixGame-disassembly/",
