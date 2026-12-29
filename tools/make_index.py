@@ -11636,6 +11636,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="spirits",
+        grupo="topo",
+        titulo="Spirits",
+        anio=1987,
+        repo="https://github.com/antxiko/Spirits-disassembly",
+        web="https://antxiko.github.io/Spirits-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A wizard in a castle of 87 rooms, with a crystal ball showing whoever he is after. <b>One wrong byte on the tape sends the eagle through walls and floors</b>, and in the second game a wall is missing.",
+            es="Un mago en un castillo de 87 salas, con una bola de cristal que ense&ntilde;a a quien persigue. <b>Un byte mal en la cinta manda al &aacute;guila a trav&eacute;s de paredes y suelos</b>, y en la segunda partida falta un muro.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(42506, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8339, i)} of code and {cif(34167, i)} of data "
+                          f"&middot; {cif(558, i)} routines &middot; commented "
+                          f"to <b>45.6%</b>"),
+            es=lambda i: (f"{cif(42506, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8339, i)} de c&oacute;digo y {cif(34167, i)} de datos "
+                          f"&middot; {cif(558, i)} rutinas &middot; comentado "
+                          f"al <b>45,6 %</b>"),
+        ),
+        nota=dict(
+            en="The 87 rooms match, dot by dot, what the game draws.",
+            es="Las 87 salas coinciden, punto por punto, con lo que pinta el juego.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13443,6 +13475,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="spirits-publicado", clave="spirits",
+         clase="nuevo", fecha="2026-12-29T17:18:55+01:00",
+         enlace="https://antxiko.github.io/Spirits-disassembly/",
+         titulo=dict(en="Spirits, taken apart: the eagle that goes through walls",
+                     es="Spirits, desmontado: el águila que atraviesa las paredes"),
+         resumen=dict(
+             en="Topo Soft's 1987 wizard adventure for the MSX, with its tape rebuilt byte for byte, the whole map of 87 rooms and every lever and trap. One byte on the tape is wrong: when the eagle reaches that point of its route it starts reading the computer's own ROM as if it were directions, and flies through walls and floors. And hidden in the program there is another signature: Abaco Soft, 1986.",
+             es="La aventura del mago de Topo Soft de 1987 para MSX, con la cinta rehecha byte a byte, el mapa entero de 87 salas y todas las palancas y trampas. Un byte de la cinta está mal: cuando el águila llega a ese punto de su recorrido, se pone a leer la ROM del ordenador como si fueran indicaciones, y cruza paredes y suelos. Y dentro del programa hay escondida otra firma: Abaco Soft, 1986.")),
     dict(id="survivor-publicado", clave="survivor",
          clase="nuevo", fecha="2026-12-29T17:10:42+01:00",
          enlace="https://antxiko.github.io/Survivor-disassembly/",

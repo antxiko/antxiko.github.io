@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 341 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 342 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T17:10:42+01:00</updated>
+  <updated>2026-12-29T17:18:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/spirits-publicado</id>
+    <title>Spirits, desmontado: el águila que atraviesa las paredes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Spirits-disassembly/"/>
+    <published>2026-12-29T17:18:55+01:00</published>
+    <updated>2026-12-29T17:18:55+01:00</updated>
+    <summary type="text">La aventura del mago de Topo Soft de 1987 para MSX, con la cinta rehecha byte a byte, el mapa entero de 87 salas y todas las palancas y trampas. Un byte de la cinta está mal: cuando el águila llega a ese punto de su recorrido, se pone a leer la ROM del ordenador como si fueran indicaciones, y cruza paredes y suelos. Y dentro del programa hay escondida otra firma: Abaco Soft, 1986.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/survivor-publicado</id>
     <title>Survivor, desmontado: la nave entera del monstruo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T18:39:35+01:00</published>
     <updated>2026-12-27T18:39:35+01:00</updated>
     <summary type="text">El Sol Negro de Opera Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los dos niveles dibujados enteros. Y sus secretos: el código de la segunda fase es 2414520, y a los tres intentos malos se cuelga el ordenador; F5, 1, 6, 9 y STOP apretadas a la vez hacen que no te den; si disparas a un delfín, vienen tres arpones a por ti; y los programadores se dejaron un atajo: escribe POKE&amp;HFCBC,79 antes de cargar la cara B, mete el código y se va derecho al final.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/mot-publicado</id>
-    <title>Mot, desmontado: el cómic, tres trucos y un salto al vacío</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mot-disassembly/"/>
-    <published>2026-12-27T18:05:27+01:00</published>
-    <updated>2026-12-27T18:05:27+01:00</updated>
-    <summary type="text">El Mot de Opera Soft de 1989 para MSX: cuatro programas en dos caras de cinta, rehechos byte a byte, con el cómic de la presentación entero y los mapas de la casa, la selva y la base espacial. Y sus secretos: M, O, T y el número de la fase hacen que no se gaste la energía; cada una de las trece zonas de la selva pide un número fijo de cada enemigo, y aquí está la lista; y en una de las dos ediciones, al ganar la primera fase se salta a una dirección donde no hay nada. La otra edición lo arregla.</summary>
   </entry>
 </feed>

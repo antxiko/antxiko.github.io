@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 341 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 342 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T17:10:42+01:00</updated>
+  <updated>2026-12-29T17:18:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/spirits-publicado</id>
+    <title>Spirits, taken apart: the eagle that goes through walls</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Spirits-disassembly/"/>
+    <published>2026-12-29T17:18:55+01:00</published>
+    <updated>2026-12-29T17:18:55+01:00</updated>
+    <summary type="text">Topo Soft's 1987 wizard adventure for the MSX, with its tape rebuilt byte for byte, the whole map of 87 rooms and every lever and trap. One byte on the tape is wrong: when the eagle reaches that point of its route it starts reading the computer's own ROM as if it were directions, and flies through walls and floors. And hidden in the program there is another signature: Abaco Soft, 1986.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/survivor-publicado</id>
     <title>Survivor, taken apart: the monster's whole ship</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T18:39:35+01:00</published>
     <updated>2026-12-27T18:39:35+01:00</updated>
     <summary type="text">Opera Soft's 1989 Sol Negro for the MSX, with both sides of its tape rebuilt byte for byte and both levels drawn whole. And its secrets: the code for phase two is 2414520, and three wrong tries hang the machine; F5, 1, 6, 9 and STOP held together make you untouchable; shoot a dolphin and three harpoons come for you; and the programmers left a shortcut in: type POKE&amp;HFCBC,79 before loading side B, enter the code, and it goes straight to the ending.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/mot-publicado</id>
-    <title>Mot, taken apart: the comic, three cheats and a jump into nowhere</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mot-disassembly/"/>
-    <published>2026-12-27T18:05:27+01:00</published>
-    <updated>2026-12-27T18:05:27+01:00</updated>
-    <summary type="text">Opera Soft's 1989 Mot for the MSX: four programs on two tape sides, rebuilt byte for byte, with the whole opening comic and the maps of the house, the jungle and the space base. And its secrets: M, O, T and the number of the phase stop your energy from running out; each of the thirteen jungle zones asks for a fixed number of each enemy, and here is the list; and in one of the two editions, winning phase one jumps to an address where there is nothing. The other edition fixes it.</summary>
   </entry>
 </feed>
