@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 345 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 346 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T18:10:48+01:00</updated>
+  <updated>2026-12-29T18:29:02+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/madmix-publicado</id>
+    <title>Mad Mix Game, taken apart: stage 11 is signed</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadMixGame-disassembly/"/>
+    <published>2026-12-29T18:29:02+01:00</published>
+    <updated>2026-12-29T18:29:02+01:00</updated>
+    <summary type="text">Topo Soft's 1988 maze game for the MSX, sold in Britain as The Pepsi Challenge, with its tape rebuilt byte for byte. While playing you only see a piece of each maze; whole, stage 11 spells MAD MIX with its arrows and the initials of its authors with its walls. ESC and STOP on the credits give infinite lives, and stage 14 writes to the last byte of memory, which can hang some MSX models. The site has all fifteen mazes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/coliseum-publicado</id>
     <title>Coliseum, taken apart: press ISABEL</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T19:53:15+01:00</published>
     <updated>2026-12-27T19:53:15+01:00</updated>
     <summary type="text">Opera Soft's 1990 Mythos for the MSX, with its tape rebuilt byte for byte and the whole level drawn. And its secrets: the dragon spits stones at three heights, and each one is dodged in a different way; E and V together give you nine lives; the last coin is the one that ends the game; and the authors, who signed as Comix, left their national ID numbers written inside the tape, where nothing reads them. We tell the story, but not the numbers.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/ulises-publicado</id>
-    <title>Ulises, taken apart: twelve statues, a hammer and a cheat on a rope</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ulises-disassembly/"/>
-    <published>2026-12-27T19:32:11+01:00</published>
-    <updated>2026-12-27T19:32:11+01:00</updated>
-    <summary type="text">Opera Soft's 1989 Ulises for the MSX, with its tape rebuilt byte for byte and its four zones drawn whole, with all twelve statues in place. And its secrets: if you press E and V together while hanging from a rope, you stop losing lives; the warriors turn into pigs every sixteen steps, and back again; the third zone is crossed from right to left; and an Italian magazine put the same game out under the name Lilius.</summary>
   </entry>
 </feed>

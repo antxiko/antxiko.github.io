@@ -11764,6 +11764,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="madmix",
+        grupo="topo",
+        titulo="Mad Mix Game",
+        anio=1988,
+        repo="https://github.com/antxiko/MadMixGame-disassembly",
+        web="https://antxiko.github.io/MadMixGame-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The bad-tempered Pac-Man that turns into a hippopotamus. <b>Seen whole, stage 11 has the game's name and its authors' initials written in the maze</b>, and stage 14 can hang the game on some MSX models.",
+            es="El comecocos con mala leche que se convierte en hipop&oacute;tamo. <b>Vista entera, la fase 11 lleva escritos el nombre del juego y las iniciales de sus autores</b>, y la 14 puede colgar el juego en algunos MSX.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(49510, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9989, i)} of code and {cif(39521, i)} of data "
+                          f"&middot; {cif(559, i)} routines &middot; commented "
+                          f"to <b>76.5%</b>"),
+            es=lambda i: (f"{cif(49510, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9989, i)} de c&oacute;digo y {cif(39521, i)} de datos "
+                          f"&middot; {cif(559, i)} rutinas &middot; comentado "
+                          f"al <b>76,5 %</b>"),
+        ),
+        nota=dict(
+            en="The fifteen mazes, whole.",
+            es="Los quince laberintos, enteros.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13571,6 +13603,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="madmix-publicado", clave="madmix",
+         clase="nuevo", fecha="2026-12-29T18:29:02+01:00",
+         enlace="https://antxiko.github.io/MadMixGame-disassembly/",
+         titulo=dict(en="Mad Mix Game, taken apart: stage 11 is signed",
+                     es="Mad Mix Game, desmontado: la fase 11 está firmada"),
+         resumen=dict(
+             en="Topo Soft's 1988 maze game for the MSX, sold in Britain as The Pepsi Challenge, with its tape rebuilt byte for byte. While playing you only see a piece of each maze; whole, stage 11 spells MAD MIX with its arrows and the initials of its authors with its walls. ESC and STOP on the credits give infinite lives, and stage 14 writes to the last byte of memory, which can hang some MSX models. The site has all fifteen mazes.",
+             es="El comecocos de Topo Soft de 1988 para MSX, vendido en Inglaterra como The Pepsi Challenge, con la cinta rehecha byte a byte. Jugando solo se ve un trozo de cada laberinto; entera, la fase 11 dice MAD MIX con las flechas y lleva las iniciales de sus autores en las paredes. ESC y STOP en los créditos dan vidas infinitas, y la fase 14 escribe en el último byte de la memoria, lo que puede colgar algunos MSX. En la web están los quince laberintos.")),
     dict(id="coliseum-publicado", clave="coliseum",
          clase="nuevo", fecha="2026-12-29T18:10:48+01:00",
          enlace="https://antxiko.github.io/Coliseum-disassembly/",
