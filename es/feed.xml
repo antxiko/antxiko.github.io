@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 350 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 351 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T19:27:44+01:00</updated>
+  <updated>2026-12-29T19:51:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/silentshadow-publicado</id>
+    <title>Silent Shadow, desmontado: la bomba del segundo puntúa para el primero</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SilentShadow-disassembly/"/>
+    <published>2026-12-29T19:51:06+01:00</published>
+    <updated>2026-12-29T19:51:06+01:00</updated>
+    <summary type="text">El matamarcianos vertical de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web están las cuatro fases dibujadas enteras, con todas las torretas que hay que romper: si se te escapan 33, se acaba la partida. También los POKE para vidas infinitas, el tebeo del final y dos descuidos: la bomba del segundo jugador le da los puntos al primero, y el juego escribe dos bytes encima de uno de sus propios dibujos.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/score3020-publicado</id>
     <title>Score 3020, desmontado: METAL KID</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T12:33:36+01:00</published>
     <updated>2026-12-29T12:33:36+01:00</updated>
     <summary type="text">Un juego de 1990 de True Soft, publicado por Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. En la memoria que guarda sin querer hay casi trescientas líneas de su propio código fuente, con los comentarios y las etiquetas de sus autores: a la nieve de la tele la llaman PONMIERDA. También esconde dos trucos de teclas: R, O, S y A dan vidas infinitas, e I, R, A y K llevan al final. Y si escribías mal el código de la segunda fase, te dejaba jugar igual, con una bomba que no se podía desactivar.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/polidiaz-publicado</id>
-    <title>Poli Díaz, desmontado: mantén pulsadas D, A, G, O y N</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliDiaz-disassembly/"/>
-    <published>2026-12-29T12:09:29+01:00</published>
-    <updated>2026-12-29T12:09:29+01:00</updated>
-    <summary type="text">El boxeo de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Esconde dos trucos de teclas: Y, H y L en el menú llevan directo al título mundial, y D, A, G, O y N a la vez levantan al caído con toda la energía. El quinto rival te lee el teclado y se cubre cuando pulsas el botón. Y si alguien se saltaba la clave del principio, el juego le dejaba pelear una vez y luego se quedaba parado.</summary>
   </entry>
 </feed>

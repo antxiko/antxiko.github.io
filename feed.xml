@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 350 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 351 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T19:27:44+01:00</updated>
+  <updated>2026-12-29T19:51:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/silentshadow-publicado</id>
+    <title>Silent Shadow, taken apart: player 2's bomb scores for player 1</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SilentShadow-disassembly/"/>
+    <published>2026-12-29T19:51:06+01:00</published>
+    <updated>2026-12-29T19:51:06+01:00</updated>
+    <summary type="text">Topo Soft's 1988 vertical shooter for the MSX, with its tape rebuilt byte for byte. The site has all four stages drawn whole, with every turret you must destroy marked: miss 33 and the game ends. It also has the POKEs for infinite lives, the comic page of the ending, and two slips: player 2's bomb gives its points to player 1, and the game writes two bytes over one of its own drawings.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/score3020-publicado</id>
     <title>Score 3020, taken apart: METAL KID</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T12:33:36+01:00</published>
     <updated>2026-12-29T12:33:36+01:00</updated>
     <summary type="text">A 1990 MSX game by True Soft, published by Opera Soft, with both sides of its tape rebuilt byte for byte. In the memory it saves without meaning to there are nearly three hundred lines of its own source code, with the authors' comments and labels: the TV static between scenes is called PONMIERDA. It also hides two key cheats: R, O, S and A give endless lives, and I, R, A and K take you to the ending. And if you typed the second level's password wrong, it let you play anyway, with a bomb that never could be defused.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/polidiaz-publicado</id>
-    <title>Poli Díaz, taken apart: hold down D, A, G, O and N</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliDiaz-disassembly/"/>
-    <published>2026-12-29T12:09:29+01:00</published>
-    <updated>2026-12-29T12:09:29+01:00</updated>
-    <summary type="text">Opera Soft's 1990 boxing game for the MSX, with its tape rebuilt byte for byte. It hides two key cheats: Y, H and L in the menu take you straight to the world title, and D, A, G, O and N together put a fallen boxer back on his feet with full energy. The fifth rival reads your keyboard and covers up when you press the button. And if somebody skipped the code at the start, the game lets them fight once and then stops dead.</summary>
   </entry>
 </feed>

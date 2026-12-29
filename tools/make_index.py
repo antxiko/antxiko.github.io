@@ -11924,6 +11924,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="silentshadow",
+        grupo="topo",
+        titulo="Silent Shadow",
+        anio=1988,
+        repo="https://github.com/antxiko/SilentShadow-disassembly",
+        web="https://antxiko.github.io/SilentShadow-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A vertical shooter for two planes at once. <b>If you let 33 turrets get away the game is over, however many lives you have left</b>, and the ending is a page of a comic, back cover and subscription card included.",
+            es="Matamarcianos vertical con dos aviones a la vez. <b>Si dejas escapar 33 torretas se acaba la partida, por muchas vidas que te queden</b>, y el final es una p&aacute;gina de tebeo, con su contraportada y su tarjeta de suscripci&oacute;n.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(155984, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(26212, i)} of code and {cif(129772, i)} of data "
+                          f"&middot; {cif(1132, i)} routines &middot; commented "
+                          f"to <b>85.3%</b>"),
+            es=lambda i: (f"{cif(155984, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(26212, i)} de c&oacute;digo y {cif(129772, i)} de datos "
+                          f"&middot; {cif(1132, i)} rutinas &middot; comentado "
+                          f"al <b>85,3 %</b>"),
+        ),
+        nota=dict(
+            en="The four stages, whole.",
+            es="Las cuatro fases, enteras.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13731,6 +13763,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="silentshadow-publicado", clave="silentshadow",
+         clase="nuevo", fecha="2026-12-29T19:51:06+01:00",
+         enlace="https://antxiko.github.io/SilentShadow-disassembly/",
+         titulo=dict(en="Silent Shadow, taken apart: player 2's bomb scores for player 1",
+                     es="Silent Shadow, desmontado: la bomba del segundo puntúa para el primero"),
+         resumen=dict(
+             en="Topo Soft's 1988 vertical shooter for the MSX, with its tape rebuilt byte for byte. The site has all four stages drawn whole, with every turret you must destroy marked: miss 33 and the game ends. It also has the POKEs for infinite lives, the comic page of the ending, and two slips: player 2's bomb gives its points to player 1, and the game writes two bytes over one of its own drawings.",
+             es="El matamarcianos vertical de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web están las cuatro fases dibujadas enteras, con todas las torretas que hay que romper: si se te escapan 33, se acaba la partida. También los POKE para vidas infinitas, el tebeo del final y dos descuidos: la bomba del segundo jugador le da los puntos al primero, y el juego escribe dos bytes encima de uno de sus propios dibujos.")),
     dict(id="score3020-publicado", clave="score3020",
          clase="nuevo", fecha="2026-12-29T19:27:44+01:00",
          enlace="https://antxiko.github.io/Score3020-disassembly/",
