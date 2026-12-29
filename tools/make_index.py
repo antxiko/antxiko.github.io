@@ -11828,6 +11828,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rocknroller",
+        grupo="topo",
+        titulo="Rock'n Roller",
+        anio=1988,
+        repo="https://github.com/antxiko/RocknRoller-disassembly",
+        web="https://antxiko.github.io/RocknRoller-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A car seen from above: ramps, a bridge that breaks as you cross it, narrow gaps taken on two wheels. <b>Ask for HELP with four keys on the credits and you never lose a life.</b>",
+            es="Un coche visto desde arriba: rampas, un puente que se rompe al cruzarlo y pasos estrechos que se toman a dos ruedas. <b>Pide HELP con cuatro teclas en los cr&eacute;ditos y no pierdes vidas.</b>",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(51478, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12595, i)} of code and {cif(38883, i)} of data "
+                          f"&middot; {cif(705, i)} routines &middot; commented "
+                          f"to <b>77.9%</b>"),
+            es=lambda i: (f"{cif(51478, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12595, i)} de c&oacute;digo y {cif(38883, i)} de datos "
+                          f"&middot; {cif(705, i)} rutinas &middot; comentado "
+                          f"al <b>77,9 %</b>"),
+        ),
+        nota=dict(
+            en="The thirty maps, whole.",
+            es="Los treinta mapas, enteros.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13635,6 +13667,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rocknroller-publicado", clave="rocknroller",
+         clase="nuevo", fecha="2026-12-29T18:57:45+01:00",
+         enlace="https://antxiko.github.io/RocknRoller-disassembly/",
+         titulo=dict(en="Rock'n Roller, taken apart: ask for HELP",
+                     es="Rock'n Roller, desmontado: pide HELP"),
+         resumen=dict(
+             en="Topo Soft's 1988 top-view driving game for the MSX, with its tape rebuilt byte for byte. Pressing H, E, L and P together on the credits gives infinite lives. What a question mark gives you depends on how many you have taken, not on which one you choose. A demonstration option and the sign that announced the extra life are still on the tape, but never shown. The site has all thirty maps.",
+             es="El juego de coches visto desde arriba de Topo Soft, de 1988 para MSX, con la cinta rehecha byte a byte. Pulsar H, E, L y P a la vez en los créditos da vidas infinitas. Lo que sale de una interrogación depende de cuántas llevas, no de cuál elijas. La opción de demostración y el cartel que avisaba de la vida extra siguen en la cinta, pero no se ven. En la web están los treinta mapas.")),
     dict(id="butragueno-publicado", clave="butragueno",
          clase="nuevo", fecha="2026-12-29T18:31:30+01:00",
          enlace="https://antxiko.github.io/EmilioButraguenoFutbol-disassembly/",
