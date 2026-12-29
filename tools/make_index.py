@@ -11860,6 +11860,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mundoperdido",
+        grupo="topo",
+        titulo="El Mundo Perdido",
+        anio=1988,
+        repo="https://github.com/antxiko/ElMundoPerdido-disassembly",
+        web="https://antxiko.github.io/ElMundoPerdido-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A cave, a palace and an alien base in 85 rooms. <b>The tape still carries the game's original title, People from Sirius, and never shows it</b>; and the percentage at the end cannot reach 100.",
+            es="Una cueva, un palacio y una base de extraterrestres en 85 salas. <b>La cinta a&uacute;n lleva el t&iacute;tulo original, People from Sirius, y nunca lo ense&ntilde;a</b>; y el porcentaje del final no puede llegar a 100.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(64739, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12849, i)} of code and {cif(51890, i)} of data "
+                          f"&middot; {cif(749, i)} routines &middot; commented "
+                          f"to <b>79.5%</b>"),
+            es=lambda i: (f"{cif(64739, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12849, i)} de c&oacute;digo y {cif(51890, i)} de datos "
+                          f"&middot; {cif(749, i)} rutinas &middot; comentado "
+                          f"al <b>79,5 %</b>"),
+        ),
+        nota=dict(
+            en="All 85 rooms, on a map you can click.",
+            es="Las 85 salas, en un mapa que se puede pulsar.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13667,6 +13699,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mundoperdido-publicado", clave="mundoperdido",
+         clase="nuevo", fecha="2026-12-29T19:09:38+01:00",
+         enlace="https://antxiko.github.io/ElMundoPerdido-disassembly/",
+         titulo=dict(en="El Mundo Perdido, taken apart: the title it hides",
+                     es="El Mundo Perdido, desmontado: el título que esconde"),
+         resumen=dict(
+             en="Topo Soft's 1988 adventure for the MSX, with its tape rebuilt byte for byte. Among the drawings of lamps and vases there is a sign saying People from Sirius, the game's original title, which never appears: a piece of the program is copied right on top of it. Also, the percentage at the end stops at 99, and the random layout of the five objects always comes out the same. The site has a map of all 85 rooms to click on.",
+             es="La aventura de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. Entre los dibujos de lámparas y jarrones hay un rótulo que dice People from Sirius, el título original del juego, que no sale nunca: una parte del programa se copia justo encima. Además, el porcentaje del final se queda en 99, y el reparto al azar de los cinco objetos siempre sale igual. En la web hay un mapa de las 85 salas para pulsar.")),
     dict(id="rocknroller-publicado", clave="rocknroller",
          clase="nuevo", fecha="2026-12-29T18:57:45+01:00",
          enlace="https://antxiko.github.io/RocknRoller-disassembly/",
