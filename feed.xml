@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 349 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 350 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T19:09:38+01:00</updated>
+  <updated>2026-12-29T19:27:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/score3020-publicado</id>
+    <title>Score 3020, taken apart: METAL KID</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Score3020-disassembly/"/>
+    <published>2026-12-29T19:27:44+01:00</published>
+    <updated>2026-12-29T19:27:44+01:00</updated>
+    <summary type="text">Topo Soft's 1988 pinball for the MSX, with its tape rebuilt byte for byte. Holding down M, E, T, A, L, SPACE, K, I and D on the menu gives infinite lives and power, and SHIFT covers the craters. The joystick option cannot be played: the right flipper moves by itself. Every knock is worth 50 points and nothing else scores. The site has the map of the twenty sectors.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/mundoperdido-publicado</id>
     <title>El Mundo Perdido, taken apart: the title it hides</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T12:09:29+01:00</published>
     <updated>2026-12-29T12:09:29+01:00</updated>
     <summary type="text">Opera Soft's 1990 boxing game for the MSX, with its tape rebuilt byte for byte. It hides two key cheats: Y, H and L in the menu take you straight to the world title, and D, A, G, O and N together put a fallen boxer back on his feet with full energy. The fifth rival reads your keyboard and covers up when you press the button. And if somebody skipped the code at the start, the game lets them fight once and then stops dead.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/mundialfutbol-publicado</id>
-    <title>Mundial de Fútbol, taken apart: 24 anthems, and a final nobody could celebrate</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MundialDeFutbol-disassembly/"/>
-    <published>2026-12-29T11:49:39+01:00</published>
-    <updated>2026-12-29T11:49:39+01:00</updated>
-    <summary type="text">Opera Soft's 1990 World Cup for the MSX, with both sides of its tape rebuilt byte for byte. Side A is only the opening ceremony: 24 teams parade with their flags and their national anthems, and here you can listen to them all. Side B is the tournament, and it hides two good bugs. When the final ends, the screen fills with garbage; a single byte fixes it. And in the matches the MSX plays on its own, the second team reads its strength from the wrong place and never scores, unless it is Spain, Sweden or South Korea.</summary>
   </entry>
 </feed>

@@ -11892,6 +11892,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="score3020",
+        grupo="topo",
+        titulo="Score 3020",
+        anio=1988,
+        repo="https://github.com/antxiko/Score3020-disassembly",
+        web="https://antxiko.github.io/Score3020-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A pinball of twenty tables joined together, on the way to a golden ball. <b>Hold down METAL KID on the menu and you lose neither lives nor power.</b>",
+            es="Un pinball de veinte mesas unidas, camino de una bola dorada. <b>Pulsa METAL KID en el men&uacute; y no pierdes ni vidas ni fuerza.</b>",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(43497, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12556, i)} of code and {cif(30941, i)} of data "
+                          f"&middot; {cif(704, i)} routines &middot; commented "
+                          f"to <b>83.4%</b>"),
+            es=lambda i: (f"{cif(43497, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12556, i)} de c&oacute;digo y {cif(30941, i)} de datos "
+                          f"&middot; {cif(704, i)} rutinas &middot; comentado "
+                          f"al <b>83,4 %</b>"),
+        ),
+        nota=dict(
+            en="The whole map, with the shortest way.",
+            es="El mapa entero, con el camino m&aacute;s corto.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13699,6 +13731,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="score3020-publicado", clave="score3020",
+         clase="nuevo", fecha="2026-12-29T19:27:44+01:00",
+         enlace="https://antxiko.github.io/Score3020-disassembly/",
+         titulo=dict(en="Score 3020, taken apart: METAL KID",
+                     es="Score 3020, desmontado: METAL KID"),
+         resumen=dict(
+             en="Topo Soft's 1988 pinball for the MSX, with its tape rebuilt byte for byte. Holding down M, E, T, A, L, SPACE, K, I and D on the menu gives infinite lives and power, and SHIFT covers the craters. The joystick option cannot be played: the right flipper moves by itself. Every knock is worth 50 points and nothing else scores. The site has the map of the twenty sectors.",
+             es="El pinball de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. Pulsar M, E, T, A, L, el espacio, K, I y D a la vez en el menú da vidas y fuerza infinitas, y SHIFT tapa los cráteres. Con joystick no se puede jugar: la palanca derecha se mueve sola. Cada golpe vale 50 puntos, y nada más puntúa. En la web está el mapa de los veinte sectores.")),
     dict(id="mundoperdido-publicado", clave="mundoperdido",
          clase="nuevo", fecha="2026-12-29T19:09:38+01:00",
          enlace="https://antxiko.github.io/ElMundoPerdido-disassembly/",
