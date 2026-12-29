@@ -11732,6 +11732,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="coliseum",
+        grupo="topo",
+        titulo="Coliseum",
+        anio=1988,
+        repo="https://github.com/antxiko/Coliseum-disassembly",
+        web="https://antxiko.github.io/Coliseum-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Ben-Hur's chariot race, in joke Latin. <b>Six keys that spell ISABEL give infinite lives, and the skill rating at the end is worked out wrong</b>: getting further can score you less.",
+            es="La carrera de carros de Ben-Hur, en lat&iacute;n de broma. <b>Seis teclas que forman ISABEL dan vidas infinitas, y la habilidad del final est&aacute; mal calculada</b>: llegar m&aacute;s lejos puede darte menos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(52349, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11395, i)} of code and {cif(40954, i)} of data "
+                          f"&middot; {cif(794, i)} routines &middot; commented "
+                          f"to <b>84.1%</b>"),
+            es=lambda i: (f"{cif(52349, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11395, i)} de c&oacute;digo y {cif(40954, i)} de datos "
+                          f"&middot; {cif(794, i)} rutinas &middot; comentado "
+                          f"al <b>84,1 %</b>"),
+        ),
+        nota=dict(
+            en="One whole lap of each of the four tracks.",
+            es="Una vuelta entera de cada una de las cuatro pistas.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13539,6 +13571,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="coliseum-publicado", clave="coliseum",
+         clase="nuevo", fecha="2026-12-29T18:10:48+01:00",
+         enlace="https://antxiko.github.io/Coliseum-disassembly/",
+         titulo=dict(en="Coliseum, taken apart: press ISABEL",
+                     es="Coliseum, desmontado: pulsa ISABEL"),
+         resumen=dict(
+             en="Topo Soft's 1988 chariot race for the MSX, with its tape rebuilt byte for byte. Holding down six keys that spell ISABEL on the menu gives infinite lives. The skill rating at the end is divided by eight instead of ten, so getting further can score you less, and some rivals become untouchable by spears as soon as they attack. The site has a whole lap of each of the four tracks.",
+             es="La carrera de carros de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En el menú, seis teclas a la vez que forman ISABEL dan vidas infinitas. La habilidad que sale al final se divide entre ocho en vez de entre diez, así que llegar más lejos puede darte menos, y algunos rivales se vuelven intocables para las lanzas en cuanto atacan. En la web hay una vuelta entera de cada una de las cuatro pistas.")),
     dict(id="chicago-publicado", clave="chicago",
          clase="nuevo", fecha="2026-12-29T17:50:34+01:00",
          enlace="https://antxiko.github.io/Chicago30s-disassembly/",
