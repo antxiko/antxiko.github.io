@@ -8001,8 +8001,8 @@ DESENSAMBLADOS = [
                           f"al <b>87,9 %</b>"),
         ),
         nota=dict(
-            en="All 61 rooms on one map, compared with the MSX1 tape.",
-            es="Las 61 salas en un mapa, comparadas con la cinta de MSX1.",
+            en="All 61 rooms on one map, compared with the original tape.",
+            es="Las 61 salas en un mapa, comparadas con las de la cinta original.",
         ),
     ),
     dict(
