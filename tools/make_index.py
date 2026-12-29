@@ -12084,6 +12084,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="metropolis",
+        grupo="topo",
+        titulo="Metropolis",
+        anio=1989,
+        repo="https://github.com/antxiko/Metropolis-disassembly",
+        web="https://antxiko.github.io/Metropolis-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Sword and shield in a ruined city, with five tanks to find. <b>You cannot destroy the tanks: stay with each one long enough and it blows up by itself.</b> And the joystick option never worked in our tests.",
+            es="Espada y escudo en una ciudad en ruinas, con cinco tanques que encontrar. <b>A los tanques no se los puede destruir: hay que aguantar con cada uno hasta que revienta solo.</b> Y la opci&oacute;n de joystick no funciona en nuestras pruebas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(58602, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12596, i)} of code and {cif(46006, i)} of data "
+                          f"&middot; {cif(744, i)} routines &middot; commented "
+                          f"to <b>84.6%</b>"),
+            es=lambda i: (f"{cif(58602, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12596, i)} de c&oacute;digo y {cif(46006, i)} de datos "
+                          f"&middot; {cif(744, i)} rutinas &middot; comentado "
+                          f"al <b>84,6 %</b>"),
+        ),
+        nota=dict(
+            en="The whole city, clickable.",
+            es="La ciudad entera, pulsable.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13891,6 +13923,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="metropolis-publicado", clave="metropolis",
+         clase="nuevo", fecha="2026-12-29T21:22:27+01:00",
+         enlace="https://antxiko.github.io/Metropolis-disassembly/",
+         titulo=dict(en="Metropolis, taken apart: the tanks blow up by themselves",
+                     es="Metropolis, desmontado: los tanques revientan solos"),
+         resumen=dict(
+             en="Topo Soft's 1989 sword-and-shield game for the MSX, with its tape rebuilt byte for byte. Its 91 screens fit together into a single skyline, and the site has it whole and clickable. Nothing hurts the five tanks: each one lasts between half a minute and nearly two, and then goes. There is a key cheat, a joystick option that reads the wrong thing, and a programmer's monitor left on the tape that talked to another computer.",
+             es="El juego de espada y escudo de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. Sus 91 pantallas encajan en un solo perfil de ciudad, y en la web está entero y pulsable. A los cinco tanques no les hace daño nada: cada uno dura entre medio minuto y casi dos, y se va. Hay un truco de teclas, una opción de joystick que lee lo que no es, y un monitor de programación olvidado en la cinta que hablaba con otro ordenador.")),
     dict(id="drazen-publicado", clave="drazen",
          clase="nuevo", fecha="2026-12-29T21:06:05+01:00",
          enlace="https://antxiko.github.io/DrazenPetrovicBasket-disassembly/",
