@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 352 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 353 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T20:04:47+01:00</updated>
+  <updated>2026-12-29T20:22:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tuareg-publicado</id>
+    <title>Tuareg, taken apart: when the informers lie, you are close</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tuareg-disassembly/"/>
+    <published>2026-12-29T20:22:22+01:00</published>
+    <updated>2026-12-29T20:22:22+01:00</updated>
+    <summary type="text">Topo Soft's 1988 street game for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the city, its 108 crossings and the 47 houses where Zoraida may be hidden. The hiding place depends on what the video chip answers while the menu is on, informers tell the truth everywhere except in her own district, and a test routine that prints where she is was left in the tape, switched off by a single byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/titanic-publicado</id>
     <title>Titanic, taken apart: dinner is served</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T13:45:05+01:00</published>
     <updated>2026-12-29T13:45:05+01:00</updated>
     <summary type="text">A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. To finish a map every one of its 60 hostages has to come out, but the last one only has 48, so the original can never be completed. It also failed to show the side B password at the end of side A: three scribbles came out instead of REDWOLF. The ending is on the tape all the same, and there is a hidden way in: holding F, S, E and R together on the second phase's title screen.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/sirwood-publicado</id>
-    <title>Sirwood, taken apart: it has two endings</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Sirwood-disassembly/"/>
-    <published>2026-12-29T13:13:43+01:00</published>
-    <updated>2026-12-29T13:13:43+01:00</updated>
-    <summary type="text">A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. It has two endings: beat the wizard with five of the castle's six items and the hero steps into the light; beat him with any other number and the wizard does. Neither tells you: both end in GAME OVER. The disassembly also explains why the last three items never show on the scoreboard, painted black on black, and why your score is lost between phases: the routine that saves it is on the tape, but nothing ever calls it.</summary>
   </entry>
 </feed>

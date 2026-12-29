@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 352 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 353 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T20:04:47+01:00</updated>
+  <updated>2026-12-29T20:22:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/tuareg-publicado</id>
+    <title>Tuareg, desmontado: cuando los confidentes mienten, estás cerca</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tuareg-disassembly/"/>
+    <published>2026-12-29T20:22:22+01:00</published>
+    <updated>2026-12-29T20:22:22+01:00</updated>
+    <summary type="text">El juego de calles de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la ciudad, con sus 108 cruces y las 47 casas donde puede estar escondida Zoraida. El escondite depende de lo que conteste el chip de vídeo mientras sale el menú, los confidentes dicen la verdad en todas partes menos en el barrio de ella, y en la cinta quedó una rutina de pruebas que escribe dónde está, apagada con un solo byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/titanic-publicado</id>
     <title>Titanic, desmontado: la cena está servida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T13:45:05+01:00</published>
     <updated>2026-12-29T13:45:05+01:00</updated>
     <summary type="text">Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Para acabar un mapa tienen que salir sus 60 rehenes, pero en el último solo hay 48, así que el original no se puede terminar. Tampoco decía bien la clave de la cara B al acabar la A: en vez de REDWOLF salían tres garabatos. El final está en la cinta de todas formas, y hay una entrada escondida: mantener F, S, E y R a la vez en la portada de la segunda fase.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/sirwood-publicado</id>
-    <title>Sirwood, desmontado: tiene dos finales</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Sirwood-disassembly/"/>
-    <published>2026-12-29T13:13:43+01:00</published>
-    <updated>2026-12-29T13:13:43+01:00</updated>
-    <summary type="text">Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Tiene dos finales: si vences al mago con cinco de los seis objetos del castillo, el que sale bajo la luz es el héroe; con cualquier otra cantidad, sale el mago. Nadie te lo dice: los dos acaban en GAME OVER. El desensamblado explica también por qué los tres últimos objetos no se ven en el marcador, pintados de negro sobre negro, y por qué los puntos se pierden entre fases: la rutina que los guarda está en la cinta, pero nadie la llama.</summary>
   </entry>
 </feed>

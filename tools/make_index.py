@@ -11988,6 +11988,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tuareg",
+        grupo="topo",
+        titulo="Tuareg",
+        anio=1988,
+        repo="https://github.com/antxiko/Tuareg-disassembly",
+        web="https://antxiko.github.io/Tuareg-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Three days to find Zoraida, hidden in one of 47 houses. <b>Informers sell you the way, but in her own district they lie</b>, and at the very crossing where she is they take your money and say nothing.",
+            es="Tres d&iacute;as para encontrar a Zoraida, escondida en una de 47 casas. <b>Los confidentes te venden el camino, pero en el barrio de ella mienten</b>, y en el cruce exacto donde est&aacute; cobran y se callan.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(55317, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12504, i)} of code and {cif(42813, i)} of data "
+                          f"&middot; {cif(777, i)} routines &middot; commented "
+                          f"to <b>82.9%</b>"),
+            es=lambda i: (f"{cif(55317, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12504, i)} de c&oacute;digo y {cif(42813, i)} de datos "
+                          f"&middot; {cif(777, i)} rutinas &middot; comentado "
+                          f"al <b>82,9 %</b>"),
+        ),
+        nota=dict(
+            en="The plan of the city, clickable.",
+            es="El plano de la ciudad, pulsable.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13795,6 +13827,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tuareg-publicado", clave="tuareg",
+         clase="nuevo", fecha="2026-12-29T20:22:22+01:00",
+         enlace="https://antxiko.github.io/Tuareg-disassembly/",
+         titulo=dict(en="Tuareg, taken apart: when the informers lie, you are close",
+                     es="Tuareg, desmontado: cuando los confidentes mienten, estás cerca"),
+         resumen=dict(
+             en="Topo Soft's 1988 street game for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the city, its 108 crossings and the 47 houses where Zoraida may be hidden. The hiding place depends on what the video chip answers while the menu is on, informers tell the truth everywhere except in her own district, and a test routine that prints where she is was left in the tape, switched off by a single byte.",
+             es="El juego de calles de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la ciudad, con sus 108 cruces y las 47 casas donde puede estar escondida Zoraida. El escondite depende de lo que conteste el chip de vídeo mientras sale el menú, los confidentes dicen la verdad en todas partes menos en el barrio de ella, y en la cinta quedó una rutina de pruebas que escribe dónde está, apagada con un solo byte.")),
     dict(id="titanic-publicado", clave="titanic",
          clase="nuevo", fecha="2026-12-29T20:04:47+01:00",
          enlace="https://antxiko.github.io/Titanic-disassembly/",
