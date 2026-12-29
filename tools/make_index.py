@@ -7750,6 +7750,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mundialfutbol",
+        grupo="opera",
+        titulo="Mundial de F&uacute;tbol",
+        anio=1990,
+        repo="https://github.com/antxiko/MundialDeFutbol-disassembly",
+        web="https://antxiko.github.io/MundialDeFutbol-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole of Italia 90 with its opening ceremony and <b>the 24 national anthems, to listen to</b>. Plus <b>the bug that wrecked the screen when you won the final, and why Romania never score</b>.",
+            es="Italia 90 entero, con su ceremonia de apertura y <b>los himnos de las 24 selecciones, para escuchar</b>. Y <b>el fallo que estropeaba la pantalla al ganar la final, y por qu&eacute; Ruman&iacute;a no marca nunca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(95746, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(27672, i)} of code and {cif(68074, i)} of data "
+                          f"&middot; {cif(1584, i)} routines &middot; commented "
+                          f"to <b>89.0%</b>"),
+            es=lambda i: (f"{cif(95746, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(27672, i)} de c&oacute;digo y {cif(68074, i)} de datos "
+                          f"&middot; {cif(1584, i)} rutinas &middot; comentado "
+                          f"al <b>89,0 %</b>"),
+        ),
+        nota=dict(
+            en="Both sides rebuilt byte for byte, and the pitch, checked against the game's own drawing.",
+            es="Las dos caras, rehechas byte a byte, y el campo, contrastado con el que pinta el juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13058,6 +13090,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mundialfutbol-publicado", clave="mundialfutbol",
+         clase="nuevo", fecha="2026-12-29T11:49:39+01:00",
+         enlace="https://antxiko.github.io/MundialDeFutbol-disassembly/",
+         titulo=dict(en="Mundial de Fútbol, taken apart: 24 anthems, and a final nobody could celebrate",
+                     es="Mundial de Fútbol, desmontado: 24 himnos, y una final que no se podía celebrar"),
+         resumen=dict(
+             en="Opera Soft's 1990 World Cup for the MSX, with both sides of its tape rebuilt byte for byte. Side A is only the opening ceremony: 24 teams parade with their flags and their national anthems, and here you can listen to them all. Side B is the tournament, and it hides two good bugs. When the final ends, the screen fills with garbage; a single byte fixes it. And in the matches the MSX plays on its own, the second team reads its strength from the wrong place and never scores, unless it is Spain, Sweden or South Korea.",
+             es="El Mundial de Opera Soft de 1990 para MSX, con las dos caras de la cinta rehechas byte a byte. La cara A es solo la ceremonia de apertura: desfilan 24 selecciones con su bandera y su himno, y aquí se pueden escuchar todos. La cara B es el torneo, y esconde dos fallos de los buenos. Al acabar la final la pantalla se llena de basura; se arregla con un solo byte. Y en los partidos que el MSX juega solo, el segundo equipo lee su fuerza de donde no es y no marca nunca, salvo si es España, Suecia o Corea.")),
     dict(id="goldenbasket-publicado", clave="goldenbasket",
          clase="nuevo", fecha="2026-12-29T11:10:11+01:00",
          enlace="https://antxiko.github.io/GoldenBasket-disassembly/",

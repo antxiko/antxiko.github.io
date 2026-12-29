@@ -266,7 +266,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(namcot, {"bosconian", "barunba", "pacman", "digdug", "galaga", "galaxian", "kingballoon", "mappy", "rallyx", "tankbattalion", "warpwarp", "minigolf", "towerofdruaga", "dragonbuster", "returnofishtar", "xevious", "pacmania", "familystadium", "homeruncontest", "xvm", "diskng1", "shm", "diskng2", "f1douchuuki"})
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
         opera = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "opera"}
-        self.assertEqual(opera, {"goldenbasket", "angelnieto", "mythos", "ulises", "trigger", "solo", "solnegro", "mot", "livingstone2", "guillermotell", "gonzzalezz", "corsarios", "lastmission", "goody", "abadia", "livingstone", "cosanostra", "mutanzone"})
+        self.assertEqual(opera, {"mundialfutbol", "goldenbasket", "angelnieto", "mythos", "ulises", "trigger", "solo", "solnegro", "mot", "livingstone2", "guillermotell", "gonzzalezz", "corsarios", "lastmission", "goody", "abadia", "livingstone", "cosanostra", "mutanzone"})
         self.assertEqual(bit2, {"quinpl", "nyancle"})
         zigurat = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "zigurat"}
         self.assertEqual(zigurat, {"nuclearbowls"})
