@@ -7910,6 +7910,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="jaialai",
+        grupo="opera",
+        titulo="Jai Alai",
+        anio=1990,
+        repo="https://github.com/antxiko/JaiAlai-disassembly",
+        web="https://antxiko.github.io/JaiAlai-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Jai alai in pairs, seen from above. <b>Pressing one key seven times makes you champion, the ninth championship match never starts</b>, and the code card is rebuilt whole.",
+            es="Cesta punta por parejas, vista desde arriba. <b>Una tecla, pulsada siete veces, te hace campe&oacute;n, y el noveno partido de campeonato no empieza nunca</b>. Con la tarjeta de claves entera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(54017, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16310, i)} of code and {cif(37707, i)} of data "
+                          f"&middot; {cif(1021, i)} routines &middot; commented "
+                          f"to <b>92.6%</b>"),
+            es=lambda i: (f"{cif(54017, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16310, i)} de c&oacute;digo y {cif(37707, i)} de datos "
+                          f"&middot; {cif(1021, i)} rutinas &middot; comentado "
+                          f"al <b>92,6 %</b>"),
+        ),
+        nota=dict(
+            en="The 468 codes match the ones the game itself works out.",
+            es="Las 468 claves coinciden con las que calcula el propio juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13218,6 +13250,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="jaialai-publicado", clave="jaialai",
+         clase="nuevo", fecha="2026-12-29T14:08:08+01:00",
+         enlace="https://antxiko.github.io/JaiAlai-disassembly/",
+         titulo=dict(en="Jai Alai, taken apart: champion with a single key",
+                     es="Jai Alai, desmontado: campeón con una sola tecla"),
+         resumen=dict(
+             en="Opera Soft's 1990 jai alai game for the MSX, with its tape rebuilt byte for byte. Quit a championship match with BS and the game says you won it: seven times and you are champion. But the ninth championship match since loading never starts, because it runs out of referees. And the clothes you choose for player 1 are worn by player 2.",
+             es="La cesta punta de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Si abandonas un partido de campeonato con BS, el juego dice que lo has ganado: siete veces y eres campeón. Pero el noveno partido de campeonato desde que cargas no empieza, porque se le acaban los árbitros. Y la ropa que eliges para el jugador 1 se la pone el 2.")),
     dict(id="soviet-publicado", clave="soviet",
          clase="nuevo", fecha="2026-12-29T13:45:05+01:00",
          enlace="https://antxiko.github.io/Soviet-disassembly/",
