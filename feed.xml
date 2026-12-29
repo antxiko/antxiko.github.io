@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 335 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 336 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T14:08:08+01:00</updated>
+  <updated>2026-12-29T14:15:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/poogaboo-publicado</id>
+    <title>Poogaboo, taken apart: nine colours nobody saw</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Poogaboo-disassembly/"/>
+    <published>2026-12-29T14:15:06+01:00</published>
+    <updated>2026-12-29T14:15:06+01:00</updated>
+    <summary type="text">The second part of La Pulga, by Opera Soft in 1991 for the MSX, with its tape rebuilt byte for byte. Its nine caves each have a colour stored on the tape: green, light blue, red, grey... But just before you start, the game clears the screen in yellow, so all nine look the same. There is no ending either: after hole 9 comes hole 10, which is the first one again. The site has the nine maps in full and the whole code card, worked out from the game's own formula.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/jaialai-publicado</id>
     <title>Jai Alai, taken apart: champion with a single key</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T15:41:48+01:00</published>
     <updated>2026-12-27T15:41:48+01:00</updated>
     <summary type="text">Opera Soft's 1987 The Last Mission for the MSX, with its tape rebuilt byte for byte. Here is the whole climb on one map: 69 rooms underground and 22 on the surface, all fitting together. And its secrets: hold O, P, E, R and A while playing and dying does nothing; the laser does not notice anything when it meets a solid line, so from the ground you cannot hit your own carrier; keep firing with the laser red-hot and all ten lives go one after another; and one of the tape copies going around is misread and spoils a room on the surface.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/goody-publicado</id>
-    <title>Goody, taken apart: twelve digits, and the manual says thirteen</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Goody-disassembly/"/>
-    <published>2026-12-27T15:17:51+01:00</published>
-    <updated>2026-12-27T15:17:51+01:00</updated>
-    <summary type="text">Opera Soft's 1987 Goody for the MSX, with its tape rebuilt byte for byte and the listings commented to 100.0%. Here is the whole robbery on one map: 82 rooms, where the safe's digits, the bags of money and the beers are, and which tool opens each door of the bank. And its secrets: hold G, O, D and Y on the title and you never run out of lives; the game draws thirteen digits, as the manual says, but there are only twelve to pick up and the safe only looks at twelve; and among the leftovers in memory there is a piece of an earlier version and a program for recording the game onto tape.</summary>
   </entry>
 </feed>

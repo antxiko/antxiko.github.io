@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 335 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 336 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T14:08:08+01:00</updated>
+  <updated>2026-12-29T14:15:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/poogaboo-publicado</id>
+    <title>Poogaboo, desmontado: nueve colores que nadie vio</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Poogaboo-disassembly/"/>
+    <published>2026-12-29T14:15:06+01:00</published>
+    <updated>2026-12-29T14:15:06+01:00</updated>
+    <summary type="text">La segunda parte de La Pulga, de Opera Soft en 1991 para MSX, con la cinta rehecha byte a byte. Cada una de sus nueve cuevas tiene un color guardado en la cinta: verde, azul claro, rojo, gris... Pero justo antes de empezar el juego borra la pantalla en amarillo, y las nueve salen iguales. Tampoco hay final: después del hoyo 9 viene el 10, que es otra vez el primero. En la web están los nueve mapas enteros y la tarjeta de claves completa, sacada de la fórmula que lleva el juego.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/jaialai-publicado</id>
     <title>Jai Alai, desmontado: campeón con una sola tecla</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T15:41:48+01:00</published>
     <updated>2026-12-27T15:41:48+01:00</updated>
     <summary type="text">El The Last Mission de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte. Está la subida entera en un mapa: 69 salas bajo tierra y 22 en la superficie, y todas encajan. Y sus secretos: con O, P, E, R y A apretadas mientras juegas, morir no hace nada; el láser no se entera cuando topa con una línea maciza, y por eso desde el suelo no puedes darle a tu propia base; si sigues disparando con el láser al rojo, se van las diez vidas una detrás de otra; y una de las copias de la cinta que circulan está mal leída y estropea una sala de la superficie.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/goody-publicado</id>
-    <title>Goody, desmontado: doce cifras, y el manual dice trece</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Goody-disassembly/"/>
-    <published>2026-12-27T15:17:51+01:00</published>
-    <updated>2026-12-27T15:17:51+01:00</updated>
-    <summary type="text">El Goody de Opera Soft de 1987 para MSX, con la cinta rehecha byte a byte y los listados comentados al 100,0 %. Está el golpe entero en un mapa: 82 salas, dónde están las cifras de la caja, las bolsas de dinero y las jarras, y qué herramienta abre cada puerta del banco. Y sus secretos: con G, O, D e Y apretadas en el título no se acaban las vidas; el juego sortea trece cifras, como dice el manual, pero solo hay doce que recoger y la caja solo mira doce; y entre los restos de la memoria hay un trozo de una versión anterior y un programa para grabar el juego en cinta.</summary>
   </entry>
 </feed>

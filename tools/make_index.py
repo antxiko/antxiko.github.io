@@ -7942,6 +7942,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="poogaboo",
+        grupo="opera",
+        titulo="Poogaboo",
+        anio=1991,
+        repo="https://github.com/antxiko/Poogaboo-disassembly",
+        web="https://antxiko.github.io/Poogaboo-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The flea's second outing: nine caves to climb out of. <b>Each one has its own colour on the tape, but all of them come out yellow</b>. Plus the nine maps in full and the whole code card.",
+            es="La segunda parte de La Pulga: nueve cuevas de las que salir saltando. <b>Cada una tiene su color en la cinta, pero todas salen amarillas</b>. Con los nueve mapas enteros y la tarjeta de claves.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(54017, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11544, i)} of code and {cif(42473, i)} of data "
+                          f"&middot; {cif(742, i)} routines &middot; commented "
+                          f"to <b>85.6%</b>"),
+            es=lambda i: (f"{cif(54017, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11544, i)} de c&oacute;digo y {cif(42473, i)} de datos "
+                          f"&middot; {cif(742, i)} rutinas &middot; comentado "
+                          f"al <b>85,6 %</b>"),
+        ),
+        nota=dict(
+            en="The program that recorded the tape is still inside the game.",
+            es="El programa que grab&oacute; la cinta sigue dentro del juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13250,6 +13282,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="poogaboo-publicado", clave="poogaboo",
+         clase="nuevo", fecha="2026-12-29T14:15:06+01:00",
+         enlace="https://antxiko.github.io/Poogaboo-disassembly/",
+         titulo=dict(en="Poogaboo, taken apart: nine colours nobody saw",
+                     es="Poogaboo, desmontado: nueve colores que nadie vio"),
+         resumen=dict(
+             en="The second part of La Pulga, by Opera Soft in 1991 for the MSX, with its tape rebuilt byte for byte. Its nine caves each have a colour stored on the tape: green, light blue, red, grey... But just before you start, the game clears the screen in yellow, so all nine look the same. There is no ending either: after hole 9 comes hole 10, which is the first one again. The site has the nine maps in full and the whole code card, worked out from the game's own formula.",
+             es="La segunda parte de La Pulga, de Opera Soft en 1991 para MSX, con la cinta rehecha byte a byte. Cada una de sus nueve cuevas tiene un color guardado en la cinta: verde, azul claro, rojo, gris... Pero justo antes de empezar el juego borra la pantalla en amarillo, y las nueve salen iguales. Tampoco hay final: después del hoyo 9 viene el 10, que es otra vez el primero. En la web están los nueve mapas enteros y la tarjeta de claves completa, sacada de la fórmula que lleva el juego.")),
     dict(id="jaialai-publicado", clave="jaialai",
          clase="nuevo", fecha="2026-12-29T14:08:08+01:00",
          enlace="https://antxiko.github.io/JaiAlai-disassembly/",
