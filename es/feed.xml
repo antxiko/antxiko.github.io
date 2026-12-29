@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 328 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 329 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T10:44:00+01:00</updated>
+  <updated>2026-12-29T11:10:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/goldenbasket-publicado</id>
+    <title>Golden Basket, desmontado: la tarjeta de claves entera, y cómo no fallar nunca</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GoldenBasket-disassembly/"/>
+    <published>2026-12-29T11:10:11+01:00</published>
+    <updated>2026-12-29T11:10:11+01:00</updated>
+    <summary type="text">El baloncesto de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Antes de jugar pide cuatro letras griegas, que había que buscar por fila y columna en una tarjeta. El juego las calcula con una fórmula, así que aquí está la tarjeta entera. Un tiro de dos entra siempre si sueltas en lo más alto del salto, y nunca si no. De cara, el balón se roba siempre; por la espalda puede ser personal. Y la pista lleva en la cinta unos colores que el MSX prepara en cada imagen y no enseña jamás.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/angelnieto-publicado</id>
     <title>Ángel Nieto Pole 500, desmontado: si ganas, el segundo ya está decidido</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T18:58:58+01:00</published>
     <updated>2026-12-26T18:58:58+01:00</updated>
     <summary type="text">Chichén Itzá, de Aventuras AD, de 1992 para MSX: el final de la trilogía que empezó en Cozumel, con las dos caras de la cinta rehechas byte a byte. La web trae el mapa de cada parte: pulsas una de sus 104 localidades y sale su pantalla, su texto y sus salidas, que también se pulsan. Está además la solución entera, y qué quiere cada una de las ocho apariciones. La pantalla de carga esconde una firma que no se podía ver: by The Laughin' Kipper for AD. Y si escribes WOHO, el juego te contesta en inglés. Con esta ya están las siete aventuras de Aventuras AD.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/avespacial-publicado</id>
-    <title>La Aventura Espacial, desmontada: el sonido que nadie oyó bien</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraEspacial-disassembly/"/>
-    <published>2026-12-26T18:43:43+01:00</published>
-    <updated>2026-12-26T18:43:43+01:00</updated>
-    <summary type="text">La Aventura Espacial de Aventuras AD de 1990 para MSX, publicada por Dinamic, con las dos caras de la cinta rehechas byte a byte. Es una aventura de texto que se juega con menús: se viaja en una nave por cuatro planetas, y luego se dirige a cuatro compañeros dentro de otra. La web trae el mapa de cada parte: pulsas una localidad y sale su pantalla, su texto y sus salidas, que también se pulsan. Está la solución entera. Y el sonido: uno de cada dos bytes de sus datos sobra, así que nunca sonó como debía. Se puede oír como viene en la cinta y como tendría que haber sido.</summary>
   </entry>
 </feed>

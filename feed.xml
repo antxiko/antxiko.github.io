@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 328 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 329 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T10:44:00+01:00</updated>
+  <updated>2026-12-29T11:10:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/goldenbasket-publicado</id>
+    <title>Golden Basket, taken apart: the whole code card, and how to never miss</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GoldenBasket-disassembly/"/>
+    <published>2026-12-29T11:10:11+01:00</published>
+    <updated>2026-12-29T11:10:11+01:00</updated>
+    <summary type="text">Opera Soft's 1990 basketball game for the MSX, with its tape rebuilt byte for byte. Before you can play it asks for four Greek letters, looked up by row and column on a card. The game works them out with a formula, so here is the whole card. A two-point shot goes in every time if you let go at the top of the jump, and never otherwise. You always steal the ball face to face; from behind it can be a foul. And the court carries colours on the tape that the MSX prepares in every picture and never shows.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/angelnieto-publicado</id>
     <title>Ángel Nieto Pole 500, taken apart: if you win, second place is already decided</title>
@@ -159,13 +167,5 @@
     <published>2026-12-26T18:58:58+01:00</published>
     <updated>2026-12-26T18:58:58+01:00</updated>
     <summary type="text">Aventuras AD's 1992 Chichén Itzá for the MSX, the end of the trilogy that began in Cozumel, with both sides of its tape rebuilt byte for byte. The site has a map of each part: click on one of its 104 places and you get its screen, its text and its ways out, which you can click too. There is also the whole solution, and what each of the eight apparitions wants. The loading screen hides a signature nobody could see: by The Laughin' Kipper for AD. And if you type WOHO, the game answers in English. With this one, all seven Aventuras AD adventures are up.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/avespacial-publicado</id>
-    <title>La Aventura Espacial, taken apart: the sound nobody heard right</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAventuraEspacial-disassembly/"/>
-    <published>2026-12-26T18:43:43+01:00</published>
-    <updated>2026-12-26T18:43:43+01:00</updated>
-    <summary type="text">Aventuras AD's 1990 La Aventura Espacial for the MSX, published by Dinamic, with both sides of its tape rebuilt byte for byte. It is a text adventure played with menus: you fly a ship to four planets and then lead four companions inside an enemy one. The site has a map of each part: click on a place and you get its screen, its text and its ways out, which you can click too. The whole solution is there. And the sound: every other byte of its data is rubbish, so it never played as intended. You can listen to it as it is on the tape and as it should have been.</summary>
   </entry>
 </feed>

@@ -7718,6 +7718,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="goldenbasket",
+        grupo="opera",
+        titulo="Golden Basket",
+        anio=1990,
+        repo="https://github.com/antxiko/GoldenBasket-disassembly",
+        web="https://antxiko.github.io/GoldenBasket-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The whole card of Greek-letter codes, rebuilt from the formula inside the game. Plus <b>the exact moment that makes every shot go in, when a steal is a foul, and a court in colours nobody ever saw</b>.",
+            es="La tarjeta entera de claves en letras griegas, rehecha con la f&oacute;rmula que lleva el juego. Y <b>el momento exacto en que entra cualquier tiro, cu&aacute;ndo robar es personal y una pista en colores que no vio nadie</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17907, i)} of code and {cif(27918, i)} of data "
+                          f"&middot; {cif(978, i)} routines &middot; commented "
+                          f"to <b>93.3%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17907, i)} de c&oacute;digo y {cif(27918, i)} de datos "
+                          f"&middot; {cif(978, i)} rutinas &middot; comentado "
+                          f"al <b>93,3 %</b>"),
+        ),
+        nota=dict(
+            en="All 234 codes match the ones the game works out, and the court, point for point.",
+            es="Las 234 claves coinciden con las que calcula el juego, y la pista, punto a punto.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13026,6 +13058,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="goldenbasket-publicado", clave="goldenbasket",
+         clase="nuevo", fecha="2026-12-29T11:10:11+01:00",
+         enlace="https://antxiko.github.io/GoldenBasket-disassembly/",
+         titulo=dict(en="Golden Basket, taken apart: the whole code card, and how to never miss",
+                     es="Golden Basket, desmontado: la tarjeta de claves entera, y cómo no fallar nunca"),
+         resumen=dict(
+             en="Opera Soft's 1990 basketball game for the MSX, with its tape rebuilt byte for byte. Before you can play it asks for four Greek letters, looked up by row and column on a card. The game works them out with a formula, so here is the whole card. A two-point shot goes in every time if you let go at the top of the jump, and never otherwise. You always steal the ball face to face; from behind it can be a foul. And the court carries colours on the tape that the MSX prepares in every picture and never shows.",
+             es="El baloncesto de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Antes de jugar pide cuatro letras griegas, que había que buscar por fila y columna en una tarjeta. El juego las calcula con una fórmula, así que aquí está la tarjeta entera. Un tiro de dos entra siempre si sueltas en lo más alto del salto, y nunca si no. De cara, el balón se roba siempre; por la espalda puede ser personal. Y la pista lleva en la cinta unos colores que el MSX prepara en cada imagen y no enseña jamás.")),
     dict(id="angelnieto-publicado", clave="angelnieto",
          clase="nuevo", fecha="2026-12-29T10:44:00+01:00",
          enlace="https://antxiko.github.io/AngelNietoPole500-disassembly/",
