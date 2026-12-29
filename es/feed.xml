@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 356 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 357 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T21:22:27+01:00</updated>
+  <updated>2026-12-29T21:44:59+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/viaje-publicado</id>
+    <title>Viaje al Centro de la Tierra, desmontado: una cueva de 237 salas y claves con nombre de grupo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ViajeAlCentroDeLaTierra-disassembly/"/>
+    <published>2026-12-29T21:44:59+01:00</published>
+    <updated>2026-12-29T21:44:59+01:00</updated>
+    <summary type="text">El juego de Topo Soft de 1989 sobre la novela de Julio Verne para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la cueva entera, los tres caminos de la selva con todos sus tiranosaurios y los treinta movimientos que arreglan el mapa roto, que sale siempre roto igual. Las siete claves de la última fase son grupos de música, de los Smiths a Lou Reed, y hay una octava, POFAVO, que es un truco.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/metropolis-publicado</id>
     <title>Metropolis, desmontado: los tanques revientan solos</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T14:51:47+01:00</published>
     <updated>2026-12-29T14:51:47+01:00</updated>
     <summary type="text">La versión de MSX2 de Goody, de Opera Soft en 1988, con el disquete rehecho byte a byte. Aprieta RETURN y abajo a la vez y el ladrón cruza las paredes, no puede morir y tiene 800 para gastar: una trampa que no está en la cinta de 1987. Al final del disquete hay 256 bytes que nadie ejecuta: el programa con el que Opera grababa los discos. Lo hemos ejecutado con un disquete vacío, y el que sale es idéntico. En la web están el mapa entero con 256 colores, las trece cifras de la caja y todo lo que cambia entre las dos versiones.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/livingstonemsx2-publicado</id>
-    <title>Livingstone Supongo para MSX2, desmontado</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LivingstoneSupongoMSX2-disassembly/"/>
-    <published>2026-12-29T14:36:17+01:00</published>
-    <updated>2026-12-29T14:36:17+01:00</updated>
-    <summary type="text">La versión en disco del juego de Opera Soft para MSX2, rehecha byte a byte. Es el mismo viaje que el de la cinta, vuelto a dibujar en 256 colores: las mismas 62 salas, unidas igual. En la web está explicado un truco escondido, con todos los pasos: tres líneas de BASIC antes de arrancar el disco dan vidas sin fin y dejan paradas a 17 clases de enemigos. En el disco hay además tres letreros en inglés que no salen nunca, y un fallo de la cinta, el del ídolo que te mandaba a otra sala, aquí está arreglado.</summary>
   </entry>
 </feed>

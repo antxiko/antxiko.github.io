@@ -12116,6 +12116,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="viaje",
+        grupo="topo",
+        titulo="Viaje al Centro de la Tierra",
+        anio=1989,
+        repo="https://github.com/antxiko/ViajeAlCentroDeLaTierra-disassembly",
+        web="https://antxiko.github.io/ViajeAlCentroDeLaTierra-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A torn map, a cave of 237 rooms and a jungle with tyrannosaurs. <b>The torn map is always shuffled the same way, so it has a solution</b>, and each password for the last stage is a band the programmers listened to.",
+            es="Un mapa roto, una cueva de 237 salas y una selva con tiranosaurios. <b>El mapa sale siempre roto igual, as&iacute; que tiene soluci&oacute;n</b>, y cada clave de la &uacute;ltima fase es un grupo de m&uacute;sica.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(138569, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22808, i)} of code and {cif(115761, i)} of data "
+                          f"&middot; {cif(1333, i)} routines &middot; commented "
+                          f"to <b>83.2%</b>"),
+            es=lambda i: (f"{cif(138569, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22808, i)} de c&oacute;digo y {cif(115761, i)} de datos "
+                          f"&middot; {cif(1333, i)} rutinas &middot; comentado "
+                          f"al <b>83,2 %</b>"),
+        ),
+        nota=dict(
+            en="The whole cave, clickable.",
+            es="La cueva entera, pulsable.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13923,6 +13955,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="viaje-publicado", clave="viaje",
+         clase="nuevo", fecha="2026-12-29T21:44:59+01:00",
+         enlace="https://antxiko.github.io/ViajeAlCentroDeLaTierra-disassembly/",
+         titulo=dict(en="Viaje al Centro de la Tierra, taken apart: a cave of 237 rooms and passwords named after bands",
+                     es="Viaje al Centro de la Tierra, desmontado: una cueva de 237 salas y claves con nombre de grupo"),
+         resumen=dict(
+             en="Topo Soft's 1989 game after Jules Verne for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the whole cave, the three jungle paths with every tyrannosaur, and the thirty moves that solve the torn map, which comes out shuffled the same way every time. The seven passwords for the last stage are bands, from The Smiths to Lou Reed, and an eighth one, POFAVO, is a cheat.",
+             es="El juego de Topo Soft de 1989 sobre la novela de Julio Verne para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la cueva entera, los tres caminos de la selva con todos sus tiranosaurios y los treinta movimientos que arreglan el mapa roto, que sale siempre roto igual. Las siete claves de la última fase son grupos de música, de los Smiths a Lou Reed, y hay una octava, POFAVO, que es un truco.")),
     dict(id="metropolis-publicado", clave="metropolis",
          clase="nuevo", fecha="2026-12-29T21:22:27+01:00",
          enlace="https://antxiko.github.io/Metropolis-disassembly/",
