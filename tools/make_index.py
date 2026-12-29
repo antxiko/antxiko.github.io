@@ -12052,6 +12052,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="drazen",
+        grupo="topo",
+        titulo="Drazen Petrovic Basket",
+        anio=1989,
+        repo="https://github.com/antxiko/DrazenPetrovicBasket-disassembly",
+        web="https://antxiko.github.io/DrazenPetrovicBasket-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Basketball seen from the ceiling. <b>The ball only flies in eight directions, and every player has a quota of baskets</b>: once it is used up, he misses from anywhere. And the match has been silent since 1989 because of one byte.",
+            es="Baloncesto visto desde el techo. <b>El bal&oacute;n solo vuela en ocho direcciones y cada jugador tiene un cupo de canastas</b>: cuando lo gasta, falla desde donde sea. Y el partido lleva mudo desde 1989 por un byte.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(64081, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(20572, i)} of code and {cif(43509, i)} of data "
+                          f"&middot; {cif(1186, i)} routines &middot; commented "
+                          f"to <b>82.5%</b>"),
+            es=lambda i: (f"{cif(64081, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(20572, i)} de c&oacute;digo y {cif(43509, i)} de datos "
+                          f"&middot; {cif(1186, i)} rutinas &middot; comentado "
+                          f"al <b>82,5 %</b>"),
+        ),
+        nota=dict(
+            en="A map of where the ball goes in from.",
+            es="Un mapa de los sitios desde donde entra.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -13859,6 +13891,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="drazen-publicado", clave="drazen",
+         clase="nuevo", fecha="2026-12-29T21:06:05+01:00",
+         enlace="https://antxiko.github.io/DrazenPetrovicBasket-disassembly/",
+         titulo=dict(en="Drazen Petrovic Basket, taken apart: a quota of baskets, and a match silenced by one byte",
+                     es="Drazen Petrovic Basket, desmontado: un cupo de canastas y un partido mudo por un byte"),
+         resumen=dict(
+             en="Topo Soft's 1989 basketball game for the MSX, with its tape rebuilt byte for byte. The site has a map of the spots the ball goes in from for each of the five positions: it only flies in eight directions, and each player can score only his first few shots out of every ten. The match makes no sound because a single byte switches the player off; the site has what it would sound like, and the court in the colours the game copies to memory and never shows.",
+             es="El baloncesto de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. En la web hay un mapa de los sitios desde donde entra el balón para cada uno de los cinco puestos: solo vuela en ocho direcciones, y cada jugador solo puede meter los primeros tiros de cada diez. El partido no suena porque un solo byte apaga el reproductor; en la web está cómo sonaría, y también la cancha con los colores que el juego copia a la memoria y no enseña nunca.")),
     dict(id="wellsfargo-publicado", clave="wellsfargo",
          clase="nuevo", fecha="2026-12-29T20:43:41+01:00",
          enlace="https://antxiko.github.io/WellsFargo-disassembly/",

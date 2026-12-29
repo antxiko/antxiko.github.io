@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 354 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 355 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T20:43:41+01:00</updated>
+  <updated>2026-12-29T21:06:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/drazen-publicado</id>
+    <title>Drazen Petrovic Basket, desmontado: un cupo de canastas y un partido mudo por un byte</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DrazenPetrovicBasket-disassembly/"/>
+    <published>2026-12-29T21:06:05+01:00</published>
+    <updated>2026-12-29T21:06:05+01:00</updated>
+    <summary type="text">El baloncesto de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. En la web hay un mapa de los sitios desde donde entra el balón para cada uno de los cinco puestos: solo vuela en ocho direcciones, y cada jugador solo puede meter los primeros tiros de cada diez. El partido no suena porque un solo byte apaga el reproductor; en la web está cómo sonaría, y también la cancha con los colores que el juego copia a la memoria y no enseña nunca.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/wellsfargo-publicado</id>
     <title>Wells &amp; Fargo, desmontado: pulsa W, E, S y T</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T14:15:06+01:00</published>
     <updated>2026-12-29T14:15:06+01:00</updated>
     <summary type="text">La segunda parte de La Pulga, de Opera Soft en 1991 para MSX, con la cinta rehecha byte a byte. Cada una de sus nueve cuevas tiene un color guardado en la cinta: verde, azul claro, rojo, gris... Pero justo antes de empezar el juego borra la pantalla en amarillo, y las nueve salen iguales. Tampoco hay final: después del hoyo 9 viene el 10, que es otra vez el primero. En la web están los nueve mapas enteros y la tarjeta de claves completa, sacada de la fórmula que lleva el juego.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/jaialai-publicado</id>
-    <title>Jai Alai, desmontado: campeón con una sola tecla</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/JaiAlai-disassembly/"/>
-    <published>2026-12-29T14:08:08+01:00</published>
-    <updated>2026-12-29T14:08:08+01:00</updated>
-    <summary type="text">La cesta punta de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Si abandonas un partido de campeonato con BS, el juego dice que lo has ganado: siete veces y eres campeón. Pero el noveno partido de campeonato desde que cargas no empieza, porque se le acaban los árbitros. Y la ropa que eliges para el jugador 1 se la pone el 2.</summary>
   </entry>
 </feed>
