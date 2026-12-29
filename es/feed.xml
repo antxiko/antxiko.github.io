@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 333 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 334 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T13:13:43+01:00</updated>
+  <updated>2026-12-29T13:45:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/soviet-publicado</id>
+    <title>Soviet, desmontado: no se podía acabar</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Soviet-disassembly/"/>
+    <published>2026-12-29T13:45:05+01:00</published>
+    <updated>2026-12-29T13:45:05+01:00</updated>
+    <summary type="text">Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Para acabar un mapa tienen que salir sus 60 rehenes, pero en el último solo hay 48, así que el original no se puede terminar. Tampoco decía bien la clave de la cara B al acabar la A: en vez de REDWOLF salían tres garabatos. El final está en la cinta de todas formas, y hay una entrada escondida: mantener F, S, E y R a la vez en la portada de la segunda fase.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/sirwood-publicado</id>
     <title>Sirwood, desmontado: tiene dos finales</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T15:00:10+01:00</published>
     <updated>2026-12-27T15:00:10+01:00</updated>
     <summary type="text">La línea blanca de los planos estaba dibujada media casilla fuera de su sitio y parecía pisar los muros. Ahora va por el centro de Guillermo. En la biblioteca se ha vuelto a andar con las teclas, desde debajo de la escalera D hasta el Finis Africae.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/abadia-persecucion</id>
-    <title>La Abadía del Crimen: cómo alcanzar a Jorge a oscuras</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaAbadiaDelCrimen-disassembly/THE-SEVEN-DAYS.html"/>
-    <published>2026-12-27T14:28:03+01:00</published>
-    <updated>2026-12-27T14:28:03+01:00</updated>
-    <summary type="text">La persecución final, paso a paso y con su plano: lo que de verdad va a oscuras son solo dos pasos a la izquierda, cuarenta y seis a la derecha y nueve a la izquierda, y los pasos solo suenan si avanzas. También se ha corregido la línea blanca del laberinto, que ya está andada en el juego solo con las teclas.</summary>
   </entry>
 </feed>

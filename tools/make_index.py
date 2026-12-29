@@ -7878,6 +7878,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="soviet",
+        grupo="opera",
+        titulo="Soviet",
+        anio=1990,
+        repo="https://github.com/antxiko/Soviet-disassembly",
+        web="https://antxiko.github.io/Soviet-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="The last map waits for 60 hostages and only holds 48: the original could not be finished. Plus <b>a password that came out as scribbles, four hidden keys that show the ending, and all four maps</b>.",
+            es="El &uacute;ltimo mapa espera 60 rehenes y solo tiene 48: el original no se pod&iacute;a acabar. Y <b>una clave que sal&iacute;a en garabatos, cuatro teclas escondidas que ense&ntilde;an el final y los cuatro mapas enteros</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(196353, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(41397, i)} of code and {cif(154956, i)} of data "
+                          f"&middot; {cif(2158, i)} routines &middot; commented "
+                          f"to <b>80.2%</b>"),
+            es=lambda i: (f"{cif(196353, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(41397, i)} de c&oacute;digo y {cif(154956, i)} de datos "
+                          f"&middot; {cif(2158, i)} rutinas &middot; comentado "
+                          f"al <b>80,2 %</b>"),
+        ),
+        nota=dict(
+            en="Both sides rebuilt byte for byte, with the ending nobody could reach.",
+            es="Las dos caras, rehechas byte a byte, con el final al que nadie pod&iacute;a llegar.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13186,6 +13218,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="soviet-publicado", clave="soviet",
+         clase="nuevo", fecha="2026-12-29T13:45:05+01:00",
+         enlace="https://antxiko.github.io/Soviet-disassembly/",
+         titulo=dict(en="Soviet, taken apart: it could not be finished",
+                     es="Soviet, desmontado: no se podía acabar"),
+         resumen=dict(
+             en="A 1990 MSX game by Opera Soft, with both sides of its tape rebuilt byte for byte. To finish a map every one of its 60 hostages has to come out, but the last one only has 48, so the original can never be completed. It also failed to show the side B password at the end of side A: three scribbles came out instead of REDWOLF. The ending is on the tape all the same, and there is a hidden way in: holding F, S, E and R together on the second phase's title screen.",
+             es="Un juego de 1990 de Opera Soft para MSX, con las dos caras de la cinta rehechas byte a byte. Para acabar un mapa tienen que salir sus 60 rehenes, pero en el último solo hay 48, así que el original no se puede terminar. Tampoco decía bien la clave de la cara B al acabar la A: en vez de REDWOLF salían tres garabatos. El final está en la cinta de todas formas, y hay una entrada escondida: mantener F, S, E y R a la vez en la portada de la segunda fase.")),
     dict(id="sirwood-publicado", clave="sirwood",
          clase="nuevo", fecha="2026-12-29T13:13:43+01:00",
          enlace="https://antxiko.github.io/Sirwood-disassembly/",
