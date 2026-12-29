@@ -12276,6 +12276,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lorna",
+        grupo="topo",
+        titulo="Lorna",
+        anio=1990,
+        repo="https://github.com/antxiko/Lorna-disassembly",
+        web="https://antxiko.github.io/Lorna-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A swamp, a village in the trees, a motorbike chase and a castle, <b>based on Azpiri's comic</b>. The programmers hid a screen with every password, and <b>a bug means it takes nine keys at once to see it</b>.",
+            es="Un pantano, un poblado en los &aacute;rboles, una persecuci&oacute;n en moto y un castillo, <b>basado en el c&oacute;mic de Azpiri</b>. Los programadores escondieron una pantalla con todas las claves, y <b>por un fallo hacen falta nueve teclas a la vez para verla</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131915, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(31676, i)} of code and {cif(100239, i)} of data "
+                          f"&middot; {cif(1597, i)} routines &middot; commented "
+                          f"to <b>80.9%</b>"),
+            es=lambda i: (f"{cif(131915, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(31676, i)} de c&oacute;digo y {cif(100239, i)} de datos "
+                          f"&middot; {cif(1597, i)} rutinas &middot; comentado "
+                          f"al <b>80,9 %</b>"),
+        ),
+        nota=dict(
+            en="The whole castle, clickable, and the shortest route.",
+            es="El castillo entero, pulsable, y la ruta m&aacute;s corta.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14083,6 +14115,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lorna-publicado", clave="lorna",
+         clase="nuevo", fecha="2026-12-29T23:37:58+01:00",
+         enlace="https://antxiko.github.io/Lorna-disassembly/",
+         titulo=dict(en="Lorna, taken apart: a secret screen that asks for nine keys at once",
+                     es="Lorna, desmontado: una pantalla secreta que pide nueve teclas a la vez"),
+         resumen=dict(
+             en="Topo Soft's 1990 game based on Azpiri's comic, with its tape rebuilt byte for byte. The menu hides a screen with infinite lives and the four passwords, but its table is one byte short and it reads a piece of program as if it were keys, so it takes nine at the same time. The site has the whole maps of the first two stages, the castle room by room with its twenty-six doors, and the shortest route to the robot.",
+             es="El juego de Topo Soft de 1990 basado en el cómic de Azpiri, con la cinta rehecha byte a byte. El menú esconde una pantalla con las vidas infinitas y las cuatro claves, pero a su tabla le falta un byte y lee un trozo de programa como si fueran teclas, así que hacen falta nueve a la vez. En la web están los mapas enteros de las dos primeras fases, el castillo sala a sala con sus veintiséis puertas, y la ruta más corta hasta el robot.")),
     dict(id="gremlins2-publicado", clave="gremlins2",
          clase="nuevo", fecha="2026-12-29T23:20:13+01:00",
          enlace="https://antxiko.github.io/Gremlins2-disassembly/",

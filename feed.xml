@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 361 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 362 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T23:20:13+01:00</updated>
+  <updated>2026-12-29T23:37:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lorna-publicado</id>
+    <title>Lorna, taken apart: a secret screen that asks for nine keys at once</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Lorna-disassembly/"/>
+    <published>2026-12-29T23:37:58+01:00</published>
+    <updated>2026-12-29T23:37:58+01:00</updated>
+    <summary type="text">Topo Soft's 1990 game based on Azpiri's comic, with its tape rebuilt byte for byte. The menu hides a screen with infinite lives and the four passwords, but its table is one byte short and it reads a piece of program as if it were keys, so it takes nine at the same time. The site has the whole maps of the first two stages, the castle room by room with its twenty-six doors, and the shortest route to the robot.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/gremlins2-publicado</id>
     <title>Gremlins 2, taken apart: a tune on the tape that nobody has heard</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T17:33:29+01:00</published>
     <updated>2026-12-29T17:33:29+01:00</updated>
     <summary type="text">Topo Soft's 1988 pirate game for the MSX, with its tape rebuilt byte for byte. The ship is shown in black and white, but the tape carries the colours of every plank and the program works them out on every turn without sending them to the screen: the site has the four decks in colour. Also, four keys at once give infinite lives, and picking up the fourteenth pistol can end the game with thirty bullets in hand.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/spirits-publicado</id>
-    <title>Spirits, taken apart: the eagle that goes through walls</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Spirits-disassembly/"/>
-    <published>2026-12-29T17:18:55+01:00</published>
-    <updated>2026-12-29T17:18:55+01:00</updated>
-    <summary type="text">Topo Soft's 1987 wizard adventure for the MSX, with its tape rebuilt byte for byte, the whole map of 87 rooms and every lever and trap. One byte on the tape is wrong: when the eagle reaches that point of its route it starts reading the computer's own ROM as if it were directions, and flies through walls and floors. And hidden in the program there is another signature: Abaco Soft, 1986.</summary>
   </entry>
 </feed>
