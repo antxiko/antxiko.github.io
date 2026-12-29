@@ -7782,6 +7782,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="polidiaz",
+        grupo="opera",
+        titulo="Poli D&iacute;az",
+        anio=1990,
+        repo="https://github.com/antxiko/PoliDiaz-disassembly",
+        web="https://antxiko.github.io/PoliDiaz-disassembly/",
+        meta=dict(
+            en="Opera Soft &middot; MSX &middot; tape",
+            es="Opera Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Boxing up to the world title, with its whole code card rebuilt. Plus <b>two hidden key cheats, the punch that always hurts most, and a rival who reads your keyboard</b>.",
+            es="Boxeo hasta el t&iacute;tulo mundial, con su tarjeta de claves entera. Y <b>dos trucos de teclas escondidos, el golpe que m&aacute;s quita siempre y un rival que te lee el teclado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10933, i)} of code and {cif(34892, i)} of data "
+                          f"&middot; {cif(591, i)} routines &middot; commented "
+                          f"to <b>89.1%</b>"),
+            es=lambda i: (f"{cif(45825, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10933, i)} de c&oacute;digo y {cif(34892, i)} de datos "
+                          f"&middot; {cif(591, i)} rutinas &middot; comentado "
+                          f"al <b>89,1 %</b>"),
+        ),
+        nota=dict(
+            en="The 234 codes and the boxer's drawings match the ones the game itself makes.",
+            es="Las 234 claves y los dibujos del boxeador coinciden con los que hace el propio juego.",
+        ),
+    ),
+    dict(
         clave="mutanzone",
         grupo="opera",
         titulo="Mutan Zone",
@@ -13090,6 +13122,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="polidiaz-publicado", clave="polidiaz",
+         clase="nuevo", fecha="2026-12-29T12:09:29+01:00",
+         enlace="https://antxiko.github.io/PoliDiaz-disassembly/",
+         titulo=dict(en="Poli Díaz, taken apart: hold down D, A, G, O and N",
+                     es="Poli Díaz, desmontado: mantén pulsadas D, A, G, O y N"),
+         resumen=dict(
+             en="Opera Soft's 1990 boxing game for the MSX, with its tape rebuilt byte for byte. It hides two key cheats: Y, H and L in the menu take you straight to the world title, and D, A, G, O and N together put a fallen boxer back on his feet with full energy. The fifth rival reads your keyboard and covers up when you press the button. And if somebody skipped the code at the start, the game lets them fight once and then stops dead.",
+             es="El boxeo de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Esconde dos trucos de teclas: Y, H y L en el menú llevan directo al título mundial, y D, A, G, O y N a la vez levantan al caído con toda la energía. El quinto rival te lee el teclado y se cubre cuando pulsas el botón. Y si alguien se saltaba la clave del principio, el juego le dejaba pelear una vez y luego se quedaba parado.")),
     dict(id="mundialfutbol-publicado", clave="mundialfutbol",
          clase="nuevo", fecha="2026-12-29T11:49:39+01:00",
          enlace="https://antxiko.github.io/MundialDeFutbol-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 330 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 331 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T11:49:39+01:00</updated>
+  <updated>2026-12-29T12:09:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/polidiaz-publicado</id>
+    <title>Poli Díaz, taken apart: hold down D, A, G, O and N</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliDiaz-disassembly/"/>
+    <published>2026-12-29T12:09:29+01:00</published>
+    <updated>2026-12-29T12:09:29+01:00</updated>
+    <summary type="text">Opera Soft's 1990 boxing game for the MSX, with its tape rebuilt byte for byte. It hides two key cheats: Y, H and L in the menu take you straight to the world title, and D, A, G, O and N together put a fallen boxer back on his feet with full energy. The fifth rival reads your keyboard and covers up when you press the button. And if somebody skipped the code at the start, the game lets them fight once and then stops dead.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/mundialfutbol-publicado</id>
     <title>Mundial de Fútbol, taken apart: 24 anthems, and a final nobody could celebrate</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T13:13:12+01:00</published>
     <updated>2026-12-27T13:13:12+01:00</updated>
     <summary type="text">Opera Soft's 1986 Livingstone Supongo for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.2%. Here is the whole journey on one map, 61 rooms from the jungle to the caves, with the five gems and the idol that will not let you through without them. And its secrets: type OPERA before loading and one byte changes, so the game reads your lives from the computer's own ROM and there are always 194; when the third gem is missing, the idol drops you on the very edge of its room and you slip into the next one; and at the end, asked whether he is Livingstone, the man answers NO.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/cosanostra-publicado</id>
-    <title>Cosa Nostra, taken apart: type OPERA and you cannot die</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CosaNostra-disassembly/"/>
-    <published>2026-12-27T12:53:07+01:00</published>
-    <updated>2026-12-27T12:53:07+01:00</updated>
-    <summary type="text">Opera Soft's 1986 Cosa Nostra for the MSX, with its tape rebuilt byte for byte and the listings commented to 50.9%. Here is the city on one map, all 90 rooms with who waits in each, where the five bosses hide and the shortest way to take them all out. And its secrets: if the word OPERA is on the top line of the screen when loading ends, neither the last life nor the bullets run out; one character has all his drawings and no room asks for him; and the tape, whose game is recorded backwards, still carries pieces of the MS-DOS of the computer it was made on.</summary>
   </entry>
 </feed>

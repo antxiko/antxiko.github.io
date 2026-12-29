@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 330 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 331 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T11:49:39+01:00</updated>
+  <updated>2026-12-29T12:09:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/polidiaz-publicado</id>
+    <title>Poli Díaz, desmontado: mantén pulsadas D, A, G, O y N</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoliDiaz-disassembly/"/>
+    <published>2026-12-29T12:09:29+01:00</published>
+    <updated>2026-12-29T12:09:29+01:00</updated>
+    <summary type="text">El boxeo de Opera Soft de 1990 para MSX, con la cinta rehecha byte a byte. Esconde dos trucos de teclas: Y, H y L en el menú llevan directo al título mundial, y D, A, G, O y N a la vez levantan al caído con toda la energía. El quinto rival te lee el teclado y se cubre cuando pulsas el botón. Y si alguien se saltaba la clave del principio, el juego le dejaba pelear una vez y luego se quedaba parado.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/mundialfutbol-publicado</id>
     <title>Mundial de Fútbol, desmontado: 24 himnos, y una final que no se podía celebrar</title>
@@ -159,13 +167,5 @@
     <published>2026-12-27T13:13:12+01:00</published>
     <updated>2026-12-27T13:13:12+01:00</updated>
     <summary type="text">El Livingstone Supongo de Opera Soft de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,2 %. Está el viaje entero en un mapa, 61 salas de la selva a las cuevas, con las cinco gemas y el ídolo que no deja pasar sin ellas. Y sus secretos: si se teclea OPERA antes de cargar cambia un byte, el juego lee las vidas de la ROM del ordenador y siempre quedan 194; cuando falta la tercera gema, el ídolo te deja en el mismo borde de su sala y te cuelas en la siguiente; y al final, cuando le preguntan si es Livingstone, el hombre contesta que NO.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/cosanostra-publicado</id>
-    <title>Cosa Nostra, desmontado: teclea OPERA y no hay quien te mate</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CosaNostra-disassembly/"/>
-    <published>2026-12-27T12:53:07+01:00</published>
-    <updated>2026-12-27T12:53:07+01:00</updated>
-    <summary type="text">El Cosa Nostra de Opera Soft de 1986 para MSX, con la cinta rehecha byte a byte y los listados comentados al 50,9 %. Está la ciudad en un mapa, las 90 salas con quien espera en cada una, dónde se esconden los cinco jefes y el camino más corto para acabar con todos. Y sus secretos: si la palabra OPERA está en la primera línea de la pantalla al terminar la carga, no se acaban ni la última vida ni las balas; hay un personaje con todos sus dibujos al que ninguna sala llama; y la cinta, que lleva el juego grabado al revés, aún guarda trozos del MS-DOS del ordenador donde se hizo.</summary>
   </entry>
 </feed>
