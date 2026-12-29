@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 359 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 360 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-29T22:31:42+01:00</updated>
+  <updated>2026-12-29T23:04:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/icebreaker-publicado</id>
+    <title>Ice Breaker, desmontado: una música que no sabe llevar el compás</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IceBreaker-disassembly/"/>
+    <published>2026-12-29T23:04:00+01:00</published>
+    <updated>2026-12-29T23:04:00+01:00</updated>
+    <summary type="text">La carrera de trineos armados de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. Dos de las tres voces de su música se repiten cada 110 segundos y la tercera cada 115, así que desde la segunda vuelta va descompasada. En la web están los seis circuitos enteros, con cada mina, torreta y recogida, y la combinación de teclas que da vidas y tiempo ilimitados y deja elegir nivel.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/perico-publicado</id>
     <title>Perico Delgado Maillot Amarillo, desmontado: no toques el fuego cuesta abajo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T17:10:42+01:00</published>
     <updated>2026-12-29T17:10:42+01:00</updated>
     <summary type="text">El juego de Topo Soft de 1987 para MSX en el que tú eres el monstruo, con la cinta rehecha byte a byte. En la web está el plano de la nave entera, las 140 salas, cada una montada por el propio juego. Hacen falta diez vainas, pero en el mapa solo hay nueve nidos: el décimo está en una zona oculta, detrás de casillas que parecen vacías. Y el texto del final estaba cifrado, para que nadie lo leyera curioseando la cinta.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/desperado-publicado</id>
-    <title>Desperado, desmontado: una canción que nadie ha oído</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Desperado-disassembly/"/>
-    <published>2026-12-29T16:49:28+01:00</published>
-    <updated>2026-12-29T16:49:28+01:00</updated>
-    <summary type="text">El western de Topo Soft de 1987 para MSX, que en inglés se llamó GunSmoke, con la cinta rehecha byte a byte. La música del menú toca solo dos de sus tres voces, por una dirección equivocada en dos bytes, y detrás hay otra canción entera que no suena nunca: las dos se pueden oír en la web. El cargador, además, admite trucos tecleados en el BASIC: vidas infinitas y elegir fase. Y están los cinco mapas, enteros.</summary>
   </entry>
 </feed>

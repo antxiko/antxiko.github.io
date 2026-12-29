@@ -12212,6 +12212,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="icebreaker",
+        grupo="topo",
+        titulo="Ice Breaker",
+        anio=1990,
+        repo="https://github.com/antxiko/IceBreaker-disassembly",
+        web="https://antxiko.github.io/IceBreaker-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="A sled race with guns, down an icy channel. <b>Hold down A, F, G and I on the menu</b> for unlimited lives and time, and pick any of the six levels.",
+            es="Una carrera de trineos con ca&ntilde;ones. <b>Con A, F, G e I a la vez en el men&uacute;</b> tienes vidas y tiempo ilimitados, y eliges cualquiera de los seis niveles.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(77300, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13757, i)} of code and {cif(63543, i)} of data "
+                          f"&middot; {cif(704, i)} routines &middot; commented "
+                          f"to <b>79.1%</b>"),
+            es=lambda i: (f"{cif(77300, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13757, i)} de c&oacute;digo y {cif(63543, i)} de datos "
+                          f"&middot; {cif(704, i)} rutinas &middot; comentado "
+                          f"al <b>79,1 %</b>"),
+        ),
+        nota=dict(
+            en="The six courses, drawn in full.",
+            es="Los seis circuitos, dibujados enteros.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14019,6 +14051,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="icebreaker-publicado", clave="icebreaker",
+         clase="nuevo", fecha="2026-12-29T23:04:00+01:00",
+         enlace="https://antxiko.github.io/IceBreaker-disassembly/",
+         titulo=dict(en="Ice Breaker, taken apart: a tune that cannot keep time with itself",
+                     es="Ice Breaker, desmontado: una música que no sabe llevar el compás"),
+         resumen=dict(
+             en="Topo Soft's 1990 armed sled race for the MSX, with its tape rebuilt byte for byte. Two of its three voices repeat every 110 seconds and the third every 115, so from the second time round the tune drifts out of step. The site has the six courses drawn in full, with every mine, turret and pick-up, and the key combination that gives unlimited lives and time and lets you pick a level.",
+             es="La carrera de trineos armados de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. Dos de las tres voces de su música se repiten cada 110 segundos y la tercera cada 115, así que desde la segunda vuelta va descompasada. En la web están los seis circuitos enteros, con cada mina, torreta y recogida, y la combinación de teclas que da vidas y tiempo ilimitados y deja elegir nivel.")),
     dict(id="perico-publicado", clave="perico",
          clase="nuevo", fecha="2026-12-29T22:31:42+01:00",
          enlace="https://antxiko.github.io/PericoDelgado-disassembly/",

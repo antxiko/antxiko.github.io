@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 359 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 360 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-29T22:31:42+01:00</updated>
+  <updated>2026-12-29T23:04:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/icebreaker-publicado</id>
+    <title>Ice Breaker, taken apart: a tune that cannot keep time with itself</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IceBreaker-disassembly/"/>
+    <published>2026-12-29T23:04:00+01:00</published>
+    <updated>2026-12-29T23:04:00+01:00</updated>
+    <summary type="text">Topo Soft's 1990 armed sled race for the MSX, with its tape rebuilt byte for byte. Two of its three voices repeat every 110 seconds and the third every 115, so from the second time round the tune drifts out of step. The site has the six courses drawn in full, with every mine, turret and pick-up, and the key combination that gives unlimited lives and time and lets you pick a level.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/perico-publicado</id>
     <title>Perico Delgado Maillot Amarillo, taken apart: do not press fire going downhill</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T17:10:42+01:00</published>
     <updated>2026-12-29T17:10:42+01:00</updated>
     <summary type="text">Topo Soft's 1987 game for the MSX where you play the monster, with its tape rebuilt byte for byte. The site has the plan of the whole ship, all 140 rooms, each built by the game itself. You need ten pods, but the map only has nine nests: the tenth is in a hidden area, behind squares that look empty. And the text of the ending was stored in code, so nobody could read it by poking through the tape.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/desperado-publicado</id>
-    <title>Desperado, taken apart: a tune nobody has ever heard</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Desperado-disassembly/"/>
-    <published>2026-12-29T16:49:28+01:00</published>
-    <updated>2026-12-29T16:49:28+01:00</updated>
-    <summary type="text">Topo Soft's 1987 western for the MSX, sold in English as GunSmoke, with its tape rebuilt byte for byte. The menu music plays only two of its three voices, because an address is two bytes off, and behind it sits another whole tune that never plays: both can be heard on the site. The loader also takes cheats typed in BASIC, for infinite lives and level select. And the five maps are there, whole.</summary>
   </entry>
 </feed>
