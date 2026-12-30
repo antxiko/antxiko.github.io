@@ -11686,6 +11686,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lulba2",
+        grupo="osaru",
+        titulo="Madoushi Lulba 2",
+        anio=1988,
+        repo="https://github.com/antxiko/MadoushiLulba2-disassembly",
+        web="https://antxiko.github.io/MadoushiLulba2-disassembly/",
+        meta=dict(
+            en="Osaru no Gundan &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Osaru no Gundan &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="The sequel, from Compile's second Disc Station: two lizard brothers, a duck that wants to be your pupil and a thieving monkey, in 795 lines of BASIC. The map, the solution in twenty key presses, ten tunes and every text translated. Plus <b>a hidden sound test, a corner that was left out and an Olympic somersault nobody has read</b>.",
+            es="La continuaci&oacute;n, de la segunda Disc Station de Compile: dos hermanos lagarto, un pato que quiere ser tu disc&iacute;pulo y un mono ladr&oacute;n, en 795 l&iacute;neas de BASIC. El mapa, la soluci&oacute;n en veinte teclas, diez m&uacute;sicas y todos los textos traducidos. Y <b>una prueba de sonido escondida, un rinc&oacute;n que se qued&oacute; fuera y una voltereta ol&iacute;mpica que nadie ha le&iacute;do</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(12032, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4702, i)} of code and {cif(7330, i)} of data "
+                          f"&middot; {cif(342, i)} routines &middot; commented "
+                          f"to <b>42.6%</b> &middot; plus 795 lines of BASIC, all explained"),
+            es=lambda i: (f"{cif(12032, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4702, i)} de c&oacute;digo y {cif(7330, i)} de datos "
+                          f"&middot; {cif(342, i)} rutinas &middot; comentado "
+                          f"al <b>42,6 %</b> &middot; y 795 l&iacute;neas de BASIC, todas explicadas"),
+        ),
+        nota=dict(
+            en="The dump going around as the original has two broken files and stops after the title; the one here matches the magazine's disk.",
+            es="El volcado que corre como original tiene dos ficheros estropeados y se para tras el t&iacute;tulo; el de aqu&iacute; coincide con el disco de la revista.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15106,6 +15138,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lulba2-publicado", clave="lulba2",
+         clase="nuevo", fecha="2026-12-30T23:58:27+01:00",
+         enlace="https://antxiko.github.io/MadoushiLulba2-disassembly/",
+         titulo=dict(en="Madoushi Lulba 2 (1988), taken apart",
+                     es="Madoushi Lulba 2 (1988), por dentro"),
+         resumen=dict(
+             en="The sequel to the MSX2 comedy adventure, from Compile's second Disc Station. Its 795 lines of BASIC are explained, the texts translated, and there is a map with the solution in twenty key presses and the ten tunes on the PSG and MSX-MUSIC. Holding T at start-up opens a sound test, and dawdling makes the game run out of memory.",
+             es="La continuación de la aventura de humor de MSX2, de la segunda Disc Station de Compile. Están explicadas sus 795 líneas de BASIC, los textos traducidos, un mapa con la solución en veinte teclas y las diez músicas por el PSG y por el MSX-MUSIC. Con la T al arrancar sale una prueba de sonido, y si te entretienes el juego se queda sin memoria.")),
     dict(id="lulba-publicado", clave="lulba",
          clase="nuevo", fecha="2026-12-30T23:23:55+01:00",
          enlace="https://antxiko.github.io/MadoushiLulba-disassembly/",
