@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 374 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 375 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T10:55:03+01:00</updated>
+  <updated>2026-12-30T11:50:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/jagur-publicado</id>
+    <title>Jagur, desmontado: once mapas, 81 casas y una camarera melómana</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jagur-disassembly/"/>
+    <published>2026-12-30T11:50:21+01:00</published>
+    <updated>2026-12-30T11:50:21+01:00</updated>
+    <summary type="text">El juego de acción y mundo abierto de Compile y Hudson de 1987, 128 KB rehechos byte a byte y comentados al 42,0 %. Cinco mercenarios van a por una banda de la droga en el Triángulo de Oro: hay que encontrar a cuatro, alquilar un jeep, quemar 270 amapolas con un lanzallamas y hacerle regalos a una mujer que no es lo que parece. Están los once mapas, enteros, con cada casa numerada, y las 72 frases traducidas del japonés. Tus compañeros esperan en un sitio distinto en cada partida: el listado dice en cuáles. Y un bar del primer pueblo esconde una prueba de sonido.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/thexder-publicado</id>
     <title>Thexder, desmontado: diez mapas, un truco y una trampa para copias</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T22:31:42+01:00</published>
     <updated>2026-12-29T22:31:42+01:00</updated>
     <summary type="text">El juego de ciclismo de Topo Soft de 1989 para MSX, con las dos caras de la cinta rehechas byte a byte y los recorridos dibujados enteros. En la bajada, el botón de fuego cuelga el ordenador: era la salida de los programadores, junto a un monitor por cable que hablaba con otra máquina. La reedición de la Serie Leyenda quitó las dos cosas. Los tiempos de los jugadores que faltan son inventados, y las carreras se corren en completo silencio.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/espada-publicado</id>
-    <title>La Espada Sagrada, desmontada: un saludo escondido en el menú desde 1990</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LaEspadaSagrada-disassembly/"/>
-    <published>2026-12-29T22:24:36+01:00</published>
-    <updated>2026-12-29T22:24:36+01:00</updated>
-    <summary type="text">La aventura de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte, incluidos sus cinco bloques comprimidos. Si en el menú aprietas A, I, L, N y T a la vez, contesta «hola, cuánto tiempo»; una segunda combinación enseña las vidas infinitas y las dos claves, pero por una tabla que se queda corta un byte hace falta también la tecla HOME. En la web están los planos pulsables de las dos primeras fases, el puente de tablas, el animal que guarda la llave y qué pide cada verja.</summary>
   </entry>
 </feed>

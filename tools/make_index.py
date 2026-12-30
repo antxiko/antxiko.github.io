@@ -11114,6 +11114,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="jagur",
+        grupo="compile",
+        titulo="Jagur",
+        anio=1987,
+        repo="https://github.com/antxiko/Jagur-disassembly",
+        web="https://antxiko.github.io/Jagur-disassembly/",
+        meta=dict(
+            en="Compile &middot; Hudson Soft &middot; MSX &middot; 128 KB cartridge",
+            es="Compile &middot; Hudson Soft &middot; MSX &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Five mercenaries against a drug ring in an open world of eleven areas. All the maps, whole, with their 81 houses numbered, and <b>every line of Japanese translated</b>. In one bar, if nobody is waiting there, <b>the barmaid lets you hear every sound in the game</b>.",
+            es="Cinco mercenarios contra una banda de la droga en un mundo abierto de once zonas. Todos los mapas, enteros, con sus 81 casas numeradas, y <b>cada frase traducida del japon&eacute;s</b>. En un bar, si no queda nadie esperando, <b>la camarera te deja o&iacute;r todos los sonidos del juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(30398, i)} of code and {cif(100674, i)} of data "
+                          f"&middot; {cif(1678, i)} routines &middot; commented "
+                          f"to <b>42.0%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(30398, i)} de c&oacute;digo y {cif(100674, i)} de datos "
+                          f"&middot; {cif(1678, i)} rutinas &middot; comentado "
+                          f"al <b>42,0 %</b>"),
+        ),
+        nota=dict(
+            en="The way to the end, explained step by step from the listing.",
+            es="El camino hasta el final, explicado paso a paso desde el listado.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14500,6 +14532,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="jagur-publicado", clave="jagur",
+         clase="nuevo", fecha="2026-12-30T11:50:21+01:00",
+         enlace="https://antxiko.github.io/Jagur-disassembly/",
+         titulo=dict(en="Jagur, taken apart: eleven maps, 81 houses and a barmaid who likes music",
+                     es="Jagur, desmontado: once mapas, 81 casas y una camarera melómana"),
+         resumen=dict(
+             en="Compile and Hudson's open-world action game of 1987, 128 KB rebuilt byte for byte and commented to 42.0%. Five mercenaries go after a drug ring in the Golden Triangle: you have to find four of them, hire a jeep, burn 270 poppies with a flamethrower and give presents to a woman who is not what she seems. All eleven maps are here, whole, with every house numbered, and the 72 phrases translated from Japanese. Your companions wait in a different place each game: the listing says which. And a bar in the first town hides a sound test.",
+             es="El juego de acción y mundo abierto de Compile y Hudson de 1987, 128 KB rehechos byte a byte y comentados al 42,0 %. Cinco mercenarios van a por una banda de la droga en el Triángulo de Oro: hay que encontrar a cuatro, alquilar un jeep, quemar 270 amapolas con un lanzallamas y hacerle regalos a una mujer que no es lo que parece. Están los once mapas, enteros, con cada casa numerada, y las 72 frases traducidas del japonés. Tus compañeros esperan en un sitio distinto en cada partida: el listado dice en cuáles. Y un bar del primer pueblo esconde una prueba de sonido.")),
     dict(id="thexder-publicado", clave="thexder",
          clase="nuevo", fecha="2026-12-30T10:55:03+01:00",
          enlace="https://antxiko.github.io/Thexder-disassembly/",
