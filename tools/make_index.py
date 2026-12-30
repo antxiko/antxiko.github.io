@@ -12436,6 +12436,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="zona0",
+        grupo="topo",
+        titulo="Zona 0",
+        anio=1991,
+        repo="https://github.com/antxiko/Zona0-disassembly",
+        web="https://antxiko.github.io/Zona0-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; tape",
+            es="Topo Soft &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Cars that leave a wall behind them, seen from above. <b>Typing TRONER on the credits gives you infinite cars</b>, the zones count down from 14 to 0, and after ZONA 0 there is no ending: back to 14.",
+            es="Coches que dejan un muro a su paso, vistos desde arriba. <b>Tecleando TRONER en los cr&eacute;ditos tienes coches infinitos</b>, las zonas van del 14 al 0, y tras la ZONA 0 no hay final: vuelta a la 14.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(69101, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10528, i)} of code and {cif(58573, i)} of data "
+                          f"&middot; {cif(621, i)} routines &middot; commented "
+                          f"to <b>83.7%</b>"),
+            es=lambda i: (f"{cif(69101, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10528, i)} de c&oacute;digo y {cif(58573, i)} de datos "
+                          f"&middot; {cif(621, i)} rutinas &middot; comentado "
+                          f"al <b>83,7 %</b>"),
+        ),
+        nota=dict(
+            en="All fifteen zones, whole.",
+            es="Las quince zonas, enteras.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14243,6 +14275,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="zona0-publicado", clave="zona0",
+         clase="nuevo", fecha="2026-12-30T01:10:49+01:00",
+         enlace="https://antxiko.github.io/Zona0-disassembly/",
+         titulo=dict(en="Zona 0, taken apart: type TRONER and never run out of cars",
+                     es="Zona 0, desmontado: teclea TRONER y no te quedas sin coches"),
+         resumen=dict(
+             en="Topo Soft's 1991 game of cars that leave a wall behind them, for the MSX, with its tape rebuilt byte for byte. All fifteen zones drawn whole, the seven rivals and what their walls do, two hidden cheats, and a glitch in zone 10 that lets you drive under the floor. There is no ending: after ZONA 0 you go back to 14.",
+             es="El juego de Topo Soft de 1991 para MSX, de coches que dejan un muro a su paso, con la cinta rehecha byte a byte. Las quince zonas dibujadas enteras, los siete rivales y qué hace el muro de cada uno, dos trucos escondidos, y un fallo en la zona 10 con el que se conduce por debajo del suelo. No tiene final: tras la ZONA 0 vuelves a la 14.")),
     dict(id="tour91-publicado", clave="tour91",
          clase="nuevo", fecha="2026-12-30T01:04:38+01:00",
          enlace="https://antxiko.github.io/Tour91-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 366 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 367 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T01:04:38+01:00</updated>
+  <updated>2026-12-30T01:10:49+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/zona0-publicado</id>
+    <title>Zona 0, taken apart: type TRONER and never run out of cars</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zona0-disassembly/"/>
+    <published>2026-12-30T01:10:49+01:00</published>
+    <updated>2026-12-30T01:10:49+01:00</updated>
+    <summary type="text">Topo Soft's 1991 game of cars that leave a wall behind them, for the MSX, with its tape rebuilt byte for byte. All fifteen zones drawn whole, the seven rivals and what their walls do, two hidden cheats, and a glitch in zone 10 that lets you drive under the floor. There is no ending: after ZONA 0 you go back to 14.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tour91-publicado</id>
     <title>Tour 91, taken apart: win the race, get the silver</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T18:57:45+01:00</published>
     <updated>2026-12-29T18:57:45+01:00</updated>
     <summary type="text">Topo Soft's 1988 top-view driving game for the MSX, with its tape rebuilt byte for byte. Pressing H, E, L and P together on the credits gives infinite lives. What a question mark gives you depends on how many you have taken, not on which one you choose. A demonstration option and the sign that announced the extra life are still on the tape, but never shown. The site has all thirty maps.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/butragueno-publicado</id>
-    <title>Emilio Butragueño Fútbol, taken apart: whose side is Butragueño on?</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/EmilioButraguenoFutbol-disassembly/"/>
-    <published>2026-12-29T18:31:30+01:00</published>
-    <updated>2026-12-29T18:31:30+01:00</updated>
-    <summary type="text">Topo Soft and Ocean's 1988 football game for the MSX, with its tape rebuilt byte for byte. The site has the whole pitch, everyone's zone and the map of arrows the computer follows when it has the ball. There is also a sign, 'goal by Butragueño', that you never get when playing alone: with one player, the program gives it to the computer's number 9. And a strip around the edge of the area from which every straight shot goes over the bar, a fifteen-minute clock that takes nineteen, and a hidden signature: C, U and P together.</summary>
   </entry>
 </feed>
