@@ -13157,6 +13157,38 @@ DESENSAMBLADOS = [
         nota=dict(en=None, es=None),
     ),
     dict(
+        clave="weclemans",
+        grupo="ports",
+        titulo="WEC Le Mans",
+        anio=1988,
+        repo="https://github.com/antxiko/WecLeMans-disassembly",
+        web="https://antxiko.github.io/WecLeMans-disassembly/",
+        meta=dict(
+            en="Imagine Software &middot; MSX &middot; tape",
+            es="Imagine Software &middot; MSX &middot; cinta",
+        ),
+        claim=dict(
+            en="Four laps against the clock, with <b>the whole circuit drawn from its data</b>. The ending promises 1,000 points per second and <b>pays 10,000</b>.",
+            es="Cuatro vueltas contra el reloj, con <b>el circuito entero dibujado desde sus datos</b>. El final anuncia 1.000 puntos por segundo y <b>paga 10.000</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(51807, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14463, i)} of code and {cif(37344, i)} of data "
+                          f"&middot; {cif(676, i)} routines &middot; commented "
+                          f"to <b>41.7%</b>"),
+            es=lambda i: (f"{cif(51807, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14463, i)} de c&oacute;digo y {cif(37344, i)} de datos "
+                          f"&middot; {cif(676, i)} rutinas &middot; comentado "
+                          f"al <b>41,7 %</b>"),
+        ),
+        nota=dict(
+            en="Over 300 stretches in a row, the track read from the tape is the one the game loads while racing.",
+            es="En 300 tramos seguidos, la pista le&iacute;da de la cinta es la que el juego carga al correr.",
+        ),
+    ),
+    dict(
         clave="rastan",
         grupo="ports",
         titulo="Rastan Saga",
@@ -14852,6 +14884,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="weclemans-publicado", clave="weclemans",
+         clase="nuevo", fecha="2026-12-30T18:03:20+01:00",
+         enlace="https://antxiko.github.io/WecLeMans-disassembly/",
+         titulo=dict(en="WEC Le Mans, taken apart: the whole circuit and a very generous bonus",
+                     es="WEC Le Mans, desmontado: el circuito entero y una prima muy generosa"),
+         resumen=dict(
+             en="Imagine's 1988 MSX version of the Konami arcade game, with its tape rebuilt byte for byte. The whole circuit is drawn from its data: 1,862 stretches with their bends, hills and boards. Flat out and without braking there are 29 seconds to spare in the four laps. Win, and the screen promises 1,000 points for each second left, but the game pays 10,000.",
+             es="La versión de Imagine de 1988 para MSX de la recreativa de Konami, con la cinta rehecha byte a byte. El circuito entero está dibujado desde sus datos: 1.862 tramos con sus curvas, sus cuestas y sus carteles. A fondo y sin frenar sobran 29 segundos en las cuatro vueltas. Si ganas, la pantalla anuncia 1.000 puntos por segundo sobrante, pero el juego paga 10.000.")),
     dict(id="runemaster2-publicado", clave="runemaster2",
          clase="nuevo", fecha="2026-12-30T17:21:18+01:00",
          enlace="https://antxiko.github.io/RuneMaster2-disassembly/",
