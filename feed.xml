@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 373 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 374 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T10:48:23+01:00</updated>
+  <updated>2026-12-30T10:55:03+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/thexder-publicado</id>
+    <title>Thexder, taken apart: ten maps, one cheat and a trap for copies</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Thexder-disassembly/"/>
+    <published>2026-12-30T10:55:03+01:00</published>
+    <updated>2026-12-30T10:55:03+01:00</updated>
+    <summary type="text">The robot that turns into a plane, 32 KB rebuilt byte for byte and commented to 43.5%. The ten levels are here as whole maps with their 913 enemies, among them teacups, tulips and heads with caps, some of them disguised as walls until the laser hits them. Pause and hold W, A, O and SELECT to fill up your energy: WAO is who signs the greeting hidden at the start of the ROM. And just before every jump to an object's routine the game writes a zero on it: harmless in a cartridge, fatal in a copy loaded into RAM. Every tape and magazine edition we have looked at removes it.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/riseout-publicado</id>
     <title>Rise Out from Dungeons, taken apart: twenty dungeons and the way out of each</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T22:24:36+01:00</published>
     <updated>2026-12-29T22:24:36+01:00</updated>
     <summary type="text">Topo Soft's 1990 adventure for the MSX, with its tape rebuilt byte for byte, five compressed blocks included. Hold A, I, L, N and T on the menu and it answers "hello, long time no see"; a second set of keys shows infinite lives and both passwords, but because of a table one byte too short it also needs the HOME key. The site has clickable plans of the first two stages, the plank bridge, the animal that guards the key and what each gate asks for.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/viaje-publicado</id>
-    <title>Viaje al Centro de la Tierra, taken apart: a cave of 237 rooms and passwords named after bands</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ViajeAlCentroDeLaTierra-disassembly/"/>
-    <published>2026-12-29T21:44:59+01:00</published>
-    <updated>2026-12-29T21:44:59+01:00</updated>
-    <summary type="text">Topo Soft's 1989 game after Jules Verne for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the whole cave, the three jungle paths with every tyrannosaur, and the thirty moves that solve the torn map, which comes out shuffled the same way every time. The seven passwords for the last stage are bands, from The Smiths to Lou Reed, and an eighth one, POFAVO, is a cheat.</summary>
   </entry>
 </feed>

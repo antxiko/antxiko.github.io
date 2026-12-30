@@ -11082,6 +11082,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="thexder",
+        grupo="compile",
+        titulo="Thexder",
+        anio=1986,
+        repo="https://github.com/antxiko/Thexder-disassembly",
+        web="https://antxiko.github.io/Thexder-disassembly/",
+        meta=dict(
+            en="Game Arts &middot; MSX &middot; 32 KB cartridge",
+            es="Game Arts &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The ten whole levels as maps, with their 913 enemies, and every enemy animated. Plus <b>a cheat with the W, A, O and SELECT keys, enemies disguised as walls, and a zero the game writes over itself so that copies crash</b>.",
+            es="Los diez niveles enteros en mapa, con sus 913 enemigos, y todos los enemigos animados. Y <b>un truco con las teclas W, A, O y SELECT, enemigos disfrazados de pared y un cero que el juego escribe encima de s&iacute; mismo para que las copias se cuelguen</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10651, i)} of code and {cif(22117, i)} of data "
+                          f"&middot; {cif(671, i)} routines &middot; commented "
+                          f"to <b>43.5%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10651, i)} de c&oacute;digo y {cif(22117, i)} de datos "
+                          f"&middot; {cif(671, i)} rutinas &middot; comentado "
+                          f"al <b>43,5 %</b>"),
+        ),
+        nota=dict(
+            en="The ten maps decoded from the ROM and compared with the cartridge running: 211,200 cells, 0 different.",
+            es="Los diez mapas sacados de la ROM y comparados con el cartucho ejecutado: 211.200 letras, 0 distintas.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14468,6 +14500,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="thexder-publicado", clave="thexder",
+         clase="nuevo", fecha="2026-12-30T10:55:03+01:00",
+         enlace="https://antxiko.github.io/Thexder-disassembly/",
+         titulo=dict(en="Thexder, taken apart: ten maps, one cheat and a trap for copies",
+                     es="Thexder, desmontado: diez mapas, un truco y una trampa para copias"),
+         resumen=dict(
+             en="The robot that turns into a plane, 32 KB rebuilt byte for byte and commented to 43.5%. The ten levels are here as whole maps with their 913 enemies, among them teacups, tulips and heads with caps, some of them disguised as walls until the laser hits them. Pause and hold W, A, O and SELECT to fill up your energy: WAO is who signs the greeting hidden at the start of the ROM. And just before every jump to an object's routine the game writes a zero on it: harmless in a cartridge, fatal in a copy loaded into RAM. Every tape and magazine edition we have looked at removes it.",
+             es="El robot que se convierte en avión, 32 KB rehechos byte a byte y comentados al 43,5 %. Aquí están los diez niveles enteros en mapa, con sus 913 enemigos: hay tazas de té, tulipanes y cabezas con gorra, y algunos van disfrazados de pared hasta que les da el láser. En la pausa, W, A, O y SELECT a la vez llenan la energía: WAO es quien firma el saludo escondido al principio de la ROM. Y antes de cada salto a la rutina de un objeto, el juego escribe un cero encima de ella: en un cartucho no pasa nada, en una copia cargada en RAM es mortal. Todas las cintas y revistas que hemos mirado lo quitan.")),
     dict(id="riseout-publicado", clave="riseout",
          clase="nuevo", fecha="2026-12-30T10:48:23+01:00",
          enlace="https://antxiko.github.io/RiseOut-disassembly/",
