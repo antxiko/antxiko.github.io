@@ -11242,6 +11242,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="shinmaou",
+        grupo="compile",
+        titulo="Shin Maou Golvellius",
+        anio=1988,
+        repo="https://github.com/antxiko/ShinMaouGolvellius-disassembly",
+        web="https://antxiko.github.io/ShinMaouGolvellius-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; three disks &middot; MSX-MUSIC and MSX-AUDIO",
+            es="Compile &middot; MSX2 &middot; tres disquetes &middot; MSX-MUSIC y MSX-AUDIO",
+        ),
+        claim=dict(
+            en="All eleven zones as whole maps, with what every hole hides, how it opens and what it costs; the bosses, the people and all the texts translated. Plus <b>a secret word that opens 99 save slots, a STOP written on the walls and a villain who complains if you don't fall into his trap</b>.",
+            es="Las once zonas enteras en mapa, con lo que esconde cada pozo, c&oacute;mo se abre y lo que cuesta; los jefes, la gente y todos los textos traducidos. Y <b>una palabra secreta que abre 99 partidas, un STOP escrito en las paredes y un malo que se queja si no picas en su trampa</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(356352, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(132284, i)} of code and {cif(224068, i)} of data "
+                          f"&middot; {cif(6920, i)} routines &middot; commented "
+                          f"to <b>44.6%</b>"),
+            es=lambda i: (f"{cif(356352, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(132284, i)} de c&oacute;digo y {cif(224068, i)} de datos "
+                          f"&middot; {cif(6920, i)} rutinas &middot; comentado "
+                          f"al <b>44,6 %</b>"),
+        ),
+        nota=dict(
+            en="The three disks rebuild byte for byte, and every one of their 2,211,840 bytes is accounted for.",
+            es="Los tres discos se rehacen byte a byte, y cada uno de sus 2.211.840 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14628,6 +14660,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="shinmaou-publicado", clave="shinmaou",
+         clase="nuevo", fecha="2026-12-30T14:00:19+01:00",
+         enlace="https://antxiko.github.io/ShinMaouGolvellius-disassembly/",
+         titulo=dict(en="Shin Maou Golvellius, by Compile (1988), taken apart",
+                     es="Shin Maou Golvellius, de Compile (1988), por dentro"),
+         resumen=dict(
+             en="The second Golvellius for the MSX2, on three disks: whole maps with every hole numbered, a full guide, the intro and the ending translated, all its music and the word that opens ninety-nine save slots. 44.6% of the instructions commented; it rebuilds byte for byte.",
+             es="El segundo Golvellius de MSX2, en tres disquetes: los mapas enteros con cada pozo numerado, la guía completa, la presentación y el final traducidos, toda su música y la palabra que abre noventa y nueve partidas. El 44,6 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="randar-publicado", clave="randar",
          clase="nuevo", fecha="2026-12-30T13:42:55+01:00",
          enlace="https://antxiko.github.io/Randar-disassembly/",

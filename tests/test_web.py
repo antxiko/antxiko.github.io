@@ -253,7 +253,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(por_grupo["konami-otros"], otros)
         self.assertEqual(por_grupo["msx-exclusive"], exclusivos)
         compile_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "compile"}
-        self.assertEqual(compile_, {"randar", "girlyblock", "aleste", "jagur", "thexder", "guardic", "gojirakun", "loderunner2", "champloderunner", "hustlechumy", "golvellius", "puyopuyo", "gorbyspipeline"})
+        self.assertEqual(compile_, {"shinmaou", "randar", "girlyblock", "aleste", "jagur", "thexder", "guardic", "gojirakun", "loderunner2", "champloderunner", "hustlechumy", "golvellius", "puyopuyo", "gorbyspipeline"})
         self.assertEqual(por_grupo["compile"], compile_)
         self.assertIn("golvellius", compile_)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}

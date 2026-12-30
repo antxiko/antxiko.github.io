@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 378 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 379 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T13:42:55+01:00</updated>
+  <updated>2026-12-30T14:00:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/shinmaou-publicado</id>
+    <title>Shin Maou Golvellius, de Compile (1988), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ShinMaouGolvellius-disassembly/"/>
+    <published>2026-12-30T14:00:19+01:00</published>
+    <updated>2026-12-30T14:00:19+01:00</updated>
+    <summary type="text">El segundo Golvellius de MSX2, en tres disquetes: los mapas enteros con cada pozo numerado, la guía completa, la presentación y el final traducidos, toda su música y la palabra que abre noventa y nueve partidas. El 44,6 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/randar-publicado</id>
     <title>Randar no Bouken (1989), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T23:51:13+01:00</published>
     <updated>2026-12-29T23:51:13+01:00</updated>
     <summary type="text">El comecocos isométrico de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. Tecleando SPABILAO en los créditos las vidas no se acaban. Cuantas más partidas juegas, más te dura el poder. Y si mueres del nivel 4 en adelante, la partida siguiente dice STAGE 1 pero te mete en otro laberinto. En la web están los nueve laberintos enteros.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/lorna-publicado</id>
-    <title>Lorna, desmontado: una pantalla secreta que pide nueve teclas a la vez</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Lorna-disassembly/"/>
-    <published>2026-12-29T23:37:58+01:00</published>
-    <updated>2026-12-29T23:37:58+01:00</updated>
-    <summary type="text">El juego de Topo Soft de 1990 basado en el cómic de Azpiri, con la cinta rehecha byte a byte. El menú esconde una pantalla con las vidas infinitas y las cuatro claves, pero a su tabla le falta un byte y lee un trozo de programa como si fueran teclas, así que hacen falta nueve a la vez. En la web están los mapas enteros de las dos primeras fases, el castillo sala a sala con sus veintiséis puertas, y la ruta más corta hasta el robot.</summary>
   </entry>
 </feed>
