@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 382 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 383 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T16:15:22+01:00</updated>
+  <updated>2026-12-30T16:23:50+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/runemaster-publicado</id>
+    <title>Rune Master, de Compile (1989), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RuneMaster-disassembly/"/>
+    <published>2026-12-30T16:23:50+01:00</published>
+    <updated>2026-12-30T16:23:50+01:00</updated>
+    <summary type="text">Un juego de tablero y dados para cuatro: el tablero entero, los monstruos, las tiendas, los cuatro finales, todos los textos traducidos y toda la música, más un modo automático escondido y un dibujo que el juego no enseña. El 54,2 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/randar2-publicado</id>
     <title>Randar II, de Compile (1989), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T01:10:49+01:00</published>
     <updated>2026-12-30T01:10:49+01:00</updated>
     <summary type="text">El juego de Topo Soft de 1991 para MSX, de coches que dejan un muro a su paso, con la cinta rehecha byte a byte. Las quince zonas dibujadas enteras, los siete rivales y qué hace el muro de cada uno, dos trucos escondidos, y un fallo en la zona 10 con el que se conduce por debajo del suelo. No tiene final: tras la ZONA 0 vuelves a la 14.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tour91-publicado</id>
-    <title>Tour 91, desmontado: ganas la carrera y te dan la plata</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tour91-disassembly/"/>
-    <published>2026-12-30T01:04:38+01:00</published>
-    <updated>2026-12-30T01:04:38+01:00</updated>
-    <summary type="text">El juego de ciclismo de Topo Soft de 1991 para MSX, con las dos caras de la cinta rehechas byte a byte. El podio se decide en cuanto cruzas la meta, antes de sumar los segundos que aún pierden tus rivales, así que puedes encabezar la lista y salir dibujado en el segundo cajón. En la web están los cuatro recorridos enteros, el ritmo que piden los pedales y un letrero de otro juego de Topo que se quedó dentro del menú.</summary>
   </entry>
 </feed>

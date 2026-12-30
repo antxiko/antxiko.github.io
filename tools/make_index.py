@@ -11370,6 +11370,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="runemaster",
+        grupo="compile",
+        titulo="Rune Master",
+        anio=1989,
+        repo="https://github.com/antxiko/RuneMaster-disassembly",
+        web="https://antxiko.github.io/RuneMaster-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; one disk &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; un disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A board game with dice for four, with monsters, shops and a demon king who is a frog. The whole board with what is in every space, every number and every text translated. Plus <b>the key that makes it play by itself, a bug that makes the pits vanish and a picture that is never shown</b>.",
+            es="Un juego de tablero y dados para cuatro, con monstruos, tiendas y un rey demonio que es una rana. El tablero entero con lo que hay en cada casilla, todos los n&uacute;meros y todos los textos traducidos. Y <b>la tecla que lo hace jugar solo, un fallo que hace desaparecer los hoyos y un dibujo que nunca sale</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(120832, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(31856, i)} of code and {cif(88976, i)} of data "
+                          f"&middot; {cif(1628, i)} routines &middot; commented "
+                          f"to <b>54.2%</b>"),
+            es=lambda i: (f"{cif(120832, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(31856, i)} de c&oacute;digo y {cif(88976, i)} de datos "
+                          f"&middot; {cif(1628, i)} rutinas &middot; comentado "
+                          f"al <b>54,2 %</b>"),
+        ),
+        nota=dict(
+            en="The disk rebuilds byte for byte, and every one of its 737,280 bytes is accounted for.",
+            es="El disco se rehace byte a byte, y cada uno de sus 737.280 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14756,6 +14788,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="runemaster-publicado", clave="runemaster",
+         clase="nuevo", fecha="2026-12-30T16:23:50+01:00",
+         enlace="https://antxiko.github.io/RuneMaster-disassembly/",
+         titulo=dict(en="Rune Master, by Compile (1989), taken apart",
+                     es="Rune Master, de Compile (1989), por dentro"),
+         resumen=dict(
+             en="A board game with dice for four players: the whole board, the monsters, the shops, the four endings, all the texts translated and all the music, plus a hidden auto mode and a picture the game never shows. 54.2% of the instructions commented; it rebuilds byte for byte.",
+             es="Un juego de tablero y dados para cuatro: el tablero entero, los monstruos, las tiendas, los cuatro finales, todos los textos traducidos y toda la música, más un modo automático escondido y un dibujo que el juego no enseña. El 54,2 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="randar2-publicado", clave="randar2",
          clase="nuevo", fecha="2026-12-30T16:15:22+01:00",
          enlace="https://antxiko.github.io/Randar2-disassembly/",
