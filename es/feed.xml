@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 391 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 392 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T22:50:12+01:00</updated>
+  <updated>2026-12-30T22:52:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/nyanpi-publicado</id>
+    <title>Nyanpi, de Compile, por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nyanpi-disassembly/"/>
+    <published>2026-12-30T22:52:56+01:00</published>
+    <updated>2026-12-30T22:52:56+01:00</updated>
+    <summary type="text">El rompecabezas del gato y los tornos: las 40 rondas con su solución, buscada con las reglas del programa y jugada en el emulador. Y los tres juegos de Sum del mismo disco, un truco y dos menús escondidos. El 46,3 % de las instrucciones, comentado; el disco se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/warau-publicado</id>
     <title>Warau Salesman, de Compile (1991), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:48:23+01:00</published>
     <updated>2026-12-30T10:48:23+01:00</updated>
     <summary type="text">El cartucho de ASCII de 1983 que firma Hibiki Godai, 16 KB rehechos byte a byte y comentados al 42,9 %. Están las veinte mazmorras, enteras, cada una con un camino de salida jugado con las teclas y sin los bichos. En una, un agujero tiene que aguantar abierto casi todo lo que puede aguantar. Hay teclas secretas, veinte claves y una que regala 25.600 puntos por un fallo. También se comparan la versión coreana, las copias italianas y la de teclear.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/guardic-publicado</id>
-    <title>Guardic, desmontado: el laberinto entero y cinco trampas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Guardic-disassembly/"/>
-    <published>2026-12-30T10:45:54+01:00</published>
-    <updated>2026-12-30T10:45:54+01:00</updated>
-    <summary type="text">El matamarcianos de Compile de 1986, 32 KB rehechos byte a byte y comentados al 40,7 %. Entre batalla y batalla se elige camino por un laberinto: aquí está, entero, con sus 112 zonas y el recorrido más corto que pasa por las tres fortalezas y llega a la última. Izquierda y derecha, tres veces, en la portada abre un modo de práctica; lo mismo en la tabla de récords, una prueba de sonido, donde hay una música que el juego no toca nunca. Y hay cinco trampas: en el cartucho no hacen nada, pero si se copia a memoria se para al encender, o una zona después, o al perder una nave. Las hemos hecho saltar las cinco.</summary>
   </entry>
 </feed>

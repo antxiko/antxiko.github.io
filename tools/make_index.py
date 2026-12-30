@@ -11626,6 +11626,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="nyanpi",
+        grupo="compile",
+        titulo="Nyanpi",
+        anio=1990,
+        repo="https://github.com/antxiko/Nyanpi-disassembly",
+        web="https://antxiko.github.io/Nyanpi-disassembly/",
+        meta=dict(
+            en="MSX2 &middot; one disk &middot; dump <code>eaaecb04</code>",
+            es="MSX2 &middot; un disquete &middot; volcado <code>eaaecb04</code>",
+        ),
+        claim=dict(
+            en="A cat, balls of wool and turnstiles: 40 rounds, <b>every one with its solution</b>, and what was left on the disk.",
+            es="Un gato, ovillos y tornos: 40 rondas, <b>cada una con su soluci&oacute;n</b>, y lo que se qued&oacute; en el disco.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(84670, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(34455, i)} of code and {cif(50215, i)} of data "
+                          f"&middot; {cif(1944, i)} routines &middot; commented "
+                          f"to <b>46.3%</b>"),
+            es=lambda i: (f"{cif(84670, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(34455, i)} de c&oacute;digo y {cif(50215, i)} de datos "
+                          f"&middot; {cif(1944, i)} rutinas &middot; comentado "
+                          f"al <b>46,3 %</b>"),
+        ),
+        nota=dict(
+            en="It was disk 1 of issue 3 of Disc Station Deluxe, with three Sum games.",
+            es="Era el disco 1 del n&uacute;mero 3 de Disc Station Deluxe, con tres juegos de Sum.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15045,6 +15077,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="nyanpi-publicado", clave="nyanpi",
+         clase="nuevo", fecha="2026-12-30T22:52:56+01:00",
+         enlace="https://antxiko.github.io/Nyanpi-disassembly/",
+         titulo=dict(en="Nyanpi, by Compile, taken apart",
+                     es="Nyanpi, de Compile, por dentro"),
+         resumen=dict(
+             en="The puzzle with the cat and the turnstiles: all 40 rounds with their solutions, found from the rules in the program and played on the emulator. Plus the three Sum games on the same disk, a cheat and two hidden menus. 46.3% of the instructions commented; the disk rebuilds byte for byte.",
+             es="El rompecabezas del gato y los tornos: las 40 rondas con su solución, buscada con las reglas del programa y jugada en el emulador. Y los tres juegos de Sum del mismo disco, un truco y dos menús escondidos. El 46,3 % de las instrucciones, comentado; el disco se rehace byte a byte.")),
     dict(id="warau-publicado", clave="warau",
          clase="nuevo", fecha="2026-12-30T22:50:12+01:00",
          enlace="https://antxiko.github.io/WarauSalesman-disassembly/",

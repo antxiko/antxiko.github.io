@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 391 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 392 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T22:50:12+01:00</updated>
+  <updated>2026-12-30T22:52:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/nyanpi-publicado</id>
+    <title>Nyanpi, by Compile, taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nyanpi-disassembly/"/>
+    <published>2026-12-30T22:52:56+01:00</published>
+    <updated>2026-12-30T22:52:56+01:00</updated>
+    <summary type="text">The puzzle with the cat and the turnstiles: all 40 rounds with their solutions, found from the rules in the program and played on the emulator. Plus the three Sum games on the same disk, a cheat and two hidden menus. 46.3% of the instructions commented; the disk rebuilds byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/warau-publicado</id>
     <title>Warau Salesman, by Compile (1991), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:48:23+01:00</published>
     <updated>2026-12-30T10:48:23+01:00</updated>
     <summary type="text">The 1983 ASCII cartridge signed by Hibiki Godai, 16 KB rebuilt byte for byte and commented to 42.9%. All twenty dungeons are here, whole, each with a way out that was played with the keys and with the creatures removed. In one of them, a hole has to stay open for almost as long as holes can. There are secret keys, twenty keywords, and one that gives away 25,600 points through a bug. The Korean version, the Italian copies and the type-in version are compared too.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/guardic-publicado</id>
-    <title>Guardic, taken apart: the whole maze and five traps</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Guardic-disassembly/"/>
-    <published>2026-12-30T10:45:54+01:00</published>
-    <updated>2026-12-30T10:45:54+01:00</updated>
-    <summary type="text">Compile's 1986 shoot 'em up, 32 KB rebuilt byte for byte and commented to 40.7%. Between one battle and the next you choose your way through a maze: here it is, whole, with its 112 areas and the shortest way past the three fortresses to the last one. Left and right three times on the title screen opens a practice mode; the same on the high score table, a sound test, where there is a tune the game never plays. And there are five traps: on the cartridge they do nothing, but copy it to memory and it stops when you turn it on, or one area later, or when you lose a ship. We have set off all five.</summary>
   </entry>
 </feed>
