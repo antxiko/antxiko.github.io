@@ -11594,6 +11594,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="warau",
+        grupo="compile",
+        titulo="Warau Salesman",
+        anio=1991,
+        repo="https://github.com/antxiko/WarauSalesman-disassembly",
+        web="https://antxiko.github.io/WarauSalesman-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; two disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; dos disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="Three black-humour stories with the smiling salesman from Fujiko Fujio A's manga: the full scripts translated and all 22 endings. Plus <b>horse races fixed before the off, and a piece of the original source code left on the disk</b>.",
+            es="Tres historias de humor negro con el vendedor sonriente del manga de Fujiko Fujio A: los guiones enteros traducidos y los 22 finales. Y <b>carreras de caballos ama&ntilde;adas antes de salir, y un pedazo del c&oacute;digo fuente original que se qued&oacute; en el disco</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(139776, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(32480, i)} of code and {cif(107296, i)} of data "
+                          f"&middot; {cif(1832, i)} routines &middot; commented "
+                          f"to <b>50.9%</b>"),
+            es=lambda i: (f"{cif(139776, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(32480, i)} de c&oacute;digo y {cif(107296, i)} de datos "
+                          f"&middot; {cif(1832, i)} rutinas &middot; comentado "
+                          f"al <b>50,9 %</b>"),
+        ),
+        nota=dict(
+            en="Both disks rebuild byte for byte, and all of their 1,474,560 bytes are accounted for.",
+            es="Los dos discos se rehacen byte a byte, y sus 1.474.560 bytes tienen todos explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15013,6 +15045,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="warau-publicado", clave="warau",
+         clase="nuevo", fecha="2026-12-30T22:50:12+01:00",
+         enlace="https://antxiko.github.io/WarauSalesman-disassembly/",
+         titulo=dict(en="Warau Salesman, by Compile (1991), taken apart",
+                     es="Warau Salesman, de Compile (1991), por dentro"),
+         resumen=dict(
+             en="The smiling salesman on MSX2: three stories translated in full, 22 endings with the choices that lead to each, and Moguro's own voice out of the MSX sound chip. And the hidden side: fixed races, a missing instruction the game survives by luck, and the authors' source code on the disk. 50.9% of the instructions commented; it rebuilds byte for byte.",
+             es="El vendedor sonriente en MSX2: tres historias traducidas enteras, 22 finales con las decisiones que llevan a cada uno, y la voz de Moguro saliendo del chip de sonido del MSX. Y lo escondido: carreras amañadas, una instrucción que falta y de la que el juego se salva por suerte, y el código fuente de los autores en el disco. El 50,9 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="runemaster3-publicado", clave="runemaster3",
          clase="nuevo", fecha="2026-12-30T21:30:24+01:00",
          enlace="https://antxiko.github.io/RuneMaster3-disassembly/",
