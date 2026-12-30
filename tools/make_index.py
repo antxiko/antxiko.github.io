@@ -11018,6 +11018,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="guardic",
+        grupo="compile",
+        titulo="Guardic",
+        anio=1986,
+        repo="https://github.com/antxiko/Guardic-disassembly",
+        web="https://antxiko.github.io/Guardic-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX &middot; 32 KB cartridge",
+            es="Compile &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The whole maze in one piece, with its 112 areas, and the shortest way to the end: 182 squares. <b>Left and right, three times, on the title screen opens a practice mode with every area</b>. And five traps that wait, silent, for whoever copies the cartridge.",
+            es="El laberinto entero, de una pieza, con sus 112 zonas, y el camino m&aacute;s corto hasta el final: 182 casillas. <b>Izquierda y derecha, tres veces, en la portada abre un modo de pr&aacute;ctica con todas las zonas</b>. Y cinco trampas que esperan calladas a quien copie el cartucho.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14149, i)} of code and {cif(18619, i)} of data "
+                          f"&middot; {cif(748, i)} routines &middot; commented "
+                          f"to <b>40.7%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14149, i)} de c&oacute;digo y {cif(18619, i)} de datos "
+                          f"&middot; {cif(748, i)} rutinas &middot; comentado "
+                          f"al <b>40,7 %</b>"),
+        ),
+        nota=dict(
+            en="The obstacles of the 112 areas read from the ROM and compared with the cartridge running: no difference.",
+            es="Los obst&aacute;culos de las 112 zonas le&iacute;dos de la ROM y comparados con el cartucho ejecutado: ni una diferencia.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14403,6 +14435,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="guardic-publicado", clave="guardic",
+         clase="nuevo", fecha="2026-12-30T10:45:54+01:00",
+         enlace="https://antxiko.github.io/Guardic-disassembly/",
+         titulo=dict(en="Guardic, taken apart: the whole maze and five traps",
+                     es="Guardic, desmontado: el laberinto entero y cinco trampas"),
+         resumen=dict(
+             en="Compile's 1986 shoot 'em up, 32 KB rebuilt byte for byte and commented to 40.7%. Between one battle and the next you choose your way through a maze: here it is, whole, with its 112 areas and the shortest way past the three fortresses to the last one. Left and right three times on the title screen opens a practice mode; the same on the high score table, a sound test, where there is a tune the game never plays. And there are five traps: on the cartridge they do nothing, but copy it to memory and it stops when you turn it on, or one area later, or when you lose a ship. We have set off all five.",
+             es="El matamarcianos de Compile de 1986, 32 KB rehechos byte a byte y comentados al 40,7 %. Entre batalla y batalla se elige camino por un laberinto: aquí está, entero, con sus 112 zonas y el recorrido más corto que pasa por las tres fortalezas y llega a la última. Izquierda y derecha, tres veces, en la portada abre un modo de práctica; lo mismo en la tabla de récords, una prueba de sonido, donde hay una música que el juego no toca nunca. Y hay cinco trampas: en el cartucho no hacen nada, pero si se copia a memoria se para al encender, o una zona después, o al perder una nave. Las hemos hecho saltar las cinco.")),
     dict(id="gojirakun-publicado", clave="gojirakun",
          clase="nuevo", fecha="2026-12-30T10:26:29+01:00",
          enlace="https://antxiko.github.io/GojiraKun-disassembly/",

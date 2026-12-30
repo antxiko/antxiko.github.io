@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 371 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 372 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T10:26:29+01:00</updated>
+  <updated>2026-12-30T10:45:54+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/guardic-publicado</id>
+    <title>Guardic, desmontado: el laberinto entero y cinco trampas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Guardic-disassembly/"/>
+    <published>2026-12-30T10:45:54+01:00</published>
+    <updated>2026-12-30T10:45:54+01:00</updated>
+    <summary type="text">El matamarcianos de Compile de 1986, 32 KB rehechos byte a byte y comentados al 40,7 %. Entre batalla y batalla se elige camino por un laberinto: aquí está, entero, con sus 112 zonas y el recorrido más corto que pasa por las tres fortalezas y llega a la última. Izquierda y derecha, tres veces, en la portada abre un modo de práctica; lo mismo en la tabla de récords, una prueba de sonido, donde hay una música que el juego no toca nunca. Y hay cinco trampas: en el cartucho no hacen nada, pero si se copia a memoria se para al encender, o una zona después, o al perder una nave. Las hemos hecho saltar las cinco.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/gojirakun-publicado</id>
     <title>Gojira-kun, desmontado: la carta dentro del cartucho</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T21:22:27+01:00</published>
     <updated>2026-12-29T21:22:27+01:00</updated>
     <summary type="text">El juego de espada y escudo de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. Sus 91 pantallas encajan en un solo perfil de ciudad, y en la web está entero y pulsable. A los cinco tanques no les hace daño nada: cada uno dura entre medio minuto y casi dos, y se va. Hay un truco de teclas, una opción de joystick que lee lo que no es, y un monitor de programación olvidado en la cinta que hablaba con otro ordenador.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/drazen-publicado</id>
-    <title>Drazen Petrovic Basket, desmontado: un cupo de canastas y un partido mudo por un byte</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DrazenPetrovicBasket-disassembly/"/>
-    <published>2026-12-29T21:06:05+01:00</published>
-    <updated>2026-12-29T21:06:05+01:00</updated>
-    <summary type="text">El baloncesto de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. En la web hay un mapa de los sitios desde donde entra el balón para cada uno de los cinco puestos: solo vuela en ocho direcciones, y cada jugador solo puede meter los primeros tiros de cada diez. El partido no suena porque un solo byte apaga el reproductor; en la web está cómo sonaría, y también la cancha con los colores que el juego copia a la memoria y no enseña nunca.</summary>
   </entry>
 </feed>
