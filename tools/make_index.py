@@ -11718,6 +11718,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="supercooks",
+        grupo="compile",
+        titulo="Super Cooks",
+        anio=1989,
+        repo="https://github.com/antxiko/SuperCooks-disassembly",
+        web="https://antxiko.github.io/SuperCooks-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="Golvellius's hero, turned cook, against walking food: five maps with every house, five edible bosses and three weddings. Plus <b>a hint the game gets wrong and two expensive items that do nothing</b>.",
+            es="El h&eacute;roe de Golvellius, metido a cocinero, contra comida que anda: cinco mapas con todas sus casas, cinco jefes comestibles y tres bodas. Y <b>una pista en la que el juego se equivoca y dos objetos caros que no hacen nada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(295424, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(111059, i)} of code and {cif(184365, i)} of data "
+                          f"&middot; {cif(5741, i)} routines &middot; commented "
+                          f"to <b>44.0%</b>"),
+            es=lambda i: (f"{cif(295424, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(111059, i)} de c&oacute;digo y {cif(184365, i)} de datos "
+                          f"&middot; {cif(5741, i)} rutinas &middot; comentado "
+                          f"al <b>44,0 %</b>"),
+        ),
+        nota=dict(
+            en="It runs on the engine of Shin Maou Golvellius: most of the instructions in its main program are the same.",
+            es="Va sobre el motor de Shin Maou Golvellius: la mayor&iacute;a de las instrucciones de su programa principal son las mismas.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15138,6 +15170,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="supercooks-publicado", clave="supercooks",
+         clase="nuevo", fecha="2026-12-31T00:24:13+01:00",
+         enlace="https://antxiko.github.io/SuperCooks-disassembly/",
+         titulo=dict(en="Super Cooks, by Compile (1989), taken apart",
+                     es="Super Cooks, de Compile (1989), por dentro"),
+         resumen=dict(
+             en="Kelesis, the hero of Golvellius, trains as a cook in Kitchen Land. The web has the five maps with every house, the bosses, the three weddings at the end and all the dialogue translated. And two finds, checked by playing: the hint for the giant cake is wrong, and the tin of spinach and the white coat do nothing. 44.0% of the instructions commented; it rebuilds byte for byte.",
+             es="Kelesis, el héroe de Golvellius, se entrena como cocinero en Kitchen Land. La web lleva los cinco mapas con todas sus casas, los jefes, las tres bodas del final y todos los diálogos traducidos. Y dos hallazgos, comprobados jugando: la pista de la tarta gigante está mal, y la lata de espinacas y la bata no hacen nada. El 44,0 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="lulba2-publicado", clave="lulba2",
          clase="nuevo", fecha="2026-12-30T23:58:27+01:00",
          enlace="https://antxiko.github.io/MadoushiLulba2-disassembly/",

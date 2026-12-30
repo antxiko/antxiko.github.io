@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 394 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 395 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T23:58:27+01:00</updated>
+  <updated>2026-12-31T00:24:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/supercooks-publicado</id>
+    <title>Super Cooks, de Compile (1989), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperCooks-disassembly/"/>
+    <published>2026-12-31T00:24:13+01:00</published>
+    <updated>2026-12-31T00:24:13+01:00</updated>
+    <summary type="text">Kelesis, el héroe de Golvellius, se entrena como cocinero en Kitchen Land. La web lleva los cinco mapas con todas sus casas, los jefes, las tres bodas del final y todos los diálogos traducidos. Y dos hallazgos, comprobados jugando: la pista de la tarta gigante está mal, y la lata de espinacas y la bata no hacen nada. El 44,0 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/lulba2-publicado</id>
     <title>Madoushi Lulba 2 (1988), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T11:54:24+01:00</published>
     <updated>2026-12-30T11:54:24+01:00</updated>
     <summary type="text">El matamarcianos de MSX2 con sus nueve fases enteras en mapa -una solo sale después de ganar-, todos los enemigos y jefes animados, las ocho armas, la presentación traducida y toda su música por el PSG y por el MSX-MUSIC. El 47,1 % de las instrucciones, comentado; reensambla byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/jagur-publicado</id>
-    <title>Jagur, desmontado: once mapas, 81 casas y una camarera melómana</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jagur-disassembly/"/>
-    <published>2026-12-30T11:50:21+01:00</published>
-    <updated>2026-12-30T11:50:21+01:00</updated>
-    <summary type="text">El juego de acción y mundo abierto de Compile y Hudson de 1987, 128 KB rehechos byte a byte y comentados al 42,0 %. Cinco mercenarios van a por una banda de la droga en el Triángulo de Oro: hay que encontrar a cuatro, alquilar un jeep, quemar 270 amapolas con un lanzallamas y hacerle regalos a una mujer que no es lo que parece. Están los once mapas, enteros, con cada casa numerada, y las 72 frases traducidas del japonés. Tus compañeros esperan en un sitio distinto en cada partida: el listado dice en cuáles. Y un bar del primer pueblo esconde una prueba de sonido.</summary>
   </entry>
 </feed>

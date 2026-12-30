@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 394 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 395 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T23:58:27+01:00</updated>
+  <updated>2026-12-31T00:24:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/supercooks-publicado</id>
+    <title>Super Cooks, by Compile (1989), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperCooks-disassembly/"/>
+    <published>2026-12-31T00:24:13+01:00</published>
+    <updated>2026-12-31T00:24:13+01:00</updated>
+    <summary type="text">Kelesis, the hero of Golvellius, trains as a cook in Kitchen Land. The web has the five maps with every house, the bosses, the three weddings at the end and all the dialogue translated. And two finds, checked by playing: the hint for the giant cake is wrong, and the tin of spinach and the white coat do nothing. 44.0% of the instructions commented; it rebuilds byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/lulba2-publicado</id>
     <title>Madoushi Lulba 2 (1988), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T11:54:24+01:00</published>
     <updated>2026-12-30T11:54:24+01:00</updated>
     <summary type="text">The MSX2 shooter with its nine stages as whole maps - one of them only appears after winning -, every enemy and boss animated, the eight weapons, the intro translated and all its music on the PSG and MSX-MUSIC. 47.1% of the instructions commented; it reassembles byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/jagur-publicado</id>
-    <title>Jagur, taken apart: eleven maps, 81 houses and a barmaid who likes music</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jagur-disassembly/"/>
-    <published>2026-12-30T11:50:21+01:00</published>
-    <updated>2026-12-30T11:50:21+01:00</updated>
-    <summary type="text">Compile and Hudson's open-world action game of 1987, 128 KB rebuilt byte for byte and commented to 42.0%. Five mercenaries go after a drug ring in the Golden Triangle: you have to find four of them, hire a jeep, burn 270 poppies with a flamethrower and give presents to a woman who is not what she seems. All eleven maps are here, whole, with every house numbered, and the 72 phrases translated from Japanese. Your companions wait in a different place each game: the listing says which. And a bar in the first town hides a sound test.</summary>
   </entry>
 </feed>
