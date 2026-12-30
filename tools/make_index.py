@@ -10986,6 +10986,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gojirakun",
+        grupo="compile",
+        titulo="Gojira-kun",
+        anio=1985,
+        repo="https://github.com/antxiko/GojiraKun-disassembly",
+        web="https://antxiko.github.io/GojiraKun-disassembly/",
+        meta=dict(
+            en="Compile &middot; Toho &middot; MSX &middot; 32 KB cartridge",
+            es="Compile &middot; Toho &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The 50 whole scenes and their map, with the hidden arrows and items in plain sight. Plus <b>the letter the programmer left inside, telling how GODZILLAND became Gojira-kun overnight, and two scenes no door leads to</b>.",
+            es="Las 50 escenas enteras y su mapa, con las flechas y los objetos escondidos a la vista. Y <b>la carta que el programador dej&oacute; dentro, donde cuenta c&oacute;mo GODZILLAND pas&oacute; a ser Gojira-kun de golpe, y dos escenas a las que no lleva ninguna puerta</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12080, i)} of code and {cif(20688, i)} of data "
+                          f"&middot; {cif(745, i)} routines &middot; commented "
+                          f"to <b>40.8%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12080, i)} de c&oacute;digo y {cif(20688, i)} de datos "
+                          f"&middot; {cif(745, i)} rutinas &middot; comentado "
+                          f"al <b>40,8 %</b>"),
+        ),
+        nota=dict(
+            en="The 50 scenes drawn from the ROM and compared with the cartridge running: 0 pixels of difference.",
+            es="Las 50 escenas dibujadas desde la ROM y comparadas con el cartucho ejecutado: 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14371,6 +14403,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gojirakun-publicado", clave="gojirakun",
+         clase="nuevo", fecha="2026-12-30T10:26:29+01:00",
+         enlace="https://antxiko.github.io/GojiraKun-disassembly/",
+         titulo=dict(en="Gojira-kun, taken apart: the letter inside the cartridge",
+                     es="Gojira-kun, desmontado: la carta dentro del cartucho"),
+         resumen=dict(
+             en="Compile's little Godzilla for Toho, 32 KB rebuilt byte for byte and commented to 40.8%. Before its first instruction, programmer Wao left a letter in Japanese that the game never shows: it was called GODZILLAND until Toho suddenly asked for another name, the designer burst into tears and someone kicked the waste bin, and the desk too. Here it is, translated. Also here: the whole 49-scene map, two scenes that cannot be reached because of one wrong arrow, the other edition that fixes it, a scene 50 without a door, and its screen editor.",
+             es="El Godzilla pequeño de Compile para Toho, 32 KB rehechos byte a byte y comentados al 40,8 %. Antes de la primera instrucción, el programador Wao dejó una carta en japonés que el juego no enseña nunca: se llamaba GODZILLAND hasta que Toho pidió de golpe otro nombre, el diseñador rompió a llorar y alguien le dio una patada a la papelera, y también a la mesa. Aquí está, traducida. Y además, el mapa entero de 49 escenas, dos a las que no se puede llegar por una flecha mal puesta, la otra edición que lo arregla, una escena 50 sin puerta y su editor de pantallas.")),
     dict(id="loderunner2-publicado", clave="loderunner2",
          clase="nuevo", fecha="2026-12-30T10:12:35+01:00",
          enlace="https://antxiko.github.io/LodeRunnerII-disassembly/",
