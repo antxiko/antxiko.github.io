@@ -11517,12 +11517,12 @@ DESENSAMBLADOS = [
             en=lambda i: (f"{cif(34239, i)} bytes &middot; <b>100%</b> accounted "
                           f"for &middot; reassembled and re-tokenised <b>byte for "
                           f"byte</b> &middot; only {cif(997, i)} bytes of machine "
-                          f"code, commented to <b>37.7%</b> &middot; {cif(1566, i)} bytes "
+                          f"code, commented to <b>44.1%</b> &middot; {cif(1566, i)} bytes "
                           f"unidentified"),
             es=lambda i: (f"{cif(34239, i)} bytes &middot; <b>100 %</b> explicado "
                           f"&middot; reensamblado y retokenizado <b>byte a byte</b> "
                           f"&middot; solo {cif(997, i)} bytes de código máquina, comentado "
-                          f"al <b>37,7 %</b> "
+                          f"al <b>44,1 %</b> "
                           f"&middot; {cif(1566, i)} bytes sin identificar"),
         ),
         nota=dict(en=None, es=None),
@@ -12531,12 +12531,12 @@ DESENSAMBLADOS = [
             en=lambda i: (f"{cif(40449, i)} bytes &middot; <b>100%</b> accounted "
                           f"for &middot; reassembles <b>byte for byte</b> &middot; "
                           f"{cif(553, i)} routines, {cif(73, i)} data blocks "
-                          f"&middot; commented to <b>35.8%</b> "
+                          f"&middot; commented to <b>42.1%</b> "
                           f"&middot; {cif(29, i)} screens drawn from the binary"),
             es=lambda i: (f"{cif(40449, i)} bytes &middot; <b>100 %</b> explicado "
                           f"&middot; reensambla <b>byte a byte</b> &middot; "
                           f"{cif(553, i)} rutinas, {cif(73, i)} bloques de datos "
-                          f"&middot; comentado al <b>35,8 %</b> "
+                          f"&middot; comentado al <b>42,1 %</b> "
                           f"&middot; {cif(29, i)} pantallas dibujadas desde el "
                           f"binario"),
         ),
@@ -14275,6 +14275,19 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="topo-40-2", clave="temptations",
+         clase="actualiza", fecha="2026-12-30T08:47:00+01:00",
+         titulo=dict(en="Temptations and Colt 36, commented further",
+                     es="Temptations y Colt 36, más comentados"),
+         resumen=dict(
+             en="216 new comments in the listings of these two Topo Soft games for "
+                "MSX. Temptations goes from 35.8 to 42.1% and the machine code of "
+                "Colt 36 from 37.7 to 44.1%. The code has not changed: it still "
+                "reassembles byte for byte.",
+             es="216 comentarios nuevos en los listados de estos dos juegos de Topo "
+                "Soft para MSX. Temptations pasa del 35,8 al 42,1 % y el código "
+                "máquina de Colt 36 del 37,7 al 44,1 %. El código no ha cambiado: "
+                "sigue reensamblando byte a byte.")),
     dict(id="topo-40", clave="stardust",
          clase="actualiza", fecha="2026-12-30T07:32:00+01:00",
          titulo=dict(en="Stardust and Ale Hop!, commented further",
