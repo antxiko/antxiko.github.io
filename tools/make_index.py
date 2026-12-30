@@ -11498,6 +11498,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="randar3",
+        grupo="compile",
+        titulo="Randar III",
+        anio=1990,
+        repo="https://github.com/antxiko/Randar3-disassembly",
+        web="https://antxiko.github.io/Randar3-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; five disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; cinco disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A role-playing game on five disks, from a father's cave test to the seal of a demon emperor. The twenty-eight maps, sixty-seven monsters, every item and shop, the whole story translated and a walkthrough. Plus <b>a poster of seven cut companions, a hidden photo and a fifth disk with another game on it</b>.",
+            es="Un juego de rol en cinco disquetes, de la prueba de la cueva al sello de un emperador demonio. Los veintiocho mapas, los sesenta y siete monstruos, todos los objetos y tiendas, la historia entera traducida y la gu&iacute;a. Y <b>un cartel con siete compa&ntilde;eros descartados, una foto escondida y un quinto disco con otro juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(989696, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(682045, i)} of code and {cif(307651, i)} of data "
+                          f"&middot; {cif(31838, i)} routines &middot; commented "
+                          f"to <b>50.3%</b>"),
+            es=lambda i: (f"{cif(989696, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(682045, i)} de c&oacute;digo y {cif(307651, i)} de datos "
+                          f"&middot; {cif(31838, i)} rutinas &middot; comentado "
+                          f"al <b>50,3 %</b>"),
+        ),
+        nota=dict(
+            en="The five disks rebuild byte for byte, and every one of their 3,686,400 bytes is accounted for.",
+            es="Los cinco discos se rehacen byte a byte, y cada uno de sus 3.686.400 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14917,6 +14949,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="randar3-publicado", clave="randar3",
+         clase="nuevo", fecha="2026-12-30T20:18:16+01:00",
+         enlace="https://antxiko.github.io/Randar3-disassembly/",
+         titulo=dict(en="Randar III, by Compile (1990), taken apart",
+                     es="Randar III, de Compile (1990), por dentro"),
+         resumen=dict(
+             en="The third Randar, on five disks: the maps, the monsters, the shops, the walkthrough, every text translated and all the music. Plus the companions who were cut, a hidden photo of the team and Soldier of Fisla, the other game on the fifth disk. 50.3% of the instructions commented; it rebuilds byte for byte.",
+             es="El tercer Randar, en cinco discos: los mapas, los monstruos, las tiendas, la guía, todos los textos traducidos y toda la música. Más los compañeros que se quedaron fuera, una foto escondida del equipo y Soldier of Fisla, el otro juego del quinto disco. El 50,3 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="madou-publicado", clave="madou",
          clase="nuevo", fecha="2026-12-30T20:02:32+01:00",
          enlace="https://antxiko.github.io/MadouMonogatari-disassembly/",
