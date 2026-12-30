@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 377 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 378 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T12:38:53+01:00</updated>
+  <updated>2026-12-30T13:42:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/randar-publicado</id>
+    <title>Randar no Bouken (1989), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Randar-disassembly/"/>
+    <published>2026-12-30T13:42:55+01:00</published>
+    <updated>2026-12-30T13:42:55+01:00</updated>
+    <summary type="text">The MSX2 role-playing game starring a blue ball: its five maps whole, the forty monsters with their numbers, all 292 texts translated, a walkthrough and its music on the PSG and MSX-MUSIC. Its 3,820 lines of BASIC are explained and the disk is rebuilt byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/girlyblock-publicado</id>
     <title>Girly Block, by The Links (1988), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T23:37:58+01:00</published>
     <updated>2026-12-29T23:37:58+01:00</updated>
     <summary type="text">Topo Soft's 1990 game based on Azpiri's comic, with its tape rebuilt byte for byte. The menu hides a screen with infinite lives and the four passwords, but its table is one byte short and it reads a piece of program as if it were keys, so it takes nine at the same time. The site has the whole maps of the first two stages, the castle room by room with its twenty-six doors, and the shortest route to the robot.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/gremlins2-publicado</id>
-    <title>Gremlins 2, taken apart: a tune on the tape that nobody has heard</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gremlins2-disassembly/"/>
-    <published>2026-12-29T23:20:13+01:00</published>
-    <updated>2026-12-29T23:20:13+01:00</updated>
-    <summary type="text">Topo Soft's 1990 Gremlins 2 for the MSX, with its tape rebuilt byte for byte. It carries a two-minute tune, in the menu and in all four stages, that only plays if a byte in memory holds the letter M; the tape leaves a 1 there and the game stays silent. We have played it. Typing AMBLIN on the credits screen stops anything from killing you, and the joystick option does not work. The site has the four whole maps with every item, all the gremlins, the 80-shot spider and the ending.</summary>
   </entry>
 </feed>

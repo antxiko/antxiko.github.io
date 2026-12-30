@@ -11210,6 +11210,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="randar",
+        grupo="compile",
+        titulo="Randar no Bouken",
+        anio=1989,
+        repo="https://github.com/antxiko/Randar-disassembly",
+        web="https://antxiko.github.io/Randar-disassembly/",
+        meta=dict(
+            en="KEMSX &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="KEMSX &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A role-playing game in BASIC: its five maps whole, the forty monsters with their numbers, every text translated and a walkthrough. Plus <b>a cave where every spell costs 3 MP, a castle that pays ten times too much and five shortcuts on the ESC key</b>.",
+            es="Un juego de rol en BASIC: sus cinco mapas enteros, los cuarenta monstruos con sus n&uacute;meros, todos los textos traducidos y la gu&iacute;a para acabarlo. Y <b>una cueva donde todos los hechizos cuestan 3 MP, un castillo que paga diez veces de m&aacute;s y cinco atajos con la tecla ESC</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(29020, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8505, i)} of code and {cif(20515, i)} of data "
+                          f"&middot; {cif(598, i)} routines &middot; commented "
+                          f"to <b>42.1%</b> &middot; plus 3,820 lines of BASIC"),
+            es=lambda i: (f"{cif(29020, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8505, i)} de c&oacute;digo y {cif(20515, i)} de datos "
+                          f"&middot; {cif(598, i)} rutinas &middot; comentado "
+                          f"al <b>42,1 %</b> &middot; y 3.820 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="The disk came with a Compile magazine, but its credits name only KEMSX and its people.",
+            es="El disquete sali&oacute; con una revista de Compile, pero sus cr&eacute;ditos solo nombran a KEMSX y a su gente.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14596,6 +14628,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="randar-publicado", clave="randar",
+         clase="nuevo", fecha="2026-12-30T13:42:55+01:00",
+         enlace="https://antxiko.github.io/Randar-disassembly/",
+         titulo=dict(en="Randar no Bouken (1989), taken apart",
+                     es="Randar no Bouken (1989), por dentro"),
+         resumen=dict(
+             en="The MSX2 role-playing game starring a blue ball: its five maps whole, the forty monsters with their numbers, all 292 texts translated, a walkthrough and its music on the PSG and MSX-MUSIC. Its 3,820 lines of BASIC are explained and the disk is rebuilt byte for byte.",
+             es="El juego de rol de MSX2 con una bola azul de héroe: sus cinco mapas enteros, los cuarenta monstruos con sus números, los 292 textos traducidos, la guía para acabarlo y su música por el PSG y por el MSX-MUSIC. Están explicadas sus 3.820 líneas de BASIC y el disquete se rehace byte a byte.")),
     dict(id="girlyblock-publicado", clave="girlyblock",
          clase="nuevo", fecha="2026-12-30T12:38:53+01:00",
          enlace="https://antxiko.github.io/GirlyBlock-disassembly/",
