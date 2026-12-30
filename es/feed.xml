@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 392 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 393 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T22:52:56+01:00</updated>
+  <updated>2026-12-30T23:23:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/lulba-publicado</id>
+    <title>Madoushi Lulba (1988), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulba-disassembly/"/>
+    <published>2026-12-30T23:23:55+01:00</published>
+    <updated>2026-12-30T23:23:55+01:00</updated>
+    <summary type="text">La aventura de humor para MSX2 que salió en la primera Disc Station de Compile: una chica encadenada, una vieja con cosquillas, un pato con mal genio y un mago. Están explicadas sus 322 líneas de BASIC, los textos traducidos y un mapa con la solución. El final acaba en un error de sintaxis que nadie ve, porque sale en negro sobre negro.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/nyanpi-publicado</id>
     <title>Nyanpi, de Compile, por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:55:03+01:00</published>
     <updated>2026-12-30T10:55:03+01:00</updated>
     <summary type="text">El robot que se convierte en avión, 32 KB rehechos byte a byte y comentados al 43,5 %. Aquí están los diez niveles enteros en mapa, con sus 913 enemigos: hay tazas de té, tulipanes y cabezas con gorra, y algunos van disfrazados de pared hasta que les da el láser. En la pausa, W, A, O y SELECT a la vez llenan la energía: WAO es quien firma el saludo escondido al principio de la ROM. Y antes de cada salto a la rutina de un objeto, el juego escribe un cero encima de ella: en un cartucho no pasa nada, en una copia cargada en RAM es mortal. Todas las cintas y revistas que hemos mirado lo quitan.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/riseout-publicado</id>
-    <title>Rise Out from Dungeons, desmontado: veinte mazmorras y cómo salir de cada una</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiseOut-disassembly/"/>
-    <published>2026-12-30T10:48:23+01:00</published>
-    <updated>2026-12-30T10:48:23+01:00</updated>
-    <summary type="text">El cartucho de ASCII de 1983 que firma Hibiki Godai, 16 KB rehechos byte a byte y comentados al 42,9 %. Están las veinte mazmorras, enteras, cada una con un camino de salida jugado con las teclas y sin los bichos. En una, un agujero tiene que aguantar abierto casi todo lo que puede aguantar. Hay teclas secretas, veinte claves y una que regala 25.600 puntos por un fallo. También se comparan la versión coreana, las copias italianas y la de teclear.</summary>
   </entry>
 </feed>

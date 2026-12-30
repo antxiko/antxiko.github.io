@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "telenet", "ascii", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
+                         ["konami", "konami-disco", "konami-otros", "compile", "telenet", "ascii", "osaru", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
                           "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
@@ -262,6 +262,9 @@ class TestPortada(unittest.TestCase):
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
         self.assertEqual(ascii_, {"riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
+        osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
+        self.assertEqual(osaru, {"lulba"})
+        self.assertEqual(por_grupo["osaru"], osaru)
         capcom = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Capcom")}
         self.assertEqual(por_grupo["capcom"], capcom)
         self.assertIn("higemaru", capcom)
@@ -293,7 +296,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(packinvideo, {"rambo"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - telenet - ascii_ - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - telenet - ascii_ - osaru - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi
@@ -762,7 +765,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
         for ficha in self.fichas:
             if ficha in getattr(__import__("make_index"), "PARCHES", []):
                 continue
-            if ficha["clave"] in ("3dgolf", "xabungle", "chiemihori", "nankyoku"):
+            if ficha["clave"] in ("3dgolf", "lulba", "xabungle", "chiemihori", "nankyoku"):
                 continue
             for idioma in ("en", "es"):
                 texto = ficha["datos"][idioma](idioma)

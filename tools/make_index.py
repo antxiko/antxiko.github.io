@@ -11658,6 +11658,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lulba",
+        grupo="osaru",
+        titulo="Madoushi Lulba",
+        anio=1988,
+        repo="https://github.com/antxiko/MadoushiLulba-disassembly",
+        web="https://antxiko.github.io/MadoushiLulba-disassembly/",
+        meta=dict(
+            en="Osaru no Gundan &middot; MSX2 &middot; disk",
+            es="Osaru no Gundan &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="A comedy adventure from Compile's first Disc Station, in 322 lines of BASIC: the map, the solution in fourteen key presses, the game in motion and every text translated. Plus <b>an ending that finishes in an error written black on black, and a key that crashes the game</b>.",
+            es="Una aventura de humor de la primera Disc Station de Compile, en 322 l&iacute;neas de BASIC: el mapa, la soluci&oacute;n en catorce teclas, el juego en movimiento y todos los textos traducidos. Y <b>un final que acaba en un error escrito en negro sobre negro, y una tecla que tumba el juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(133478, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(322, i)}</b> lines of BASIC, all explained &middot; {cif(31, i)} routines"),
+            es=lambda i: (f"{cif(133478, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(322, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(31, i)} rutinas"),
+        ),
+        nota=dict(
+            en="It came out in a Compile magazine, but the game signs only as Osaru no Gundan, \"the monkey corps\".",
+            es="Sali&oacute; en una revista de Compile, pero el juego solo firma como Osaru no Gundan, &laquo;la tropa de los monos&raquo;.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14139,6 +14167,7 @@ GRUPOS = [
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
     dict(id="telenet", titulo=dict(en="Telenet Japan", es="Telenet Japan")),
     dict(id="ascii", titulo=dict(en="ASCII", es="ASCII")),
+    dict(id="osaru", titulo=dict(en="Osaru no Gundan", es="Osaru no Gundan")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
@@ -15077,6 +15106,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lulba-publicado", clave="lulba",
+         clase="nuevo", fecha="2026-12-30T23:23:55+01:00",
+         enlace="https://antxiko.github.io/MadoushiLulba-disassembly/",
+         titulo=dict(en="Madoushi Lulba (1988), taken apart",
+                     es="Madoushi Lulba (1988), por dentro"),
+         resumen=dict(
+             en="The MSX2 comedy adventure that came in Compile's first Disc Station: a chained girl, a ticklish old woman, a duck with a temper and a sorcerer. All 322 lines of BASIC are explained, the texts are translated and there is a map with the solution. The ending finishes in a syntax error that nobody sees, because it is written in black on black.",
+             es="La aventura de humor para MSX2 que salió en la primera Disc Station de Compile: una chica encadenada, una vieja con cosquillas, un pato con mal genio y un mago. Están explicadas sus 322 líneas de BASIC, los textos traducidos y un mapa con la solución. El final acaba en un error de sintaxis que nadie ve, porque sale en negro sobre negro.")),
     dict(id="nyanpi-publicado", clave="nyanpi",
          clase="nuevo", fecha="2026-12-30T22:52:56+01:00",
          enlace="https://antxiko.github.io/Nyanpi-disassembly/",

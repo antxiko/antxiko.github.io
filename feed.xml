@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 392 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 393 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T22:52:56+01:00</updated>
+  <updated>2026-12-30T23:23:55+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lulba-publicado</id>
+    <title>Madoushi Lulba (1988), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulba-disassembly/"/>
+    <published>2026-12-30T23:23:55+01:00</published>
+    <updated>2026-12-30T23:23:55+01:00</updated>
+    <summary type="text">The MSX2 comedy adventure that came in Compile's first Disc Station: a chained girl, a ticklish old woman, a duck with a temper and a sorcerer. All 322 lines of BASIC are explained, the texts are translated and there is a map with the solution. The ending finishes in a syntax error that nobody sees, because it is written in black on black.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/nyanpi-publicado</id>
     <title>Nyanpi, by Compile, taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:55:03+01:00</published>
     <updated>2026-12-30T10:55:03+01:00</updated>
     <summary type="text">The robot that turns into a plane, 32 KB rebuilt byte for byte and commented to 43.5%. The ten levels are here as whole maps with their 913 enemies, among them teacups, tulips and heads with caps, some of them disguised as walls until the laser hits them. Pause and hold W, A, O and SELECT to fill up your energy: WAO is who signs the greeting hidden at the start of the ROM. And just before every jump to an object's routine the game writes a zero on it: harmless in a cartridge, fatal in a copy loaded into RAM. Every tape and magazine edition we have looked at removes it.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/riseout-publicado</id>
-    <title>Rise Out from Dungeons, taken apart: twenty dungeons and the way out of each</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiseOut-disassembly/"/>
-    <published>2026-12-30T10:48:23+01:00</published>
-    <updated>2026-12-30T10:48:23+01:00</updated>
-    <summary type="text">The 1983 ASCII cartridge signed by Hibiki Godai, 16 KB rebuilt byte for byte and commented to 42.9%. All twenty dungeons are here, whole, each with a way out that was played with the keys and with the creatures removed. In one of them, a hole has to stay open for almost as long as holes can. There are secret keys, twenty keywords, and one that gives away 25,600 points through a bug. The Korean version, the Italian copies and the type-in version are compared too.</summary>
   </entry>
 </feed>
