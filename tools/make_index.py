@@ -11338,6 +11338,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="randar2",
+        grupo="compile",
+        titulo="Randar II",
+        anio=1989,
+        repo="https://github.com/antxiko/Randar2-disassembly",
+        web="https://antxiko.github.io/Randar2-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A role-playing game across eight planets, in BASIC: its eleven maps whole with every chest, all sixty enemies moving, the story translated and a walkthrough. Plus <b>a 40,000 GOLD chest that fills up again, a workshop that leaves you with negative money and a tune no program ever plays</b>.",
+            es="Un juego de rol por ocho planetas, en BASIC: sus once mapas enteros con todos los cofres, los sesenta enemigos en movimiento, la historia traducida y la gu&iacute;a para acabarlo. Y <b>un cofre de 40.000 GOLD que se vuelve a llenar, un taller que te deja con dinero negativo y una m&uacute;sica que ning&uacute;n programa toca</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(70280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(17977, i)} of code and {cif(52303, i)} of data "
+                          f"&middot; {cif(1208, i)} routines &middot; commented "
+                          f"to <b>44.5%</b> &middot; plus 10,587 lines of BASIC"),
+            es=lambda i: (f"{cif(70280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(17977, i)} de c&oacute;digo y {cif(52303, i)} de datos "
+                          f"&middot; {cif(1208, i)} rutinas &middot; comentado "
+                          f"al <b>44,5 %</b> &middot; y 10.587 l&iacute;neas de BASIC"),
+        ),
+        nota=dict(
+            en="Most copies going around are a version modified in the Netherlands in 1989; this is the original disk.",
+            es="Casi todas las copias que circulan son una versi&oacute;n retocada en Holanda en 1989; este es el disquete original.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14724,6 +14756,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="randar2-publicado", clave="randar2",
+         clase="nuevo", fecha="2026-12-30T16:15:22+01:00",
+         enlace="https://antxiko.github.io/Randar2-disassembly/",
+         titulo=dict(en="Randar II, by Compile (1989), taken apart",
+                     es="Randar II, de Compile (1989), por dentro"),
+         resumen=dict(
+             en="The MSX2 role-playing game across eight planets: eleven maps whole with every chest, sixty enemies moving, all 403 texts translated, a walkthrough and its music on the PSG and MSX-MUSIC, with a hidden tune no program plays. Its 10,587 lines of BASIC are explained and the disk is rebuilt byte for byte.",
+             es="El juego de rol de MSX2 por ocho planetas: once mapas enteros con todos los cofres, sesenta enemigos en movimiento, los 403 textos traducidos, la guía para acabarlo y su música por el PSG y por el MSX-MUSIC, con una escondida que ningún programa toca. Están explicadas sus 10.587 líneas de BASIC y el disquete se rehace byte a byte.")),
     dict(id="aleste2-publicado", clave="aleste2",
          clase="nuevo", fecha="2026-12-30T15:27:37+01:00",
          enlace="https://antxiko.github.io/Aleste2-disassembly/",
