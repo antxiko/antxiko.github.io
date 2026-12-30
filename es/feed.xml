@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 389 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 390 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T21:14:25+01:00</updated>
+  <updated>2026-12-30T21:30:24+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/runemaster3-publicado</id>
+    <title>Rune Master III, de Compile (1991), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RuneMaster3-disassembly/"/>
+    <published>2026-12-30T21:30:24+01:00</published>
+    <updated>2026-12-30T21:30:24+01:00</updated>
+    <summary type="text">Los Tres Reinos de China en tres discos: los mapas, los 94 generales, los enemigos, las carreras de monos, los doce finales, todos los textos traducidos y toda la música. Más una prueba de sonido escondida y una cara que gira en un programa que nadie carga. El 52,7 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/quiz-publicado</id>
     <title>Dragon Quiz, de Compile (1991), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:26:29+01:00</published>
     <updated>2026-12-30T10:26:29+01:00</updated>
     <summary type="text">El Godzilla pequeño de Compile para Toho, 32 KB rehechos byte a byte y comentados al 40,8 %. Antes de la primera instrucción, el programador Wao dejó una carta en japonés que el juego no enseña nunca: se llamaba GODZILLAND hasta que Toho pidió de golpe otro nombre, el diseñador rompió a llorar y alguien le dio una patada a la papelera, y también a la mesa. Aquí está, traducida. Y además, el mapa entero de 49 escenas, dos a las que no se puede llegar por una flecha mal puesta, la otra edición que lo arregla, una escena 50 sin puerta y su editor de pantallas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/loderunner2-publicado</id>
-    <title>Lode Runner II, desmontado: tres teclas y un nombre escondido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LodeRunnerII-disassembly/"/>
-    <published>2026-12-30T10:12:35+01:00</published>
-    <updated>2026-12-30T10:12:35+01:00</updated>
-    <summary type="text">El Lode Runner II de MSX, de 1985, 32 KB rehechos byte a byte y comentados al 40,2 %. Están los 50 niveles, enteros, cada uno con su autor cuando el juego lo dice. En la pantalla de niveles, ESC, STOP y RETURN a la vez sacan un nombre, NISHIMOTO. Y justo detrás de la marca que pone en sus cintas hay una firma que no lee nadie, con errata y todo: MOO.NIITANI.COPMPILE. No tiene final: pasas el nivel 50 y te deja en la pantalla de niveles.</summary>
   </entry>
 </feed>

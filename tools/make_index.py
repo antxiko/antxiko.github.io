@@ -11562,6 +11562,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="runemaster3",
+        grupo="compile",
+        titulo="Rune Master III",
+        anio=1991,
+        repo="https://github.com/antxiko/RuneMaster3-disassembly",
+        web="https://antxiko.github.io/RuneMaster3-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; three disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; tres disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="The Three Kingdoms as a board game for four: roll, recruit warlords and take the capital first. The three maps with what is in every space, the 94 warlords, every enemy and the whole story translated. Plus <b>a sound test hidden on disk 2, a program nobody loads and a gift that gives you nothing</b>.",
+            es="Los Tres Reinos como juego de tablero para cuatro: tira, recluta generales y toma antes la capital. Los tres mapas con lo que hay en cada casilla, los 94 generales, todos los enemigos y la historia entera traducida. Y <b>una prueba de sonido escondida en el disco 2, un programa que nadie carga y un regalo que no regala nada</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(125952, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(62075, i)} of code and {cif(63877, i)} of data "
+                          f"&middot; {cif(3563, i)} routines &middot; commented "
+                          f"to <b>52.7%</b>"),
+            es=lambda i: (f"{cif(125952, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(62075, i)} de c&oacute;digo y {cif(63877, i)} de datos "
+                          f"&middot; {cif(3563, i)} rutinas &middot; comentado "
+                          f"al <b>52,7 %</b>"),
+        ),
+        nota=dict(
+            en="The three disks rebuild byte for byte, and every one of their 2,211,840 bytes is accounted for.",
+            es="Los tres discos se rehacen byte a byte, y cada uno de sus 2.211.840 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14981,6 +15013,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="runemaster3-publicado", clave="runemaster3",
+         clase="nuevo", fecha="2026-12-30T21:30:24+01:00",
+         enlace="https://antxiko.github.io/RuneMaster3-disassembly/",
+         titulo=dict(en="Rune Master III, by Compile (1991), taken apart",
+                     es="Rune Master III, de Compile (1991), por dentro"),
+         resumen=dict(
+             en="China's Three Kingdoms on three disks: the maps, the 94 warlords, the enemies, the monkey races, the twelve endings, every text translated and all the music. Plus a hidden sound test and a face that spins in a program nobody loads. 52.7% of the instructions commented; it rebuilds byte for byte.",
+             es="Los Tres Reinos de China en tres discos: los mapas, los 94 generales, los enemigos, las carreras de monos, los doce finales, todos los textos traducidos y toda la música. Más una prueba de sonido escondida y una cara que gira en un programa que nadie carga. El 52,7 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="quiz-publicado", clave="quiz",
          clase="nuevo", fecha="2026-12-30T21:14:25+01:00",
          enlace="https://antxiko.github.io/DragonQuiz-disassembly/",
