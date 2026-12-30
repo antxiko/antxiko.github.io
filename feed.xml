@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 383 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 384 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T16:23:50+01:00</updated>
+  <updated>2026-12-30T17:00:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/columns-publicado</id>
+    <title>Columns for the MSX2 (1990), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Columns-disassembly/"/>
+    <published>2026-12-30T17:00:09+01:00</published>
+    <updated>2026-12-30T17:00:09+01:00</updated>
+    <summary type="text">Sega's Columns, converted by Telenet Japan: the exact rules, the music that never plays during a game, how the disk is protected and the development menu Compile left inside it. 51.1% of the instructions commented; it rebuilds byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/runemaster-publicado</id>
     <title>Rune Master, by Compile (1989), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T07:32:00+01:00</published>
     <updated>2026-12-30T07:32:00+01:00</updated>
     <summary type="text">Some 1,200 new comments in the listings of these two Topo Soft games for MSX. Stardust goes from 31.2 to 40.5% and Ale Hop! from 32.7 to 41.1%, and every listing is now above 40%: the ships, the stage on foot, the engine of the ball and its music. The code has not changed: it still reassembles byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/zona0-publicado</id>
-    <title>Zona 0, taken apart: type TRONER and never run out of cars</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Zona0-disassembly/"/>
-    <published>2026-12-30T01:10:49+01:00</published>
-    <updated>2026-12-30T01:10:49+01:00</updated>
-    <summary type="text">Topo Soft's 1991 game of cars that leave a wall behind them, for the MSX, with its tape rebuilt byte for byte. All fifteen zones drawn whole, the seven rivals and what their walls do, two hidden cheats, and a glitch in zone 10 that lets you drive under the floor. There is no ending: after ZONA 0 you go back to 14.</summary>
   </entry>
 </feed>

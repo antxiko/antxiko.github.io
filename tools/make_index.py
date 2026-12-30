@@ -11402,6 +11402,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="columns",
+        grupo="compile",
+        titulo="Columns",
+        anio=1990,
+        repo="https://github.com/antxiko/Columns-disassembly",
+        web="https://antxiko.github.io/Columns-disassembly/",
+        meta=dict(
+            en="Sega / Telenet Japan &middot; MSX2 &middot; one disk &middot; MSX-MUSIC and MSX-AUDIO",
+            es="Sega / Telenet Japan &middot; MSX2 &middot; un disquete &middot; MSX-MUSIC y MSX-AUDIO",
+        ),
+        claim=dict(
+            en="Sega's Columns on the MSX2, by Telenet Japan, on top of the system of Compile's disks: the rules with their numbers, a ten-link chain and all the music. Plus <b>Compile's hidden development menu, with its own tune, and a clock that wipes your score</b>.",
+            es="El Columns de Sega en MSX2, de Telenet Japan, montado sobre el sistema de los discos de Compile: las reglas con sus n&uacute;meros, una jugada de diez cadenas y todas las m&uacute;sicas. Y <b>el men&uacute; de desarrollo de Compile escondido, con su m&uacute;sica, y un reloj que te borra los puntos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(41472, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(16291, i)} of code and {cif(25181, i)} of data "
+                          f"&middot; {cif(891, i)} routines &middot; commented "
+                          f"to <b>51.1%</b>"),
+            es=lambda i: (f"{cif(41472, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(16291, i)} de c&oacute;digo y {cif(25181, i)} de datos "
+                          f"&middot; {cif(891, i)} rutinas &middot; comentado "
+                          f"al <b>51,1 %</b>"),
+        ),
+        nota=dict(
+            en="The disk rebuilds byte for byte, and every one of its 737,280 bytes is accounted for.",
+            es="El disco se rehace byte a byte, y cada uno de sus 737.280 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14788,6 +14820,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="columns-publicado", clave="columns",
+         clase="nuevo", fecha="2026-12-30T17:00:09+01:00",
+         enlace="https://antxiko.github.io/Columns-disassembly/",
+         titulo=dict(en="Columns for the MSX2 (1990), taken apart",
+                     es="Columns para MSX2 (1990), por dentro"),
+         resumen=dict(
+             en="Sega's Columns, converted by Telenet Japan: the exact rules, the music that never plays during a game, how the disk is protected and the development menu Compile left inside it. 51.1% of the instructions commented; it rebuilds byte for byte.",
+             es="El Columns de Sega, convertido por Telenet Japan: las reglas exactas, las músicas que no suenan en la partida, cómo va protegido el disco y el menú de desarrollo que Compile dejó dentro. El 51,1 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="runemaster-publicado", clave="runemaster",
          clase="nuevo", fecha="2026-12-30T16:23:50+01:00",
          enlace="https://antxiko.github.io/RuneMaster-disassembly/",
