@@ -6,8 +6,16 @@
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T01:10:49+01:00</updated>
+  <updated>2026-12-30T07:32:00+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/topo-40</id>
+    <title>Stardust and Ale Hop!, commented further</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Stardust-MSX-disassembly/"/>
+    <published>2026-12-30T07:32:00+01:00</published>
+    <updated>2026-12-30T07:32:00+01:00</updated>
+    <summary type="text">Some 1,200 new comments in the listings of these two Topo Soft games for MSX. Stardust goes from 31.2 to 40.5% and Ale Hop! from 32.7 to 41.1%, and every listing is now above 40%: the ships, the stage on foot, the engine of the ball and its music. The code has not changed: it still reassembles byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/zona0-publicado</id>
     <title>Zona 0, taken apart: type TRONER and never run out of cars</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T19:09:38+01:00</published>
     <updated>2026-12-29T19:09:38+01:00</updated>
     <summary type="text">Topo Soft's 1988 adventure for the MSX, with its tape rebuilt byte for byte. Among the drawings of lamps and vases there is a sign saying People from Sirius, the game's original title, which never appears: a piece of the program is copied right on top of it. Also, the percentage at the end stops at 99, and the random layout of the five objects always comes out the same. The site has a map of all 85 rooms to click on.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rocknroller-publicado</id>
-    <title>Rock'n Roller, taken apart: ask for HELP</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RocknRoller-disassembly/"/>
-    <published>2026-12-29T18:57:45+01:00</published>
-    <updated>2026-12-29T18:57:45+01:00</updated>
-    <summary type="text">Topo Soft's 1988 top-view driving game for the MSX, with its tape rebuilt byte for byte. Pressing H, E, L and P together on the credits gives infinite lives. What a question mark gives you depends on how many you have taken, not on which one you choose. A demonstration option and the sign that announced the extra life are still on the tape, but never shown. The site has all thirty maps.</summary>
   </entry>
 </feed>

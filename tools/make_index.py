@@ -12496,11 +12496,11 @@ DESENSAMBLADOS = [
             en=lambda i: (f"{cif(93861, i)} bytes &middot; <b>100%</b> accounted "
                           f"for &middot; <b>five listings</b>, all <b>byte for "
                           f"byte</b> &middot; {cif(1148, i)} routines &middot; commented to "
-                          f"<b>31.2%</b>"),
+                          f"<b>40.5%</b>"),
             es=lambda i: (f"{cif(93861, i)} bytes &middot; <b>100 %</b> explicado "
                           f"&middot; <b>cinco listados</b>, todos <b>byte a byte</b> "
                           f"&middot; {cif(1148, i)} rutinas &middot; comentado al "
-                          f"<b>31,2 %</b>"),
+                          f"<b>40,5 %</b>"),
         ),
         nota=dict(en=None, es=None),
     ),
@@ -12571,12 +12571,12 @@ DESENSAMBLADOS = [
                           f"<b>0</b> unexplained &middot; the modules reassemble "
                           f"<b>byte for byte</b> and the rebuilt tape has the "
                           f"<b>same sha256</b> &middot; {cif(4588, i)} of code, "
-                          f"{cif(38057, i)} of data &middot; commented to <b>32.7%</b>"),
+                          f"{cif(38057, i)} of data &middot; commented to <b>41.1%</b>"),
             es=lambda i: (f"{cif(42645, i)} bytes en el bloque del juego &middot; "
                           f"<b>0</b> sin explicar &middot; los módulos reensamblan "
                           f"<b>byte a byte</b> y la cinta regenerada tiene el "
                           f"<b>mismo sha256</b> &middot; {cif(4588, i)} de código, "
-                          f"{cif(38057, i)} de datos &middot; comentado al <b>32,7 %</b>"),
+                          f"{cif(38057, i)} de datos &middot; comentado al <b>41,1 %</b>"),
         ),
         nota=dict(en=None, es=None),
     ),
@@ -14275,6 +14275,22 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="topo-40", clave="stardust",
+         clase="actualiza", fecha="2026-12-30T07:32:00+01:00",
+         titulo=dict(en="Stardust and Ale Hop!, commented further",
+                     es="Stardust y Ale Hop!, más comentados"),
+         resumen=dict(
+             en="Some 1,200 new comments in the listings of these two Topo Soft "
+                "games for MSX. Stardust goes from 31.2 to 40.5% and Ale Hop! "
+                "from 32.7 to 41.1%, and every listing is now above 40%: the "
+                "ships, the stage on foot, the engine of the ball and its music. "
+                "The code has not changed: it still reassembles byte for byte.",
+             es="Unos 1.200 comentarios nuevos en los listados de estos dos juegos "
+                "de Topo Soft para MSX. Stardust pasa del 31,2 al 40,5 % y Ale "
+                "Hop! del 32,7 al 41,1 %, y ya no queda ningún listado por debajo "
+                "del 40 %: las naves, la fase a pie, el motor de la bola y su "
+                "música. El código no ha cambiado: sigue reensamblando byte a "
+                "byte.")),
     dict(id="zona0-publicado", clave="zona0",
          clase="nuevo", fecha="2026-12-30T01:10:49+01:00",
          enlace="https://antxiko.github.io/Zona0-disassembly/",
