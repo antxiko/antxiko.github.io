@@ -10922,6 +10922,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="champloderunner",
+        grupo="compile",
+        titulo="Championship Lode Runner",
+        anio=1985,
+        repo="https://github.com/antxiko/ChampionshipLodeRunner-disassembly",
+        web="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/",
+        meta=dict(
+            en="Compile &middot; Sony &middot; MSX &middot; 32 KB cartridge",
+            es="Compile &middot; Sony &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="The 61 whole levels, with their traps and hidden ladders in plain sight, and the 59 passwords. Plus <b>the level only the demo plays, a last password that opens nothing and a piece of another game's code left behind in the cartridge</b>.",
+            es="Los 61 niveles enteros, con las trampas y las escaleras escondidas a la vista, y las 59 claves. Y <b>el nivel que solo juega la demostraci&oacute;n, una &uacute;ltima clave que no abre nada y un trozo del c&oacute;digo de otro juego olvidado en el cartucho</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11086, i)} of code and {cif(21682, i)} of data "
+                          f"&middot; {cif(677, i)} routines &middot; commented "
+                          f"to <b>41.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11086, i)} de c&oacute;digo y {cif(21682, i)} de datos "
+                          f"&middot; {cif(677, i)} rutinas &middot; comentado "
+                          f"al <b>41,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 61 levels drawn from the ROM and compared with the cartridge running: 0 pixels of difference.",
+            es="Los 61 niveles dibujados desde la ROM y comparados con el cartucho ejecutado: 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14307,6 +14339,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="champloderunner-publicado", clave="champloderunner",
+         clase="nuevo", fecha="2026-12-30T09:50:21+01:00",
+         enlace="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/",
+         titulo=dict(en="Championship Lode Runner, taken apart: 61 levels and someone else's code",
+                     es="Championship Lode Runner, desmontado: 61 niveles y el código de otro"),
+         resumen=dict(
+             en="Doug Smith's Championship Lode Runner in its MSX version, 32 KB rebuilt byte for byte and commented to 41.2%. Its 61 levels are here, whole, each with its traps, hidden ladders and password; COMPILE opens number 37. Level 61 is never played: it belongs to the demo. Clear the 60th and it shows one more password, TPOZ, which opens nothing, asks for your name and stops for good. And between the tiles and the levels sit 233 bytes of another program, written with the same object layout as Zanac, which came out a year later.",
+             es="El Championship Lode Runner de Doug Smith en su versión para MSX, 32 KB rehechos byte a byte y comentados al 41,2 %. Están sus 61 niveles, enteros, cada uno con sus trampas, sus escaleras escondidas y su clave; COMPILE abre el 37. El 61 no se juega nunca: es el de la demostración. Al pasar el 60 enseña una clave más, TPOZ, que no abre nada, te pide el nombre y se queda parado para siempre. Y entre los dibujos y los niveles hay 233 bytes de otro programa, con el mismo reparto de objetos que Zanac, que salió un año después.")),
     dict(id="hustlechumy-publicado", clave="hustlechumy",
          clase="nuevo", fecha="2026-12-30T09:43:01+01:00",
          enlace="https://antxiko.github.io/HustleChumy-disassembly/",

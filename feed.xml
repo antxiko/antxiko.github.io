@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 368 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 369 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T09:43:01+01:00</updated>
+  <updated>2026-12-30T09:50:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/champloderunner-publicado</id>
+    <title>Championship Lode Runner, taken apart: 61 levels and someone else's code</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/"/>
+    <published>2026-12-30T09:50:21+01:00</published>
+    <updated>2026-12-30T09:50:21+01:00</updated>
+    <summary type="text">Doug Smith's Championship Lode Runner in its MSX version, 32 KB rebuilt byte for byte and commented to 41.2%. Its 61 levels are here, whole, each with its traps, hidden ladders and password; COMPILE opens number 37. Level 61 is never played: it belongs to the demo. Clear the 60th and it shows one more password, TPOZ, which opens nothing, asks for your name and stops for good. And between the tiles and the levels sit 233 bytes of another program, written with the same object layout as Zanac, which came out a year later.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/hustlechumy-publicado</id>
     <title>Hustle Chumy, taken apart: the turtle that cannot hide</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T20:04:47+01:00</published>
     <updated>2026-12-29T20:04:47+01:00</updated>
     <summary type="text">Topo Soft's 1988 diving game for the MSX, with both sides of its tape rebuilt byte for byte. The site has the two maps, screen by screen, with the way through swum key by key. Side B asks for a key, SUSIE, and holding 2, 3, 5 and 8 while playing gives infinite lives. The treasure in the safe is a dinner invitation: fish and chips in English, octopus and swordfish in Spanish.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/silentshadow-publicado</id>
-    <title>Silent Shadow, taken apart: player 2's bomb scores for player 1</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SilentShadow-disassembly/"/>
-    <published>2026-12-29T19:51:06+01:00</published>
-    <updated>2026-12-29T19:51:06+01:00</updated>
-    <summary type="text">Topo Soft's 1988 vertical shooter for the MSX, with its tape rebuilt byte for byte. The site has all four stages drawn whole, with every turret you must destroy marked: miss 33 and the game ends. It also has the POKEs for infinite lives, the comic page of the ending, and two slips: player 2's bomb gives its points to player 1, and the game writes two bytes over one of its own drawings.</summary>
   </entry>
 </feed>
