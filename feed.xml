@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 384 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 385 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T17:00:09+01:00</updated>
+  <updated>2026-12-30T17:21:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/runemaster2-publicado</id>
+    <title>Rune Master II, by Compile (1990), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RuneMaster2-disassembly/"/>
+    <published>2026-12-30T17:21:18+01:00</published>
+    <updated>2026-12-30T17:21:18+01:00</updated>
+    <summary type="text">A dice adventure for four: the whole map, the monsters, the shops, the turtle races, all the texts translated, all the music and the recorded voices, plus the shoot'em up hidden behind the word OMAKE. 51.0% of the instructions commented; it rebuilds byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/columns-publicado</id>
     <title>Columns for the MSX2 (1990), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T08:47:00+01:00</published>
     <updated>2026-12-30T08:47:00+01:00</updated>
     <summary type="text">216 new comments in the listings of these two Topo Soft games for MSX. Temptations goes from 35.8 to 42.1% and the machine code of Colt 36 from 37.7 to 44.1%. The code has not changed: it still reassembles byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/topo-40</id>
-    <title>Stardust and Ale Hop!, commented further</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Stardust-MSX-disassembly/"/>
-    <published>2026-12-30T07:32:00+01:00</published>
-    <updated>2026-12-30T07:32:00+01:00</updated>
-    <summary type="text">Some 1,200 new comments in the listings of these two Topo Soft games for MSX. Stardust goes from 31.2 to 40.5% and Ale Hop! from 32.7 to 41.1%, and every listing is now above 40%: the ships, the stage on foot, the engine of the ball and its music. The code has not changed: it still reassembles byte for byte.</summary>
   </entry>
 </feed>
