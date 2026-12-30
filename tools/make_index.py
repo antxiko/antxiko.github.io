@@ -11306,6 +11306,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="aleste2",
+        grupo="compile",
+        titulo="Aleste 2",
+        anio=1989,
+        repo="https://github.com/antxiko/Aleste2-disassembly",
+        web="https://antxiko.github.io/Aleste2-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; three disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; tres disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="All eight stages as whole maps, every enemy and the seventeen bosses moving, the story translated and all the music. Plus <b>how to get the hidden prize of the numbers, the 'god' and 'demon' levels and a prototype from October 1989</b>.",
+            es="Las ocho fases enteras en mapa, todos los enemigos y los diecisiete jefes en movimiento, la historia traducida y toda la m&uacute;sica. Y <b>c&oacute;mo sacar el premio escondido de los n&uacute;meros, los niveles &laquo;dios&raquo; y &laquo;demonio&raquo; y un prototipo de octubre de 1989</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(364544, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(162811, i)} of code and {cif(201733, i)} of data "
+                          f"&middot; {cif(9266, i)} routines &middot; commented "
+                          f"to <b>46.4%</b>"),
+            es=lambda i: (f"{cif(364544, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(162811, i)} de c&oacute;digo y {cif(201733, i)} de datos "
+                          f"&middot; {cif(9266, i)} rutinas &middot; comentado "
+                          f"al <b>46,4 %</b>"),
+        ),
+        nota=dict(
+            en="The three disks rebuild byte for byte, and every one of their 2,211,840 bytes is accounted for.",
+            es="Los tres discos se rehacen byte a byte, y cada uno de sus 2.211.840 bytes tiene explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14692,6 +14724,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="aleste2-publicado", clave="aleste2",
+         clase="nuevo", fecha="2026-12-30T15:27:37+01:00",
+         enlace="https://antxiko.github.io/Aleste2-disassembly/",
+         titulo=dict(en="Aleste 2, by Compile (1989), taken apart",
+                     es="Aleste 2, de Compile (1989), por dentro"),
+         resumen=dict(
+             en="The second Aleste for the MSX2, on three disks: whole maps, every enemy and boss moving, the intro and the ending translated, all its music, a hidden prize and a prototype. 46.4% of the instructions commented; it rebuilds byte for byte.",
+             es="El segundo Aleste de MSX2, en tres disquetes: los mapas enteros, todos los enemigos y jefes en movimiento, la presentación y el final traducidos, toda su música, un premio escondido y un prototipo. El 46,4 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="alestegaiden-publicado", clave="alestegaiden",
          clase="nuevo", fecha="2026-12-30T15:04:11+01:00",
          enlace="https://antxiko.github.io/AlesteGaiden-disassembly/",

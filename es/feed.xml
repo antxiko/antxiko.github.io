@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 380 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 381 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T15:04:11+01:00</updated>
+  <updated>2026-12-30T15:27:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/aleste2-publicado</id>
+    <title>Aleste 2, de Compile (1989), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Aleste2-disassembly/"/>
+    <published>2026-12-30T15:27:37+01:00</published>
+    <updated>2026-12-30T15:27:37+01:00</updated>
+    <summary type="text">El segundo Aleste de MSX2, en tres disquetes: los mapas enteros, todos los enemigos y jefes en movimiento, la presentación y el final traducidos, toda su música, un premio escondido y un prototipo. El 46,4 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/alestegaiden-publicado</id>
     <title>Aleste Gaiden, de Compile (1989), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T00:36:12+01:00</published>
     <updated>2026-12-30T00:36:12+01:00</updated>
     <summary type="text">El western de Topo Soft de 1991 para MSX, con la cinta rehecha byte a byte. Al acabar la calle te dice la clave del salón: CLAVE. Tecleando FREUD en el menú nadie puede hacerte daño. En el salón solo cuenta el décimo buscado.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/ram-publicado</id>
-    <title>R.A.M., desmontado: la cinta lleva trozos del código fuente original</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RAM-disassembly/"/>
-    <published>2026-12-30T00:27:29+01:00</published>
-    <updated>2026-12-30T00:27:29+01:00</updated>
-    <summary type="text">El juego de guerra de Topo Soft de 1990 para MSX, con la cinta rehecha byte a byte. En los huecos que el juego usa como memoria de trabajo hay cuatro trozos de su código fuente, con los comentarios del autor, y casan con el programa acabado. En la web están también el mapa entero, de noventa pantallas de largo, y cómo se acaba el juego: solo se sale con el camión, y necesita el combustible de las cinco cajas.</summary>
   </entry>
 </feed>
