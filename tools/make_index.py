@@ -10890,6 +10890,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hustlechumy",
+        grupo="compile",
+        titulo="Hustle Chumy",
+        anio=1984,
+        repo="https://github.com/antxiko/HustleChumy-disassembly",
+        web="https://antxiko.github.io/HustleChumy-disassembly/",
+        meta=dict(
+            en="NISSO &middot; Compile &middot; MSX &middot; 16 KB cartridge",
+            es="NISSO &middot; Compile &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A rat takes treasures to its hole across five floors, and each one it carries slows it down. <b>The turtle was meant to hide in its shell and never does</b>, because of one wrong instruction: the drawings are there. So are a sound nobody asks for and a dead rabbit that still kills.",
+            es="Un rat&oacute;n lleva tesoros a su agujero por cinco pisos, y cada uno que carga lo hace m&aacute;s lento. <b>La tortuga deb&iacute;a esconderse en el caparaz&oacute;n y nunca lo hace</b>, por una instrucci&oacute;n mal escrita: los dibujos est&aacute;n ah&iacute;. Tambi&eacute;n hay un sonido que nadie pide y un conejo muerto que sigue matando.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8979, i)} of code and {cif(7405, i)} of data "
+                          f"&middot; {cif(524, i)} routines &middot; commented "
+                          f"to <b>40.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8979, i)} de c&oacute;digo y {cif(7405, i)} de datos "
+                          f"&middot; {cif(524, i)} rutinas &middot; comentado "
+                          f"al <b>40,6 %</b>"),
+        ),
+        nota=dict(
+            en="The 1988 magazine version puts Compile's name where the cartridge says NISSO.",
+            es="La versi&oacute;n de 1988, en revista, pone el nombre de Compile donde el cartucho dice NISSO.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14275,6 +14307,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hustlechumy-publicado", clave="hustlechumy",
+         clase="nuevo", fecha="2026-12-30T09:43:01+01:00",
+         enlace="https://antxiko.github.io/HustleChumy-disassembly/",
+         titulo=dict(en="Hustle Chumy, taken apart: the turtle that cannot hide",
+                     es="Hustle Chumy, desmontado: la tortuga que no sabe esconderse"),
+         resumen=dict(
+             en="The first of the Compile batch: the 1984 MSX game of a thieving rat, 16 KB rebuilt byte for byte and commented to 40.6%. All eight floor plans are here, whole, and every creature on its own. The turtle has four drawings inside its shell that never appear, because of a single wrong instruction. There is also a sound nobody asks for, and a shot rabbit that still kills while it floats away. The cartridge says NISSO; the version that came out in a disk magazine in 1988 says Compile in the same place.",
+             es="El primero de la tanda de Compile: el juego de 1984 para MSX de un ratón ladrón, 16 KB rehechos byte a byte y comentados al 40,6 %. Están los ocho planos, enteros, y cada bicho por separado. La tortuga tiene cuatro dibujos dentro del caparazón que no salen nunca, por una sola instrucción mal escrita. También hay un sonido que nadie pide, y un conejo abatido que sigue matando mientras se va flotando. El cartucho dice NISSO; la versión que salió en una revista en disquete en 1988 dice Compile en el mismo sitio.")),
     dict(id="topo-40-2", clave="temptations",
          clase="actualiza", fecha="2026-12-30T08:47:00+01:00",
          titulo=dict(en="Temptations and Colt 36, commented further",

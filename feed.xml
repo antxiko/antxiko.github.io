@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 367 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 368 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T08:47:00+01:00</updated>
+  <updated>2026-12-30T09:43:01+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/hustlechumy-publicado</id>
+    <title>Hustle Chumy, taken apart: the turtle that cannot hide</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HustleChumy-disassembly/"/>
+    <published>2026-12-30T09:43:01+01:00</published>
+    <updated>2026-12-30T09:43:01+01:00</updated>
+    <summary type="text">The first of the Compile batch: the 1984 MSX game of a thieving rat, 16 KB rebuilt byte for byte and commented to 40.6%. All eight floor plans are here, whole, and every creature on its own. The turtle has four drawings inside its shell that never appear, because of a single wrong instruction. There is also a sound nobody asks for, and a shot rabbit that still kills while it floats away. The cartridge says NISSO; the version that came out in a disk magazine in 1988 says Compile in the same place.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/topo-40-2</id>
     <title>Temptations and Colt 36, commented further</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T19:51:06+01:00</published>
     <updated>2026-12-29T19:51:06+01:00</updated>
     <summary type="text">Topo Soft's 1988 vertical shooter for the MSX, with its tape rebuilt byte for byte. The site has all four stages drawn whole, with every turret you must destroy marked: miss 33 and the game ends. It also has the POKEs for infinite lives, the comic page of the ending, and two slips: player 2's bomb gives its points to player 1, and the game writes two bytes over one of its own drawings.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/score3020-publicado</id>
-    <title>Score 3020, taken apart: METAL KID</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Score3020-disassembly/"/>
-    <published>2026-12-29T19:27:44+01:00</published>
-    <updated>2026-12-29T19:27:44+01:00</updated>
-    <summary type="text">Topo Soft's 1988 pinball for the MSX, with its tape rebuilt byte for byte. Holding down M, E, T, A, L, SPACE, K, I and D on the menu gives infinite lives and power, and SHIFT covers the craters. The joystick option cannot be played: the right flipper moves by itself. Every knock is worth 50 points and nothing else scores. The site has the map of the twenty sectors.</summary>
   </entry>
 </feed>
