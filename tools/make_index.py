@@ -11146,6 +11146,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="aleste",
+        grupo="compile",
+        titulo="Aleste",
+        anio=1988,
+        repo="https://github.com/antxiko/Aleste-disassembly",
+        web="https://antxiko.github.io/Aleste-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; 256 KB MegaROM &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; MegaROM de 256 KB &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="All the stages as whole maps, every enemy and boss animated, the eight weapons and the intro translated. Plus <b>a ninth stage that only appears after winning, a game that gets harder the more you shoot, and a last boss that sometimes misses some eyes</b>.",
+            es="Todas las fases enteras en mapa, todos los enemigos y jefes animados, las ocho armas y la presentaci&oacute;n traducida. Y <b>una novena fase que solo sale despu&eacute;s de ganar, un juego que se pone m&aacute;s dif&iacute;cil cuanto m&aacute;s disparas y un &uacute;ltimo jefe al que a veces le faltan ojos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(21083, i)} of code and {cif(241061, i)} of data "
+                          f"&middot; {cif(1090, i)} routines &middot; commented "
+                          f"to <b>47.1%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(21083, i)} de c&oacute;digo y {cif(241061, i)} de datos "
+                          f"&middot; {cif(1090, i)} rutinas &middot; comentado "
+                          f"al <b>47,1 %</b>"),
+        ),
+        nota=dict(
+            en="The 123,840 ground tiles of the maps, drawn from the ROM, match the running game one by one.",
+            es="Las 123.840 casillas de suelo de los mapas, dibujadas desde la ROM, coinciden una a una con las del juego en marcha.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14532,6 +14564,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="aleste-publicado", clave="aleste",
+         clase="nuevo", fecha="2026-12-30T11:54:24+01:00",
+         enlace="https://antxiko.github.io/Aleste-disassembly/",
+         titulo=dict(en="Aleste, by Compile (1988), taken apart",
+                     es="Aleste, de Compile (1988), por dentro"),
+         resumen=dict(
+             en="The MSX2 shooter with its nine stages as whole maps - one of them only appears after winning -, every enemy and boss animated, the eight weapons, the intro translated and all its music on the PSG and MSX-MUSIC. 47.1% of the instructions commented; it reassembles byte for byte.",
+             es="El matamarcianos de MSX2 con sus nueve fases enteras en mapa -una solo sale después de ganar-, todos los enemigos y jefes animados, las ocho armas, la presentación traducida y toda su música por el PSG y por el MSX-MUSIC. El 47,1 % de las instrucciones, comentado; reensambla byte a byte.")),
     dict(id="jagur-publicado", clave="jagur",
          clase="nuevo", fecha="2026-12-30T11:50:21+01:00",
          enlace="https://antxiko.github.io/Jagur-disassembly/",

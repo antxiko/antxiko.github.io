@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 375 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 376 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T11:50:21+01:00</updated>
+  <updated>2026-12-30T11:54:24+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/aleste-publicado</id>
+    <title>Aleste, by Compile (1988), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Aleste-disassembly/"/>
+    <published>2026-12-30T11:54:24+01:00</published>
+    <updated>2026-12-30T11:54:24+01:00</updated>
+    <summary type="text">The MSX2 shooter with its nine stages as whole maps - one of them only appears after winning -, every enemy and boss animated, the eight weapons, the intro translated and all its music on the PSG and MSX-MUSIC. 47.1% of the instructions commented; it reassembles byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/jagur-publicado</id>
     <title>Jagur, taken apart: eleven maps, 81 houses and a barmaid who likes music</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T23:04:00+01:00</published>
     <updated>2026-12-29T23:04:00+01:00</updated>
     <summary type="text">Topo Soft's 1990 armed sled race for the MSX, with its tape rebuilt byte for byte. Two of its three voices repeat every 110 seconds and the third every 115, so from the second time round the tune drifts out of step. The site has the six courses drawn in full, with every mine, turret and pick-up, and the key combination that gives unlimited lives and time and lets you pick a level.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/perico-publicado</id>
-    <title>Perico Delgado Maillot Amarillo, taken apart: do not press fire going downhill</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PericoDelgado-disassembly/"/>
-    <published>2026-12-29T22:31:42+01:00</published>
-    <updated>2026-12-29T22:31:42+01:00</updated>
-    <summary type="text">Topo Soft's 1989 cycling game for the MSX, with both sides of its tape rebuilt byte for byte and its courses drawn whole. On the mountain descent the fire button hangs the machine: it was the programmers' way out, together with a cable monitor that talked to another computer. The Serie Leyenda re-release removed both. The other riders' times are made up, and the races play in complete silence.</summary>
   </entry>
 </feed>
