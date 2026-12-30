@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 365 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 366 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T00:36:12+01:00</updated>
+  <updated>2026-12-30T01:04:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/tour91-publicado</id>
+    <title>Tour 91, desmontado: ganas la carrera y te dan la plata</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tour91-disassembly/"/>
+    <published>2026-12-30T01:04:38+01:00</published>
+    <updated>2026-12-30T01:04:38+01:00</updated>
+    <summary type="text">El juego de ciclismo de Topo Soft de 1991 para MSX, con las dos caras de la cinta rehechas byte a byte. El podio se decide en cuanto cruzas la meta, antes de sumar los segundos que aún pierden tus rivales, así que puedes encabezar la lista y salir dibujado en el segundo cajón. En la web están los cuatro recorridos enteros, el ritmo que piden los pedales y un letrero de otro juego de Topo que se quedó dentro del menú.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/desperado2-publicado</id>
     <title>Desperado 2, desmontado: la clave es CLAVE</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T18:31:30+01:00</published>
     <updated>2026-12-29T18:31:30+01:00</updated>
     <summary type="text">El fútbol de Topo Soft y Ocean de 1988 para MSX, con la cinta rehecha byte a byte. En la web están el campo entero, la zona de cada jugador y el mapa de flechas que sigue el ordenador cuando tiene el balón. También un letrero, «gol de Butragueño», que nunca sale si juegas solo: con un jugador, el programa se lo da al 9 del ordenador. Y una franja junto al área desde la que todo tiro recto se va alto, un reloj de quince minutos que tarda diecinueve y una firma escondida: C, U y P a la vez.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/madmix-publicado</id>
-    <title>Mad Mix Game, desmontado: la fase 11 está firmada</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadMixGame-disassembly/"/>
-    <published>2026-12-29T18:29:02+01:00</published>
-    <updated>2026-12-29T18:29:02+01:00</updated>
-    <summary type="text">El comecocos de Topo Soft de 1988 para MSX, vendido en Inglaterra como The Pepsi Challenge, con la cinta rehecha byte a byte. Jugando solo se ve un trozo de cada laberinto; entera, la fase 11 dice MAD MIX con las flechas y lleva las iniciales de sus autores en las paredes. ESC y STOP en los créditos dan vidas infinitas, y la fase 14 escribe en el último byte de la memoria, lo que puede colgar algunos MSX. En la web están los quince laberintos.</summary>
   </entry>
 </feed>

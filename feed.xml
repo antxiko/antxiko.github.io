@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 365 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 366 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T00:36:12+01:00</updated>
+  <updated>2026-12-30T01:04:38+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tour91-publicado</id>
+    <title>Tour 91, taken apart: win the race, get the silver</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tour91-disassembly/"/>
+    <published>2026-12-30T01:04:38+01:00</published>
+    <updated>2026-12-30T01:04:38+01:00</updated>
+    <summary type="text">Topo Soft's 1991 cycling game for the MSX, with both sides of its tape rebuilt byte for byte. The podium is decided the moment you cross the line, before the seconds your rivals still lose are added, so you can top the list and be drawn on the second step. The site has all four courses whole, the rhythm the pedals ask for, and a sign from another Topo game that got left inside the menu.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/desperado2-publicado</id>
     <title>Desperado 2, taken apart: the password is PASSWORD</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T18:31:30+01:00</published>
     <updated>2026-12-29T18:31:30+01:00</updated>
     <summary type="text">Topo Soft and Ocean's 1988 football game for the MSX, with its tape rebuilt byte for byte. The site has the whole pitch, everyone's zone and the map of arrows the computer follows when it has the ball. There is also a sign, 'goal by Butragueño', that you never get when playing alone: with one player, the program gives it to the computer's number 9. And a strip around the edge of the area from which every straight shot goes over the bar, a fifteen-minute clock that takes nineteen, and a hidden signature: C, U and P together.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/madmix-publicado</id>
-    <title>Mad Mix Game, taken apart: stage 11 is signed</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadMixGame-disassembly/"/>
-    <published>2026-12-29T18:29:02+01:00</published>
-    <updated>2026-12-29T18:29:02+01:00</updated>
-    <summary type="text">Topo Soft's 1988 maze game for the MSX, sold in Britain as The Pepsi Challenge, with its tape rebuilt byte for byte. While playing you only see a piece of each maze; whole, stage 11 spells MAD MIX with its arrows and the initials of its authors with its walls. ESC and STOP on the credits give infinite lives, and stage 14 writes to the last byte of memory, which can hang some MSX models. The site has all fifteen mazes.</summary>
   </entry>
 </feed>

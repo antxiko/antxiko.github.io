@@ -12404,6 +12404,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tour91",
+        grupo="topo",
+        titulo="Tour 91",
+        anio=1991,
+        repo="https://github.com/antxiko/Tour91-disassembly",
+        web="https://antxiko.github.io/Tour91-disassembly/",
+        meta=dict(
+            en="Topo Soft &middot; MSX &middot; two-sided tape",
+            es="Topo Soft &middot; MSX &middot; cinta de dos caras",
+        ),
+        claim=dict(
+            en="Four stages, four ways to pedal. Win the last one from behind and the list says you have won the Tour while <b>the picture puts you on the second step</b>, or even crying on the ground. A pilot of ours won it whole, keys only.",
+            es="Cuatro etapas y cuatro maneras de pedalear. Remonta en la &uacute;ltima y la lista dir&aacute; que has ganado el Tour, pero <b>el dibujo te pondr&aacute; en el segundo caj&oacute;n</b>, o hasta llorando en el suelo. Un piloto nuestro lo ha ganado entero, solo con teclas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(168044, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(38935, i)} of code and {cif(129109, i)} of data "
+                          f"&middot; {cif(1920, i)} routines &middot; commented "
+                          f"to <b>77.7%</b>"),
+            es=lambda i: (f"{cif(168044, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(38935, i)} de c&oacute;digo y {cif(129109, i)} de datos "
+                          f"&middot; {cif(1920, i)} rutinas &middot; comentado "
+                          f"al <b>77,7 %</b>"),
+        ),
+        nota=dict(
+            en="All four courses, whole.",
+            es="Los cuatro recorridos, enteros.",
+        ),
+    ),
+    dict(
         clave="stardust",
         grupo="topo",
         titulo="Stardust",
@@ -14211,6 +14243,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tour91-publicado", clave="tour91",
+         clase="nuevo", fecha="2026-12-30T01:04:38+01:00",
+         enlace="https://antxiko.github.io/Tour91-disassembly/",
+         titulo=dict(en="Tour 91, taken apart: win the race, get the silver",
+                     es="Tour 91, desmontado: ganas la carrera y te dan la plata"),
+         resumen=dict(
+             en="Topo Soft's 1991 cycling game for the MSX, with both sides of its tape rebuilt byte for byte. The podium is decided the moment you cross the line, before the seconds your rivals still lose are added, so you can top the list and be drawn on the second step. The site has all four courses whole, the rhythm the pedals ask for, and a sign from another Topo game that got left inside the menu.",
+             es="El juego de ciclismo de Topo Soft de 1991 para MSX, con las dos caras de la cinta rehechas byte a byte. El podio se decide en cuanto cruzas la meta, antes de sumar los segundos que aún pierden tus rivales, así que puedes encabezar la lista y salir dibujado en el segundo cajón. En la web están los cuatro recorridos enteros, el ritmo que piden los pedales y un letrero de otro juego de Topo que se quedó dentro del menú.")),
     dict(id="desperado2-publicado", clave="desperado2",
          clase="nuevo", fecha="2026-12-30T00:36:12+01:00",
          enlace="https://antxiko.github.io/Desperado2-disassembly/",
