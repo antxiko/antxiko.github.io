@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 386 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 387 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T18:03:20+01:00</updated>
+  <updated>2026-12-30T20:02:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/madou-publicado</id>
+    <title>Madou Monogatari 1-2-3, by Compile (1990), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadouMonogatari-disassembly/"/>
+    <published>2026-12-30T20:02:32+01:00</published>
+    <updated>2026-12-30T20:02:32+01:00</updated>
+    <summary type="text">The three dungeons where the Puyo Puyo first appeared: 23 maps with everything on them, the enemies and their voices, over a thousand lines translated, the keys that jump to the endings and the program of Randar II left behind on the disks. 49.8% of the instructions commented; the five disks rebuild byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/weclemans-publicado</id>
     <title>WEC Le Mans, taken apart: the whole circuit and a very generous bonus</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T09:50:21+01:00</published>
     <updated>2026-12-30T09:50:21+01:00</updated>
     <summary type="text">Doug Smith's Championship Lode Runner in its MSX version, 32 KB rebuilt byte for byte and commented to 41.2%. Its 61 levels are here, whole, each with its traps, hidden ladders and password; COMPILE opens number 37. Level 61 is never played: it belongs to the demo. Clear the 60th and it shows one more password, TPOZ, which opens nothing, asks for your name and stops for good. And between the tiles and the levels sit 233 bytes of another program, written with the same object layout as Zanac, which came out a year later.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hustlechumy-publicado</id>
-    <title>Hustle Chumy, taken apart: the turtle that cannot hide</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HustleChumy-disassembly/"/>
-    <published>2026-12-30T09:43:01+01:00</published>
-    <updated>2026-12-30T09:43:01+01:00</updated>
-    <summary type="text">The first of the Compile batch: the 1984 MSX game of a thieving rat, 16 KB rebuilt byte for byte and commented to 40.6%. All eight floor plans are here, whole, and every creature on its own. The turtle has four drawings inside its shell that never appear, because of a single wrong instruction. There is also a sound nobody asks for, and a shot rabbit that still kills while it floats away. The cartridge says NISSO; the version that came out in a disk magazine in 1988 says Compile in the same place.</summary>
   </entry>
 </feed>

@@ -11466,6 +11466,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="madou",
+        grupo="compile",
+        titulo="Madou Monogatari 1-2-3",
+        anio=1990,
+        repo="https://github.com/antxiko/MadouMonogatari-disassembly",
+        web="https://antxiko.github.io/MadouMonogatari-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; five disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; cinco disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="Three adventures of Arle, the game where the Puyo Puyo were born: the 23 floors with everything they hide, every enemy with its recorded voices and all the text translated. Plus <b>the endings you get by holding a number, and another Compile game forgotten on the disks</b>.",
+            es="Tres aventuras de Arle, el juego donde nacieron los Puyo Puyo: los 23 pisos con todo lo que esconden, todos los enemigos con sus voces grabadas y todos los textos traducidos. Y <b>los finales que salen apretando un n&uacute;mero, y otro juego de Compile olvidado en los discos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(697636, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(449066, i)} of code and {cif(248570, i)} of data "
+                          f"&middot; {cif(25331, i)} routines &middot; commented "
+                          f"to <b>49.8%</b>"),
+            es=lambda i: (f"{cif(697636, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(449066, i)} de c&oacute;digo y {cif(248570, i)} de datos "
+                          f"&middot; {cif(25331, i)} rutinas &middot; comentado "
+                          f"al <b>49,8 %</b>"),
+        ),
+        nota=dict(
+            en="The five disks rebuild byte for byte, and all of their 3,686,400 bytes are accounted for.",
+            es="Los cinco discos se rehacen byte a byte, y sus 3.686.400 bytes tienen todos explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14885,6 +14917,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="madou-publicado", clave="madou",
+         clase="nuevo", fecha="2026-12-30T20:02:32+01:00",
+         enlace="https://antxiko.github.io/MadouMonogatari-disassembly/",
+         titulo=dict(en="Madou Monogatari 1-2-3, by Compile (1990), taken apart",
+                     es="Madou Monogatari 1-2-3, de Compile (1990), por dentro"),
+         resumen=dict(
+             en="The three dungeons where the Puyo Puyo first appeared: 23 maps with everything on them, the enemies and their voices, over a thousand lines translated, the keys that jump to the endings and the program of Randar II left behind on the disks. 49.8% of the instructions commented; the five disks rebuild byte for byte.",
+             es="Las tres mazmorras donde salieron por primera vez los Puyo Puyo: 23 mapas con todo lo que tienen, los enemigos y sus voces, más de mil frases traducidas, las teclas que saltan a los finales y el programa de Randar II que se quedó en los discos. El 49,8 % de las instrucciones, comentado; los cinco discos se rehacen byte a byte.")),
     dict(id="weclemans-publicado", clave="weclemans",
          clase="nuevo", fecha="2026-12-30T18:03:20+01:00",
          enlace="https://antxiko.github.io/WecLeMans-disassembly/",
