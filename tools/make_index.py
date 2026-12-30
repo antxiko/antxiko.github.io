@@ -11750,6 +11750,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lulba3",
+        grupo="osaru",
+        titulo="Madoushi Lulba 3",
+        anio=1989,
+        repo="https://github.com/antxiko/MadoushiLulba3-disassembly",
+        web="https://antxiko.github.io/MadoushiLulba3-disassembly/",
+        meta=dict(
+            en="Monkeydo &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Monkeydo &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="The end of the trilogy, from Compile's fourth Disc Station: a cat in armour, his duck and a mind-reading owlbear, in 1,223 lines of BASIC. The map, the solution in eighteen key presses, thirteen tunes and every text translated. Plus <b>the draft of the whole story, forgotten on the disk, and a bug that covers another</b>.",
+            es="El final de la trilog&iacute;a, de la cuarta Disc Station de Compile: un gato con armadura, su pato y un oso lechuza que lee la mente, en 1.223 l&iacute;neas de BASIC. El mapa, la soluci&oacute;n en dieciocho teclas, trece m&uacute;sicas y todos los textos traducidos. Y <b>el borrador de la historia entera, olvidado en el disquete, y un fallo que tapa a otro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(18280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3813, i)} of code and {cif(14467, i)} of data "
+                          f"&middot; {cif(303, i)} routines &middot; commented "
+                          f"to <b>42.4%</b> &middot; plus 1,223 lines of BASIC, all explained"),
+            es=lambda i: (f"{cif(18280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3813, i)} de c&oacute;digo y {cif(14467, i)} de datos "
+                          f"&middot; {cif(303, i)} rutinas &middot; comentado "
+                          f"al <b>42,4 %</b> &middot; y 1.223 l&iacute;neas de BASIC, todas explicadas"),
+        ),
+        nota=dict(
+            en="They sign as Monkeydo here, but they are the people of Osaru no Gundan.",
+            es="Aqu&iacute; firman como Monkeydo, pero son los de Osaru no Gundan.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15170,6 +15202,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lulba3-publicado", clave="lulba3",
+         clase="nuevo", fecha="2026-12-31T00:33:08+01:00",
+         enlace="https://antxiko.github.io/MadoushiLulba3-disassembly/",
+         titulo=dict(en="Madoushi Lulba 3 (1989), taken apart",
+                     es="Madoushi Lulba 3 (1989), por dentro"),
+         resumen=dict(
+             en="The last of the three MSX2 comedy adventures, from Compile's fourth Disc Station. Its 1,223 lines of BASIC are explained, the texts translated, and there is a map with the solution in eighteen key presses and its thirteen tunes on the PSG and MSX-MUSIC. An earlier draft of the whole story, which the game never shows, was still on the disk.",
+             es="La última de las tres aventuras de humor de MSX2, de la cuarta Disc Station de Compile. Están explicadas sus 1.223 líneas de BASIC, los textos traducidos, un mapa con la solución en dieciocho teclas y sus trece músicas por el PSG y por el MSX-MUSIC. En el disquete seguía un borrador de la historia entera que el juego no enseña nunca.")),
     dict(id="supercooks-publicado", clave="supercooks",
          clase="nuevo", fecha="2026-12-31T00:24:13+01:00",
          enlace="https://antxiko.github.io/SuperCooks-disassembly/",
