@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 369 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 370 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T09:50:21+01:00</updated>
+  <updated>2026-12-30T10:12:35+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/loderunner2-publicado</id>
+    <title>Lode Runner II, taken apart: three keys and a hidden name</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LodeRunnerII-disassembly/"/>
+    <published>2026-12-30T10:12:35+01:00</published>
+    <updated>2026-12-30T10:12:35+01:00</updated>
+    <summary type="text">The MSX Lode Runner II of 1985, 32 KB rebuilt byte for byte and commented to 40.2%. All 50 levels are here, whole, each with its author when the game says so. On the level screen, ESC, STOP and RETURN pressed at once bring out a name, NISHIMOTO. And right behind the mark it writes on its tapes there is a signature nobody reads, typo included: MOO.NIITANI.COPMPILE. It has no ending: clear the 50th level and it leaves you on the level screen.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/champloderunner-zanac</id>
+    <title>The stray code in Championship Lode Runner is Zanac's engine</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/"/>
+    <published>2026-12-30T10:10:44+01:00</published>
+    <updated>2026-12-30T10:10:44+01:00</updated>
+    <summary type="text">The 233 bytes of another program left behind in this cartridge were compared with our Zanac listings. One of its routines matches, step by step, an enemy from Zanac's second version, and among almost 8,000 images only the two Zanacs for the first MSX have the same habits. But the drawings and speeds match no published version: it looks like a Zanac still in the making, a year early.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/champloderunner-publicado</id>
     <title>Championship Lode Runner, taken apart: 61 levels and someone else's code</title>
@@ -151,21 +167,5 @@
     <published>2026-12-29T20:43:41+01:00</published>
     <updated>2026-12-29T20:43:41+01:00</updated>
     <summary type="text">Topo Soft's 1988 stagecoach game for the MSX, its tape rebuilt byte for byte. The site has all four stages, screen by screen, and the saloon that waits at the end of the tape. Holding W, E, S and T while playing gives infinite lives, and the H key hangs the game. After the ending there are 1,649 bytes of an earlier version that nobody wiped.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/tuareg-publicado</id>
-    <title>Tuareg, taken apart: when the informers lie, you are close</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tuareg-disassembly/"/>
-    <published>2026-12-29T20:22:22+01:00</published>
-    <updated>2026-12-29T20:22:22+01:00</updated>
-    <summary type="text">Topo Soft's 1988 street game for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the city, its 108 crossings and the 47 houses where Zoraida may be hidden. The hiding place depends on what the video chip answers while the menu is on, informers tell the truth everywhere except in her own district, and a test routine that prints where she is was left in the tape, switched off by a single byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/titanic-publicado</id>
-    <title>Titanic, taken apart: dinner is served</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Titanic-disassembly/"/>
-    <published>2026-12-29T20:04:47+01:00</published>
-    <updated>2026-12-29T20:04:47+01:00</updated>
-    <summary type="text">Topo Soft's 1988 diving game for the MSX, with both sides of its tape rebuilt byte for byte. The site has the two maps, screen by screen, with the way through swum key by key. Side B asks for a key, SUSIE, and holding 2, 3, 5 and 8 while playing gives infinite lives. The treasure in the safe is a dinner invitation: fish and chips in English, octopus and swordfish in Spanish.</summary>
   </entry>
 </feed>

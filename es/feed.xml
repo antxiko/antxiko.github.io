@@ -1,13 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 369 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 370 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T09:50:21+01:00</updated>
+  <updated>2026-12-30T10:12:35+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/loderunner2-publicado</id>
+    <title>Lode Runner II, desmontado: tres teclas y un nombre escondido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LodeRunnerII-disassembly/"/>
+    <published>2026-12-30T10:12:35+01:00</published>
+    <updated>2026-12-30T10:12:35+01:00</updated>
+    <summary type="text">El Lode Runner II de MSX, de 1985, 32 KB rehechos byte a byte y comentados al 40,2 %. Están los 50 niveles, enteros, cada uno con su autor cuando el juego lo dice. En la pantalla de niveles, ESC, STOP y RETURN a la vez sacan un nombre, NISHIMOTO. Y justo detrás de la marca que pone en sus cintas hay una firma que no lee nadie, con errata y todo: MOO.NIITANI.COPMPILE. No tiene final: pasas el nivel 50 y te deja en la pantalla de niveles.</summary>
+  </entry>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/champloderunner-zanac</id>
+    <title>El código suelto de Championship Lode Runner es el motor de Zanac</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/"/>
+    <published>2026-12-30T10:10:44+01:00</published>
+    <updated>2026-12-30T10:10:44+01:00</updated>
+    <summary type="text">Hemos comparado con nuestros listados de Zanac los 233 bytes de otro programa que se quedaron en este cartucho. Una de sus rutinas coincide, paso a paso, con un enemigo de la segunda versión de Zanac, y entre casi 8.000 imágenes solo los dos Zanac del primer MSX tienen las mismas costumbres. Pero los dibujos y las velocidades no casan con ninguna versión publicada: parece un Zanac a medio hacer, un año antes.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/champloderunner-publicado</id>
     <title>Championship Lode Runner, desmontado: 61 niveles y el código de otro</title>
@@ -151,21 +167,5 @@
     <published>2026-12-29T20:43:41+01:00</published>
     <updated>2026-12-29T20:43:41+01:00</updated>
     <summary type="text">El juego de la diligencia de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web están las cuatro fases, pantalla a pantalla, y la taberna que espera al final de la cinta. Pulsar W, E, S y T jugando da vidas infinitas, y la tecla H cuelga el juego. Detrás del final hay 1.649 bytes de una versión anterior que nadie borró.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tuareg-publicado</id>
-    <title>Tuareg, desmontado: cuando los confidentes mienten, estás cerca</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tuareg-disassembly/"/>
-    <published>2026-12-29T20:22:22+01:00</published>
-    <updated>2026-12-29T20:22:22+01:00</updated>
-    <summary type="text">El juego de calles de Topo Soft de 1988 para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la ciudad, con sus 108 cruces y las 47 casas donde puede estar escondida Zoraida. El escondite depende de lo que conteste el chip de vídeo mientras sale el menú, los confidentes dicen la verdad en todas partes menos en el barrio de ella, y en la cinta quedó una rutina de pruebas que escribe dónde está, apagada con un solo byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/titanic-publicado</id>
-    <title>Titanic, desmontado: la cena está servida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Titanic-disassembly/"/>
-    <published>2026-12-29T20:04:47+01:00</published>
-    <updated>2026-12-29T20:04:47+01:00</updated>
-    <summary type="text">El juego de buceo de Topo Soft de 1988 para MSX, con las dos caras de la cinta rehechas byte a byte. En la web están los dos mapas, pantalla a pantalla, con el camino nadado tecla a tecla. La cara B pide una clave, SUSIE, y pulsar 2, 3, 5 y 8 jugando da vidas infinitas. El tesoro de la caja fuerte es una invitación a cenar: pescado con patatas en inglés, pulpo y pez espada en español.</summary>
   </entry>
 </feed>

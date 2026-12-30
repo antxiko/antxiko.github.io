@@ -10954,6 +10954,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="loderunner2",
+        grupo="compile",
+        titulo="Lode Runner II",
+        anio=1985,
+        repo="https://github.com/antxiko/LodeRunnerII-disassembly",
+        web="https://antxiko.github.io/LodeRunnerII-disassembly/",
+        meta=dict(
+            en="Compile &middot; Sony &middot; MSX &middot; 32 KB cartridge",
+            es="Compile &middot; Sony &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="All 50 levels, whole, with their false bricks and hidden ladders, and an editor we used to build and play one of our own. <b>Press ESC, STOP and RETURN at once and a name comes out: NISHIMOTO</b>. Inside it carries a signature nobody reads, MOO.NIITANI.COPMPILE, typo included.",
+            es="Los 50 niveles, enteros, con sus ladrillos falsos y sus escaleras escondidas, y un editor con el que hemos hecho y jugado uno nuestro. <b>Pulsa ESC, STOP y RETURN a la vez y sale un nombre: NISHIMOTO</b>. Dentro lleva una firma que no lee nadie, MOO.NIITANI.COPMPILE, con errata y todo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12369, i)} of code and {cif(20399, i)} of data "
+                          f"&middot; {cif(733, i)} routines &middot; commented "
+                          f"to <b>40.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12369, i)} de c&oacute;digo y {cif(20399, i)} de datos "
+                          f"&middot; {cif(733, i)} rutinas &middot; comentado "
+                          f"al <b>40,2 %</b>"),
+        ),
+        nota=dict(
+            en="The 50 levels drawn from the ROM and compared with the cartridge running: 0 pixels of difference.",
+            es="Los 50 niveles dibujados desde la ROM y comparados con el cartucho ejecutado: 0 puntos distintos.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14339,6 +14371,27 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="loderunner2-publicado", clave="loderunner2",
+         clase="nuevo", fecha="2026-12-30T10:12:35+01:00",
+         enlace="https://antxiko.github.io/LodeRunnerII-disassembly/",
+         titulo=dict(en="Lode Runner II, taken apart: three keys and a hidden name",
+                     es="Lode Runner II, desmontado: tres teclas y un nombre escondido"),
+         resumen=dict(
+             en="The MSX Lode Runner II of 1985, 32 KB rebuilt byte for byte and commented to 40.2%. All 50 levels are here, whole, each with its author when the game says so. On the level screen, ESC, STOP and RETURN pressed at once bring out a name, NISHIMOTO. And right behind the mark it writes on its tapes there is a signature nobody reads, typo included: MOO.NIITANI.COPMPILE. It has no ending: clear the 50th level and it leaves you on the level screen.",
+             es="El Lode Runner II de MSX, de 1985, 32 KB rehechos byte a byte y comentados al 40,2 %. Están los 50 niveles, enteros, cada uno con su autor cuando el juego lo dice. En la pantalla de niveles, ESC, STOP y RETURN a la vez sacan un nombre, NISHIMOTO. Y justo detrás de la marca que pone en sus cintas hay una firma que no lee nadie, con errata y todo: MOO.NIITANI.COPMPILE. No tiene final: pasas el nivel 50 y te deja en la pantalla de niveles.")),
+    dict(id="champloderunner-zanac", clave="champloderunner",
+         clase="actualiza", fecha="2026-12-30T10:10:44+01:00",
+         titulo=dict(en="The stray code in Championship Lode Runner is Zanac's engine",
+                     es="El código suelto de Championship Lode Runner es el motor de Zanac"),
+         resumen=dict(
+             en="The 233 bytes of another program left behind in this cartridge were compared with our Zanac listings. "
+                "One of its routines matches, step by step, an enemy from Zanac's second version, and among almost 8,000 "
+                "images only the two Zanacs for the first MSX have the same habits. But the drawings and speeds "
+                "match no published version: it looks like a Zanac still in the making, a year early.",
+             es="Hemos comparado con nuestros listados de Zanac los 233 bytes de otro programa que se quedaron en este "
+                "cartucho. Una de sus rutinas coincide, paso a paso, con un enemigo de la segunda versión de Zanac, y entre "
+                "casi 8.000 imágenes solo los dos Zanac del primer MSX tienen las mismas costumbres. Pero los dibujos y las "
+                "velocidades no casan con ninguna versión publicada: parece un Zanac a medio hacer, un año antes.")),
     dict(id="champloderunner-publicado", clave="champloderunner",
          clase="nuevo", fecha="2026-12-30T09:50:21+01:00",
          enlace="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/",
