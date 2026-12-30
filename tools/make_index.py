@@ -11050,6 +11050,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="riseout",
+        grupo="ascii",
+        titulo="Rise Out from Dungeons",
+        anio=1983,
+        repo="https://github.com/antxiko/RiseOut-disassembly",
+        web="https://antxiko.github.io/RiseOut-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Hibiki Godai &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Hibiki Godai &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Get out of twenty dungeons by shooting at bricks that grow back. <b>All twenty maps, each with its way out</b>, secret keys that are only told at the end, and a keyword that gives away 25,600 points through a bug.",
+            es="Sal de veinte mazmorras a tiros con unos ladrillos que vuelven a crecer. <b>Los veinte mapas, cada uno con su salida</b>, teclas secretas que solo se cuentan al final y una clave que regala 25.600 puntos por un fallo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7135, i)} of code and {cif(9249, i)} of data "
+                          f"&middot; {cif(370, i)} routines &middot; commented "
+                          f"to <b>42.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7135, i)} de c&oacute;digo y {cif(9249, i)} de datos "
+                          f"&middot; {cif(370, i)} rutinas &middot; comentado "
+                          f"al <b>42,9 %</b>"),
+        ),
+        nota=dict(
+            en="It announces a Rise Out-2 on its last screen.",
+            es="En la &uacute;ltima pantalla anuncia un Rise Out-2.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -13497,6 +13529,7 @@ GRUPOS = [
     dict(id="konami-otros", titulo=dict(en="Konami, published by others",
                                         es="Konami, publicados por otros")),
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
+    dict(id="ascii", titulo=dict(en="ASCII", es="ASCII")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
@@ -14435,6 +14468,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="riseout-publicado", clave="riseout",
+         clase="nuevo", fecha="2026-12-30T10:48:23+01:00",
+         enlace="https://antxiko.github.io/RiseOut-disassembly/",
+         titulo=dict(en="Rise Out from Dungeons, taken apart: twenty dungeons and the way out of each",
+                     es="Rise Out from Dungeons, desmontado: veinte mazmorras y cómo salir de cada una"),
+         resumen=dict(
+             en="The 1983 ASCII cartridge signed by Hibiki Godai, 16 KB rebuilt byte for byte and commented to 42.9%. All twenty dungeons are here, whole, each with a way out that was played with the keys and with the creatures removed. In one of them, a hole has to stay open for almost as long as holes can. There are secret keys, twenty keywords, and one that gives away 25,600 points through a bug. The Korean version, the Italian copies and the type-in version are compared too.",
+             es="El cartucho de ASCII de 1983 que firma Hibiki Godai, 16 KB rehechos byte a byte y comentados al 42,9 %. Están las veinte mazmorras, enteras, cada una con un camino de salida jugado con las teclas y sin los bichos. En una, un agujero tiene que aguantar abierto casi todo lo que puede aguantar. Hay teclas secretas, veinte claves y una que regala 25.600 puntos por un fallo. También se comparan la versión coreana, las copias italianas y la de teclear.")),
     dict(id="guardic-publicado", clave="guardic",
          clase="nuevo", fecha="2026-12-30T10:45:54+01:00",
          enlace="https://antxiko.github.io/Guardic-disassembly/",

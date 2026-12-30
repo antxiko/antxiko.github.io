@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 372 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 373 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T10:45:54+01:00</updated>
+  <updated>2026-12-30T10:48:23+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/riseout-publicado</id>
+    <title>Rise Out from Dungeons, taken apart: twenty dungeons and the way out of each</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiseOut-disassembly/"/>
+    <published>2026-12-30T10:48:23+01:00</published>
+    <updated>2026-12-30T10:48:23+01:00</updated>
+    <summary type="text">The 1983 ASCII cartridge signed by Hibiki Godai, 16 KB rebuilt byte for byte and commented to 42.9%. All twenty dungeons are here, whole, each with a way out that was played with the keys and with the creatures removed. In one of them, a hole has to stay open for almost as long as holes can. There are secret keys, twenty keywords, and one that gives away 25,600 points through a bug. The Korean version, the Italian copies and the type-in version are compared too.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/guardic-publicado</id>
     <title>Guardic, taken apart: the whole maze and five traps</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T21:44:59+01:00</published>
     <updated>2026-12-29T21:44:59+01:00</updated>
     <summary type="text">Topo Soft's 1989 game after Jules Verne for the MSX, with its tape rebuilt byte for byte. The site has a clickable plan of the whole cave, the three jungle paths with every tyrannosaur, and the thirty moves that solve the torn map, which comes out shuffled the same way every time. The seven passwords for the last stage are bands, from The Smiths to Lou Reed, and an eighth one, POFAVO, is a cheat.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/metropolis-publicado</id>
-    <title>Metropolis, taken apart: the tanks blow up by themselves</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Metropolis-disassembly/"/>
-    <published>2026-12-29T21:22:27+01:00</published>
-    <updated>2026-12-29T21:22:27+01:00</updated>
-    <summary type="text">Topo Soft's 1989 sword-and-shield game for the MSX, with its tape rebuilt byte for byte. Its 91 screens fit together into a single skyline, and the site has it whole and clickable. Nothing hurts the five tanks: each one lasts between half a minute and nearly two, and then goes. There is a key cheat, a joystick option that reads the wrong thing, and a programmer's monitor left on the tape that talked to another computer.</summary>
   </entry>
 </feed>

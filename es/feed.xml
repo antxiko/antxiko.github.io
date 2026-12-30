@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 372 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 373 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-30T10:45:54+01:00</updated>
+  <updated>2026-12-30T10:48:23+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/riseout-publicado</id>
+    <title>Rise Out from Dungeons, desmontado: veinte mazmorras y cómo salir de cada una</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RiseOut-disassembly/"/>
+    <published>2026-12-30T10:48:23+01:00</published>
+    <updated>2026-12-30T10:48:23+01:00</updated>
+    <summary type="text">El cartucho de ASCII de 1983 que firma Hibiki Godai, 16 KB rehechos byte a byte y comentados al 42,9 %. Están las veinte mazmorras, enteras, cada una con un camino de salida jugado con las teclas y sin los bichos. En una, un agujero tiene que aguantar abierto casi todo lo que puede aguantar. Hay teclas secretas, veinte claves y una que regala 25.600 puntos por un fallo. También se comparan la versión coreana, las copias italianas y la de teclear.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/guardic-publicado</id>
     <title>Guardic, desmontado: el laberinto entero y cinco trampas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T21:44:59+01:00</published>
     <updated>2026-12-29T21:44:59+01:00</updated>
     <summary type="text">El juego de Topo Soft de 1989 sobre la novela de Julio Verne para MSX, con la cinta rehecha byte a byte. En la web hay un plano pulsable de la cueva entera, los tres caminos de la selva con todos sus tiranosaurios y los treinta movimientos que arreglan el mapa roto, que sale siempre roto igual. Las siete claves de la última fase son grupos de música, de los Smiths a Lou Reed, y hay una octava, POFAVO, que es un truco.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/metropolis-publicado</id>
-    <title>Metropolis, desmontado: los tanques revientan solos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Metropolis-disassembly/"/>
-    <published>2026-12-29T21:22:27+01:00</published>
-    <updated>2026-12-29T21:22:27+01:00</updated>
-    <summary type="text">El juego de espada y escudo de Topo Soft de 1989 para MSX, con la cinta rehecha byte a byte. Sus 91 pantallas encajan en un solo perfil de ciudad, y en la web está entero y pulsable. A los cinco tanques no les hace daño nada: cada uno dura entre medio minuto y casi dos, y se va. Hay un truco de teclas, una opción de joystick que lee lo que no es, y un monitor de programación olvidado en la cinta que hablaba con otro ordenador.</summary>
   </entry>
 </feed>
