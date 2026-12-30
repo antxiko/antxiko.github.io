@@ -11178,6 +11178,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="girlyblock",
+        grupo="compile",
+        titulo="Girly Block",
+        anio=1988,
+        repo="https://github.com/antxiko/GirlyBlock-disassembly",
+        web="https://antxiko.github.io/GirlyBlock-disassembly/",
+        meta=dict(
+            en="The Links &middot; MSX2 &middot; 128 KB MegaROM",
+            es="The Links &middot; MSX2 &middot; MegaROM de 128 KB",
+        ),
+        claim=dict(
+            en="The whole map, every opponent and every part of the robot. Plus <b>a defence that does not defend, a score that drops with experience, and a game that quietly saves itself inside another game</b>.",
+            es="El mapa entero, todos los contrarios y todas las piezas del robot. Y <b>una defensa que no defiende, unos puntos que bajan con la experiencia y una partida que se guarda, sin avisar, dentro de otro juego</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14077, i)} of code and {cif(116995, i)} of data "
+                          f"&middot; {cif(791, i)} routines &middot; commented "
+                          f"to <b>40.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14077, i)} de c&oacute;digo y {cif(116995, i)} de datos "
+                          f"&middot; {cif(791, i)} rutinas &middot; comentado "
+                          f"al <b>40,4 %</b>"),
+        ),
+        nota=dict(
+            en="The backgrounds of all 25 fights, drawn from the ROM, match the running game byte for byte.",
+            es="Los fondos de los 25 combates, dibujados desde la ROM, coinciden byte a byte con los del juego en marcha.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14564,6 +14596,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="girlyblock-publicado", clave="girlyblock",
+         clase="nuevo", fecha="2026-12-30T12:38:53+01:00",
+         enlace="https://antxiko.github.io/GirlyBlock-disassembly/",
+         titulo=dict(en="Girly Block, by The Links (1988), taken apart",
+                     es="Girly Block, de The Links (1988), por dentro"),
+         resumen=dict(
+             en="The MSX2 robot fighting game with its whole map, its 140 opponents, the real worth of each part and passwords to start at the top. It saves the game, without saying so, inside the Dires cartridge, and one menu option plays by modem. 40.4% of the instructions commented; it reassembles byte for byte.",
+             es="El juego de combates de robots para MSX2, con su mapa entero, sus 140 contrarios, lo que vale de verdad cada pieza y claves para empezar por arriba. Guarda la partida, sin decirlo, dentro del cartucho de Dires, y una opción del menú juega por módem. El 40,4 % de las instrucciones, comentado; reensambla byte a byte.")),
     dict(id="aleste-publicado", clave="aleste",
          clase="nuevo", fecha="2026-12-30T11:54:24+01:00",
          enlace="https://antxiko.github.io/Aleste-disassembly/",

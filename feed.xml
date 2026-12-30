@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 376 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 377 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T11:54:24+01:00</updated>
+  <updated>2026-12-30T12:38:53+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/girlyblock-publicado</id>
+    <title>Girly Block, by The Links (1988), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GirlyBlock-disassembly/"/>
+    <published>2026-12-30T12:38:53+01:00</published>
+    <updated>2026-12-30T12:38:53+01:00</updated>
+    <summary type="text">The MSX2 robot fighting game with its whole map, its 140 opponents, the real worth of each part and passwords to start at the top. It saves the game, without saying so, inside the Dires cartridge, and one menu option plays by modem. 40.4% of the instructions commented; it reassembles byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/aleste-publicado</id>
     <title>Aleste, by Compile (1988), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-29T23:20:13+01:00</published>
     <updated>2026-12-29T23:20:13+01:00</updated>
     <summary type="text">Topo Soft's 1990 Gremlins 2 for the MSX, with its tape rebuilt byte for byte. It carries a two-minute tune, in the menu and in all four stages, that only plays if a byte in memory holds the letter M; the tape leaves a 1 there and the game stays silent. We have played it. Typing AMBLIN on the credits screen stops anything from killing you, and the joystick option does not work. The site has the four whole maps with every item, all the gremlins, the 80-shot spider and the ending.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/icebreaker-publicado</id>
-    <title>Ice Breaker, taken apart: a tune that cannot keep time with itself</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IceBreaker-disassembly/"/>
-    <published>2026-12-29T23:04:00+01:00</published>
-    <updated>2026-12-29T23:04:00+01:00</updated>
-    <summary type="text">Topo Soft's 1990 armed sled race for the MSX, with its tape rebuilt byte for byte. Two of its three voices repeat every 110 seconds and the third every 115, so from the second time round the tune drifts out of step. The site has the six courses drawn in full, with every mine, turret and pick-up, and the key combination that gives unlimited lives and time and lets you pick a level.</summary>
   </entry>
 </feed>
