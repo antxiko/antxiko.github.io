@@ -11530,6 +11530,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="quiz",
+        grupo="compile",
+        titulo="Dragon Quiz",
+        anio=1991,
+        repo="https://github.com/antxiko/DragonQuiz-disassembly",
+        web="https://antxiko.github.io/DragonQuiz-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; two disks &middot; MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; dos disquetes &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A role-playing game where the fights are quiz questions: all 2,048 with their answers, the eight maps and every line translated. Plus <b>an item that finishes the round for you and nobody gives, and a plea hidden on the disk not to copy it</b>.",
+            es="Un juego de rol donde los combates son preguntas de concurso: las 2.048 con su respuesta, los ocho mapas y todos los di&aacute;logos traducidos. Y <b>un objeto que te pasa la fase y nadie da, y un ruego escondido en el disco para que no lo copies</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(147968, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(36529, i)} of code and {cif(111439, i)} of data "
+                          f"&middot; {cif(1863, i)} routines &middot; commented "
+                          f"to <b>50.5%</b>"),
+            es=lambda i: (f"{cif(147968, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(36529, i)} de c&oacute;digo y {cif(111439, i)} de datos "
+                          f"&middot; {cif(1863, i)} rutinas &middot; comentado "
+                          f"al <b>50,5 %</b>"),
+        ),
+        nota=dict(
+            en="Both disks rebuild byte for byte, and all of their 1,474,560 bytes are accounted for.",
+            es="Los dos discos se rehacen byte a byte, y sus 1.474.560 bytes tienen todos explicaci&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -14949,6 +14981,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="quiz-publicado", clave="quiz",
+         clase="nuevo", fecha="2026-12-30T21:14:25+01:00",
+         enlace="https://antxiko.github.io/DragonQuiz-disassembly/",
+         titulo=dict(en="Dragon Quiz, by Compile (1991), taken apart",
+                     es="Dragon Quiz, de Compile (1991), por dentro"),
+         resumen=dict(
+             en="The role-playing game where monsters ask you quiz questions: the 2,048 questions with their answers, eight maps with everything on them and how to get through each. And the hidden bits: Akina's video, the plea to copiers and the sound test. 50.5% of the instructions commented; both disks rebuild byte for byte.",
+             es="El juego de rol donde los monstruos te hacen preguntas de concurso: las 2.048 con su respuesta, ocho mapas con todo lo que tienen y cómo se pasa cada uno. Y lo escondido: el vídeo de Akina, el ruego a los que copian y la prueba de sonido. El 50,5 % de las instrucciones, comentado; los dos discos se rehacen byte a byte.")),
     dict(id="randar3-publicado", clave="randar3",
          clase="nuevo", fecha="2026-12-30T20:18:16+01:00",
          enlace="https://antxiko.github.io/Randar3-disassembly/",

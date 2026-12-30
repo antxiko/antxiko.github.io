@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 388 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 389 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-30T20:18:16+01:00</updated>
+  <updated>2026-12-30T21:14:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/quiz-publicado</id>
+    <title>Dragon Quiz, by Compile (1991), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DragonQuiz-disassembly/"/>
+    <published>2026-12-30T21:14:25+01:00</published>
+    <updated>2026-12-30T21:14:25+01:00</updated>
+    <summary type="text">The role-playing game where monsters ask you quiz questions: the 2,048 questions with their answers, eight maps with everything on them and how to get through each. And the hidden bits: Akina's video, the plea to copiers and the sound test. 50.5% of the instructions commented; both disks rebuild byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/randar3-publicado</id>
     <title>Randar III, by Compile (1990), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T10:12:35+01:00</published>
     <updated>2026-12-30T10:12:35+01:00</updated>
     <summary type="text">The MSX Lode Runner II of 1985, 32 KB rebuilt byte for byte and commented to 40.2%. All 50 levels are here, whole, each with its author when the game says so. On the level screen, ESC, STOP and RETURN pressed at once bring out a name, NISHIMOTO. And right behind the mark it writes on its tapes there is a signature nobody reads, typo included: MOO.NIITANI.COPMPILE. It has no ending: clear the 50th level and it leaves you on the level screen.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/champloderunner-zanac</id>
-    <title>The stray code in Championship Lode Runner is Zanac's engine</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ChampionshipLodeRunner-disassembly/"/>
-    <published>2026-12-30T10:10:44+01:00</published>
-    <updated>2026-12-30T10:10:44+01:00</updated>
-    <summary type="text">The 233 bytes of another program left behind in this cartridge were compared with our Zanac listings. One of its routines matches, step by step, an enemy from Zanac's second version, and among almost 8,000 images only the two Zanacs for the first MSX have the same habits. But the drawings and speeds match no published version: it looks like a Zanac still in the making, a year early.</summary>
   </entry>
 </feed>
