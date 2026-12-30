@@ -11403,7 +11403,7 @@ DESENSAMBLADOS = [
     ),
     dict(
         clave="columns",
-        grupo="compile",
+        grupo="telenet",
         titulo="Columns",
         anio=1990,
         repo="https://github.com/antxiko/Columns-disassembly",
@@ -13945,6 +13945,7 @@ GRUPOS = [
     dict(id="konami-otros", titulo=dict(en="Konami, published by others",
                                         es="Konami, publicados por otros")),
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
+    dict(id="telenet", titulo=dict(en="Telenet Japan", es="Telenet Japan")),
     dict(id="ascii", titulo=dict(en="ASCII", es="ASCII")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),

@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "ascii", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
+                         ["konami", "konami-disco", "konami-otros", "compile", "telenet", "ascii", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
                           "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
@@ -253,9 +253,12 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(por_grupo["konami-otros"], otros)
         self.assertEqual(por_grupo["msx-exclusive"], exclusivos)
         compile_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "compile"}
-        self.assertEqual(compile_, {"runemaster2", "columns", "runemaster", "randar2", "aleste2", "alestegaiden", "shinmaou", "randar", "girlyblock", "aleste", "jagur", "thexder", "guardic", "gojirakun", "loderunner2", "champloderunner", "hustlechumy", "golvellius", "puyopuyo", "gorbyspipeline"})
+        self.assertEqual(compile_, {"runemaster2", "runemaster", "randar2", "aleste2", "alestegaiden", "shinmaou", "randar", "girlyblock", "aleste", "jagur", "thexder", "guardic", "gojirakun", "loderunner2", "champloderunner", "hustlechumy", "golvellius", "puyopuyo", "gorbyspipeline"})
         self.assertEqual(por_grupo["compile"], compile_)
         self.assertIn("golvellius", compile_)
+        telenet = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "telenet"}
+        self.assertEqual(telenet, {"columns"})
+        self.assertEqual(por_grupo["telenet"], telenet)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
         self.assertEqual(ascii_, {"riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
@@ -290,7 +293,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(packinvideo, {"rambo"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - ascii_ - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - telenet - ascii_ - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi
