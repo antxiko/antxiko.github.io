@@ -12230,8 +12230,8 @@ DESENSAMBLADOS = [
         grupo="ascii",
         titulo="Gang Master",
         anio=1983,
-        repo="https://github.com/antxiko/Gang Master-disassembly",
-        web="https://antxiko.github.io/Gang Master-disassembly/",
+        repo="https://github.com/antxiko/GangMaster-disassembly",
+        web="https://antxiko.github.io/GangMaster-disassembly/",
         meta=dict(
             en="ASCII &middot; S. Shigematsu &middot; MSX &middot; 16 KB cartridge",
             es="ASCII &middot; S. Shigematsu &middot; MSX &middot; cartucho de 16 KB",
@@ -15676,7 +15676,7 @@ MSXON = [
 NOVEDADES = [
     dict(id="gangmaster-publicado", clave="gangmaster",
          clase="nuevo", fecha="2026-12-31T13:07:43+01:00",
-         enlace="https://antxiko.github.io/Gang Master-disassembly/",
+         enlace="https://antxiko.github.io/GangMaster-disassembly/",
          titulo=dict(en="Gang Master, by ASCII (1983), taken apart: the whole bank robbery, translated",
                      es="Gang Master, de ASCII (1983), por dentro: el robo entero, traducido"),
          resumen=dict(
