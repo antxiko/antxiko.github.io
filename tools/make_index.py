@@ -12417,8 +12417,8 @@ DESENSAMBLADOS = [
             es="ASCII &middot; S. Uesaka &middot; MSX &middot; cartucho de 16 KB",
         ),
         claim=dict(
-            en="Whack-a-mole, but leave alone the moles that match the hammer's colour. Whoever holds the joystick can send up trap moles, <b>and the game never mentions it</b>. Half a lunar module from Moon Landing is still inside.",
-            es="A martillazos con los topos, menos con los del color del martillo. Quien tenga el joystick puede sacar topos trampa <b>y el juego no lo cuenta</b>. Dentro queda medio m&oacute;dulo lunar de Moon Landing.",
+            en="Whack-a-mole, but leave alone the moles that match the hammer's colour. Whoever holds the joystick can send up trap moles, <b>and the game never mentions it</b>. Part of a map from Moon Landing is still inside.",
+            es="A martillazos con los topos, menos con los del color del martillo. Quien tenga el joystick puede sacar topos trampa <b>y el juego no lo cuenta</b>. Dentro queda parte de un mapa de Moon Landing.",
         ),
         datos=dict(
             en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
@@ -15864,8 +15864,8 @@ NOVEDADES = [
          titulo=dict(en="Mole, by ASCII (1983), taken apart: a second player nobody told you about",
                      es="Mole, de ASCII (1983), por dentro: un segundo jugador del que nadie avisa"),
          resumen=dict(
-             en="Play with the keyboard and the joystick becomes the enemy: it brings up moles of the hammer's colour. The web also shows why every mole is worth 60 points however fast you are, which ranks are the same one twice, and the lunar module from Moon Landing left in the cartridge. Rebuilt byte for byte and commented to 44.3%.",
-             es="Si juegas con el teclado, el joystick pasa a ser el enemigo: saca topos del color del martillo. La web cuenta también por qué cada topo vale 60 puntos por muy rápido que seas, qué rangos son el mismo dos veces, y el módulo lunar de Moon Landing que se quedó en el cartucho. Rehecho byte a byte y comentado al 44,3 %.")),
+             en="Play with the keyboard and the joystick becomes the enemy: it brings up moles of the hammer's colour. The web also shows why every mole is worth 60 points however fast you are, which ranks are the same one twice, and the piece of a Moon Landing map left in the cartridge. Rebuilt byte for byte and commented to 44.3%.",
+             es="Si juegas con el teclado, el joystick pasa a ser el enemigo: saca topos del color del martillo. La web cuenta también por qué cada topo vale 60 puntos por muy rápido que seas, qué rangos son el mismo dos veces, y el trozo de un mapa de Moon Landing que se quedó en el cartucho. Rehecho byte a byte y comentado al 44,3 %.")),
     dict(id="marinebattle-publicado", clave="marinebattle",
          clase="nuevo", fecha="2026-12-31T14:27:12+01:00",
          enlace="https://antxiko.github.io/MarineBattle-disassembly/",
