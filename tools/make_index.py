@@ -12194,6 +12194,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="exchanger",
+        grupo="ascii",
+        titulo="Exchanger",
+        anio=1983,
+        repo="https://github.com/antxiko/Exchanger-disassembly",
+        web="https://antxiko.github.io/Exchanger-disassembly/",
+        meta=dict(
+            en="ASCII &middot; T. I. &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; T. I. &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Two ships on a single stick: one sucks creatures in and the other throws them out on the far side. All thirty levels are here, with the way the stick works in each: in many, <b>one of the ships goes the wrong way</b>.",
+            es="Dos naves con una sola palanca: una aspira bichos y la otra los expulsa al otro lado. Aqu&iacute; est&aacute;n los treinta niveles, con c&oacute;mo va la palanca en cada uno: en muchos, <b>una de las naves va al rev&eacute;s</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4275, i)} of code and {cif(12109, i)} of data "
+                          f"&middot; {cif(234, i)} routines &middot; commented "
+                          f"to <b>40.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4275, i)} de c&oacute;digo y {cif(12109, i)} de datos "
+                          f"&middot; {cif(234, i)} rutinas &middot; comentado "
+                          f"al <b>40,8 %</b>"),
+        ),
+        nota=dict(
+            en="Red creatures blow up the ship that throws them out.",
+            es="Los bichos rojos revientan la nave que los expulsa.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15614,6 +15646,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="exchanger-publicado", clave="exchanger",
+         clase="nuevo", fecha="2026-12-31T12:47:05+01:00",
+         enlace="https://antxiko.github.io/Exchanger-disassembly/",
+         titulo=dict(en="Exchanger, by ASCII (1983), taken apart: two ships on a single stick",
+                     es="Exchanger, de ASCII (1983), por dentro: dos naves con una sola palanca"),
+         resumen=dict(
+             en="One ship sucks creatures in, the other throws them out on the far side, and every few seconds they trade roles. The web has the thirty levels with their creatures, their mines and which ship goes the wrong way in each, plus six level records from another version that were left in the cartridge. Rebuilt byte for byte and commented to 40.8%.",
+             es="Una nave aspira bichos, la otra los expulsa al otro lado, y cada pocos segundos se cambian los papeles. La web lleva los treinta niveles con sus bichos, sus minas y qué nave va al revés en cada uno, y seis fichas de nivel de otra versión que se quedaron en el cartucho. Rehecho byte a byte y comentado al 40,8 %.")),
     dict(id="crazybullet-publicado", clave="crazybullet",
          clase="nuevo", fecha="2026-12-31T12:30:12+01:00",
          enlace="https://antxiko.github.io/CrazyBullet-disassembly/",

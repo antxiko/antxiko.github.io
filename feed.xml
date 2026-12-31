@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 409 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 410 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T12:30:12+01:00</updated>
+  <updated>2026-12-31T12:47:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/exchanger-publicado</id>
+    <title>Exchanger, by ASCII (1983), taken apart: two ships on a single stick</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Exchanger-disassembly/"/>
+    <published>2026-12-31T12:47:05+01:00</published>
+    <updated>2026-12-31T12:47:05+01:00</updated>
+    <summary type="text">One ship sucks creatures in, the other throws them out on the far side, and every few seconds they trade roles. The web has the thirty levels with their creatures, their mines and which ship goes the wrong way in each, plus six level records from another version that were left in the cartridge. Rebuilt byte for byte and commented to 40.8%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/crazybullet-publicado</id>
     <title>Crazy Bullet, by ASCII (1983), taken apart: pieces of its source code are still inside</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T23:58:27+01:00</published>
     <updated>2026-12-30T23:58:27+01:00</updated>
     <summary type="text">The sequel to the MSX2 comedy adventure, from Compile's second Disc Station. Its 795 lines of BASIC are explained, the texts translated, and there is a map with the solution in twenty key presses and the ten tunes on the PSG and MSX-MUSIC. Holding T at start-up opens a sound test, and dawdling makes the game run out of memory.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/lulba-publicado</id>
-    <title>Madoushi Lulba (1988), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulba-disassembly/"/>
-    <published>2026-12-30T23:23:55+01:00</published>
-    <updated>2026-12-30T23:23:55+01:00</updated>
-    <summary type="text">The MSX2 comedy adventure that came in Compile's first Disc Station: a chained girl, a ticklish old woman, a duck with a temper and a sorcerer. All 322 lines of BASIC are explained, the texts are translated and there is a map with the solution. The ending finishes in a syntax error that nobody sees, because it is written in black on black.</summary>
   </entry>
 </feed>
