@@ -11910,6 +11910,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="megaz",
+        grupo="osaru",
+        titulo="Megaz Monkey Do",
+        anio=1989,
+        repo="https://github.com/antxiko/MegazMonkeyDo-disassembly",
+        web="https://antxiko.github.io/MegazMonkeyDo-disassembly/",
+        meta=dict(
+            en="Monkeydo / Compile &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Monkeydo / Compile &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A boy sees a samurai in class and nobody else does: a horror adventure in four acts. The solution, played with the keys, every text translated, fifteen tunes and the recorded voices. Plus <b>why almost every copy stops in act 4</b>.",
+            es="Un chico ve un samur&aacute;i en clase y nadie m&aacute;s lo ve: una aventura de terror en cuatro actos. La soluci&oacute;n, jugada con las teclas, todos los textos traducidos, quince m&uacute;sicas y las voces grabadas. Y <b>por qu&eacute; casi todas las copias se paran en el acto 4</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(70864, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29908, i)} of code and {cif(40956, i)} of data "
+                          f"&middot; {cif(2089, i)} routines &middot; commented "
+                          f"to <b>41.0%</b> &middot; plus 2,213 lines of BASIC, all explained"),
+            es=lambda i: (f"{cif(70864, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29908, i)} de c&oacute;digo y {cif(40956, i)} de datos "
+                          f"&middot; {cif(2089, i)} rutinas &middot; comentado "
+                          f"al <b>41,0 %</b> &middot; y 2.213 l&iacute;neas de BASIC, todas explicadas"),
+        ),
+        nota=dict(
+            en="On its title screen it says &laquo;Samurai King, Megas Ken&raquo;. Megaz Monkey Do is the name the dumps carry.",
+            es="En la pantalla del t&iacute;tulo pone &laquo;Samurai King, Megas Ken&raquo;. Megaz Monkey Do es el nombre que llevan los volcados.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15330,6 +15362,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="megaz-publicado", clave="megaz",
+         clase="nuevo", fecha="2026-12-31T02:57:21+01:00",
+         enlace="https://antxiko.github.io/MegazMonkeyDo-disassembly/",
+         titulo=dict(en="Megaz Monkey Do (1989), taken apart",
+                     es="Megaz Monkey Do (1989), por dentro"),
+         resumen=dict(
+             en="A horror adventure by Monkeydo for the MSX2: a samurai only one boy can see. All 2,213 lines of BASIC explained, the four acts solved with the keys, 451 texts translated, fifteen tunes, eleven recorded voices, and the discovery that most copies in circulation are damaged and stop in act 4.",
+             es="Una aventura de terror de Monkeydo para MSX2: un samurái que solo ve un chico. Están explicadas las 2.213 líneas de BASIC, los cuatro actos resueltos con las teclas, 451 textos traducidos, quince músicas, once voces grabadas, y el descubrimiento de que casi todas las copias que circulan están estropeadas y se paran en el acto 4.")),
     dict(id="jumphero-publicado", clave="jumphero",
          clase="nuevo", fecha="2026-12-31T02:52:41+01:00",
          enlace="https://antxiko.github.io/JumpHero-disassembly/",

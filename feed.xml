@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 400 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 401 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T02:52:41+01:00</updated>
+  <updated>2026-12-31T02:57:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/megaz-publicado</id>
+    <title>Megaz Monkey Do (1989), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MegazMonkeyDo-disassembly/"/>
+    <published>2026-12-31T02:57:21+01:00</published>
+    <updated>2026-12-31T02:57:21+01:00</updated>
+    <summary type="text">A horror adventure by Monkeydo for the MSX2: a samurai only one boy can see. All 2,213 lines of BASIC explained, the four acts solved with the keys, 451 texts translated, fifteen tunes, eleven recorded voices, and the discovery that most copies in circulation are damaged and stop in act 4.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/jumphero-publicado</id>
     <title>Jump Hero, by Compile (1991), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T16:15:22+01:00</published>
     <updated>2026-12-30T16:15:22+01:00</updated>
     <summary type="text">The MSX2 role-playing game across eight planets: eleven maps whole with every chest, sixty enemies moving, all 403 texts translated, a walkthrough and its music on the PSG and MSX-MUSIC, with a hidden tune no program plays. Its 10,587 lines of BASIC are explained and the disk is rebuilt byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/aleste2-publicado</id>
-    <title>Aleste 2, by Compile (1989), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Aleste2-disassembly/"/>
-    <published>2026-12-30T15:27:37+01:00</published>
-    <updated>2026-12-30T15:27:37+01:00</updated>
-    <summary type="text">The second Aleste for the MSX2, on three disks: whole maps, every enemy and boss moving, the intro and the ending translated, all its music, a hidden prize and a prototype. 46.4% of the instructions commented; it rebuilds byte for byte.</summary>
   </entry>
 </feed>
