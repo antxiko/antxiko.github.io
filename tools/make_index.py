@@ -12750,6 +12750,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="athleticball",
+        grupo="ascii",
+        titulo="Athletic Ball",
+        anio=1984,
+        repo="https://github.com/antxiko/AthleticBall-disassembly",
+        web="https://antxiko.github.io/AthleticBall-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Golf with a ghost. Its authors left <b>some twenty lines of source code</b> inside the cartridge, and a bug cuts the music: here it can be heard in full.",
+            es="Un golf con un fantasma. Sus autores se dejaron dentro del cartucho <b>unos veinte renglones del c&oacute;digo fuente</b>, y un fallo corta la m&uacute;sica: aqu&iacute; se puede o&iacute;r entera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6059, i)} of code and {cif(10325, i)} of data "
+                          f"&middot; {cif(383, i)} routines &middot; commented "
+                          f"to <b>57.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6059, i)} de c&oacute;digo y {cif(10325, i)} de datos "
+                          f"&middot; {cif(383, i)} rutinas &middot; comentado "
+                          f"al <b>57,1 %</b>"),
+        ),
+        nota=dict(
+            en="Listen to the missing notes.",
+            es="Escucha las notas que faltaban.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16170,6 +16202,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="athleticball-publicado", clave="athleticball",
+         clase="nuevo", fecha="2026-12-31T19:51:07+01:00",
+         enlace="https://antxiko.github.io/AthleticBall-disassembly/",
+         titulo=dict(en="Athletic Ball, by ASCII (1984), taken apart: source code inside the cartridge",
+                     es="Athletic Ball, de ASCII (1984), por dentro: código fuente dentro del cartucho"),
+         resumen=dict(
+             en="You kick a ball as a ghost to touch eight flowers and get it out through a gate. Inside were lines of the original assembler, written in the comments of a BASIC program, a bit of the assembler itself, an older version of a routine and a bug that cuts the music at the seventh note. Commented to 57.1%.",
+             es="Llevas a un fantasma que da patadas a una bola para tocar ocho flores y sacarla por una verja. Dentro había renglones del ensamblador original, escritos en los comentarios de un programa en BASIC, un trozo del propio ensamblador, una versión antigua de una rutina y un fallo que corta la música en la séptima nota. Comentado al 57,1 %.")),
     dict(id="angelo-publicado", clave="angelo",
          clase="nuevo", fecha="2026-12-31T19:23:37+01:00",
          enlace="https://antxiko.github.io/Angelo-disassembly/",
