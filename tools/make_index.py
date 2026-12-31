@@ -12374,6 +12374,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="marinebattle",
+        grupo="ascii",
+        titulo="Marine Battle",
+        anio=1983,
+        repo="https://github.com/antxiko/MarineBattle-disassembly",
+        web="https://antxiko.github.io/MarineBattle-disassembly/",
+        meta=dict(
+            en="ASCII &middot; K. Inaki &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; K. Inaki &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A warship between submarines and planes, with no fire button. The web tells what the game doesn't: the parachutist who costs you points, the <b>ghost ship</b> that is sometimes worth nothing, and why the deep submarines are slower.",
+            es="Un barco de guerra entre submarinos y aviones, sin bot&oacute;n de disparo. La web cuenta lo que el juego no dice: el paracaidista que te quita puntos, el <b>barco fantasma</b> que a veces no vale nada y por qu&eacute; los submarinos del fondo van m&aacute;s despacio.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3645, i)} of code and {cif(12739, i)} of data "
+                          f"&middot; {cif(158, i)} routines &middot; commented "
+                          f"to <b>46.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3645, i)} de c&oacute;digo y {cif(12739, i)} de datos "
+                          f"&middot; {cif(158, i)} rutinas &middot; comentado "
+                          f"al <b>46,5 %</b>"),
+        ),
+        nota=dict(
+            en="Up shoots, down drops a charge.",
+            es="Arriba dispara, abajo suelta una carga.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15794,6 +15826,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="marinebattle-publicado", clave="marinebattle",
+         clase="nuevo", fecha="2026-12-31T14:27:12+01:00",
+         enlace="https://antxiko.github.io/MarineBattle-disassembly/",
+         titulo=dict(en="Marine Battle, by ASCII (1983), taken apart: the ghost ship on the bottom",
+                     es="Marine Battle, de ASCII (1983), por dentro: el barco fantasma del fondo"),
+         resumen=dict(
+             en="Fifteen submarines to sink before time runs out, with a stick and no button. The web has the points, the four things that fly, the parachutist you have to pick up so as not to lose ten points, and how one drawing moves the whole sea. Rebuilt byte for byte and commented to 46.5%.",
+             es="Quince submarinos que hundir antes de que se acabe el tiempo, con una palanca y sin botón. La web lleva los puntos, las cuatro cosas que vuelan, el paracaidista que hay que recoger para no perder diez puntos, y cómo un solo dibujo mueve todo el mar. Rehecho byte a byte y comentado al 46,5 %.")),
     dict(id="msx21-publicado", clave="msx21",
          clase="nuevo", fecha="2026-12-31T14:17:27+01:00",
          enlace="https://antxiko.github.io/MSX21-disassembly/",
