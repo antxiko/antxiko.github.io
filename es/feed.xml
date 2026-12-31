@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 425 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 426 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T17:35:56+01:00</updated>
+  <updated>2026-12-31T18:31:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/actman-publicado</id>
+    <title>Actman, de Mass Tael y ASCII (1984), por dentro: un rompecabezas entre ratas</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Actman-disassembly/"/>
+    <published>2026-12-31T18:31:19+01:00</published>
+    <updated>2026-12-31T18:31:19+01:00</updated>
+    <summary type="text">Un juego de plataformas con postes y cables en el que se juntan las piezas de un rompecabezas. La web lleva los seis enemigos, los nueve decorados, el premio de 50.000 puntos entero, dieciocho sonidos y una errata que no vio nadie: la portada dice ASCII COPORATION. Comentado al 40,1 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/telebunnie-publicado</id>
     <title>Telebunnie, de Mass Tael y ASCII (1983), por dentro: telepatía con una tortuga</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T11:33:19+01:00</published>
     <updated>2026-12-31T11:33:19+01:00</updated>
     <summary type="text">Un cartucho de 16 KB de Mass Tael Ltd, presentado por ASCII, rehecho byte a byte y comentado al 40,2 %. La web lleva los cuatro mapas, las fases jugadas solo con las teclas, las seis dificultades y diecinueve sonidos. El azar lo saca leyendo su propia ROM, y al ninja lo dibuja una sola vez.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/breakout-publicado</id>
-    <title>Break Out, de ASCII (1983), por dentro: un editor escondido, y la pista está escrita con ladrillos</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BreakOut-disassembly/"/>
-    <published>2026-12-31T10:56:34+01:00</published>
-    <updated>2026-12-31T10:56:34+01:00</updated>
-    <summary type="text">Con CTRL+E en PLAY AGAIN? se abre un editor de cuadros que no menciona ninguna pantalla, y la contraseña MSX.PASS deja ir a cualquiera de los 120. Ocho de ellos escriben, en japonés, «aprieta CONTROL E». La web los lleva todos dibujados desde la ROM, y cuenta lo que hizo el autor en la sesión de antes de grabar el cartucho. Rehecho byte a byte y comentado al 49,4 %.</summary>
   </entry>
 </feed>

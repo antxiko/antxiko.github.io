@@ -12686,6 +12686,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="actman",
+        grupo="ascii",
+        titulo="Actman",
+        anio=1984,
+        repo="https://github.com/antxiko/Actman-disassembly",
+        web="https://antxiko.github.io/Actman-disassembly/",
+        meta=dict(
+            en="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Climb poles, slide down cables and complete a jigsaw. The web shows the 50,000-point bonus, the nine layouts and the trick of the rats: <b>they can only be hit when they stand up</b>.",
+            es="Trepar por postes, soltarse por cables y completar un rompecabezas. La web ense&ntilde;a el premio de 50.000 puntos, los nueve decorados y el truco de las ratas: <b>solo se les puede dar cuando se ponen de pie</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11161, i)} of code and {cif(5223, i)} of data "
+                          f"&middot; {cif(852, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11161, i)} de c&oacute;digo y {cif(5223, i)} de datos "
+                          f"&middot; {cif(852, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Wait until it stands up.",
+            es="Espera a que se levante.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16106,6 +16138,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="actman-publicado", clave="actman",
+         clase="nuevo", fecha="2026-12-31T18:31:19+01:00",
+         enlace="https://antxiko.github.io/Actman-disassembly/",
+         titulo=dict(en="Actman, by Mass Tael and ASCII (1984), taken apart: a jigsaw among rats",
+                     es="Actman, de Mass Tael y ASCII (1984), por dentro: un rompecabezas entre ratas"),
+         resumen=dict(
+             en="A platform game with poles and cables where you collect jigsaw pieces. The web has the six enemies, the nine layouts, the full 50,000-point bonus, eighteen sounds, and a typo nobody noticed: the title says ASCII COPORATION. Commented to 40.1%.",
+             es="Un juego de plataformas con postes y cables en el que se juntan las piezas de un rompecabezas. La web lleva los seis enemigos, los nueve decorados, el premio de 50.000 puntos entero, dieciocho sonidos y una errata que no vio nadie: la portada dice ASCII COPORATION. Comentado al 40,1 %.")),
     dict(id="telebunnie-publicado", clave="telebunnie",
          clase="nuevo", fecha="2026-12-31T17:35:56+01:00",
          enlace="https://antxiko.github.io/Telebunnie-disassembly/",
