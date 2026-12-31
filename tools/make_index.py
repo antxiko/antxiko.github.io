@@ -12006,6 +12006,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tennis3d",
+        grupo="ascii",
+        titulo="3D Tennis",
+        anio=1983,
+        repo="https://github.com/antxiko/3DTennis-disassembly",
+        web="https://antxiko.github.io/3DTennis-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Toshiki Fujiwara &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Toshiki Fujiwara &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A tennis game in perspective, half of it in BASIC, with 42 spectators who follow the ball. <b>A piece of Marine Battle was left inside</b>, and where your shot goes is down to chance.",
+            es="Un tenis en perspectiva, mitad en BASIC, con 42 espectadores que siguen la pelota. <b>Dentro se qued&oacute; un trozo de Marine Battle</b>, y ad&oacute;nde va tu golpe lo decide el azar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(2689, i)} of code and {cif(13695, i)} of data "
+                          f"&middot; {cif(140, i)} routines &middot; commented "
+                          f"to <b>58.4%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(2689, i)} de c&oacute;digo y {cif(13695, i)} de datos "
+                          f"&middot; {cif(140, i)} rutinas &middot; comentado "
+                          f"al <b>58,4 %</b>"),
+        ),
+        nota=dict(
+            en="The author's own comments are still in the program.",
+            es="El programa conserva los comentarios de su autor.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15426,6 +15458,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tennis3d-publicado", clave="tennis3d",
+         clase="nuevo", fecha="2026-12-31T10:18:10+01:00",
+         enlace="https://antxiko.github.io/3DTennis-disassembly/",
+         titulo=dict(en="3D Tennis, by ASCII (1983), taken apart: there is a piece of another cartridge inside",
+                     es="3D Tennis, de ASCII (1983), por dentro: lleva un trozo de otro cartucho"),
+         resumen=dict(
+             en="A 16 KB cartridge, half BASIC and half machine code, rebuilt byte for byte and commented to 58.4%, with all 428 lines of BASIC explained. 1,885 bytes of Marine Battle were left inside, and so were the author's variables. The crowd follows the ball, the MSX is always in place, and where your shot goes is down to chance.",
+             es="Un cartucho de 16 KB, mitad BASIC y mitad código máquina, rehecho byte a byte y comentado al 58,4 %, con las 428 líneas de BASIC explicadas. Dentro se quedaron 1.885 bytes de Marine Battle y las variables del autor. El público sigue la pelota, el MSX siempre está en su sitio y adónde va tu golpe lo decide el azar.")),
     dict(id="quiz-respuestas", clase="actualiza", clave="quiz",
          fecha="2026-12-31T09:33:03+01:00",
          enlace="https://antxiko.github.io/DragonQuiz-disassembly/THE-QUESTIONS.html",

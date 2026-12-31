@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 403 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 404 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T09:33:03+01:00</updated>
+  <updated>2026-12-31T10:18:10+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tennis3d-publicado</id>
+    <title>3D Tennis, by ASCII (1983), taken apart: there is a piece of another cartridge inside</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/3DTennis-disassembly/"/>
+    <published>2026-12-31T10:18:10+01:00</published>
+    <updated>2026-12-31T10:18:10+01:00</updated>
+    <summary type="text">A 16 KB cartridge, half BASIC and half machine code, rebuilt byte for byte and commented to 58.4%, with all 428 lines of BASIC explained. 1,885 bytes of Marine Battle were left inside, and so were the author's variables. The crowd follows the ball, the MSX is always in place, and where your shot goes is down to chance.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/quiz-respuestas</id>
     <title>Dragon Quiz: the wrong answers, translated too</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T20:18:16+01:00</published>
     <updated>2026-12-30T20:18:16+01:00</updated>
     <summary type="text">The third Randar, on five disks: the maps, the monsters, the shops, the walkthrough, every text translated and all the music. Plus the companions who were cut, a hidden photo of the team and Soldier of Fisla, the other game on the fifth disk. 50.3% of the instructions commented; it rebuilds byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/madou-publicado</id>
-    <title>Madou Monogatari 1-2-3, by Compile (1990), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadouMonogatari-disassembly/"/>
-    <published>2026-12-30T20:02:32+01:00</published>
-    <updated>2026-12-30T20:02:32+01:00</updated>
-    <summary type="text">The three dungeons where the Puyo Puyo first appeared: 23 maps with everything on them, the enemies and their voices, over a thousand lines translated, the keys that jump to the endings and the program of Randar II left behind on the disks. 49.8% of the instructions commented; the five disks rebuild byte for byte.</summary>
   </entry>
 </feed>
