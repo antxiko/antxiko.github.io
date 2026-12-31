@@ -12466,6 +12466,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="paipanic",
+        grupo="ascii",
+        titulo="Pai Panic",
+        anio=1983,
+        repo="https://github.com/antxiko/PaiPanic-disassembly",
+        web="https://antxiko.github.io/PaiPanic-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Y. Komatsuda &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Y. Komatsuda &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Mahjong with a hammer: knock tiles off the belt into your hand and dodge the dice. The web draws all twenty-six hands with an example of each, says what they are worth and shows <b>two that the game miscounts</b>.",
+            es="Mahjong a martillazos: tira fichas de la cinta a tu mano y esquiva los dados. La web dibuja las veintis&eacute;is jugadas con un ejemplo de cada una, dice lo que valen y ense&ntilde;a <b>dos que el juego cuenta mal</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8615, i)} of code and {cif(7769, i)} of data "
+                          f"&middot; {cif(408, i)} routines &middot; commented "
+                          f"to <b>40.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8615, i)} de c&oacute;digo y {cif(7769, i)} de datos "
+                          f"&middot; {cif(408, i)} rutinas &middot; comentado "
+                          f"al <b>40,9 %</b>"),
+        ),
+        nota=dict(
+            en="No need to know mahjong.",
+            es="No hace falta saber mahjong.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15886,6 +15918,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="paipanic-publicado", clave="paipanic",
+         clase="nuevo", fecha="2026-12-31T15:37:54+01:00",
+         enlace="https://antxiko.github.io/PaiPanic-disassembly/",
+         titulo=dict(en="Pai Panic, by ASCII (1983), taken apart: mahjong with a hammer, and two hands counted wrong",
+                     es="Pai Panic, de ASCII (1983), por dentro: mahjong a martillazos, y dos jugadas mal contadas"),
+         resumen=dict(
+             en="We asked the cartridge what 20,000 hands were worth and compared the answers with the rules: it is right in almost all of them, but misses one hand whenever the pair is the highest. The web has the twenty-six hands drawn, how the dice bounce, and the names of the musicians, hidden in the ROM. Commented to 40.9%.",
+             es="Le hemos preguntado al cartucho cuánto valían 20.000 manos y lo hemos comparado con las reglas: acierta en casi todas, pero se deja una jugada cuando la pareja es la más alta. La web lleva las veintiséis jugadas dibujadas, cómo botan los dados y los nombres de los músicos, escondidos en la ROM. Comentado al 40,9 %.")),
     dict(id="moonlanding-publicado", clave="moonlanding",
          clase="nuevo", fecha="2026-12-31T15:00:39+01:00",
          enlace="https://antxiko.github.io/MoonLanding-disassembly/",
