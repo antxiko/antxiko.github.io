@@ -12910,6 +12910,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dangerx4",
+        grupo="ascii",
+        titulo="Danger X4",
+        anio=1984,
+        repo="https://github.com/antxiko/DangerX4-disassembly",
+        web="https://antxiko.github.io/DangerX4-disassembly/",
+        meta=dict(
+            en="A. Nagai &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="A. Nagai &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A Harrier defends a city from enemies with propellers on their heads. The web explains what they do step by step, and why <b>the clouds are made of BIOS</b> and most balls cannot be shot down.",
+            es="Un Harrier defiende una ciudad de unos enemigos con h&eacute;lice en la cabeza. La web cuenta qu&eacute; hacen paso a paso, y por qu&eacute; <b>las nubes est&aacute;n hechas de BIOS</b> y casi ninguna bola se puede derribar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6514, i)} of code and {cif(9870, i)} of data "
+                          f"&middot; {cif(317, i)} routines &middot; commented "
+                          f"to <b>43.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6514, i)} de c&oacute;digo y {cif(9870, i)} de datos "
+                          f"&middot; {cif(317, i)} rutinas &middot; comentado "
+                          f"al <b>43,9 %</b>"),
+        ),
+        nota=dict(
+            en="Watch the shore.",
+            es="Vigila la orilla.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16330,6 +16362,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dangerx4-publicado", clave="dangerx4",
+         clase="nuevo", fecha="2026-12-31T23:47:49+01:00",
+         enlace="https://antxiko.github.io/DangerX4-disassembly/",
+         titulo=dict(en="Danger X4, by ASCII (1984), taken apart: clouds made of BIOS",
+                     es="Danger X4, de ASCII (1984), por dentro: nubes hechas de BIOS"),
+         resumen=dict(
+             en="A Harrier against thirty enemies who come walking on the sea. The web has the whole map, the seven things each enemy can be doing, seven noises, a sky drawn by reading the computer's own BIOS, balls that cannot be shot down because of a bug, and a scene that runs out of number. Commented to 43.9%.",
+             es="Un Harrier contra treinta enemigos que vienen andando por el mar. La web lleva el mapa entero, las siete cosas que puede estar haciendo cada enemigo, siete ruidos, un cielo que se dibuja leyendo la propia BIOS del ordenador, bolas que no se pueden derribar por un fallo y una escena que se queda sin número. Comentado al 43,9 %.")),
     dict(id="captaincosmo-publicado", clave="captaincosmo",
          clase="nuevo", fecha="2026-12-31T23:21:00+01:00",
          enlace="https://antxiko.github.io/CaptainCosmo-disassembly/",
