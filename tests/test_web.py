@@ -260,7 +260,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(telenet, {"columns"})
         self.assertEqual(por_grupo["telenet"], telenet)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
-        self.assertEqual(ascii_, {"paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
+        self.assertEqual(ascii_, {"pairs", "paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
         osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
         self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz", "usajong"})

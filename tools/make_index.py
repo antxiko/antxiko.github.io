@@ -12498,6 +12498,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="pairs",
+        grupo="ascii",
+        titulo="Pairs",
+        anio=1983,
+        repo="https://github.com/antxiko/Pairs-disassembly",
+        web="https://antxiko.github.io/Pairs-disassembly/",
+        meta=dict(
+            en="ASCII &middot; H. Godai &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; H. Godai &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The memory card game, with chasers. The web has all thirty cards, shows which one lies on every board, explains how the chasers find you, and plays it with <b>a program that only remembers what it has turned over</b>.",
+            es="El juego de memoria de las parejas, con perseguidores. La web lleva las treinta cartas, ense&ntilde;a cu&aacute;l miente en cada tablero, cuenta c&oacute;mo te encuentran y lo juega con <b>un programa que solo recuerda lo que ha levantado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(2856, i)} of code and {cif(13528, i)} of data "
+                          f"&middot; {cif(152, i)} routines &middot; commented "
+                          f"to <b>41.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(2856, i)} de c&oacute;digo y {cif(13528, i)} de datos "
+                          f"&middot; {cif(152, i)} rutinas &middot; comentado "
+                          f"al <b>41,3 %</b>"),
+        ),
+        nota=dict(
+            en="One card lies.",
+            es="Una carta miente.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15918,6 +15950,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="pairs-publicado", clave="pairs",
+         clase="nuevo", fecha="2026-12-31T16:10:03+01:00",
+         enlace="https://antxiko.github.io/Pairs-disassembly/",
+         titulo=dict(en="Pairs, by ASCII (1983), taken apart: a memory game with a card that lies",
+                     es="Pairs, de ASCII (1983), por dentro: un juego de memoria con una carta que miente"),
+         resumen=dict(
+             en="Twenty cards, ten pairs and up to two chasers. One card on each board shows a character that isn't its picture, and the game never says so. The web also has the third set of keys for two players on one keyboard, and the names the author gave the variables, left in the cartridge by accident. Commented to 41.3%.",
+             es="Veinte cartas, diez parejas y hasta dos perseguidores. Una carta de cada tablero enseña un personaje que no es su dibujo, y el juego no lo dice. La web lleva también las teclas escondidas para jugar dos en un teclado, y los nombres que el autor puso a las variables, que se quedaron en el cartucho sin querer. Comentado al 41,3 %.")),
     dict(id="paipanic-publicado", clave="paipanic",
          clase="nuevo", fecha="2026-12-31T15:37:54+01:00",
          enlace="https://antxiko.github.io/PaiPanic-disassembly/",
