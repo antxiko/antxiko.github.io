@@ -11974,6 +11974,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="greencrystal",
+        grupo="compile",
+        titulo="Green Crystal",
+        anio=1991,
+        repo="https://github.com/antxiko/GreenCrystal-disassembly",
+        web="https://antxiko.github.io/GreenCrystal-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; disk &middot; PSG and FM",
+            es="Compile &middot; MSX2 &middot; disquete &middot; PSG y FM",
+        ),
+        claim=dict(
+            en="A first-person role-playing game about a boy, a dream and four goddesses. <b>All 22 maps square by square</b>, the whole story step by step, every one of the 413 texts translated, and <b>a hidden way to see the ending</b> without playing.",
+            es="Un juego de rol en primera persona con un muchacho, un sue&ntilde;o y cuatro diosas. <b>Los 22 mapas casilla a casilla</b>, la historia entera paso a paso, los 413 textos traducidos y <b>una manera escondida de ver el final</b> sin jugar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(84910, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(33857, i)} of code and {cif(51053, i)} of data "
+                          f"&middot; {cif(1958, i)} routines &middot; commented "
+                          f"to <b>50.9%</b>"),
+            es=lambda i: (f"{cif(84910, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(33857, i)} de c&oacute;digo y {cif(51053, i)} de datos "
+                          f"&middot; {cif(1958, i)} rutinas &middot; comentado "
+                          f"al <b>50,9 %</b>"),
+        ),
+        nota=dict(
+            en="Being agile makes you miss more: the sum is the wrong way round.",
+            es="Ser m&aacute;s &aacute;gil hace fallar m&aacute;s: la cuenta est&aacute; al rev&eacute;s.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15394,6 +15426,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="greencrystal-publicado", clave="greencrystal",
+         clase="nuevo", fecha="2026-12-31T04:10:25+01:00",
+         enlace="https://antxiko.github.io/GreenCrystal-disassembly/",
+         titulo=dict(en="Green Crystal, by Compile (1991), taken apart",
+                     es="Green Crystal, de Compile (1991), por dentro"),
+         resumen=dict(
+             en="A first-person role-playing game for the MSX2, played from the king to the ending on our emulator. The web has the 22 maps, the enemies with their numbers, the 413 texts translated and what never shows up: a whole castle ready to congratulate the hero on his engagement. 50.9% of the instructions commented; it rebuilds byte for byte.",
+             es="Un juego de rol en primera persona para MSX2, jugado del rey al final en nuestro emulador. La web lleva los 22 mapas, los enemigos con sus números, los 413 textos traducidos y lo que no llega a salir: un castillo entero preparado para felicitar al protagonista por su compromiso. El 50,9 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="usajong-publicado", clave="usajong",
          clase="nuevo", fecha="2026-12-31T03:47:51+01:00",
          enlace="https://antxiko.github.io/UsaJong-disassembly/",
