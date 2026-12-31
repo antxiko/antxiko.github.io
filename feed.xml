@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 396 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 397 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T00:33:08+01:00</updated>
+  <updated>2026-12-31T01:41:26+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/lulbadx-publicado</id>
+    <title>Madoushi Lulba from Disc Station Deluxe 2 (1990), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulbaDX-disassembly/"/>
+    <published>2026-12-31T01:41:26+01:00</published>
+    <updated>2026-12-31T01:41:26+01:00</updated>
+    <summary type="text">The three Lulba adventures, drawn and programmed again for the MSX2, plus an episode that was in none of them. Everything is explained: the machine that reads the scripts, the four episodes solved, what changes from the earlier games, 43 tunes on the PSG and MSX-MUSIC, and 674 texts translated.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/lulba3-publicado</id>
     <title>Madoushi Lulba 3 (1989), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T13:42:55+01:00</published>
     <updated>2026-12-30T13:42:55+01:00</updated>
     <summary type="text">The MSX2 role-playing game starring a blue ball: its five maps whole, the forty monsters with their numbers, all 292 texts translated, a walkthrough and its music on the PSG and MSX-MUSIC. Its 3,820 lines of BASIC are explained and the disk is rebuilt byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/girlyblock-publicado</id>
-    <title>Girly Block, by The Links (1988), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GirlyBlock-disassembly/"/>
-    <published>2026-12-30T12:38:53+01:00</published>
-    <updated>2026-12-30T12:38:53+01:00</updated>
-    <summary type="text">The MSX2 robot fighting game with its whole map, its 140 opponents, the real worth of each part and passwords to start at the top. It saves the game, without saying so, inside the Dires cartridge, and one menu option plays by modem. 40.4% of the instructions commented; it reassembles byte for byte.</summary>
   </entry>
 </feed>

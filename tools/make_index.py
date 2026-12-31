@@ -11782,6 +11782,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lulbadx",
+        grupo="osaru",
+        titulo="Madoushi Lulba (Disc Station Deluxe 2)",
+        anio=1990,
+        repo="https://github.com/antxiko/MadoushiLulbaDX-disassembly",
+        web="https://antxiko.github.io/MadoushiLulbaDX-disassembly/",
+        meta=dict(
+            en="Monkeydo / Compile &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Monkeydo / Compile &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="The three Lulba adventures redone on one disk, with a fourth episode that was in none of them: twin kangaroos, a dog who gives massages and a cyclops. The four solved, what changes in each, 43 tunes and 674 texts translated. Plus <b>the code that shows the six pictures at the end</b>.",
+            es="Las tres aventuras de Lulba rehechas en un disquete, con un cuarto episodio que no estaba en ninguna: canguros gemelos, un perro masajista y un c&iacute;clope. Los cuatro resueltos, qu&eacute; cambia en cada uno, 43 m&uacute;sicas y 674 textos traducidos. Y <b>la clave que ense&ntilde;a las seis estampas del final</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11661, i)} of code and {cif(21107, i)} of data "
+                          f"&middot; {cif(747, i)} routines &middot; commented "
+                          f"to <b>51.2%</b> &middot; plus eleven scripts with 9,823 commands"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11661, i)} de c&oacute;digo y {cif(21107, i)} de datos "
+                          f"&middot; {cif(747, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b> &middot; y once guiones con 9.823 &oacute;rdenes"),
+        ),
+        nota=dict(
+            en="On its title screen it is just &laquo;Madoushi Lulba&raquo;, like the first one. Three copies go round: they are the same disk.",
+            es="En la pantalla del t&iacute;tulo es solo &laquo;Madoushi Lulba&raquo;, como la primera. Circulan tres copias: son el mismo disquete.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15202,6 +15234,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lulbadx-publicado", clave="lulbadx",
+         clase="nuevo", fecha="2026-12-31T01:41:26+01:00",
+         enlace="https://antxiko.github.io/MadoushiLulbaDX-disassembly/",
+         titulo=dict(en="Madoushi Lulba from Disc Station Deluxe 2 (1990), taken apart",
+                     es="Madoushi Lulba de Disc Station Deluxe 2 (1990), por dentro"),
+         resumen=dict(
+             en="The three Lulba adventures, drawn and programmed again for the MSX2, plus an episode that was in none of them. Everything is explained: the machine that reads the scripts, the four episodes solved, what changes from the earlier games, 43 tunes on the PSG and MSX-MUSIC, and 674 texts translated.",
+             es="Las tres aventuras de Lulba, dibujadas y programadas de nuevo para MSX2, y un episodio que no estaba en ninguna. Está todo explicado: la máquina que lee los guiones, los cuatro episodios resueltos, qué cambia respecto a los juegos de antes, 43 músicas por el PSG y por el MSX-MUSIC, y 674 textos traducidos.")),
     dict(id="lulba3-publicado", clave="lulba3",
          clase="nuevo", fecha="2026-12-31T00:33:08+01:00",
          enlace="https://antxiko.github.io/MadoushiLulba3-disassembly/",
