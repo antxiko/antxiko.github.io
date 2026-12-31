@@ -12626,6 +12626,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="starcommand",
+        grupo="ascii",
+        titulo="Star Command",
+        anio=1983,
+        repo="https://github.com/antxiko/StarCommand-disassembly",
+        web="https://antxiko.github.io/StarCommand-disassembly/",
+        meta=dict(
+            en="ASCII &middot; H. Godai &middot; MSX &middot; 16 KB cartridge, all BASIC",
+            es="ASCII &middot; H. Godai &middot; MSX &middot; cartucho de 16 KB, todo BASIC",
+        ),
+        claim=dict(
+            en="The space strategy game of the big computers, on an MSX and with a fight mode in pictures. The web gives <b>every sum</b>: what each jump costs, why the engines overheat, how the phaser is shared out, and how to win.",
+            es="El juego de estrategia espacial de los ordenadores grandes, en un MSX y con un combate dibujado. La web da <b>todas las cuentas</b>: lo que cuesta cada salto, por qu&eacute; se recalientan los motores, c&oacute;mo se reparte el f&aacute;ser y c&oacute;mo se gana.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(360, i)}</b> lines of BASIC, all explained &middot; {cif(77, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(360, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(77, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Speed 1 is enough.",
+            es="Con velocidad 1 basta.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16046,6 +16074,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="starcommand-publicado", clave="starcommand",
+         clase="nuevo", fecha="2026-12-31T17:11:42+01:00",
+         enlace="https://antxiko.github.io/StarCommand-disassembly/",
+         titulo=dict(en="Star Command, by ASCII (1983), taken apart: the Enterprise in 360 lines of BASIC",
+                     es="Star Command, de ASCII (1983), por dentro: la Enterprise en 360 líneas de BASIC"),
+         resumen=dict(
+             en="A Star Trek in the style of the 1970s mainframes, with a fight mode added. We taught a program to give the orders on the keyboard and it won a game with no casualties, using the sums the web explains. Also a mistyped variable that decides where the reinforcements come from. All 360 lines explained.",
+             es="Un Star Trek como los de los ordenadores grandes de los setenta, con un combate añadido. Hemos enseñado a un programa a dar las órdenes con el teclado y ha ganado una partida sin una sola baja, con las cuentas que explica la web. Además, una variable mal tecleada que decide de dónde vienen los refuerzos. Las 360 líneas, explicadas.")),
     dict(id="scopeon-publicado", clave="scopeon",
          clase="nuevo", fecha="2026-12-31T17:00:50+01:00",
          enlace="https://antxiko.github.io/ScopeOn-disassembly/",

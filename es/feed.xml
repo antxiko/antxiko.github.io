@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 423 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 424 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T17:00:50+01:00</updated>
+  <updated>2026-12-31T17:11:42+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/starcommand-publicado</id>
+    <title>Star Command, de ASCII (1983), por dentro: la Enterprise en 360 líneas de BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarCommand-disassembly/"/>
+    <published>2026-12-31T17:11:42+01:00</published>
+    <updated>2026-12-31T17:11:42+01:00</updated>
+    <summary type="text">Un Star Trek como los de los ordenadores grandes de los setenta, con un combate añadido. Hemos enseñado a un programa a dar las órdenes con el teclado y ha ganado una partida sin una sola baja, con las cuentas que explica la web. Además, una variable mal tecleada que decide de dónde vienen los refuerzos. Las 360 líneas, explicadas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/scopeon-publicado</id>
     <title>Scope On, de ASCII (1983), por dentro: 49 oleadas y una página del código fuente del autor</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T10:28:24+01:00</published>
     <updated>2026-12-31T10:28:24+01:00</updated>
     <summary type="text">Un cartucho de 16 KB sin una sola instrucción en código máquina: 495 líneas de BASIC, todas explicadas, y rehecho byte a byte. La web lleva los seis tableros, las ocho notas, las instrucciones traducidas y lo que hace falta para ganar: una lista de al menos 50 pasos. Al final del cartucho hay restos que también están en Mole.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/tennis3d-publicado</id>
-    <title>3D Tennis, de ASCII (1983), por dentro: lleva un trozo de otro cartucho</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/3DTennis-disassembly/"/>
-    <published>2026-12-31T10:18:10+01:00</published>
-    <updated>2026-12-31T10:18:10+01:00</updated>
-    <summary type="text">Un cartucho de 16 KB, mitad BASIC y mitad código máquina, rehecho byte a byte y comentado al 58,4 %, con las 428 líneas de BASIC explicadas. Dentro se quedaron 1.885 bytes de Marine Battle y las variables del autor. El público sigue la pelota, el MSX siempre está en su sitio y adónde va tu golpe lo decide el azar.</summary>
   </entry>
 </feed>
