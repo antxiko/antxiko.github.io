@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 424 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 425 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T17:11:42+01:00</updated>
+  <updated>2026-12-31T17:35:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/telebunnie-publicado</id>
+    <title>Telebunnie, by Mass Tael and ASCII (1983), taken apart: telepathy with a turtle</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Telebunnie-disassembly/"/>
+    <published>2026-12-31T17:35:56+01:00</published>
+    <updated>2026-12-31T17:35:56+01:00</updated>
+    <summary type="text">You move a rabbit, and a turtle obeys it from afar. The web has all the rules, the twelve screens, the teleport, the bonus, twenty-two sounds and a bug: the walls of the last screen should light up while the insect flies, but the order goes to the wrong port. Commented to 46.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/starcommand-publicado</id>
     <title>Star Command, by ASCII (1983), taken apart: the Enterprise in 360 lines of BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T10:56:34+01:00</published>
     <updated>2026-12-31T10:56:34+01:00</updated>
     <summary type="text">Pressing CTRL+E at PLAY AGAIN? opens a scene editor no screen mentions, and the password MSX.PASS lets you go to any of the 120 scenes. Eight of them spell out, in Japanese, "press CONTROL E". The web has all 120 drawn from the ROM, and what the author did in the session before saving the cartridge. Rebuilt byte for byte and commented to 49.4%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/brain-publicado</id>
-    <title>The Brain, by ASCII (1983), taken apart: a memory game written entirely in BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheBrain-disassembly/"/>
-    <published>2026-12-31T10:28:24+01:00</published>
-    <updated>2026-12-31T10:28:24+01:00</updated>
-    <summary type="text">A 16 KB cartridge without a single machine code instruction: 495 lines of BASIC, all explained, and rebuilt byte for byte. The web has the six boards, the eight notes, the instructions translated and what it takes to win: a list of at least 50 steps. At the end of the cartridge there are leftovers that also appear in Mole.</summary>
   </entry>
 </feed>

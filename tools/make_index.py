@@ -12654,6 +12654,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="telebunnie",
+        grupo="ascii",
+        titulo="Telebunnie",
+        anio=1983,
+        repo="https://github.com/antxiko/Telebunnie-disassembly",
+        web="https://antxiko.github.io/Telebunnie-disassembly/",
+        meta=dict(
+            en="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A rabbit guides a turtle by telepathy. The web explains the rules read from the code, shows the teleport between doors and finds that <b>a wrong port number left the last maze invisible</b>.",
+            es="Un conejo gu&iacute;a a una tortuga por telepat&iacute;a. La web cuenta las reglas le&iacute;das en el c&oacute;digo, ense&ntilde;a el teletransporte entre puertas y descubre que <b>un n&uacute;mero de puerto equivocado dej&oacute; invisible el &uacute;ltimo laberinto</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12034, i)} of code and {cif(4350, i)} of data "
+                          f"&middot; {cif(876, i)} routines &middot; commented "
+                          f"to <b>46.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12034, i)} de c&oacute;digo y {cif(4350, i)} de datos "
+                          f"&middot; {cif(876, i)} rutinas &middot; comentado "
+                          f"al <b>46,6 %</b>"),
+        ),
+        nota=dict(
+            en="Hold the button and think hard.",
+            es="Aprieta el bot&oacute;n y piensa fuerte.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16074,6 +16106,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="telebunnie-publicado", clave="telebunnie",
+         clase="nuevo", fecha="2026-12-31T17:35:56+01:00",
+         enlace="https://antxiko.github.io/Telebunnie-disassembly/",
+         titulo=dict(en="Telebunnie, by Mass Tael and ASCII (1983), taken apart: telepathy with a turtle",
+                     es="Telebunnie, de Mass Tael y ASCII (1983), por dentro: telepatía con una tortuga"),
+         resumen=dict(
+             en="You move a rabbit, and a turtle obeys it from afar. The web has all the rules, the twelve screens, the teleport, the bonus, twenty-two sounds and a bug: the walls of the last screen should light up while the insect flies, but the order goes to the wrong port. Commented to 46.6%.",
+             es="Mueves un conejo, y una tortuga le obedece de lejos. La web lleva todas las reglas, las doce pantallas, el teletransporte, el premio, veintidós sonidos y un fallo: los muros de la última pantalla debían encenderse mientras vuela el insecto, pero la orden va al puerto equivocado. Comentado al 46,6 %.")),
     dict(id="starcommand-publicado", clave="starcommand",
          clase="nuevo", fecha="2026-12-31T17:11:42+01:00",
          enlace="https://antxiko.github.io/StarCommand-disassembly/",
