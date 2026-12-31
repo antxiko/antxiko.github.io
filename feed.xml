@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 421 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 422 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T16:34:07+01:00</updated>
+  <updated>2026-12-31T16:47:49+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/sasa-publicado</id>
+    <title>Sasa, by Mass Tael and ASCII (1983), taken apart: flying by recoil</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Sasa-disassembly/"/>
+    <published>2026-12-31T16:47:49+01:00</published>
+    <updated>2026-12-31T16:47:49+01:00</updated>
+    <summary type="text">From the makers of Candoo Ninja. Each shot pushes you 19 dots the other way and there is no other way to fly. The web has the four scenes played with the keys, the scores, sixteen sounds, and a curiosity: our program died four times in a row at exactly the same instant, because the game has no real chance. Commented to 45.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/passball-publicado</id>
     <title>Pass Ball, by ASCII (1983), taken apart: volleyball with a net that isn't there</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T09:33:03+01:00</published>
     <updated>2026-12-31T09:33:03+01:00</updated>
     <summary type="text">The 2,048 questions now have all four answers in English and Spanish, jokes included.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/runemaster3-nombres</id>
-    <title>Rune Master III: the warlords by their Chinese names</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RuneMaster3-disassembly/THE-WARLORDS.html"/>
-    <published>2026-12-31T09:33:03+01:00</published>
-    <updated>2026-12-31T09:33:03+01:00</updated>
-    <summary type="text">The game writes them in kana. 89 of the 94 now carry their name from the Three Kingdoms; the other five could be more than one person.</summary>
   </entry>
 </feed>

@@ -12562,6 +12562,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="sasa",
+        grupo="ascii",
+        titulo="Sasa",
+        anio=1983,
+        repo="https://github.com/antxiko/Sasa-disassembly",
+        web="https://antxiko.github.io/Sasa-disassembly/",
+        meta=dict(
+            en="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The only engine is the kick of the gun. The web plays all four scenes with the keys, says how to get past each one and shows that <b>chance is a list of 65 numbers</b>, always read in the same order.",
+            es="El &uacute;nico motor es el culatazo del arma. La web juega las cuatro escenas con las teclas, cuenta c&oacute;mo se pasa cada una y ense&ntilde;a que <b>el azar es una lista de 65 n&uacute;meros</b> que se lee siempre en el mismo orden.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9741, i)} of code and {cif(6643, i)} of data "
+                          f"&middot; {cif(512, i)} routines &middot; commented "
+                          f"to <b>45.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9741, i)} de c&oacute;digo y {cif(6643, i)} de datos "
+                          f"&middot; {cif(512, i)} rutinas &middot; comentado "
+                          f"al <b>45,1 %</b>"),
+        ),
+        nota=dict(
+            en="Shoot the other way.",
+            es="Dispara al rev&eacute;s.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15982,6 +16014,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sasa-publicado", clave="sasa",
+         clase="nuevo", fecha="2026-12-31T16:47:49+01:00",
+         enlace="https://antxiko.github.io/Sasa-disassembly/",
+         titulo=dict(en="Sasa, by Mass Tael and ASCII (1983), taken apart: flying by recoil",
+                     es="Sasa, de Mass Tael y ASCII (1983), por dentro: volar a culatazos"),
+         resumen=dict(
+             en="From the makers of Candoo Ninja. Each shot pushes you 19 dots the other way and there is no other way to fly. The web has the four scenes played with the keys, the scores, sixteen sounds, and a curiosity: our program died four times in a row at exactly the same instant, because the game has no real chance. Commented to 45.1%.",
+             es="De los autores de Candoo Ninja. Cada disparo te empuja 19 puntos hacia el otro lado y no hay otra manera de volar. La web lleva las cuatro escenas jugadas con las teclas, los puntos, dieciséis sonidos y una curiosidad: nuestro programa murió cuatro veces seguidas en el mismo instante exacto, porque el juego no tiene azar de verdad. Comentado al 45,1 %.")),
     dict(id="passball-publicado", clave="passball",
          clase="nuevo", fecha="2026-12-31T16:34:07+01:00",
          enlace="https://antxiko.github.io/PassBall-disassembly/",
