@@ -12594,6 +12594,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="scopeon",
+        grupo="ascii",
+        titulo="Scope On",
+        anio=1983,
+        repo="https://github.com/antxiko/ScopeOn-disassembly",
+        web="https://antxiko.github.io/ScopeOn-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Takeshi Miyaji &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Takeshi Miyaji &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A space shooter by Takeshi Miyaji. The web lists all 49 waves, explains how each of the seven enemies flies, shows the piece of <b>source code left in the ROM</b> and plays up to wave 29 with the keys.",
+            es="Un matamarcianos de Takeshi Miyaji. La web lleva las 49 oleadas, cuenta c&oacute;mo vuela cada uno de los siete enemigos, ense&ntilde;a el trozo de <b>c&oacute;digo fuente que se qued&oacute; en la ROM</b> y llega jugando a la oleada 29.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5932, i)} of code and {cif(10452, i)} of data "
+                          f"&middot; {cif(247, i)} routines &middot; commented "
+                          f"to <b>45.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5932, i)} de c&oacute;digo y {cif(10452, i)} de datos "
+                          f"&middot; {cif(247, i)} rutinas &middot; comentado "
+                          f"al <b>45,5 %</b>"),
+        ),
+        nota=dict(
+            en="Wonzak turns invisible.",
+            es="Wonzak se hace invisible.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16014,6 +16046,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="scopeon-publicado", clave="scopeon",
+         clase="nuevo", fecha="2026-12-31T17:00:50+01:00",
+         enlace="https://antxiko.github.io/ScopeOn-disassembly/",
+         titulo=dict(en="Scope On, by ASCII (1983), taken apart: 49 waves and a page of the author's source code",
+                     es="Scope On, de ASCII (1983), por dentro: 49 oleadas y una página del código fuente del autor"),
+         resumen=dict(
+             en="Takeshi Miyaji left some lines of his own assembly program inside the cartridge, tabs and all, and the names of the tools he was using. The web shows them, with every wave, how the seven enemies fly, a tune nobody has heard in the game, and a program of ours that gets to wave 29 with 201,700 points. Commented to 45.5%.",
+             es="Takeshi Miyaji se dejó en el cartucho unas líneas de su propio programa en ensamblador, con tabuladores y todo, y los nombres de las herramientas que usaba. La web las enseña, con todas las oleadas, cómo vuelan los siete enemigos, una música que nadie ha oído jugando y un programa nuestro que llega a la oleada 29 con 201.700 puntos. Comentado al 45,5 %.")),
     dict(id="sasa-publicado", clave="sasa",
          clase="nuevo", fecha="2026-12-31T16:47:49+01:00",
          enlace="https://antxiko.github.io/Sasa-disassembly/",
