@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 410 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 411 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T12:47:05+01:00</updated>
+  <updated>2026-12-31T13:07:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/gangmaster-publicado</id>
+    <title>Gang Master, de ASCII (1983), por dentro: el robo entero, traducido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Gang Master-disassembly/"/>
+    <published>2026-12-31T13:07:43+01:00</published>
+    <updated>2026-12-31T13:07:43+01:00</updated>
+    <summary type="text">Una aventura en japonés donde al guarda, a la alarma y a la caja fuerte se les gana al mismo juego de adivinar. La web la cuenta entera, escena a escena, y calcula cuántas veces se puede sacar cada prueba. Dentro quedan la fecha y la hora en que se guardó, y un trozo de otro juego de ASCII. Todo BASIC y todo explicado.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/exchanger-publicado</id>
     <title>Exchanger, de ASCII (1983), por dentro: dos naves con una sola palanca</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T00:24:13+01:00</published>
     <updated>2026-12-31T00:24:13+01:00</updated>
     <summary type="text">Kelesis, el héroe de Golvellius, se entrena como cocinero en Kitchen Land. La web lleva los cinco mapas con todas sus casas, los jefes, las tres bodas del final y todos los diálogos traducidos. Y dos hallazgos, comprobados jugando: la pista de la tarta gigante está mal, y la lata de espinacas y la bata no hacen nada. El 44,0 % de las instrucciones, comentado; se rehace byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/lulba2-publicado</id>
-    <title>Madoushi Lulba 2 (1988), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulba2-disassembly/"/>
-    <published>2026-12-30T23:58:27+01:00</published>
-    <updated>2026-12-30T23:58:27+01:00</updated>
-    <summary type="text">La continuación de la aventura de humor de MSX2, de la segunda Disc Station de Compile. Están explicadas sus 795 líneas de BASIC, los textos traducidos, un mapa con la solución en veinte teclas y las diez músicas por el PSG y por el MSX-MUSIC. Con la T al arrancar sale una prueba de sonido, y si te entretienes el juego se queda sin memoria.</summary>
   </entry>
 </feed>

@@ -12226,6 +12226,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="gangmaster",
+        grupo="ascii",
+        titulo="Gang Master",
+        anio=1983,
+        repo="https://github.com/antxiko/Gang Master-disassembly",
+        web="https://antxiko.github.io/Gang Master-disassembly/",
+        meta=dict(
+            en="ASCII &middot; S. Shigematsu &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; S. Shigematsu &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Robbing a bank by <b>guessing combinations</b>, from the guard at the door to the plane ticket. The whole adventure is told here, scene by scene and translated, and how often each test can be solved.",
+            es="Robar un banco <b>adivinando combinaciones</b>, desde el guarda de la puerta hasta el billete de avi&oacute;n. Aqu&iacute; se cuenta la aventura entera, escena a escena y traducida, y cu&aacute;ntas veces se puede sacar cada prueba.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(294, i)}</b> lines of BASIC, all explained &middot; {cif(30, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(294, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(30, i)} rutinas"),
+        ),
+        nota=dict(
+            en="The alarm is lost two times out of three.",
+            es="En la alarma se pierde dos de cada tres veces.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15646,6 +15674,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="gangmaster-publicado", clave="gangmaster",
+         clase="nuevo", fecha="2026-12-31T13:07:43+01:00",
+         enlace="https://antxiko.github.io/Gang Master-disassembly/",
+         titulo=dict(en="Gang Master, by ASCII (1983), taken apart: the whole bank robbery, translated",
+                     es="Gang Master, de ASCII (1983), por dentro: el robo entero, traducido"),
+         resumen=dict(
+             en="An adventure in Japanese where the guard, the alarm and the safe are all beaten at the same guessing game. The web tells it whole, scene by scene, and works out how often each test can be solved. Inside are the date and time it was saved, and a piece of another ASCII game. All BASIC, all explained.",
+             es="Una aventura en japonés donde al guarda, a la alarma y a la caja fuerte se les gana al mismo juego de adivinar. La web la cuenta entera, escena a escena, y calcula cuántas veces se puede sacar cada prueba. Dentro quedan la fecha y la hora en que se guardó, y un trozo de otro juego de ASCII. Todo BASIC y todo explicado.")),
     dict(id="exchanger-publicado", clave="exchanger",
          clase="nuevo", fecha="2026-12-31T12:47:05+01:00",
          enlace="https://antxiko.github.io/Exchanger-disassembly/",
