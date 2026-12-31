@@ -12130,6 +12130,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="comettail",
+        grupo="ascii",
+        titulo="Comet Tail",
+        anio=1983,
+        repo="https://github.com/antxiko/CometTail-disassembly",
+        web="https://antxiko.github.io/CometTail-disassembly/",
+        meta=dict(
+            en="ASCII &middot; H. Nagahara, M. Okuma, Y. Takano &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; H. Nagahara, M. Okuma, Y. Takano &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Two comets that mustn't touch a tail, 50 scenes, all of them drawn here, and <b>a password written in the walls</b> of one of them. It also carries credits that never appear.",
+            es="Dos cometas que no pueden tocarse la cola, 50 escenas, todas dibujadas aqu&iacute;, y <b>una contrase&ntilde;a escrita en las paredes</b> de una de ellas. Tambi&eacute;n lleva unos cr&eacute;ditos que no salen nunca.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3137, i)} of code and {cif(13247, i)} of data "
+                          f"&middot; {cif(142, i)} routines &middot; commented "
+                          f"to <b>56.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3137, i)} de c&oacute;digo y {cif(13247, i)} de datos "
+                          f"&middot; {cif(142, i)} rutinas &middot; comentado "
+                          f"al <b>56,3 %</b>"),
+        ),
+        nota=dict(
+            en="At the menu, press CTRL+P.",
+            es="En el men&uacute;, aprieta CTRL+P.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15550,6 +15582,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="comettail-publicado", clave="comettail",
+         clase="nuevo", fecha="2026-12-31T12:12:22+01:00",
+         enlace="https://antxiko.github.io/CometTail-disassembly/",
+         titulo=dict(en="Comet Tail, by ASCII (1983), taken apart: the password is written in the walls",
+                     es="Comet Tail, de ASCII (1983), por dentro: la contraseña está escrita en las paredes"),
+         resumen=dict(
+             en="Pressing CTRL+P at the menu asks for a password no screen mentions. It is ABETTER, and the walls of scene 20 spell it. The web has all 50 scenes drawn from the ROM, how the machine steers its comet, and the credits the cartridge carries but never shows. Rebuilt byte for byte and commented to 56.3%.",
+             es="Con CTRL+P en el menú, el juego pide una contraseña que no menciona ninguna pantalla. Es ABETTER, y la escriben las paredes de la escena 20. La web lleva las 50 escenas dibujadas desde la ROM, cómo lleva la máquina su cometa, y los créditos que el cartucho guarda y no enseña nunca. Rehecho byte a byte y comentado al 56,3 %.")),
     dict(id="candoo-publicado", clave="candoo",
          clase="nuevo", fecha="2026-12-31T11:33:19+01:00",
          enlace="https://antxiko.github.io/CandooNinja-disassembly/",

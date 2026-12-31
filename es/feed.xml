@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 407 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 408 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T11:33:19+01:00</updated>
+  <updated>2026-12-31T12:12:22+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/comettail-publicado</id>
+    <title>Comet Tail, de ASCII (1983), por dentro: la contraseña está escrita en las paredes</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CometTail-disassembly/"/>
+    <published>2026-12-31T12:12:22+01:00</published>
+    <updated>2026-12-31T12:12:22+01:00</updated>
+    <summary type="text">Con CTRL+P en el menú, el juego pide una contraseña que no menciona ninguna pantalla. Es ABETTER, y la escriben las paredes de la escena 20. La web lleva las 50 escenas dibujadas desde la ROM, cómo lleva la máquina su cometa, y los créditos que el cartucho guarda y no enseña nunca. Rehecho byte a byte y comentado al 56,3 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/candoo-publicado</id>
     <title>Candoo Ninja (1983), por dentro: cuatro fases con su mapa, y cada una jugada</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T22:52:56+01:00</published>
     <updated>2026-12-30T22:52:56+01:00</updated>
     <summary type="text">El rompecabezas del gato y los tornos: las 40 rondas con su solución, buscada con las reglas del programa y jugada en el emulador. Y los tres juegos de Sum del mismo disco, un truco y dos menús escondidos. El 46,3 % de las instrucciones, comentado; el disco se rehace byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/warau-publicado</id>
-    <title>Warau Salesman, de Compile (1991), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/WarauSalesman-disassembly/"/>
-    <published>2026-12-30T22:50:12+01:00</published>
-    <updated>2026-12-30T22:50:12+01:00</updated>
-    <summary type="text">El vendedor sonriente en MSX2: tres historias traducidas enteras, 22 finales con las decisiones que llevan a cada uno, y la voz de Moguro saliendo del chip de sonido del MSX. Y lo escondido: carreras amañadas, una instrucción que falta y de la que el juego se salva por suerte, y el código fuente de los autores en el disco. El 50,9 % de las instrucciones, comentado; se rehace byte a byte.</summary>
   </entry>
 </feed>
