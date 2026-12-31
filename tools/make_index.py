@@ -11942,6 +11942,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="usajong",
+        grupo="osaru",
+        titulo="USA-JONG",
+        anio=1989,
+        repo="https://github.com/antxiko/UsaJong-disassembly",
+        web="https://antxiko.github.io/UsaJong-disassembly/",
+        meta=dict(
+            en="Osaru no Gundan / Compile &middot; MSX2 &middot; disk &middot; MSX-MUSIC",
+            es="Osaru no Gundan / Compile &middot; MSX2 &middot; disquete &middot; MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A mahjong with animal tiles, magic and seven opponents, two of whom <b>look at the tiles you are about to draw</b>. The rules from scratch, every line translated, the music, and why the copies called \"Babi in the World\" have a chapter missing.",
+            es="Un mahjong con fichas de animales, magias y siete rivales, dos de los cuales <b>miran las fichas que te van a tocar</b>. Las reglas desde cero, todas las frases traducidas, las m&uacute;sicas, y por qu&eacute; a las copias llamadas &laquo;Babi in the World&raquo; les falta un cap&iacute;tulo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(23435, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9262, i)} of code and {cif(14173, i)} of data "
+                          f"&middot; {cif(668, i)} routines &middot; commented "
+                          f"to <b>42.0%</b> &middot; plus 2,308 lines of BASIC, all explained"),
+            es=lambda i: (f"{cif(23435, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9262, i)} de c&oacute;digo y {cif(14173, i)} de datos "
+                          f"&middot; {cif(668, i)} rutinas &middot; comentado "
+                          f"al <b>42,0 %</b> &middot; y 2.308 l&iacute;neas de BASIC, todas explicadas"),
+        ),
+        nota=dict(
+            en="It goes round under the name Babi in the World, but on screen it says \u3046\u3055\u96c0, USA-JONG.",
+            es="Circula con el nombre de Babi in the World, pero en la pantalla pone \u3046\u3055\u96c0, USA-JONG.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15362,6 +15394,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="usajong-publicado", clave="usajong",
+         clase="nuevo", fecha="2026-12-31T03:47:51+01:00",
+         enlace="https://antxiko.github.io/UsaJong-disassembly/",
+         titulo=dict(en="USA-JONG (1989), taken apart",
+                     es="USA-JONG (1989), por dentro"),
+         resumen=dict(
+             en="Compile's animal mahjong for the MSX2, from a special issue of Disc Station. All 2,308 lines of BASIC explained, the rules from scratch, the seven opponents with everything they say translated, two of them caught cheating, and the discovery that the copies called \"Babi in the World\" lack a whole chapter and stop with an error when you win or lose.",
+             es="El mahjong de animales de Compile para MSX2, de un número especial de Disc Station. Están explicadas las 2.308 líneas de BASIC, las reglas desde cero, los siete rivales con todo lo que dicen traducido, dos de ellos pillados haciendo trampas, y el descubrimiento de que a las copias llamadas «Babi in the World» les falta un capítulo entero y se paran con un error al ganar o al perder.")),
     dict(id="megaz-publicado", clave="megaz",
          clase="nuevo", fecha="2026-12-31T02:57:21+01:00",
          enlace="https://antxiko.github.io/MegazMonkeyDo-disassembly/",

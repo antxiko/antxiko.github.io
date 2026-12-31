@@ -263,7 +263,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(ascii_, {"riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
         osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
-        self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz"})
+        self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz", "usajong"})
         self.assertEqual(por_grupo["osaru"], osaru)
         capcom = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Capcom")}
         self.assertEqual(por_grupo["capcom"], capcom)
