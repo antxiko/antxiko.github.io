@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 399 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 400 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T02:34:20+01:00</updated>
+  <updated>2026-12-31T02:52:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/jumphero-publicado</id>
+    <title>Jump Hero, de Compile (1991), por dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/JumpHero-disassembly/"/>
+    <published>2026-12-31T02:52:41+01:00</published>
+    <updated>2026-12-31T02:52:41+01:00</updated>
+    <summary type="text">Tres torres, cinco minutos para cada una y ni un enemigo. La web lleva los tres mapas enteros, con las plataformas que revientan, se caen o se mueven disfrazadas de ladrillos, y tres cosas que se quedaron en el disco y no salen en el juego: una tormenta, unos fuegos artificiales y un ascensor. El 51,6 % de las instrucciones, comentado; se rehace byte a byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/mousegames-publicado</id>
     <title>Mouse Games, de Gappa &amp; Ari (1988), por dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T15:27:37+01:00</published>
     <updated>2026-12-30T15:27:37+01:00</updated>
     <summary type="text">El segundo Aleste de MSX2, en tres disquetes: los mapas enteros, todos los enemigos y jefes en movimiento, la presentación y el final traducidos, toda su música, un premio escondido y un prototipo. El 46,4 % de las instrucciones, comentado; se rehace byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/alestegaiden-publicado</id>
-    <title>Aleste Gaiden, de Compile (1989), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/AlesteGaiden-disassembly/"/>
-    <published>2026-12-30T15:04:11+01:00</published>
-    <updated>2026-12-30T15:04:11+01:00</updated>
-    <summary type="text">El Aleste a pie de MSX2: los mapas enteros con cada enemigo en su sitio, los cinco jefes, la entrada y el final traducidos, toda su música, y una portada completa en el disco que el juego no enseña nunca. El 42,5 % de las instrucciones, comentado; se rehace byte a byte.</summary>
   </entry>
 </feed>

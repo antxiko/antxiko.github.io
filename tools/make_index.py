@@ -11878,6 +11878,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="jumphero",
+        grupo="compile",
+        titulo="Jump Hero",
+        anio=1991,
+        repo="https://github.com/antxiko/JumpHero-disassembly",
+        web="https://antxiko.github.io/JumpHero-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; disk &middot; PSG and FM",
+            es="Compile &middot; MSX2 &middot; disquete &middot; PSG y FM",
+        ),
+        claim=dict(
+            en="A little man with a moustache and a white suit climbs three towers against the clock, with platforms that look just like the bricks. The three maps with every trap marked, <b>how to climb them in 16, 26 and 29 seconds</b> and <b>what was left out: a storm, fireworks and a lift</b>, brought back to life.",
+            es="Un hombrecillo con bigote y malla blanca sube tres torres contra el reloj, con plataformas id&eacute;nticas a los ladrillos. Los tres mapas con cada trampa marcada, <b>c&oacute;mo se suben en 16, 26 y 29 segundos</b> y <b>lo que se qued&oacute; fuera: una tormenta, fuegos artificiales y un ascensor</b>, puestos en marcha.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(24745, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13545, i)} of code and {cif(11200, i)} of data "
+                          f"&middot; {cif(728, i)} routines &middot; commented "
+                          f"to <b>51.6%</b>"),
+            es=lambda i: (f"{cif(24745, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13545, i)} de c&oacute;digo y {cif(11200, i)} de datos "
+                          f"&middot; {cif(728, i)} rutinas &middot; comentado "
+                          f"al <b>51,6 %</b>"),
+        ),
+        nota=dict(
+            en="Its disk carries the system of the magazine Disc Station; the program is tiny, under 9 KB.",
+            es="Su disco lleva el sistema de la revista Disc Station; el programa es diminuto, menos de 9 KB.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15298,6 +15330,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="jumphero-publicado", clave="jumphero",
+         clase="nuevo", fecha="2026-12-31T02:52:41+01:00",
+         enlace="https://antxiko.github.io/JumpHero-disassembly/",
+         titulo=dict(en="Jump Hero, by Compile (1991), taken apart",
+                     es="Jump Hero, de Compile (1991), por dentro"),
+         resumen=dict(
+             en="Three towers, five minutes each and not one enemy. The web has the three whole maps, with the platforms that blow up, fall or spring disguised as bricks, and three things left on the disk that never show up in the game: a storm, some fireworks and a lift. 51.6% of the instructions commented; it rebuilds byte for byte.",
+             es="Tres torres, cinco minutos para cada una y ni un enemigo. La web lleva los tres mapas enteros, con las plataformas que revientan, se caen o se mueven disfrazadas de ladrillos, y tres cosas que se quedaron en el disco y no salen en el juego: una tormenta, unos fuegos artificiales y un ascensor. El 51,6 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="mousegames-publicado", clave="mousegames",
          clase="nuevo", fecha="2026-12-31T02:34:20+01:00",
          enlace="https://antxiko.github.io/MouseGames-disassembly/",
