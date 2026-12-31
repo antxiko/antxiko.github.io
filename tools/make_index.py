@@ -12782,6 +12782,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="banana",
+        grupo="ascii",
+        titulo="Banana",
+        anio=1984,
+        repo="https://github.com/antxiko/Banana-disassembly",
+        web="https://antxiko.github.io/Banana-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Make your chasers slip on bananas. The code reveals that <b>the demo repeats the last game you played</b>, and that the chasers watch where you aim.",
+            es="Haz resbalar con pl&aacute;tanos a los que te persiguen. El c&oacute;digo descubre que <b>la demostraci&oacute;n repite la &uacute;ltima partida que has jugado</b>, y que los perseguidores miran ad&oacute;nde apuntas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10702, i)} of code and {cif(5682, i)} of data "
+                          f"&middot; {cif(559, i)} routines &middot; commented "
+                          f"to <b>49.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10702, i)} de c&oacute;digo y {cif(5682, i)} de datos "
+                          f"&middot; {cif(559, i)} rutinas &middot; comentado "
+                          f"al <b>49,0 %</b>"),
+        ),
+        nota=dict(
+            en="It is recording you.",
+            es="Te est&aacute; grabando.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16202,6 +16234,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="banana-publicado", clave="banana",
+         clase="nuevo", fecha="2026-12-31T20:23:37+01:00",
+         enlace="https://antxiko.github.io/Banana-disassembly/",
+         titulo=dict(en="Banana, by ASCII (1984), taken apart: the demo is your last game",
+                     es="Banana, de ASCII (1984), por dentro: la demostración es tu última partida"),
+         resumen=dict(
+             en="You jump from stone to stone on a river, leaving bananas for your chasers. The cartridge records everything while you play and later shows it as its demo: we checked it, and 266 positions out of 266 match. The web also has the ten screens, how the chasers think, and nine sounds. Commented to 49.0%.",
+             es="Saltas de piedra en piedra por un río y dejas plátanos a los que te persiguen. El cartucho lo graba todo mientras juegas y luego lo enseña como demostración: lo hemos comprobado, y coinciden 266 posiciones de 266. La web lleva además las diez pantallas, cómo piensan los perseguidores y nueve sonidos. Comentado al 49,0 %.")),
     dict(id="athleticball-publicado", clave="athleticball",
          clase="nuevo", fecha="2026-12-31T19:51:07+01:00",
          enlace="https://antxiko.github.io/AthleticBall-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 428 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 429 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T19:51:07+01:00</updated>
+  <updated>2026-12-31T20:23:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/banana-publicado</id>
+    <title>Banana, de ASCII (1984), por dentro: la demostración es tu última partida</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Banana-disassembly/"/>
+    <published>2026-12-31T20:23:37+01:00</published>
+    <updated>2026-12-31T20:23:37+01:00</updated>
+    <summary type="text">Saltas de piedra en piedra por un río y dejas plátanos a los que te persiguen. El cartucho lo graba todo mientras juegas y luego lo enseña como demostración: lo hemos comprobado, y coinciden 266 posiciones de 266. La web lleva además las diez pantallas, cómo piensan los perseguidores y nueve sonidos. Comentado al 49,0 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/athleticball-publicado</id>
     <title>Athletic Ball, de ASCII (1984), por dentro: código fuente dentro del cartucho</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T12:47:05+01:00</published>
     <updated>2026-12-31T12:47:05+01:00</updated>
     <summary type="text">Una nave aspira bichos, la otra los expulsa al otro lado, y cada pocos segundos se cambian los papeles. La web lleva los treinta niveles con sus bichos, sus minas y qué nave va al revés en cada uno, y seis fichas de nivel de otra versión que se quedaron en el cartucho. Rehecho byte a byte y comentado al 40,8 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/crazybullet-publicado</id>
-    <title>Crazy Bullet, de ASCII (1983), por dentro: quedan trozos de su programa original</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CrazyBullet-disassembly/"/>
-    <published>2026-12-31T12:30:12+01:00</published>
-    <updated>2026-12-31T12:30:12+01:00</updated>
-    <summary type="text">Un juego de tanques donde la bala sigue girando con el tanque. En los huecos del cartucho hay trozos del programa del autor en ensamblador, con sus comentarios, y uno coincide instrucción a instrucción con una rutina del juego. También hay una décima zona que el menú no ofrece. Rehecho byte a byte y comentado al 43,6 %.</summary>
   </entry>
 </feed>
