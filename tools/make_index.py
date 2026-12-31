@@ -12814,6 +12814,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bokosuka",
+        grupo="ascii",
+        titulo="Bokosuka Wars",
+        anio=1984,
+        repo="https://github.com/antxiko/BokosukaWars-disassembly",
+        web="https://antxiko.github.io/BokosukaWars-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A king, 50 men and 180 enemies on a 600-column map, drawn whole. The web gives the odds of every fight, read in the code, and shows that <b>the king can win the war alone</b>.",
+            es="Un rey, 50 soldados y 180 enemigos en un mapa de 600 columnas, dibujado entero. La web da las probabilidades de cada combate, le&iacute;das en el c&oacute;digo, y ense&ntilde;a que <b>el rey puede ganar la guerra &eacute;l solo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5085, i)} of code and {cif(11299, i)} of data "
+                          f"&middot; {cif(246, i)} routines &middot; commented "
+                          f"to <b>44.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5085, i)} de c&oacute;digo y {cif(11299, i)} de datos "
+                          f"&middot; {cif(246, i)} rutinas &middot; comentado "
+                          f"al <b>44,1 %</b>"),
+        ),
+        nota=dict(
+            en="Free the prisoners.",
+            es="Libera a los presos.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16234,6 +16266,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bokosuka-publicado", clave="bokosuka",
+         clase="nuevo", fecha="2026-12-31T21:04:43+01:00",
+         enlace="https://antxiko.github.io/BokosukaWars-disassembly/",
+         titulo=dict(en="Bokosuka Wars, by ASCII (1984), taken apart: the king can win alone",
+                     es="Bokosuka Wars, de ASCII (1984), por dentro: el rey puede ganar solo"),
+         resumen=dict(
+             en="Lead 50 men across 600 columns of map to the enemy castle. The web has the whole map, the exact rule of every fight, what each of the eight enemies does, the prisons, the ambushes that open the way to the last king, ten sounds, two of them never used, and a full lap won with the keys. Commented to 44.1%.",
+             es="Llevar a 50 soldados por 600 columnas de mapa hasta el castillo enemigo. La web lleva el mapa entero, la cuenta exacta de cada combate, qué hace cada uno de los ocho enemigos, las cárceles, las emboscadas que abren el paso hasta el último rey, diez sonidos, dos de ellos sin usar, y una vuelta entera ganada con las teclas. Comentado al 44,1 %.")),
     dict(id="banana-publicado", clave="banana",
          clase="nuevo", fecha="2026-12-31T20:23:37+01:00",
          enlace="https://antxiko.github.io/Banana-disassembly/",
