@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 433 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 434 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T23:47:49+01:00</updated>
+  <updated>2027-01-01T00:19:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/david2-publicado</id>
+    <title>David II, de Ample y ASCII (1984), por dentro: dos mensajes escondidos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DavidII-disassembly/"/>
+    <published>2027-01-01T00:19:08+01:00</published>
+    <updated>2027-01-01T00:19:08+01:00</updated>
+    <summary type="text">Un avión sobre un mapa sin fin. La web lleva las 387 filas dibujadas enteras, los diez enemigos con sus puntos y sus seis pasos, la música, dos ruidos, los mensajes que los programadores dejaron donde nadie iba a mirar y las vueltas con las que el juego pierde el tiempo a propósito. Comentado al 45,9 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dangerx4-publicado</id>
     <title>Danger X4, de ASCII (1984), por dentro: nubes hechas de BIOS</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T14:17:27+01:00</published>
     <updated>2026-12-31T14:17:27+01:00</updated>
     <summary type="text">El 21 y el póker en BASIC, con trece bytes de código máquina. La banca juega aunque te hayas pasado, y si se pasa ella también, es empate. La web calcula lo que vuelve en cada juego, cómo jugar al 21, cómo se montan las 52 cartas y los tres finales. Las 372 líneas, explicadas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/msxderby-publicado</id>
-    <title>MSX Derby, de ASCII (1983), por dentro: las cuotas están mal calculadas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MSXDerby-disassembly/"/>
-    <published>2026-12-31T14:06:13+01:00</published>
-    <updated>2026-12-31T14:06:13+01:00</updated>
-    <summary type="text">Un juego de apostar a los caballos que quería quedarse cuatro de cada diez yenes y, por un error, regala dinero. La web lleva la cuenta de 60.000 carreras, en qué letras fijarse, los caballos de verdad que recuerdan los nombres, y otro trozo de Golf Game que se quedó en el cartucho. Rehecho byte a byte y comentado al 40,1 %.</summary>
   </entry>
 </feed>

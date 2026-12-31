@@ -12942,6 +12942,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="david2",
+        grupo="ascii",
+        titulo="David II",
+        anio=1984,
+        repo="https://github.com/antxiko/DavidII-disassembly",
+        web="https://antxiko.github.io/DavidII-disassembly/",
+        meta=dict(
+            en="Ample &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Ample &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A plane, ten enemies and a map with no end. The web draws all 387 rows of it, tells the six steps of each enemy and reads <b>the two messages the programmers hid inside</b>.",
+            es="Un avi&oacute;n, diez enemigos y un mapa que no se acaba. La web dibuja sus 387 filas, cuenta los seis pasos de cada enemigo y lee <b>los dos mensajes que los programadores escondieron dentro</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(2875, i)} of code and {cif(13509, i)} of data "
+                          f"&middot; {cif(178, i)} routines &middot; commented "
+                          f"to <b>45.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(2875, i)} de c&oacute;digo y {cif(13509, i)} de datos "
+                          f"&middot; {cif(178, i)} rutinas &middot; comentado "
+                          f"al <b>45,9 %</b>"),
+        ),
+        nota=dict(
+            en="Sugimoto is a genius.",
+            es="Sugimoto es un genio.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16362,6 +16394,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="david2-publicado", clave="david2",
+         clase="nuevo", fecha="2027-01-01T00:19:08+01:00",
+         enlace="https://antxiko.github.io/DavidII-disassembly/",
+         titulo=dict(en="David II, by Ample and ASCII (1984), taken apart: two hidden messages",
+                     es="David II, de Ample y ASCII (1984), por dentro: dos mensajes escondidos"),
+         resumen=dict(
+             en="A plane over an endless map. The web has all 387 rows drawn whole, the ten enemies with their points and their six steps, the music, two noises, the messages the programmers left where nobody would look, and the loops the game uses to waste time on purpose. Commented to 45.9%.",
+             es="Un avión sobre un mapa sin fin. La web lleva las 387 filas dibujadas enteras, los diez enemigos con sus puntos y sus seis pasos, la música, dos ruidos, los mensajes que los programadores dejaron donde nadie iba a mirar y las vueltas con las que el juego pierde el tiempo a propósito. Comentado al 45,9 %.")),
     dict(id="dangerx4-publicado", clave="dangerx4",
          clase="nuevo", fecha="2026-12-31T23:47:49+01:00",
          enlace="https://antxiko.github.io/DangerX4-disassembly/",
