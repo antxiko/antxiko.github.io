@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 430 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 431 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T21:04:43+01:00</updated>
+  <updated>2026-12-31T22:26:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/boomerang-publicado</id>
+    <title>Boomerang, de ASCII (1984), por dentro: los trucos del programador</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Boomerang-disassembly/"/>
+    <published>2026-12-31T22:26:44+01:00</published>
+    <updated>2026-12-31T22:26:44+01:00</updated>
+    <summary type="text">Un bumerán que vuela en cuadrado y catorce escenas con catorce juegos de enemigos. La web las lleva todas, las cuatro maneras de perseguirte, las teclas escondidas para saltar de escena o ganar un hombre, una regla que no funciona por una sola instrucción, y ocho sonidos. Comentado al 43,0 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/bokosuka-publicado</id>
     <title>Bokosuka Wars, de ASCII (1984), por dentro: el rey puede ganar solo</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T13:30:46+01:00</published>
     <updated>2026-12-31T13:30:46+01:00</updated>
     <summary type="text">Nueve hoyos en BASIC, con fecha del 5 de agosto de 1983. La web lleva los mapas, lo que llega cada palo y por qué el jugador 1 tira siempre con la suerte del 2. Las variables del último tiro del autor se quedaron en el cartucho: repetida la cuenta, la bola cae en el mismo punto. Las 507 líneas, explicadas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/gangmaster-publicado</id>
-    <title>Gang Master, de ASCII (1983), por dentro: el robo entero, traducido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GangMaster-disassembly/"/>
-    <published>2026-12-31T13:07:43+01:00</published>
-    <updated>2026-12-31T13:07:43+01:00</updated>
-    <summary type="text">Una aventura en japonés donde al guarda, a la alarma y a la caja fuerte se les gana al mismo juego de adivinar. La web la cuenta entera, escena a escena, y calcula cuántas veces se puede sacar cada prueba. Dentro quedan la fecha y la hora en que se guardó, y un trozo de otro juego de ASCII. Todo BASIC y todo explicado.</summary>
   </entry>
 </feed>

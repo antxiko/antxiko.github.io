@@ -12846,6 +12846,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="boomerang",
+        grupo="ascii",
+        titulo="Boomerang",
+        anio=1984,
+        repo="https://github.com/antxiko/Boomerang-disassembly",
+        web="https://antxiko.github.io/Boomerang-disassembly/",
+        meta=dict(
+            en="Hiroshi Nishikawa &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Hiroshi Nishikawa &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Fourteen scenes, each with its own enemies, from apples to teapots. The web explains how the boomerang flies, how each one chases you, and <b>the keys to skip a scene or win a man</b>.",
+            es="Catorce escenas, cada una con sus enemigos, de manzanas a teteras. La web cuenta c&oacute;mo vuela el bumer&aacute;n, c&oacute;mo te persigue cada uno y <b>las teclas para saltar de escena o ganar un hombre</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4041, i)} of code and {cif(12343, i)} of data "
+                          f"&middot; {cif(206, i)} routines &middot; commented "
+                          f"to <b>43.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4041, i)} de c&oacute;digo y {cif(12343, i)} de datos "
+                          f"&middot; {cif(206, i)} rutinas &middot; comentado "
+                          f"al <b>43,0 %</b>"),
+        ),
+        nota=dict(
+            en="It always comes back. Almost.",
+            es="Siempre vuelve. Casi.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16266,6 +16298,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="boomerang-publicado", clave="boomerang",
+         clase="nuevo", fecha="2026-12-31T22:26:44+01:00",
+         enlace="https://antxiko.github.io/Boomerang-disassembly/",
+         titulo=dict(en="Boomerang, by ASCII (1984), taken apart: the programmer's cheats",
+                     es="Boomerang, de ASCII (1984), por dentro: los trucos del programador"),
+         resumen=dict(
+             en="A boomerang that flies in a square and fourteen scenes with fourteen sets of enemies. The web has them all, the four ways they chase you, the hidden keys to skip a scene or win a man, a rule that does not work because of one instruction, and eight sounds. Commented to 43.0%.",
+             es="Un bumerán que vuela en cuadrado y catorce escenas con catorce juegos de enemigos. La web las lleva todas, las cuatro maneras de perseguirte, las teclas escondidas para saltar de escena o ganar un hombre, una regla que no funciona por una sola instrucción, y ocho sonidos. Comentado al 43,0 %.")),
     dict(id="bokosuka-publicado", clave="bokosuka",
          clase="nuevo", fecha="2026-12-31T21:04:43+01:00",
          enlace="https://antxiko.github.io/BokosukaWars-disassembly/",
