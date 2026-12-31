@@ -12974,6 +12974,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="flipperslipper",
+        grupo="ascii",
+        titulo="Flipper Slipper",
+        anio=1984,
+        repo="https://github.com/antxiko/FlipperSlipper-disassembly",
+        web="https://antxiko.github.io/FlipperSlipper-disassembly/",
+        meta=dict(
+            en="Spectravideo &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Spectravideo &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A ball, two curved paddles and an otter to set free. The web gives the value of every hit, what the game adds as you score and how <b>the ball works out its bounce from the points on the screen</b>.",
+            es="Una bola, dos palas curvas y una nutria que soltar. La web da lo que vale cada golpe, lo que el juego va a&ntilde;adiendo con los puntos y c&oacute;mo <b>la bola saca su rebote de los puntos de la pantalla</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9684, i)} of code and {cif(6700, i)} of data "
+                          f"&middot; {cif(500, i)} routines &middot; commented "
+                          f"to <b>42.4%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9684, i)} de c&oacute;digo y {cif(6700, i)} de datos "
+                          f"&middot; {cif(500, i)} rutinas &middot; comentado "
+                          f"al <b>42,4 %</b>"),
+        ),
+        nota=dict(
+            en="Free the otter.",
+            es="Suelta a la nutria.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16394,6 +16426,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="flipperslipper-publicado", clave="flipperslipper",
+         clase="nuevo", fecha="2027-01-01T00:56:46+01:00",
+         enlace="https://antxiko.github.io/FlipperSlipper-disassembly/",
+         titulo=dict(en="Flipper Slipper, by Spectravideo and ASCII (1984), taken apart: free the otter",
+                     es="Flipper Slipper, de Spectravideo y ASCII (1984), por dentro: soltar a la nutria"),
+         resumen=dict(
+             en="Two curved paddles, two tanks of fish and a caged otter. The web has the value of every hit, the two-coloured paddles, what the game makes harder on its own at 10,000, 20,000, 30,000 and 40,000 points, nine sounds and how the ball reads the screen to know where it has hit. Commented to 42.4%.",
+             es="Dos palas curvas, dos acuarios de peces y una nutria encerrada. La web lleva lo que vale cada golpe, las palas de dos colores, lo que el juego complica solo a los 10.000, 20.000, 30.000 y 40.000 puntos, nueve sonidos y cómo la bola lee la pantalla para saber dónde ha dado. Comentado al 42,4 %.")),
     dict(id="david2-publicado", clave="david2",
          clase="nuevo", fecha="2027-01-01T00:19:08+01:00",
          enlace="https://antxiko.github.io/DavidII-disassembly/",
