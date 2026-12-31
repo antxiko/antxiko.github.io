@@ -11814,6 +11814,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="blasterburn",
+        grupo="compile",
+        titulo="Blaster Burn",
+        anio=1989,
+        repo="https://github.com/antxiko/BlasterBurn-disassembly",
+        web="https://antxiko.github.io/BlasterBurn-disassembly/",
+        meta=dict(
+            en="Compile &middot; MSX2 &middot; eleven disks &middot; PSG and MSX-MUSIC",
+            es="Compile &middot; MSX2 &middot; once disquetes &middot; PSG y MSX-MUSIC",
+        ),
+        claim=dict(
+            en="A shoot-'em-up published in instalments in a disk magazine, whole: the story translated, the music with its titles, the merchant who hides who they are for eight chapters and <b>a final boss you can't beat if you bought just one crystal</b>.",
+            es="Un juego de naves por entregas, en una revista en disquete, entero: la historia traducida, las m&uacute;sicas con su t&iacute;tulo, el comerciante que esconde qui&eacute;n es durante ocho cap&iacute;tulos y <b>un jefe final al que no se puede ganar si compraste un solo cristal</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1093632, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(174627, i)} of code and {cif(919005, i)} of data "
+                          f"&middot; {cif(7678, i)} routines &middot; commented "
+                          f"to <b>43.5%</b>"),
+            es=lambda i: (f"{cif(1093632, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(174627, i)} de c&oacute;digo y {cif(919005, i)} de datos "
+                          f"&middot; {cif(7678, i)} rutinas &middot; comentado "
+                          f"al <b>43,5 %</b>"),
+        ),
+        nota=dict(
+            en="It is the third part of a saga: Final Justice, Guardic, Blaster Burn and, after it, Gulkave.",
+            es="Es la tercera parte de una saga: Final Justice, Guardic, Blaster Burn y, detr&aacute;s, Gulkave.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15234,6 +15266,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="blasterburn-publicado", clave="blasterburn",
+         clase="nuevo", fecha="2026-12-31T01:50:56+01:00",
+         enlace="https://antxiko.github.io/BlasterBurn-disassembly/",
+         titulo=dict(en="Blaster Burn, by Compile (1989-1991), taken apart",
+                     es="Blaster Burn, de Compile (1989-1991), por dentro"),
+         resumen=dict(
+             en="A shoot-'em-up in instalments: eleven chapters on eleven disks of the magazine Disc Station, all here with the story translated, the enemies' names and the music with its titles. And two finds checked by playing: the final boss never dies if you carry 1, 3 or 7 crystals, and the shop puzzle, solved, reveals who the merchant is. 43.5% of the instructions commented; it rebuilds byte for byte.",
+             es="Un juego de naves por entregas: once capítulos en once discos de la revista Disc Station, todos aquí, con la historia traducida, los nombres de los enemigos y las músicas con su título. Y dos hallazgos comprobados jugando: el jefe final no muere nunca si llevas 1, 3 o 7 cristales, y el rompecabezas de la tienda, resuelto, descubre quién es el comerciante. El 43,5 % de las instrucciones, comentado; se rehace byte a byte.")),
     dict(id="lulbadx-publicado", clave="lulbadx",
          clase="nuevo", fecha="2026-12-31T01:41:26+01:00",
          enlace="https://antxiko.github.io/MadoushiLulbaDX-disassembly/",
