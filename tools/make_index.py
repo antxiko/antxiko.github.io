@@ -12314,6 +12314,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="msxderby",
+        grupo="ascii",
+        titulo="MSX Derby",
+        anio=1983,
+        repo="https://github.com/antxiko/MSXDerby-disassembly",
+        web="https://antxiko.github.io/MSXDerby-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Soukei Zemi &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Soukei Zemi &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Betting on horses, in Japanese. A mistake in one line makes every bet pay too much, and there is a letter in the data that <b>the odds ignore</b>: the web works out what you get back in the long run.",
+            es="Apostar a los caballos, en japon&eacute;s. Un error en una l&iacute;nea hace que todas las apuestas paguen de m&aacute;s, y hay una letra en los datos <b>que las cuotas no miran</b>: la web calcula lo que se recupera a la larga.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(627, i)} of code and {cif(15757, i)} of data "
+                          f"&middot; {cif(34, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(627, i)} de c&oacute;digo y {cif(15757, i)} de datos "
+                          f"&middot; {cif(34, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Look at letter a.",
+            es="Mira la letra a.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15734,6 +15766,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="msxderby-publicado", clave="msxderby",
+         clase="nuevo", fecha="2026-12-31T14:06:13+01:00",
+         enlace="https://antxiko.github.io/MSXDerby-disassembly/",
+         titulo=dict(en="MSX Derby, by ASCII (1983), taken apart: the odds are worked out wrong",
+                     es="MSX Derby, de ASCII (1983), por dentro: las cuotas están mal calculadas"),
+         resumen=dict(
+             en="A game about betting on horses that meant to keep four yen out of every ten, and through a mistake gives money away. The web has the sums over 60,000 races, which letters to look at, the real racehorses the names recall, and yet another piece of Golf Game left in the cartridge. Rebuilt byte for byte and commented to 40.1%.",
+             es="Un juego de apostar a los caballos que quería quedarse cuatro de cada diez yenes y, por un error, regala dinero. La web lleva la cuenta de 60.000 carreras, en qué letras fijarse, los caballos de verdad que recuerdan los nombres, y otro trozo de Golf Game que se quedó en el cartucho. Rehecho byte a byte y comentado al 40,1 %.")),
     dict(id="lordover-publicado", clave="lordover",
          clase="nuevo", fecha="2026-12-31T13:55:48+01:00",
          enlace="https://antxiko.github.io/LordOver-disassembly/",
