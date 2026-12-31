@@ -12878,6 +12878,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="captaincosmo",
+        grupo="ascii",
+        titulo="Captain Cosmo",
+        anio=1984,
+        repo="https://github.com/antxiko/CaptainCosmo-disassembly",
+        web="https://antxiko.github.io/CaptainCosmo-disassembly/",
+        meta=dict(
+            en="Nexa Corporation &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Nexa Corporation &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Stun the zoo's creatures, grab them and cage them. The web has the twenty scenes with everything that comes out in each, twelve sounds and <b>a beep that is never heard because of one digit</b>.",
+            es="Aturdir a los bichos del zoo, agarrarlos y a la jaula. La web lleva las veinte escenas con todo lo que sale en cada una, doce sonidos y <b>un pitido que no se oye nunca por una cifra</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7754, i)} of code and {cif(8630, i)} of data "
+                          f"&middot; {cif(444, i)} routines &middot; commented "
+                          f"to <b>40.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7754, i)} de c&oacute;digo y {cif(8630, i)} de datos "
+                          f"&middot; {cif(444, i)} rutinas &middot; comentado "
+                          f"al <b>40,0 %</b>"),
+        ),
+        nota=dict(
+            en="Close the door.",
+            es="Cierra la puerta.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16298,6 +16330,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="captaincosmo-publicado", clave="captaincosmo",
+         clase="nuevo", fecha="2026-12-31T23:21:00+01:00",
+         enlace="https://antxiko.github.io/CaptainCosmo-disassembly/",
+         titulo=dict(en="Captain Cosmo, by Nexa and ASCII (1984), taken apart: the zoo has got out",
+                     es="Captain Cosmo, de Nexa y ASCII (1984), por dentro: se ha escapado el zoo"),
+         resumen=dict(
+             en="A captain with a jet pack puts the zoo's creatures back in their cages. The web has the rules of the twenty scenes, what each opponent can do, how the points are counted, the ray that takes prisoners away, twelve sounds and two slips by the programmers that nobody notices. Commented to 40.0%.",
+             es="Un capitán con mochila voladora devuelve a sus jaulas a los bichos del zoo. La web lleva las reglas de las veinte escenas, lo que sabe hacer cada rival, cómo se cuentan los puntos, el rayo que se lleva a los presos, doce sonidos y dos descuidos de los programadores que nadie nota. Comentado al 40,0 %.")),
     dict(id="boomerang-publicado", clave="boomerang",
          clase="nuevo", fecha="2026-12-31T22:26:44+01:00",
          enlace="https://antxiko.github.io/Boomerang-disassembly/",
