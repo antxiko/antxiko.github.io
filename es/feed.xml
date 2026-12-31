@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 404 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 405 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T10:18:10+01:00</updated>
+  <updated>2026-12-31T10:28:24+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/brain-publicado</id>
+    <title>The Brain, de ASCII (1983), por dentro: un juego de memoria hecho todo en BASIC</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheBrain-disassembly/"/>
+    <published>2026-12-31T10:28:24+01:00</published>
+    <updated>2026-12-31T10:28:24+01:00</updated>
+    <summary type="text">Un cartucho de 16 KB sin una sola instrucción en código máquina: 495 líneas de BASIC, todas explicadas, y rehecho byte a byte. La web lleva los seis tableros, las ocho notas, las instrucciones traducidas y lo que hace falta para ganar: una lista de al menos 50 pasos. Al final del cartucho hay restos que también están en Mole.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tennis3d-publicado</id>
     <title>3D Tennis, de ASCII (1983), por dentro: lleva un trozo de otro cartucho</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T21:14:25+01:00</published>
     <updated>2026-12-30T21:14:25+01:00</updated>
     <summary type="text">El juego de rol donde los monstruos te hacen preguntas de concurso: las 2.048 con su respuesta, ocho mapas con todo lo que tienen y cómo se pasa cada uno. Y lo escondido: el vídeo de Akina, el ruego a los que copian y la prueba de sonido. El 50,5 % de las instrucciones, comentado; los dos discos se rehacen byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/randar3-publicado</id>
-    <title>Randar III, de Compile (1990), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Randar3-disassembly/"/>
-    <published>2026-12-30T20:18:16+01:00</published>
-    <updated>2026-12-30T20:18:16+01:00</updated>
-    <summary type="text">El tercer Randar, en cinco discos: los mapas, los monstruos, las tiendas, la guía, todos los textos traducidos y toda la música. Más los compañeros que se quedaron fuera, una foto escondida del equipo y Soldier of Fisla, el otro juego del quinto disco. El 50,3 % de las instrucciones, comentado; se rehace byte a byte.</summary>
   </entry>
 </feed>

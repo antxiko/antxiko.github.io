@@ -12038,6 +12038,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="brain",
+        grupo="ascii",
+        titulo="The Brain",
+        anio=1983,
+        repo="https://github.com/antxiko/TheBrain-disassembly",
+        web="https://antxiko.github.io/TheBrain-disassembly/",
+        meta=dict(
+            en="ASCII &middot; H. Nagahara &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; H. Nagahara &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A memory game with music, for up to six players and with three to eight cells. <b>It is all BASIC</b>, and past 10,000 points you can win.",
+            es="Un juego de memoria con m&uacute;sica, para hasta seis jugadores y con tres a ocho casillas. <b>Es todo BASIC</b>, y al pasar de 10.000 puntos se puede ganar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(495, i)}</b> lines of BASIC, all explained &middot; {cif(13, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(495, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(13, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Written on 29 August 1983, says the program.",
+            es="Escrito el 29 de agosto de 1983, dice el programa.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15458,6 +15486,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="brain-publicado", clave="brain",
+         clase="nuevo", fecha="2026-12-31T10:28:24+01:00",
+         enlace="https://antxiko.github.io/TheBrain-disassembly/",
+         titulo=dict(en="The Brain, by ASCII (1983), taken apart: a memory game written entirely in BASIC",
+                     es="The Brain, de ASCII (1983), por dentro: un juego de memoria hecho todo en BASIC"),
+         resumen=dict(
+             en="A 16 KB cartridge without a single machine code instruction: 495 lines of BASIC, all explained, and rebuilt byte for byte. The web has the six boards, the eight notes, the instructions translated and what it takes to win: a list of at least 50 steps. At the end of the cartridge there are leftovers that also appear in Mole.",
+             es="Un cartucho de 16 KB sin una sola instrucción en código máquina: 495 líneas de BASIC, todas explicadas, y rehecho byte a byte. La web lleva los seis tableros, las ocho notas, las instrucciones traducidas y lo que hace falta para ganar: una lista de al menos 50 pasos. Al final del cartucho hay restos que también están en Mole.")),
     dict(id="tennis3d-publicado", clave="tennis3d",
          clase="nuevo", fecha="2026-12-31T10:18:10+01:00",
          enlace="https://antxiko.github.io/3DTennis-disassembly/",

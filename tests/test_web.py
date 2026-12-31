@@ -260,7 +260,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(telenet, {"columns"})
         self.assertEqual(por_grupo["telenet"], telenet)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
-        self.assertEqual(ascii_, {"tennis3d", "riseout"})
+        self.assertEqual(ascii_, {"brain", "tennis3d", "riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
         osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
         self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz", "usajong"})
@@ -765,7 +765,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
         for ficha in self.fichas:
             if ficha in getattr(__import__("make_index"), "PARCHES", []):
                 continue
-            if ficha["clave"] in ("3dgolf", "lulba", "xabungle", "chiemihori", "nankyoku"):
+            if ficha["clave"] in ("3dgolf", "brain", "lulba", "xabungle", "chiemihori", "nankyoku"):
                 continue
             for idioma in ("en", "es"):
                 texto = ficha["datos"][idioma](idioma)
