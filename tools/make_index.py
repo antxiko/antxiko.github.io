@@ -12530,6 +12530,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="passball",
+        grupo="ascii",
+        titulo="Pass Ball",
+        anio=1983,
+        repo="https://github.com/antxiko/PassBall-disassembly",
+        web="https://antxiko.github.io/PassBall-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Two-a-side volleyball where the timing of the button picks the direction. The web draws the nine shots, shows that <b>the net isn't there</b> as far as the ball is concerned, and beats the computer 15 to 4 with the keys.",
+            es="Voleibol de dos contra dos donde el momento de apretar elige la direcci&oacute;n. La web dibuja los nueve golpes, ense&ntilde;a que <b>la red no existe</b> para la pelota y le gana al ordenador 15 a 4 con las teclas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1290, i)} of code and {cif(15094, i)} of data "
+                          f"&middot; {cif(73, i)} routines &middot; commented "
+                          f"to <b>40.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1290, i)} de c&oacute;digo y {cif(15094, i)} de datos "
+                          f"&middot; {cif(73, i)} rutinas &middot; comentado "
+                          f"al <b>40,8 %</b>"),
+        ),
+        nota=dict(
+            en="Press early.",
+            es="Aprieta antes.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15950,6 +15982,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="passball-publicado", clave="passball",
+         clase="nuevo", fecha="2026-12-31T16:34:07+01:00",
+         enlace="https://antxiko.github.io/PassBall-disassembly/",
+         titulo=dict(en="Pass Ball, by ASCII (1983), taken apart: volleyball with a net that isn't there",
+                     es="Pass Ball, de ASCII (1983), por dentro: voleibol con una red que no existe"),
+         resumen=dict(
+             en="The program never checks the net, and a ball that leaves by the back line is a point for whoever hit it. The web explains how to choose among nine directions, why the computer hits when it does (one turn in sixteen, wherever the ball is), and shows the machine code kept twice in the cartridge. Commented to 40.8%.",
+             es="El programa no mira nunca la red, y la pelota que sale por el fondo es punto de quien la lanzó. La web cuenta cómo escoger entre nueve direcciones, por qué golpea el ordenador cuando golpea (una vuelta de cada dieciséis, esté donde esté la pelota) y enseña el código máquina, guardado dos veces en el cartucho. Comentado al 40,8 %.")),
     dict(id="pairs-publicado", clave="pairs",
          clase="nuevo", fecha="2026-12-31T16:10:03+01:00",
          enlace="https://antxiko.github.io/Pairs-disassembly/",

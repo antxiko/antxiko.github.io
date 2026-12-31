@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 420 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 421 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T16:10:03+01:00</updated>
+  <updated>2026-12-31T16:34:07+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/passball-publicado</id>
+    <title>Pass Ball, de ASCII (1983), por dentro: voleibol con una red que no existe</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PassBall-disassembly/"/>
+    <published>2026-12-31T16:34:07+01:00</published>
+    <updated>2026-12-31T16:34:07+01:00</updated>
+    <summary type="text">El programa no mira nunca la red, y la pelota que sale por el fondo es punto de quien la lanzó. La web cuenta cómo escoger entre nueve direcciones, por qué golpea el ordenador cuando golpea (una vuelta de cada dieciséis, esté donde esté la pelota) y enseña el código máquina, guardado dos veces en el cartucho. Comentado al 40,8 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/pairs-publicado</id>
     <title>Pairs, de ASCII (1983), por dentro: un juego de memoria con una carta que miente</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T09:33:03+01:00</published>
     <updated>2026-12-31T09:33:03+01:00</updated>
     <summary type="text">El juego los escribe en kana. 89 de los 94 llevan ya su nombre de los Tres Reinos; los otros cinco pueden ser más de uno.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/nyanpi-rotulo</id>
-    <title>Nyanpi: el protagonista de Sum the Forever tiene nombre</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nyanpi-disassembly/THE-SUM-GAMES.html"/>
-    <published>2026-12-31T09:33:03+01:00</published>
-    <updated>2026-12-31T09:33:03+01:00</updated>
-    <summary type="text">El rótulo de la presentación, dibujado desde el disco y traducido.</summary>
   </entry>
 </feed>
