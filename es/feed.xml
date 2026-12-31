@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 414 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 415 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T14:06:13+01:00</updated>
+  <updated>2026-12-31T14:17:27+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/msx21-publicado</id>
+    <title>MSX-21, de ASCII (1983), por dentro: un casino al que se puede ganar</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MSX21-disassembly/"/>
+    <published>2026-12-31T14:17:27+01:00</published>
+    <updated>2026-12-31T14:17:27+01:00</updated>
+    <summary type="text">El 21 y el póker en BASIC, con trece bytes de código máquina. La banca juega aunque te hayas pasado, y si se pasa ella también, es empate. La web calcula lo que vuelve en cada juego, cómo jugar al 21, cómo se montan las 52 cartas y los tres finales. Las 372 líneas, explicadas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/msxderby-publicado</id>
     <title>MSX Derby, de ASCII (1983), por dentro: las cuotas están mal calculadas</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T02:34:20+01:00</published>
     <updated>2026-12-31T02:34:20+01:00</updated>
     <summary type="text">Tres juegos diminutos que solo funcionan con ratón: tiro al plato, topos y romper ladrillos. La web lleva las dieciséis pantallas de ladrillos, el BASIC con comentarios y un descuido: las instrucciones prometen cinco bolas y el juego da cuatro. El 54,2 % de las instrucciones de código máquina, comentado; se rehace byte a byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/blasterburn-publicado</id>
-    <title>Blaster Burn, de Compile (1989-1991), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BlasterBurn-disassembly/"/>
-    <published>2026-12-31T01:50:56+01:00</published>
-    <updated>2026-12-31T01:50:56+01:00</updated>
-    <summary type="text">Un juego de naves por entregas: once capítulos en once discos de la revista Disc Station, todos aquí, con la historia traducida, los nombres de los enemigos y las músicas con su título. Y dos hallazgos comprobados jugando: el jefe final no muere nunca si llevas 1, 3 o 7 cristales, y el rompecabezas de la tienda, resuelto, descubre quién es el comerciante. El 43,5 % de las instrucciones, comentado; se rehace byte a byte.</summary>
   </entry>
 </feed>

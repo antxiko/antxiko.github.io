@@ -12346,6 +12346,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="msx21",
+        grupo="ascii",
+        titulo="MSX-21",
+        anio=1983,
+        repo="https://github.com/antxiko/MSX21-disassembly",
+        web="https://antxiko.github.io/MSX21-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="21 and poker against the computer, in BASIC. If both you and the dealer go over 21 it is a draw, and that changes everything: the web works out <b>what comes back of every 100 dollars</b> and how to play.",
+            es="El 21 y el p&oacute;ker contra el ordenador, en BASIC. Si os pas&aacute;is de 21 t&uacute; y la banca es empate, y eso lo cambia todo: la web calcula <b>lo que vuelve de cada 100 d&oacute;lares</b> y c&oacute;mo conviene jugar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(372, i)}</b> lines of BASIC, all explained &middot; {cif(22, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(372, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(22, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Poker pays better than 21.",
+            es="El p&oacute;ker paga mejor que el 21.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15766,6 +15794,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="msx21-publicado", clave="msx21",
+         clase="nuevo", fecha="2026-12-31T14:17:27+01:00",
+         enlace="https://antxiko.github.io/MSX21-disassembly/",
+         titulo=dict(en="MSX-21, by ASCII (1983), taken apart: a casino you can beat",
+                     es="MSX-21, de ASCII (1983), por dentro: un casino al que se puede ganar"),
+         resumen=dict(
+             en="21 and poker in BASIC, with thirteen bytes of machine code. The dealer plays on even when you have gone over, and if it goes over too it is a draw. The web works out what comes back at each game, how to play 21, how the 52 cards are put together and the three endings. All 372 lines explained.",
+             es="El 21 y el póker en BASIC, con trece bytes de código máquina. La banca juega aunque te hayas pasado, y si se pasa ella también, es empate. La web calcula lo que vuelve en cada juego, cómo jugar al 21, cómo se montan las 52 cartas y los tres finales. Las 372 líneas, explicadas.")),
     dict(id="msxderby-publicado", clave="msxderby",
          clase="nuevo", fecha="2026-12-31T14:06:13+01:00",
          enlace="https://antxiko.github.io/MSXDerby-disassembly/",
