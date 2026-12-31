@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 398 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 399 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T01:50:56+01:00</updated>
+  <updated>2026-12-31T02:34:20+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/mousegames-publicado</id>
+    <title>Mouse Games, by Gappa &amp; Ari (1988), taken apart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MouseGames-disassembly/"/>
+    <published>2026-12-31T02:34:20+01:00</published>
+    <updated>2026-12-31T02:34:20+01:00</updated>
+    <summary type="text">Three tiny games that only work with a mouse: clay shooting, moles and brick breaking. The web has the sixteen brick screens, the BASIC with comments and a slip: the instructions promise five balls and the game gives four. 54.2% of the machine code instructions commented; it rebuilds byte for byte.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/blasterburn-publicado</id>
     <title>Blaster Burn, by Compile (1989-1991), taken apart</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T15:04:11+01:00</published>
     <updated>2026-12-30T15:04:11+01:00</updated>
     <summary type="text">The Aleste on foot for the MSX2: whole maps with every enemy in place, the five bosses, the intro and the ending translated, all its music, and a complete title screen on the disk that the game never shows. 42.5% of the instructions commented; it rebuilds byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/shinmaou-publicado</id>
-    <title>Shin Maou Golvellius, by Compile (1988), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ShinMaouGolvellius-disassembly/"/>
-    <published>2026-12-30T14:00:19+01:00</published>
-    <updated>2026-12-30T14:00:19+01:00</updated>
-    <summary type="text">The second Golvellius for the MSX2, on three disks: whole maps with every hole numbered, a full guide, the intro and the ending translated, all its music and the word that opens ninety-nine save slots. 44.6% of the instructions commented; it rebuilds byte for byte.</summary>
   </entry>
 </feed>

@@ -9317,6 +9317,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="mousegames",
+        grupo="msx-exclusive",
+        titulo="Mouse Games",
+        anio=1988,
+        repo="https://github.com/antxiko/MouseGames-disassembly",
+        web="https://antxiko.github.io/MouseGames-disassembly/",
+        meta=dict(
+            en="Gappa &amp; Ari &middot; MSX2 &middot; disk &middot; mouse only",
+            es="Gappa &amp; Ari &middot; MSX2 &middot; disquete &middot; solo con rat&oacute;n",
+        ),
+        claim=dict(
+            en="Clay shooting, moles and brick breaking, made to try out the MSX's mouse. 230 lines of BASIC and a little machine code, explained in full, with the sixteen brick screens and <b>a ball the instructions promise and the game never gives</b>.",
+            es="Tiro al plato, topos y romper ladrillos, para estrenar el rat&oacute;n del MSX. 230 l&iacute;neas de BASIC y un poco de c&oacute;digo m&aacute;quina, explicados enteros, con las diecis&eacute;is pantallas de ladrillos y <b>una bola que prometen las instrucciones y el juego no da</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(7322, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1326, i)} of code and {cif(5996, i)} of data "
+                          f"&middot; {cif(45, i)} routines &middot; commented "
+                          f"to <b>54.2%</b>"),
+            es=lambda i: (f"{cif(7322, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1326, i)} de c&oacute;digo y {cif(5996, i)} de datos "
+                          f"&middot; {cif(45, i)} rutinas &middot; comentado "
+                          f"al <b>54,2 %</b>"),
+        ),
+        nota=dict(
+            en="Catalogues list it under Compile, but the program only names Gappa &amp; Ari.",
+            es="En los cat&aacute;logos sale como de Compile, pero el programa solo nombra a Gappa &amp; Ari.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -15266,6 +15298,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="mousegames-publicado", clave="mousegames",
+         clase="nuevo", fecha="2026-12-31T02:34:20+01:00",
+         enlace="https://antxiko.github.io/MouseGames-disassembly/",
+         titulo=dict(en="Mouse Games, by Gappa & Ari (1988), taken apart",
+                     es="Mouse Games, de Gappa & Ari (1988), por dentro"),
+         resumen=dict(
+             en="Three tiny games that only work with a mouse: clay shooting, moles and brick breaking. The web has the sixteen brick screens, the BASIC with comments and a slip: the instructions promise five balls and the game gives four. 54.2% of the machine code instructions commented; it rebuilds byte for byte.",
+             es="Tres juegos diminutos que solo funcionan con ratón: tiro al plato, topos y romper ladrillos. La web lleva las dieciséis pantallas de ladrillos, el BASIC con comentarios y un descuido: las instrucciones prometen cinco bolas y el juego da cuatro. El 54,2 % de las instrucciones de código máquina, comentado; se rehace byte a byte.")),
     dict(id="blasterburn-publicado", clave="blasterburn",
          clase="nuevo", fecha="2026-12-31T01:50:56+01:00",
          enlace="https://antxiko.github.io/BlasterBurn-disassembly/",
