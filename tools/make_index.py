@@ -12282,6 +12282,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="lordover",
+        grupo="ascii",
+        titulo="Lord Over",
+        anio=1984,
+        repo="https://github.com/antxiko/LordOver-disassembly",
+        web="https://antxiko.github.io/LordOver-disassembly/",
+        meta=dict(
+            en="ASCII &middot; T. Shimada, M. Akahane, H. Godai &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; T. Shimada, M. Akahane, H. Godai &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Turn-based conquest, in Japanese, in a land of 18 areas full of orcs. The rules it never explains are here: what each land pays, the odds of every battle and <b>exactly when the orcs attack</b>.",
+            es="Conquista por turnos, en japon&eacute;s, en una tierra de 18 zonas llena de orcos. Aqu&iacute; est&aacute;n las reglas que no explica: lo que renta cada tierra, lo que se gana en cada combate y <b>cu&aacute;ndo atacan los orcos</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9310, i)} of code and {cif(7074, i)} of data "
+                          f"&middot; {cif(433, i)} routines &middot; commented "
+                          f"to <b>42.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9310, i)} de c&oacute;digo y {cif(7074, i)} de datos "
+                          f"&middot; {cif(433, i)} rutinas &middot; comentado "
+                          f"al <b>42,2 %</b>"),
+        ),
+        nota=dict(
+            en="Hold castles I, K and R at once and you win.",
+            es="Con los castillos I, K y R a la vez, se gana.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15702,6 +15734,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="lordover-publicado", clave="lordover",
+         clase="nuevo", fecha="2026-12-31T13:55:48+01:00",
+         enlace="https://antxiko.github.io/LordOver-disassembly/",
+         titulo=dict(en="Lord Over, by ASCII (1984), taken apart: the rules it never explains",
+                     es="Lord Over, de ASCII (1984), por dentro: las reglas que no explica"),
+         resumen=dict(
+             en="A game of conquest in Japanese where who falls in battle depends only on the colour of the land. The web has the odds, what makes the orcs attack, the dragons, bees and witches that turn up unasked, and a game won with nothing but the keys. Rebuilt byte for byte and commented to 42.2%.",
+             es="Un juego de conquista en japonés donde quién cae en un combate depende solo del color de la tierra. La web lleva las cifras, qué hace que ataquen los orcos, los dragones, abejas y brujas que salen sin que nadie los llame, y una partida ganada solo con las teclas. Rehecho byte a byte y comentado al 42,2 %.")),
     dict(id="golfgame-publicado", clave="golfgame",
          clase="nuevo", fecha="2026-12-31T13:30:46+01:00",
          enlace="https://antxiko.github.io/GolfGame-disassembly/",

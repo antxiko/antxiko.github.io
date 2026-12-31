@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 412 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 413 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T13:30:46+01:00</updated>
+  <updated>2026-12-31T13:55:48+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/lordover-publicado</id>
+    <title>Lord Over, de ASCII (1984), por dentro: las reglas que no explica</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LordOver-disassembly/"/>
+    <published>2026-12-31T13:55:48+01:00</published>
+    <updated>2026-12-31T13:55:48+01:00</updated>
+    <summary type="text">Un juego de conquista en japonés donde quién cae en un combate depende solo del color de la tierra. La web lleva las cifras, qué hace que ataquen los orcos, los dragones, abejas y brujas que salen sin que nadie los llame, y una partida ganada solo con las teclas. Rehecho byte a byte y comentado al 42,2 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/golfgame-publicado</id>
     <title>Golf Game, de ASCII (1983), por dentro: el último tiro de su autor sigue dentro</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T01:41:26+01:00</published>
     <updated>2026-12-31T01:41:26+01:00</updated>
     <summary type="text">Las tres aventuras de Lulba, dibujadas y programadas de nuevo para MSX2, y un episodio que no estaba en ninguna. Está todo explicado: la máquina que lee los guiones, los cuatro episodios resueltos, qué cambia respecto a los juegos de antes, 43 músicas por el PSG y por el MSX-MUSIC, y 674 textos traducidos.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/lulba3-publicado</id>
-    <title>Madoushi Lulba 3 (1989), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MadoushiLulba3-disassembly/"/>
-    <published>2026-12-31T00:33:08+01:00</published>
-    <updated>2026-12-31T00:33:08+01:00</updated>
-    <summary type="text">La última de las tres aventuras de humor de MSX2, de la cuarta Disc Station de Compile. Están explicadas sus 1.223 líneas de BASIC, los textos traducidos, un mapa con la solución en dieciocho teclas y sus trece músicas por el PSG y por el MSX-MUSIC. En el disquete seguía un borrador de la historia entera que el juego no enseña nunca.</summary>
   </entry>
 </feed>
