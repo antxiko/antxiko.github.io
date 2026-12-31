@@ -12254,6 +12254,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="golfgame",
+        grupo="ascii",
+        titulo="Golf Game",
+        anio=1983,
+        repo="https://github.com/antxiko/GolfGame-disassembly",
+        web="https://antxiko.github.io/GolfGame-disassembly/",
+        meta=dict(
+            en="ASCII &middot; N. U. &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; N. U. &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Nine holes of golf written entirely in BASIC. The nine maps are here, with <b>how far each club reaches</b> by the program's own formulas, and the last shot its author played, still in the cartridge.",
+            es="Nueve hoyos de golf escritos enteros en BASIC. Aqu&iacute; est&aacute;n los nueve mapas, <b>lo que llega cada palo</b> seg&uacute;n las f&oacute;rmulas del programa, y el &uacute;ltimo tiro de su autor, que sigue en el cartucho.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(507, i)}</b> lines of BASIC, all explained &middot; {cif(23, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(507, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(23, i)} rutinas"),
+        ),
+        nota=dict(
+            en="The 1-iron reaches further than the 3-wood.",
+            es="El hierro 1 llega m&aacute;s lejos que la madera 3.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15674,6 +15702,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="golfgame-publicado", clave="golfgame",
+         clase="nuevo", fecha="2026-12-31T13:30:46+01:00",
+         enlace="https://antxiko.github.io/GolfGame-disassembly/",
+         titulo=dict(en="Golf Game, by ASCII (1983), taken apart: its author's last shot is still inside",
+                     es="Golf Game, de ASCII (1983), por dentro: el último tiro de su autor sigue dentro"),
+         resumen=dict(
+             en="Nine holes in BASIC, dated 5 August 1983. The web has the maps, how far each club reaches, and why player 1 always plays with player 2's luck. The variables of the author's last shot were left in the cartridge: worked out again, the ball lands on the same dot. All 507 lines explained.",
+             es="Nueve hoyos en BASIC, con fecha del 5 de agosto de 1983. La web lleva los mapas, lo que llega cada palo y por qué el jugador 1 tira siempre con la suerte del 2. Las variables del último tiro del autor se quedaron en el cartucho: repetida la cuenta, la bola cae en el mismo punto. Las 507 líneas, explicadas.")),
     dict(id="gangmaster-publicado", clave="gangmaster",
          clase="nuevo", fecha="2026-12-31T13:07:43+01:00",
          enlace="https://antxiko.github.io/GangMaster-disassembly/",

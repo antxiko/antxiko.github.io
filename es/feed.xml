@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 411 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 412 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2026-12-31T13:07:43+01:00</updated>
+  <updated>2026-12-31T13:30:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/golfgame-publicado</id>
+    <title>Golf Game, de ASCII (1983), por dentro: el último tiro de su autor sigue dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/GolfGame-disassembly/"/>
+    <published>2026-12-31T13:30:46+01:00</published>
+    <updated>2026-12-31T13:30:46+01:00</updated>
+    <summary type="text">Nueve hoyos en BASIC, con fecha del 5 de agosto de 1983. La web lleva los mapas, lo que llega cada palo y por qué el jugador 1 tira siempre con la suerte del 2. Las variables del último tiro del autor se quedaron en el cartucho: repetida la cuenta, la bola cae en el mismo punto. Las 507 líneas, explicadas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/gangmaster-publicado</id>
     <title>Gang Master, de ASCII (1983), por dentro: el robo entero, traducido</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T00:33:08+01:00</published>
     <updated>2026-12-31T00:33:08+01:00</updated>
     <summary type="text">La última de las tres aventuras de humor de MSX2, de la cuarta Disc Station de Compile. Están explicadas sus 1.223 líneas de BASIC, los textos traducidos, un mapa con la solución en dieciocho teclas y sus trece músicas por el PSG y por el MSX-MUSIC. En el disquete seguía un borrador de la historia entera que el juego no enseña nunca.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/supercooks-publicado</id>
-    <title>Super Cooks, de Compile (1989), por dentro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SuperCooks-disassembly/"/>
-    <published>2026-12-31T00:24:13+01:00</published>
-    <updated>2026-12-31T00:24:13+01:00</updated>
-    <summary type="text">Kelesis, el héroe de Golvellius, se entrena como cocinero en Kitchen Land. La web lleva los cinco mapas con todas sus casas, los jefes, las tres bodas del final y todos los diálogos traducidos. Y dos hallazgos, comprobados jugando: la pista de la tarta gigante está mal, y la lata de espinacas y la bata no hacen nada. El 44,0 % de las instrucciones, comentado; se rehace byte a byte.</summary>
   </entry>
 </feed>
