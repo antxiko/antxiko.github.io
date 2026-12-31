@@ -12438,6 +12438,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="moonlanding",
+        grupo="ascii",
+        titulo="Moon Landing",
+        anio=1983,
+        repo="https://github.com/antxiko/MoonLanding-disassembly",
+        web="https://antxiko.github.io/MoonLanding-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge, all BASIC",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB, todo BASIC",
+        ),
+        claim=dict(
+            en="Turn the ship, fire the jet and come down gently, upright and on a pad. The web has the three maps with their thirteen pads and <b>how much fuel is left over at each level</b>, plus the grumbling story of the pilot.",
+            es="Gira la nave, suelta el chorro y baja despacio, de pie y en una plataforma. La web lleva los tres mapas con sus trece plataformas y <b>cu&aacute;nto combustible sobra en cada nivel</b>, y la historia de un piloto muy quejica.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(262, i)}</b> lines of BASIC, all explained &middot; {cif(7, i)} routines"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(262, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(7, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Mind the cave.",
+            es="Cuidado con la cueva.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15858,6 +15886,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="moonlanding-publicado", clave="moonlanding",
+         clase="nuevo", fecha="2026-12-31T15:00:39+01:00",
+         enlace="https://antxiko.github.io/MoonLanding-disassembly/",
+         titulo=dict(en="Moon Landing, by ASCII (1983), taken apart: 262 lines of BASIC and a clapped-out ship",
+                     es="Moon Landing, de ASCII (1983), por dentro: 262 líneas de BASIC y una nave cochambrosa"),
+         resumen=dict(
+             en="Lunar Lander with a cave on every map. A program of ours works out the thirteen landings beforehand with the game's own sums and then flies them with the keys, two of them in GIF. Also the translated story of the pilot, a fuel warning that cannot sound and an unused sign. All 262 lines explained.",
+             es="Un aterrizaje lunar con cueva en cada mapa. Un programa nuestro calcula antes los trece aterrizajes con las cuentas del propio juego y luego los vuela con las teclas; dos van en GIF. Además, la historia del piloto traducida, un aviso de combustible que no puede sonar y un signo sin usar. Las 262 líneas, explicadas.")),
     dict(id="mole-publicado", clave="mole",
          clase="nuevo", fecha="2026-12-31T14:43:54+01:00",
          enlace="https://antxiko.github.io/Mole-disassembly/",
