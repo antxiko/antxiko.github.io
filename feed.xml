@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 408 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 409 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T12:12:22+01:00</updated>
+  <updated>2026-12-31T12:30:12+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/crazybullet-publicado</id>
+    <title>Crazy Bullet, by ASCII (1983), taken apart: pieces of its source code are still inside</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CrazyBullet-disassembly/"/>
+    <published>2026-12-31T12:30:12+01:00</published>
+    <updated>2026-12-31T12:30:12+01:00</updated>
+    <summary type="text">A tank game where the bullet keeps turning with your tank. In the gaps of the cartridge are pieces of the author's assembly text, comments included, and one of them matches a routine of the game instruction by instruction. There is also a tenth zone the menu never offers. Rebuilt byte for byte and commented to 43.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/comettail-publicado</id>
     <title>Comet Tail, by ASCII (1983), taken apart: the password is written in the walls</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T23:23:55+01:00</published>
     <updated>2026-12-30T23:23:55+01:00</updated>
     <summary type="text">The MSX2 comedy adventure that came in Compile's first Disc Station: a chained girl, a ticklish old woman, a duck with a temper and a sorcerer. All 322 lines of BASIC are explained, the texts are translated and there is a map with the solution. The ending finishes in a syntax error that nobody sees, because it is written in black on black.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/nyanpi-publicado</id>
-    <title>Nyanpi, by Compile, taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Nyanpi-disassembly/"/>
-    <published>2026-12-30T22:52:56+01:00</published>
-    <updated>2026-12-30T22:52:56+01:00</updated>
-    <summary type="text">The puzzle with the cat and the turnstiles: all 40 rounds with their solutions, found from the rules in the program and played on the emulator. Plus the three Sum games on the same disk, a cheat and two hidden menus. 46.3% of the instructions commented; the disk rebuilds byte for byte.</summary>
   </entry>
 </feed>

@@ -12162,6 +12162,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="crazybullet",
+        grupo="ascii",
+        titulo="Crazy Bullet",
+        anio=1983,
+        repo="https://github.com/antxiko/CrazyBullet-disassembly",
+        web="https://antxiko.github.io/CrazyBullet-disassembly/",
+        meta=dict(
+            en="ASCII &middot; K. Takahashi &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; K. Takahashi &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Two tanks and a bullet you <b>steer after firing it</b>. All nine zones are drawn here, plus one you can't choose, and the pieces of the author's original program that were left in the cartridge.",
+            es="Dos tanques y una bala que <b>se gu&iacute;a despu&eacute;s de dispararla</b>. Aqu&iacute; est&aacute;n dibujadas las nueve zonas y una que no se puede elegir, y los trozos del programa original del autor que se quedaron en el cartucho.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(3035, i)} of code and {cif(13349, i)} of data "
+                          f"&middot; {cif(170, i)} routines &middot; commented "
+                          f"to <b>43.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(3035, i)} de c&oacute;digo y {cif(13349, i)} de datos "
+                          f"&middot; {cif(170, i)} rutinas &middot; comentado "
+                          f"al <b>43,6 %</b>"),
+        ),
+        nota=dict(
+            en="Head-on, the bullet does nothing.",
+            es="De frente, la bala no hace nada.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15582,6 +15614,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="crazybullet-publicado", clave="crazybullet",
+         clase="nuevo", fecha="2026-12-31T12:30:12+01:00",
+         enlace="https://antxiko.github.io/CrazyBullet-disassembly/",
+         titulo=dict(en="Crazy Bullet, by ASCII (1983), taken apart: pieces of its source code are still inside",
+                     es="Crazy Bullet, de ASCII (1983), por dentro: quedan trozos de su programa original"),
+         resumen=dict(
+             en="A tank game where the bullet keeps turning with your tank. In the gaps of the cartridge are pieces of the author's assembly text, comments included, and one of them matches a routine of the game instruction by instruction. There is also a tenth zone the menu never offers. Rebuilt byte for byte and commented to 43.6%.",
+             es="Un juego de tanques donde la bala sigue girando con el tanque. En los huecos del cartucho hay trozos del programa del autor en ensamblador, con sus comentarios, y uno coincide instrucción a instrucción con una rutina del juego. También hay una décima zona que el menú no ofrece. Rehecho byte a byte y comentado al 43,6 %.")),
     dict(id="comettail-publicado", clave="comettail",
          clase="nuevo", fecha="2026-12-31T12:12:22+01:00",
          enlace="https://antxiko.github.io/CometTail-disassembly/",
