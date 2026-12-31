@@ -12718,6 +12718,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="angelo",
+        grupo="ascii",
+        titulo="Angelo",
+        anio=1984,
+        repo="https://github.com/antxiko/Angelo-disassembly",
+        web="https://antxiko.github.io/Angelo-disassembly/",
+        meta=dict(
+            en="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Mass Tael Ltd &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Clouds, ovens and a rainbow. The web explains the three scenes from the code, plays them with the keys and shows how <b>every plate you get in plays a note of the final tune</b>.",
+            es="Nubes, hornos y un arco&iacute;ris. La web cuenta las tres escenas le&iacute;das en el c&oacute;digo, las juega con las teclas y ense&ntilde;a c&oacute;mo <b>cada plato que metes toca una nota de la m&uacute;sica del final</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10945, i)} of code and {cif(5439, i)} of data "
+                          f"&middot; {cif(651, i)} routines &middot; commented "
+                          f"to <b>40.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10945, i)} de c&oacute;digo y {cif(5439, i)} de datos "
+                          f"&middot; {cif(651, i)} rutinas &middot; comentado "
+                          f"al <b>40,3 %</b>"),
+        ),
+        nota=dict(
+            en="Mind the dog.",
+            es="Cuidado con el perro.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16138,6 +16170,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="angelo-publicado", clave="angelo",
+         clase="nuevo", fecha="2026-12-31T19:23:37+01:00",
+         enlace="https://antxiko.github.io/Angelo-disassembly/",
+         titulo=dict(en="Angelo, by Mass Tael and ASCII (1984), taken apart: an angel builds a rainbow",
+                     es="Angelo, de Mass Tael y ASCII (1984), por dentro: un ángel construye un arcoíris"),
+         resumen=dict(
+             en="Set clouds on pedestals, bake coloured bricks and throw plates into tubes. The web has the three scenes with all their rules, played with the keys, the bonus of six times your score, thirteen sounds and a detail: the plates play the final tune note by note. Commented to 40.3%.",
+             es="Posar nubes en pedestales, cocer ladrillos de colores y lanzar platos a los tubos. La web lleva las tres escenas con todas sus reglas, jugadas con las teclas, el premio de seis veces los puntos, trece sonidos y un detalle: los platos tocan la música del final nota a nota. Comentado al 40,3 %.")),
     dict(id="actman-publicado", clave="actman",
          clase="nuevo", fecha="2026-12-31T18:31:19+01:00",
          enlace="https://antxiko.github.io/Actman-disassembly/",
