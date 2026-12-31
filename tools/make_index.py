@@ -14487,7 +14487,7 @@ GRUPOS = [
     dict(id="compile", titulo=dict(en="Compile", es="Compile")),
     dict(id="telenet", titulo=dict(en="Telenet Japan", es="Telenet Japan")),
     dict(id="ascii", titulo=dict(en="ASCII", es="ASCII")),
-    dict(id="osaru", titulo=dict(en="Osaru no Gundan", es="Osaru no Gundan")),
+    dict(id="osaru", titulo=dict(en="Osaru no Gundan / Monkeydo", es="Osaru no Gundan / Monkeydo")),
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
@@ -15426,6 +15426,30 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="quiz-respuestas", clase="actualiza", clave="quiz",
+         fecha="2026-12-31T09:33:03+01:00",
+         enlace="https://antxiko.github.io/DragonQuiz-disassembly/THE-QUESTIONS.html",
+         titulo=dict(en='Dragon Quiz: the wrong answers, translated too',
+                     es='Dragon Quiz: las respuestas malas, también traducidas'),
+         resumen=dict(
+             en='The 2,048 questions now have all four answers in English and Spanish, jokes included.',
+             es='Las 2.048 preguntas llevan ya las cuatro respuestas en español y en inglés, chistes incluidos.')),
+    dict(id="runemaster3-nombres", clase="actualiza", clave="runemaster3",
+         fecha="2026-12-31T09:33:03+01:00",
+         enlace="https://antxiko.github.io/RuneMaster3-disassembly/THE-WARLORDS.html",
+         titulo=dict(en='Rune Master III: the warlords by their Chinese names',
+                     es='Rune Master III: los generales, con su nombre chino'),
+         resumen=dict(
+             en='The game writes them in kana. 89 of the 94 now carry their name from the Three Kingdoms; the other five could be more than one person.',
+             es='El juego los escribe en kana. 89 de los 94 llevan ya su nombre de los Tres Reinos; los otros cinco pueden ser más de uno.')),
+    dict(id="nyanpi-rotulo", clase="actualiza", clave="nyanpi",
+         fecha="2026-12-31T09:33:03+01:00",
+         enlace="https://antxiko.github.io/Nyanpi-disassembly/THE-SUM-GAMES.html",
+         titulo=dict(en='Nyanpi: the hero of Sum the Forever has a name',
+                     es='Nyanpi: el protagonista de Sum the Forever tiene nombre'),
+         resumen=dict(
+             en='The caption of the introduction, drawn from the disk and translated.',
+             es='El rótulo de la presentación, dibujado desde el disco y traducido.')),
     dict(id="greencrystal-publicado", clave="greencrystal",
          clase="nuevo", fecha="2026-12-31T04:10:25+01:00",
          enlace="https://antxiko.github.io/GreenCrystal-disassembly/",
