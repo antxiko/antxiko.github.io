@@ -12098,6 +12098,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="candoo",
+        grupo="ascii",
+        titulo="Candoo Ninja",
+        anio=1983,
+        repo="https://github.com/antxiko/CandooNinja-disassembly",
+        web="https://antxiko.github.io/CandooNinja-disassembly/",
+        meta=dict(
+            en="Mass Tael Ltd / ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Mass Tael Ltd / ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A ninja and four phases: a cave, platforms with guards, eight keys and a climb up a rope. <b>All four maps are here, whole</b>, and the phases being played. Its random numbers come from reading its own ROM.",
+            es="Un ninja y cuatro fases: una cueva, plataformas con guardianes, ocho llaves y una subida por una cuerda. <b>Aqu&iacute; est&aacute;n los cuatro mapas enteros</b> y las fases jugadas. El azar lo saca leyendo su propia ROM.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11681, i)} of code and {cif(4703, i)} of data "
+                          f"&middot; {cif(661, i)} routines &middot; commented "
+                          f"to <b>40.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11681, i)} de c&oacute;digo y {cif(4703, i)} de datos "
+                          f"&middot; {cif(661, i)} rutinas &middot; comentado "
+                          f"al <b>40,2 %</b>"),
+        ),
+        nota=dict(
+            en="Made by Mass Tael Ltd, presented by ASCII.",
+            es="Lo hizo Mass Tael Ltd y lo presenta ASCII.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15518,6 +15550,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="candoo-publicado", clave="candoo",
+         clase="nuevo", fecha="2026-12-31T11:33:19+01:00",
+         enlace="https://antxiko.github.io/CandooNinja-disassembly/",
+         titulo=dict(en="Candoo Ninja (1983), taken apart: four phases with their maps, and each one played",
+                     es="Candoo Ninja (1983), por dentro: cuatro fases con su mapa, y cada una jugada"),
+         resumen=dict(
+             en="A 16 KB cartridge by Mass Tael Ltd, presented by ASCII, rebuilt byte for byte and commented to 40.2%. The web has the four maps, the phases played with nothing but the keys, the six difficulties and nineteen sounds. It gets its random numbers by reading its own ROM, and it draws the ninja only once.",
+             es="Un cartucho de 16 KB de Mass Tael Ltd, presentado por ASCII, rehecho byte a byte y comentado al 40,2 %. La web lleva los cuatro mapas, las fases jugadas solo con las teclas, las seis dificultades y diecinueve sonidos. El azar lo saca leyendo su propia ROM, y al ninja lo dibuja una sola vez.")),
     dict(id="breakout-publicado", clave="breakout",
          clase="nuevo", fecha="2026-12-31T10:56:34+01:00",
          enlace="https://antxiko.github.io/BreakOut-disassembly/",
