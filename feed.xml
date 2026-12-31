@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 405 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 406 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2026-12-31T10:28:24+01:00</updated>
+  <updated>2026-12-31T10:56:34+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/breakout-publicado</id>
+    <title>Break Out, by ASCII (1983), taken apart: a hidden editor, and the hint is written in bricks</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BreakOut-disassembly/"/>
+    <published>2026-12-31T10:56:34+01:00</published>
+    <updated>2026-12-31T10:56:34+01:00</updated>
+    <summary type="text">Pressing CTRL+E at PLAY AGAIN? opens a scene editor no screen mentions, and the password MSX.PASS lets you go to any of the 120 scenes. Eight of them spell out, in Japanese, "press CONTROL E". The web has all 120 drawn from the ROM, and what the author did in the session before saving the cartridge. Rebuilt byte for byte and commented to 49.4%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/brain-publicado</id>
     <title>The Brain, by ASCII (1983), taken apart: a memory game written entirely in BASIC</title>
@@ -159,13 +167,5 @@
     <published>2026-12-30T21:30:24+01:00</published>
     <updated>2026-12-30T21:30:24+01:00</updated>
     <summary type="text">China's Three Kingdoms on three disks: the maps, the 94 warlords, the enemies, the monkey races, the twelve endings, every text translated and all the music. Plus a hidden sound test and a face that spins in a program nobody loads. 52.7% of the instructions commented; it rebuilds byte for byte.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/quiz-publicado</id>
-    <title>Dragon Quiz, by Compile (1991), taken apart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DragonQuiz-disassembly/"/>
-    <published>2026-12-30T21:14:25+01:00</published>
-    <updated>2026-12-30T21:14:25+01:00</updated>
-    <summary type="text">The role-playing game where monsters ask you quiz questions: the 2,048 questions with their answers, eight maps with everything on them and how to get through each. And the hidden bits: Akina's video, the plea to copiers and the sound test. 50.5% of the instructions commented; both disks rebuild byte for byte.</summary>
   </entry>
 </feed>

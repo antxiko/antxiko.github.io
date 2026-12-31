@@ -12066,6 +12066,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="breakout",
+        grupo="ascii",
+        titulo="Break Out",
+        anio=1983,
+        repo="https://github.com/antxiko/BreakOut-disassembly",
+        web="https://antxiko.github.io/BreakOut-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Senmaru, Oshima, Mazda &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Senmaru, Oshima, Mazda &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A brick-breaking game with 120 scenes, all of them drawn here, and <b>a hidden editor</b>. The hint for opening it is written in bricks, and there is a password for going to any scene.",
+            es="Un rompeladrillos con 120 cuadros, todos dibujados aqu&iacute;, y <b>un editor escondido</b>. La pista para abrirlo est&aacute; escrita con ladrillos, y hay una contrase&ntilde;a para ir a cualquiera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1217, i)} of code and {cif(15167, i)} of data "
+                          f"&middot; {cif(82, i)} routines &middot; commented "
+                          f"to <b>49.4%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1217, i)} de c&oacute;digo y {cif(15167, i)} de datos "
+                          f"&middot; {cif(82, i)} rutinas &middot; comentado "
+                          f"al <b>49,4 %</b>"),
+        ),
+        nota=dict(
+            en="At PLAY AGAIN?, press CTRL+E.",
+            es="En PLAY AGAIN?, aprieta CTRL+E.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -15486,6 +15518,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="breakout-publicado", clave="breakout",
+         clase="nuevo", fecha="2026-12-31T10:56:34+01:00",
+         enlace="https://antxiko.github.io/BreakOut-disassembly/",
+         titulo=dict(en="Break Out, by ASCII (1983), taken apart: a hidden editor, and the hint is written in bricks",
+                     es="Break Out, de ASCII (1983), por dentro: un editor escondido, y la pista está escrita con ladrillos"),
+         resumen=dict(
+             en="Pressing CTRL+E at PLAY AGAIN? opens a scene editor no screen mentions, and the password MSX.PASS lets you go to any of the 120 scenes. Eight of them spell out, in Japanese, \"press CONTROL E\". The web has all 120 drawn from the ROM, and what the author did in the session before saving the cartridge. Rebuilt byte for byte and commented to 49.4%.",
+             es="Con CTRL+E en PLAY AGAIN? se abre un editor de cuadros que no menciona ninguna pantalla, y la contraseña MSX.PASS deja ir a cualquiera de los 120. Ocho de ellos escriben, en japonés, «aprieta CONTROL E». La web los lleva todos dibujados desde la ROM, y cuenta lo que hizo el autor en la sesión de antes de grabar el cartucho. Rehecho byte a byte y comentado al 49,4 %.")),
     dict(id="brain-publicado", clave="brain",
          clase="nuevo", fecha="2026-12-31T10:28:24+01:00",
          enlace="https://antxiko.github.io/TheBrain-disassembly/",
