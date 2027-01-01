@@ -13902,6 +13902,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="glider",
+        grupo="ascii",
+        titulo="Glider",
+        anio=1985,
+        repo="https://github.com/antxiko/Glider-disassembly",
+        web="https://antxiko.github.io/Glider-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A light plane over three islands, by Zap. The web has <b>the whole map</b>, the four events explained, how to aim the bomb, and the volcano where you climb without burning fuel.",
+            es="Una avioneta sobre tres islas, de Zap. La web lleva <b>el mapa entero</b>, las cuatro pruebas explicadas, c&oacute;mo apuntar con la bomba y el volc&aacute;n donde se sube sin gastar combustible.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5674, i)} of code and {cif(10710, i)} of data "
+                          f"&middot; {cif(298, i)} routines &middot; commented "
+                          f"to <b>49.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5674, i)} de c&oacute;digo y {cif(10710, i)} de datos "
+                          f"&middot; {cif(298, i)} rutinas &middot; comentado "
+                          f"al <b>49,0 %</b>"),
+        ),
+        nota=dict(
+            en="Divide your altitude by five.",
+            es="Divide la altitud entre cinco.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17323,6 +17355,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="glider-publicado", clave="glider",
+         clase="nuevo", fecha="2027-01-01T11:36:19+01:00",
+         enlace="https://antxiko.github.io/Glider-disassembly/",
+         titulo=dict(en="Glider, by ASCII (1985), taken apart: three islands on one map",
+                     es="Glider, de ASCII (1985), por dentro: tres islas en un mapa"),
+         resumen=dict(
+             en="Four events with a light plane: check points, landings, bombs and staying up. The web draws the whole map from the cartridge, explains what the colour of each ring means and where the bomb lands, finds rising currents over the volcano and shows six pieces of map that were never used, one of them with a third petrol station. Commented to 49.0%.",
+             es="Cuatro pruebas con una avioneta: puntos de control, aterrizajes, bombas y aguantar arriba. La web dibuja el mapa entero desde el cartucho, explica qué dice el color de cada anillo y dónde cae la bomba, encuentra corrientes que suben sobre el volcán y enseña seis trozos de mapa que no se usaron, uno con una tercera gasolinera. Comentado al 49,0 %.")),
     dict(id="fairy-publicado", clave="fairy",
          clase="nuevo", fecha="2027-01-01T11:24:55+01:00",
          enlace="https://antxiko.github.io/Fairy-disassembly/",
