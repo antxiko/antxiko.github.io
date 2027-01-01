@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 450 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 451 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T07:26:18+01:00</updated>
+  <updated>2027-01-01T08:15:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/soukoban-publicado</id>
+    <title>Soukoban, by ASCII (1984), taken apart: an encrypted message and a tape that changes the game</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Soukoban-disassembly/"/>
+    <published>2027-01-01T08:15:25+01:00</published>
+    <updated>2027-01-01T08:15:25+01:00</updated>
+    <summary type="text">The MSX version of Thinking Rabbit's Sokoban, with its tapes. The web draws the 60 levels and the 41 new ones, shows the encrypted message that appears with exactly 77 moves and 7 pushes, and takes apart the Power Up, a tape that hooks into the cartridge and adds undo, replay and fast walking. Commented to 40.8%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/sirius-publicado</id>
     <title>Sirius' Turmoil, by ASCII (1984), taken apart: a level repeated 256 times and an Apple II inside</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T23:21:00+01:00</published>
     <updated>2026-12-31T23:21:00+01:00</updated>
     <summary type="text">A captain with a jet pack puts the zoo's creatures back in their cages. The web has the rules of the twenty scenes, what each opponent can do, how the points are counted, the ray that takes prisoners away, twelve sounds and two slips by the programmers that nobody notices. Commented to 40.0%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/boomerang-publicado</id>
-    <title>Boomerang, by ASCII (1984), taken apart: the programmer's cheats</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Boomerang-disassembly/"/>
-    <published>2026-12-31T22:26:44+01:00</published>
-    <updated>2026-12-31T22:26:44+01:00</updated>
-    <summary type="text">A boomerang that flies in a square and fourteen scenes with fourteen sets of enemies. The web has them all, the four ways they chase you, the hidden keys to skip a scene or win a man, a rule that does not work because of one instruction, and eight sounds. Commented to 43.0%.</summary>
   </entry>
 </feed>

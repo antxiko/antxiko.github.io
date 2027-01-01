@@ -13486,6 +13486,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="soukoban",
+        grupo="ascii",
+        titulo="Soukoban",
+        anio=1984,
+        repo="https://github.com/antxiko/Soukoban-disassembly",
+        web="https://antxiko.github.io/Soukoban-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The warehouse puzzle by Thinking Rabbit. The web has <b>its 60 levels and the 41 that came on tape</b>, an encrypted message you get with exactly 77 moves and 7 pushes, and the tape that adds undo to the cartridge.",
+            es="El rompecabezas del almac&eacute;n, de Thinking Rabbit. La web lleva <b>sus 60 pantallas y las 41 que salieron en cinta</b>, un letrero cifrado que sale con 77 pasos y 7 empujones justos, y la cinta que le ense&ntilde;a a deshacer.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7691, i)} of code and {cif(8693, i)} of data "
+                          f"&middot; {cif(509, i)} routines &middot; commented "
+                          f"to <b>40.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7691, i)} de c&oacute;digo y {cif(8693, i)} de datos "
+                          f"&middot; {cif(509, i)} rutinas &middot; comentado "
+                          f"al <b>40,8 %</b>"),
+        ),
+        nota=dict(
+            en="Stand still for a minute and the keeper lights up.",
+            es="Si paras un minuto, el mozo se enciende un cigarro.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16906,6 +16938,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="soukoban-publicado", clave="soukoban",
+         clase="nuevo", fecha="2027-01-01T08:15:25+01:00",
+         enlace="https://antxiko.github.io/Soukoban-disassembly/",
+         titulo=dict(en="Soukoban, by ASCII (1984), taken apart: an encrypted message and a tape that changes the game",
+                     es="Soukoban, de ASCII (1984), por dentro: un letrero cifrado y una cinta que cambia el juego"),
+         resumen=dict(
+             en="The MSX version of Thinking Rabbit's Sokoban, with its tapes. The web draws the 60 levels and the 41 new ones, shows the encrypted message that appears with exactly 77 moves and 7 pushes, and takes apart the Power Up, a tape that hooks into the cartridge and adds undo, replay and fast walking. Commented to 40.8%.",
+             es="La versión para MSX del Sokoban de Thinking Rabbit, con sus cintas. La web dibuja las 60 pantallas y las 41 nuevas, enseña el letrero cifrado que sale con 77 pasos y 7 empujones justos, y desmonta el Power Up, una cinta que se engancha al cartucho y le añade deshacer, repetir la partida y andar deprisa. Comentado al 40,8 %.")),
     dict(id="sirius-publicado", clave="sirius",
          clase="nuevo", fecha="2027-01-01T07:26:18+01:00",
          enlace="https://antxiko.github.io/SiriusTurmoil-disassembly/",
