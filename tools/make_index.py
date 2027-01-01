@@ -14090,6 +14090,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="robofrog",
+        grupo="ascii",
+        titulo="Robofrog",
+        anio=1985,
+        repo="https://github.com/antxiko/Robofrog-disassembly",
+        web="https://antxiko.github.io/Robofrog-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A frog that never stops hopping, by Mass Tael. The web has <b>its six levels side by side</b>, how to free the tadpole, and the hidden rule: the more you eat, the more birds come after you.",
+            es="Una rana que no para de saltar, de Mass Tael. La web lleva <b>los seis niveles juntos</b>, c&oacute;mo se suelta al renacuajo y la regla escondida: cuanto m&aacute;s comes, m&aacute;s p&aacute;jaros salen.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9623, i)} of code and {cif(6761, i)} of data "
+                          f"&middot; {cif(525, i)} routines &middot; commented "
+                          f"to <b>50.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9623, i)} de c&oacute;digo y {cif(6761, i)} de datos "
+                          f"&middot; {cif(525, i)} rutinas &middot; comentado "
+                          f"al <b>50,0 %</b>"),
+        ),
+        nota=dict(
+            en="Go through the thread.",
+            es="Atraviesa el hilo.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17544,6 +17576,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="robofrog-publicado", clave="robofrog",
+         clase="nuevo", fecha="2027-01-01T13:38:08+01:00",
+         enlace="https://antxiko.github.io/Robofrog-disassembly/",
+         titulo=dict(en="Robofrog, by ASCII (1985), taken apart: a tadpole, six shots and too many flies",
+                     es="Robofrog, de ASCII (1985), por dentro: un renacuajo, seis disparos y demasiadas moscas"),
+         resumen=dict(
+             en="A clockwork frog hops between seesaws to free a tadpole. The web shows the six levels side by side with the byte that sets their dangers, what the key and the two bars do, how to bring a spider down by its thread, and that the food bar decides how many birds come out. Commented to 50.0%.",
+             es="Una rana de cuerda salta entre balancines para soltar a un renacuajo. La web enseña los seis niveles juntos con el byte que decide sus peligros, para qué sirven la llave y las dos barras, cómo tirar a una araña cortándole el hilo, y que la barra de la comida decide cuántos pájaros salen. Comentado al 50,0 %.")),
     dict(id="redzone-publicado", clave="redzone",
          clase="nuevo", fecha="2027-01-01T13:24:19+01:00",
          enlace="https://antxiko.github.io/RedZone-disassembly/",

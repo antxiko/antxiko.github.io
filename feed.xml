@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 470 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 471 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T13:24:19+01:00</updated>
+  <updated>2027-01-01T13:38:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/robofrog-publicado</id>
+    <title>Robofrog, by ASCII (1985), taken apart: a tadpole, six shots and too many flies</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Robofrog-disassembly/"/>
+    <published>2027-01-01T13:38:08+01:00</published>
+    <updated>2027-01-01T13:38:08+01:00</updated>
+    <summary type="text">A clockwork frog hops between seesaws to free a tadpole. The web shows the six levels side by side with the byte that sets their dangers, what the key and the two bars do, how to bring a spider down by its thread, and that the food bar decides how many birds come out. Commented to 50.0%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/redzone-publicado</id>
     <title>Red Zone, by ASCII (1985), taken apart: sixteen areas and a hidden way to choose them</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T08:25:44+01:00</published>
     <updated>2027-01-01T08:25:44+01:00</updated>
     <summary type="text">The MSX version of Tony Ngo's game for Sirius Software: 48 floors of girders, enemies you squish with your boots and a suitcase at the top. The web shows the enemies of every level, what falls from above, the parachute, the author's initials on a falling computer, and the trick of the eight character sets. Commented to 49.9%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/soukoban-publicado</id>
-    <title>Soukoban, by ASCII (1984), taken apart: an encrypted message and a tape that changes the game</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Soukoban-disassembly/"/>
-    <published>2027-01-01T08:15:25+01:00</published>
-    <updated>2027-01-01T08:15:25+01:00</updated>
-    <summary type="text">The MSX version of Thinking Rabbit's Sokoban, with its tapes. The web draws the 60 levels and the 41 new ones, shows the encrypted message that appears with exactly 77 moves and 7 pushes, and takes apart the Power Up, a tape that hooks into the cartridge and adds undo, replay and fast walking. Commented to 40.8%.</summary>
   </entry>
 </feed>
