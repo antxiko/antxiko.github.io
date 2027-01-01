@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 444 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 445 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T05:16:29+01:00</updated>
+  <updated>2027-01-01T06:00:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/manes-publicado</id>
+    <title>Manes, by Zap for ASCII (1984), taken apart: the four floors and the way out</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Manes-disassembly/"/>
+    <published>2027-01-01T06:00:25+01:00</published>
+    <updated>2027-01-01T06:00:25+01:00</updated>
+    <summary type="text">Four mazes you only see a tenth of at a time. The web draws them in full, with the path our program took through each, and tells of the key that kills you on the spot, the fifteen rafts that travel on top of each other and the difficulty that was written but never rises. Commented to 41.5%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ladderbuilding-publicado</id>
     <title>Ladder Building, by ASCII (1984), taken apart: somebody's unfinished game is still inside</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T18:31:19+01:00</published>
     <updated>2026-12-31T18:31:19+01:00</updated>
     <summary type="text">A platform game with poles and cables where you collect jigsaw pieces. The web has the six enemies, the nine layouts, the full 50,000-point bonus, eighteen sounds, and a typo nobody noticed: the title says ASCII COPORATION. Commented to 40.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/telebunnie-publicado</id>
-    <title>Telebunnie, by Mass Tael and ASCII (1983), taken apart: telepathy with a turtle</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Telebunnie-disassembly/"/>
-    <published>2026-12-31T17:35:56+01:00</published>
-    <updated>2026-12-31T17:35:56+01:00</updated>
-    <summary type="text">You move a rabbit, and a turtle obeys it from afar. The web has all the rules, the twelve screens, the teleport, the bonus, twenty-two sounds and a bug: the walls of the last screen should light up while the insect flies, but the order goes to the wrong port. Commented to 46.6%.</summary>
   </entry>
 </feed>

@@ -13294,6 +13294,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="manes",
+        grupo="ascii",
+        titulo="Manes",
+        anio=1984,
+        repo="https://github.com/antxiko/Manes-disassembly",
+        web="https://antxiko.github.io/Manes-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Zap &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Zap &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Get from the top right to the bottom right, four times: ladders, water, ice and lava. The web has <b>the four layouts in full</b>, each with its way out and a GIF.",
+            es="De arriba a la derecha a abajo a la derecha, cuatro veces: escaleras, agua, hielo y lava. La web lleva <b>los cuatro planos enteros</b>, cada uno con su salida y su GIF.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7016, i)} of code and {cif(9368, i)} of data "
+                          f"&middot; {cif(435, i)} routines &middot; commented "
+                          f"to <b>41.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7016, i)} de c&oacute;digo y {cif(9368, i)} de datos "
+                          f"&middot; {cif(435, i)} rutinas &middot; comentado "
+                          f"al <b>41,5 %</b>"),
+        ),
+        nota=dict(
+            en="Press E and you die.",
+            es="Si pulsas la E, mueres.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16714,6 +16746,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="manes-publicado", clave="manes",
+         clase="nuevo", fecha="2027-01-01T06:00:25+01:00",
+         enlace="https://antxiko.github.io/Manes-disassembly/",
+         titulo=dict(en="Manes, by Zap for ASCII (1984), taken apart: the four floors and the way out",
+                     es="Manes, de Zap para ASCII (1984), por dentro: los cuatro pisos y cómo se sale"),
+         resumen=dict(
+             en="Four mazes you only see a tenth of at a time. The web draws them in full, with the path our program took through each, and tells of the key that kills you on the spot, the fifteen rafts that travel on top of each other and the difficulty that was written but never rises. Commented to 41.5%.",
+             es="Cuatro laberintos de los que solo se ve la décima parte cada vez. La web los dibuja enteros, con el camino que siguió nuestro programa en cada uno, y cuenta lo de la tecla que te mata en el sitio, las quince balsas que viajan una encima de otra y la dificultad que está escrita pero nunca sube. Comentado al 41,5 %.")),
     dict(id="ladderbuilding-publicado", clave="ladderbuilding",
          clase="nuevo", fecha="2027-01-01T05:16:29+01:00",
          enlace="https://antxiko.github.io/LadderBuilding-disassembly/",
