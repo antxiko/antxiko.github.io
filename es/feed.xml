@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 466 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 467 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T12:17:57+01:00</updated>
+  <updated>2027-01-01T12:31:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/jump-publicado</id>
+    <title>Jump, de ASCII (1985), por dentro: las 27 fases y un camino que falta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jump-disassembly/"/>
+    <published>2027-01-01T12:31:32+01:00</published>
+    <updated>2027-01-01T12:31:32+01:00</updated>
+    <summary type="text">Un robot pinta cuatro pisos para que se parezcan a un modelo. La web trae las 27 fases con sus luces, agujeros y minas, explica los rodillos (JUMP da 20.000 y la pantalla no lo dice), enseña que los robots dejan de perseguirte al llegar a tu piso y dibuja el cuarto camino del platillo, perdido por un salto sin condición. Comentado al 45,6 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/motorbikemadness-publicado</id>
     <title>Motorbike Madness (Mastertronic, 1988), por triplicado: MSX, MS-DOS y Amiga</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T06:59:28+01:00</published>
     <updated>2027-01-01T06:59:28+01:00</updated>
     <summary type="text">Dieciocho hoyos vistos desde arriba, con viento, cuestas, arena y agua. La web dibuja cada hoyo con los golpes de una vuelta que jugó nuestro programa de principio a fin, explica la física de la bola y la raíz cuadrada hecha restando, y destapa la tecla L, que pide una cinta con otro campo. Comentado al 40,1 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/omacfarmer-publicado</id>
-    <title>O'Mac Farmer, de Mass Tael para ASCII (1984), por dentro: un paseo por el cielo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OMacFarmer-disassembly/"/>
-    <published>2027-01-01T06:20:46+01:00</published>
-    <updated>2027-01-01T06:20:46+01:00</updated>
-    <summary type="text">Un granjero que tiene que repasar su campo mientras lo persiguen bichos y pájaros. La web juega los tres campos de principio a fin, explica cómo decide cada bicho por dónde girar, enseña la lista de 64 números que el juego usa en vez del azar y saca al granjero del campo, por encima de los árboles y por delante del marcador. Comentado al 42,2 %.</summary>
   </entry>
 </feed>

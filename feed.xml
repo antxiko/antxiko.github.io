@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 466 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 467 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T12:17:57+01:00</updated>
+  <updated>2027-01-01T12:31:32+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/jump-publicado</id>
+    <title>Jump, by ASCII (1985), taken apart: the 27 stages and a missing path</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jump-disassembly/"/>
+    <published>2027-01-01T12:31:32+01:00</published>
+    <updated>2027-01-01T12:31:32+01:00</updated>
+    <summary type="text">A robot paints four floors to match a model. The web lists the 27 stages with their lights, holes and mines, explains the slot machine (JUMP pays 20,000 and the screen never says so), shows that robots stop chasing you once they reach your floor, and draws the flying saucer's fourth path, lost to a jump without its condition. Commented to 45.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/motorbikemadness-publicado</id>
     <title>Motorbike Madness (Mastertronic, 1988), three times: MSX, MS-DOS and Amiga</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T06:59:28+01:00</published>
     <updated>2027-01-01T06:59:28+01:00</updated>
     <summary type="text">Eighteen holes seen from above, with wind, slopes, sand and water. The web draws each hole with the shots of a round our program played from start to finish, explains the physics of the ball and the square root done by subtracting, and uncovers the L key, which asks for a tape with another course. Commented to 40.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/omacfarmer-publicado</id>
-    <title>O'Mac Farmer, by Mass Tael for ASCII (1984), taken apart: a walk across the sky</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OMacFarmer-disassembly/"/>
-    <published>2027-01-01T06:20:46+01:00</published>
-    <updated>2027-01-01T06:20:46+01:00</updated>
-    <summary type="text">A farmer who has to go over his field while bugs and birds chase him. The web plays the three fields from start to finish, explains how each bug decides where to turn, shows the list of 64 numbers the game uses instead of chance, and walks the farmer out of the field, over the trees and past the score. Commented to 42.2%.</summary>
   </entry>
 </feed>

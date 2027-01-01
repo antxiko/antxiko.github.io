@@ -13962,6 +13962,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="jump",
+        grupo="ascii",
+        titulo="Jump",
+        anio=1985,
+        repo="https://github.com/antxiko/Jump-disassembly",
+        web="https://antxiko.github.io/Jump-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A robot hopping over four floors, by Mass Tael. The web has <b>all 27 stages</b>, how lights, holes and mines move, what the reels really pay, and a flying saucer path nobody has ever seen.",
+            es="Un robot que salta por cuatro pisos, de Mass Tael. La web lleva <b>las 27 fases</b>, c&oacute;mo se mueven las luces, los agujeros y las minas, lo que pagan de verdad los rodillos y un camino del platillo que nadie ha visto.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10208, i)} of code and {cif(6176, i)} of data "
+                          f"&middot; {cif(728, i)} routines &middot; commented "
+                          f"to <b>45.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10208, i)} de c&oacute;digo y {cif(6176, i)} de datos "
+                          f"&middot; {cif(728, i)} rutinas &middot; comentado "
+                          f"al <b>45,6 %</b>"),
+        ),
+        nota=dict(
+            en="Hold the button, then let go.",
+            es="Aprieta y luego suelta.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17416,6 +17448,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="jump-publicado", clave="jump",
+         clase="nuevo", fecha="2027-01-01T12:31:32+01:00",
+         enlace="https://antxiko.github.io/Jump-disassembly/",
+         titulo=dict(en="Jump, by ASCII (1985), taken apart: the 27 stages and a missing path",
+                     es="Jump, de ASCII (1985), por dentro: las 27 fases y un camino que falta"),
+         resumen=dict(
+             en="A robot paints four floors to match a model. The web lists the 27 stages with their lights, holes and mines, explains the slot machine (JUMP pays 20,000 and the screen never says so), shows that robots stop chasing you once they reach your floor, and draws the flying saucer's fourth path, lost to a jump without its condition. Commented to 45.6%.",
+             es="Un robot pinta cuatro pisos para que se parezcan a un modelo. La web trae las 27 fases con sus luces, agujeros y minas, explica los rodillos (JUMP da 20.000 y la pantalla no lo dice), enseña que los robots dejan de perseguirte al llegar a tu piso y dibuja el cuarto camino del platillo, perdido por un salto sin condición. Comentado al 45,6 %.")),
     dict(id="motorbikemadness-publicado", clave="motorbikemadness",
          clase="nuevo", fecha="2027-01-01T12:17:57+01:00",
          enlace="https://antxiko.github.io/MotorbikeMadness-disassembly/",
