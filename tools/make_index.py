@@ -13390,6 +13390,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="queensgolf",
+        grupo="ascii",
+        titulo="Queen's Golf",
+        anio=1984,
+        repo="https://github.com/antxiko/QueensGolf-disassembly",
+        web="https://antxiko.github.io/QueensGolf-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Golf from above, 18 holes. The web has <b>each hole drawn with the shots of a whole round</b>, the physics of the ball, and a hidden key that asks for a tape with another course.",
+            es="Golf visto desde arriba, 18 hoyos. La web lleva <b>cada hoyo con los golpes de una vuelta entera</b>, la f&iacute;sica de la bola y una tecla escondida que pide una cinta con otro campo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7961, i)} of code and {cif(8423, i)} of data "
+                          f"&middot; {cif(441, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7961, i)} de c&oacute;digo y {cif(8423, i)} de datos "
+                          f"&middot; {cif(441, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Press L on the menu.",
+            es="Pulsa la L en el men&uacute;.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16810,6 +16842,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="queensgolf-publicado", clave="queensgolf",
+         clase="nuevo", fecha="2027-01-01T06:59:28+01:00",
+         enlace="https://antxiko.github.io/QueensGolf-disassembly/",
+         titulo=dict(en="Queen's Golf, by ASCII (1984), taken apart: a hidden key that loads another course",
+                     es="Queen's Golf, de ASCII (1984), por dentro: una tecla escondida que carga otro campo"),
+         resumen=dict(
+             en="Eighteen holes seen from above, with wind, slopes, sand and water. The web draws each hole with the shots of a round our program played from start to finish, explains the physics of the ball and the square root done by subtracting, and uncovers the L key, which asks for a tape with another course. Commented to 40.1%.",
+             es="Dieciocho hoyos vistos desde arriba, con viento, cuestas, arena y agua. La web dibuja cada hoyo con los golpes de una vuelta que jugó nuestro programa de principio a fin, explica la física de la bola y la raíz cuadrada hecha restando, y destapa la tecla L, que pide una cinta con otro campo. Comentado al 40,1 %.")),
     dict(id="omacfarmer-publicado", clave="omacfarmer",
          clase="nuevo", fecha="2027-01-01T06:20:46+01:00",
          enlace="https://antxiko.github.io/OMacFarmer-disassembly/",
