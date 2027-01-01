@@ -14502,6 +14502,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tzr",
+        grupo="ascii",
+        titulo="TZR Grand Prix Rider",
+        anio=1986,
+        repo="https://github.com/antxiko/TZRGrandPrixRider-disassembly",
+        web="https://antxiko.github.io/TZRGrandPrixRider-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Motorbike racing seen from the handlebars. The web has <b>the nine circuits drawn from the ROM</b>, all the passwords, the circuit the selection screen does not show, and how the road is painted leaning.",
+            es="Carreras de motos vistas desde el manillar. La web lleva <b>los nueve circuitos dibujados desde la ROM</b>, todas las claves, el circuito que la pantalla de elegir no ense&ntilde;a y c&oacute;mo se pinta la carretera inclinada.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(20818, i)} of code and {cif(11950, i)} of data "
+                          f"&middot; {cif(811, i)} routines &middot; commented "
+                          f"to <b>42.9%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(20818, i)} de c&oacute;digo y {cif(11950, i)} de datos "
+                          f"&middot; {cif(811, i)} rutinas &middot; comentado "
+                          f"al <b>42,9 %</b>"),
+        ),
+        nota=dict(
+            en="Type HNKY.",
+            es="Escribe HNKY.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17956,6 +17988,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tzr-publicado", clave="tzr",
+         clase="nuevo", fecha="2027-01-01T17:56:29+01:00",
+         enlace="https://antxiko.github.io/TZRGrandPrixRider-disassembly/",
+         titulo=dict(en="TZR Grand Prix Rider, by ASCII (1986), taken apart: nine circuits, one of them hidden",
+                     es="TZR Grand Prix Rider, de ASCII (1986), por dentro: nueve circuitos, uno escondido"),
+         resumen=dict(
+             en="Motorbike racing seen from the bike, with a road that leans. The web has the nine circuits drawn from the ROM, their passwords, the one that can only be reached by typing HNKY, a signature that never appears on screen and how the road is painted dot by dot. Commented to 42.9%.",
+             es="Carreras de motos vistas desde la moto, con una carretera que se inclina. La web lleva los nueve circuitos dibujados desde la ROM, sus claves, el que solo sale escribiendo HNKY, una firma que no aparece nunca en pantalla y cómo se pinta la carretera punto a punto. Comentado al 42,9 %.")),
     dict(id="seikan-publicado", clave="seikan",
          clase="nuevo", fecha="2027-01-01T17:40:36+01:00",
          enlace="https://antxiko.github.io/SeikanTokkoutai-disassembly/",

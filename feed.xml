@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 483 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 484 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T17:40:36+01:00</updated>
+  <updated>2027-01-01T17:56:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tzr-publicado</id>
+    <title>TZR Grand Prix Rider, by ASCII (1986), taken apart: nine circuits, one of them hidden</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TZRGrandPrixRider-disassembly/"/>
+    <published>2027-01-01T17:56:29+01:00</published>
+    <updated>2027-01-01T17:56:29+01:00</updated>
+    <summary type="text">Motorbike racing seen from the bike, with a road that leans. The web has the nine circuits drawn from the ROM, their passwords, the one that can only be reached by typing HNKY, a signature that never appears on screen and how the road is painted dot by dot. Commented to 42.9%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/seikan-publicado</id>
     <title>Seikan Tokkoutai, by ASCII (1986), taken apart: 1,681 bytes and you are the missile</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T12:05:45+01:00</published>
     <updated>2027-01-01T12:05:45+01:00</updated>
     <summary type="text">Two tapes, five BASIC programs and a string of murders in Hokkaido, written by the author of Dragon Quest a year earlier. The web has the 588 messages translated, the 75 pictures traced by the game itself, every step of the solution, the three passwords with their meaning and the five authors who answer if you dial at random. All 1,542 lines of BASIC explained.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/glider-publicado</id>
-    <title>Glider, by ASCII (1985), taken apart: three islands on one map</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Glider-disassembly/"/>
-    <published>2027-01-01T11:36:19+01:00</published>
-    <updated>2027-01-01T11:36:19+01:00</updated>
-    <summary type="text">Four events with a light plane: check points, landings, bombs and staying up. The web draws the whole map from the cartridge, explains what the colour of each ring means and where the bomb lands, finds rising currents over the volcano and shows six pieces of map that were never used, one of them with a third petrol station. Commented to 49.0%.</summary>
   </entry>
 </feed>
