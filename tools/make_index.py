@@ -13646,6 +13646,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tetrahorror",
+        grupo="ascii",
+        titulo="Tetra Horror",
+        anio=1984,
+        repo="https://github.com/antxiko/TetraHorror-disassembly",
+        web="https://antxiko.github.io/TetraHorror-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A flamethrower against skulls that blow up, by Mass Tael Ltd. The web has <b>why the flame sometimes does not burn</b>, the three screens in motion, the difficulty table, and a title-screen sign that ruined three letters.",
+            es="Un lanzallamas contra calaveras que revientan, de Mass Tael Ltd. La web lleva <b>por qu&eacute; a veces la llama no quema</b>, las tres pantallas en marcha, la tabla de dificultad y un letrero de la portada que estrope&oacute; tres letras.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9557, i)} of code and {cif(6827, i)} of data "
+                          f"&middot; {cif(677, i)} routines &middot; commented "
+                          f"to <b>53.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9557, i)} de c&oacute;digo y {cif(6827, i)} de datos "
+                          f"&middot; {cif(677, i)} rutinas &middot; comentado "
+                          f"al <b>53,5 %</b>"),
+        ),
+        nota=dict(
+            en="Burn them sideways.",
+            es="Qu&eacute;malas de lado.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17066,6 +17098,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tetrahorror-publicado", clave="tetrahorror",
+         clase="nuevo", fecha="2027-01-01T09:41:07+01:00",
+         enlace="https://antxiko.github.io/TetraHorror-disassembly/",
+         titulo=dict(en="Tetra Horror, by ASCII (1984), taken apart: skulls that only burn sideways",
+                     es="Tetra Horror, de ASCII (1984), por dentro: calaveras que solo se queman de lado"),
+         resumen=dict(
+             en="Spell FUEL to fill the flamethrower, then burn the skulls before they blow up. The web explains why some flames go right over them, what happens when you fall down the shaft, how the stages get harder, and why this copy cannot spell JOYSTICK. All twenty-one sounds are there. Commented to 53.5%.",
+             es="Se forma la palabra FUEL para llenar el lanzallamas, y luego hay que quemar las calaveras antes de que revienten. La web explica por qué algunas llamas pasan por encima, qué pasa al caerse por el hueco, cómo se complican las fases y por qué esta copia no sabe escribir JOYSTICK. Están los veintiún sonidos. Comentado al 53,5 %.")),
     dict(id="tawara-publicado", clave="tawara",
          clase="nuevo", fecha="2027-01-01T09:19:50+01:00",
          enlace="https://antxiko.github.io/Tawara-disassembly/",

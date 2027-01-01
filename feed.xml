@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 455 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 456 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T09:19:50+01:00</updated>
+  <updated>2027-01-01T09:41:07+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/tetrahorror-publicado</id>
+    <title>Tetra Horror, by ASCII (1984), taken apart: skulls that only burn sideways</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TetraHorror-disassembly/"/>
+    <published>2027-01-01T09:41:07+01:00</published>
+    <updated>2027-01-01T09:41:07+01:00</updated>
+    <summary type="text">Spell FUEL to fill the flamethrower, then burn the skulls before they blow up. The web explains why some flames go right over them, what happens when you fall down the shaft, how the stages get harder, and why this copy cannot spell JOYSTICK. All twenty-one sounds are there. Commented to 53.5%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tawara-publicado</id>
     <title>Tawara, by ASCII (1984), taken apart: a flood that nobody draws</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T01:38:41+01:00</published>
     <updated>2027-01-01T01:38:41+01:00</updated>
     <summary type="text">Koi-koi with flower cards, over twelve rounds. The web has the rules from scratch, all 48 cards drawn from the cartridge, what each combination is worth, when the machine calls koi, and the rule it picks its cards by, checked over fifteen whole games. Commented to 41.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/funkymouse-publicado</id>
-    <title>Funky Mouse, by ZAP Corp. and ASCII (1984), taken apart: the ten houses, whole</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FunkyMouse-disassembly/"/>
-    <published>2027-01-01T01:20:43+01:00</published>
-    <updated>2027-01-01T01:20:43+01:00</updated>
-    <summary type="text">A mouse, five cakes per house and three cats that also know how to hide. The web has the ten houses drawn whole, with the cakes and the mousetrap in their place, the jump on top of a cat, the boxes, the cage each house hides and all the music. Commented to 41.5%.</summary>
   </entry>
 </feed>
