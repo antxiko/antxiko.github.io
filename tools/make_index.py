@@ -13038,6 +13038,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="hanafuda",
+        grupo="ascii",
+        titulo="Hanafuda Koi Koi",
+        anio=1984,
+        repo="https://github.com/antxiko/HanafudaKoiKoi-disassembly",
+        web="https://antxiko.github.io/HanafudaKoiKoi-disassembly/",
+        meta=dict(
+            en="RAMSOFT &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="RAMSOFT &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Japanese flower cards against the machine. The web explains the game from scratch, draws all 48 cards and gives <b>the one-line rule the machine plays by</b>: it guessed 1,155 cards out of 1,155.",
+            es="Cartas japonesas de flores contra la m&aacute;quina. La web explica el juego desde cero, dibuja las 48 cartas y da <b>la regla de una l&iacute;nea con la que juega la m&aacute;quina</b>: acert&oacute; 1.155 cartas de 1.155.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(7265, i)} of code and {cif(9119, i)} of data "
+                          f"&middot; {cif(416, i)} routines &middot; commented "
+                          f"to <b>41.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(7265, i)} de c&oacute;digo y {cif(9119, i)} de datos "
+                          f"&middot; {cif(416, i)} rutinas &middot; comentado "
+                          f"al <b>41,8 %</b>"),
+        ),
+        nota=dict(
+            en="Call koi. Or don't.",
+            es="Pide koi. O no.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16458,6 +16490,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="hanafuda-publicado", clave="hanafuda",
+         clase="nuevo", fecha="2027-01-01T01:38:41+01:00",
+         enlace="https://antxiko.github.io/HanafudaKoiKoi-disassembly/",
+         titulo=dict(en="Hanafuda Koi Koi, by RAMSOFT and ASCII (1984), taken apart: the machine does not think",
+                     es="Hanafuda Koi Koi, de RAMSOFT y ASCII (1984), por dentro: la máquina no piensa"),
+         resumen=dict(
+             en="Koi-koi with flower cards, over twelve rounds. The web has the rules from scratch, all 48 cards drawn from the cartridge, what each combination is worth, when the machine calls koi, and the rule it picks its cards by, checked over fifteen whole games. Commented to 41.8%.",
+             es="Koi-koi con cartas de flores, a doce rondas. La web lleva las reglas desde cero, las 48 cartas dibujadas desde el cartucho, lo que vale cada jugada, cuándo pide koi la máquina y la regla con la que elige carta, comprobada en quince partidas enteras. Comentado al 41,8 %.")),
     dict(id="funkymouse-publicado", clave="funkymouse",
          clase="nuevo", fecha="2027-01-01T01:20:43+01:00",
          enlace="https://antxiko.github.io/FunkyMouse-disassembly/",

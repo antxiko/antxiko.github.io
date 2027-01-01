@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 436 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 437 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T01:20:43+01:00</updated>
+  <updated>2027-01-01T01:38:41+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/hanafuda-publicado</id>
+    <title>Hanafuda Koi Koi, de RAMSOFT y ASCII (1984), por dentro: la máquina no piensa</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HanafudaKoiKoi-disassembly/"/>
+    <published>2027-01-01T01:38:41+01:00</published>
+    <updated>2027-01-01T01:38:41+01:00</updated>
+    <summary type="text">Koi-koi con cartas de flores, a doce rondas. La web lleva las reglas desde cero, las 48 cartas dibujadas desde el cartucho, lo que vale cada jugada, cuándo pide koi la máquina y la regla con la que elige carta, comprobada en quince partidas enteras. Comentado al 41,8 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/funkymouse-publicado</id>
     <title>Funky Mouse, de ZAP Corp. y ASCII (1984), por dentro: las diez casas, enteras</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T15:00:39+01:00</published>
     <updated>2026-12-31T15:00:39+01:00</updated>
     <summary type="text">Un aterrizaje lunar con cueva en cada mapa. Un programa nuestro calcula antes los trece aterrizajes con las cuentas del propio juego y luego los vuela con las teclas; dos van en GIF. Además, la historia del piloto traducida, un aviso de combustible que no puede sonar y un signo sin usar. Las 262 líneas, explicadas.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/mole-publicado</id>
-    <title>Mole, de ASCII (1983), por dentro: un segundo jugador del que nadie avisa</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Mole-disassembly/"/>
-    <published>2026-12-31T14:43:54+01:00</published>
-    <updated>2026-12-31T14:43:54+01:00</updated>
-    <summary type="text">Si juegas con el teclado, el joystick pasa a ser el enemigo: saca topos del color del martillo. La web cuenta también por qué cada topo vale 60 puntos por muy rápido que seas, qué rangos son el mismo dos veces, y el trozo de un mapa de Moon Landing que se quedó en el cartucho. Rehecho byte a byte y comentado al 44,3 %.</summary>
   </entry>
 </feed>
