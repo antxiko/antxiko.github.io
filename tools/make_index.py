@@ -13198,6 +13198,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="iligks4",
+        grupo="ascii",
+        titulo="Iligks Episode IV",
+        anio=1984,
+        repo="https://github.com/antxiko/IligksEpisodeIV-disassembly",
+        web="https://antxiko.github.io/IligksEpisodeIV-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A maze in 3D with its own day and night, and a viewer to see in the dark. The web has <b>all ten levels solved</b>, each with its plan and a GIF, and how to start at any of them.",
+            es="Un laberinto en 3D con su d&iacute;a y su noche, y un visor para ver a oscuras. La web lleva <b>los diez niveles resueltos</b>, cada uno con su plano y su GIF, y c&oacute;mo empezar en cualquiera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6483, i)} of code and {cif(9901, i)} of data "
+                          f"&middot; {cif(388, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6483, i)} de c&oacute;digo y {cif(9901, i)} de datos "
+                          f"&middot; {cif(388, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Iligks: vertigo, in Greek.",
+            es="Iligks: v&eacute;rtigo, en griego.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16618,6 +16650,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="iligks4-publicado", clave="iligks4",
+         clase="nuevo", fecha="2027-01-01T03:57:45+01:00",
+         enlace="https://antxiko.github.io/IligksEpisodeIV-disassembly/",
+         titulo=dict(en="Iligks Episode IV, by ASCII (1984), taken apart: all ten mazes solved",
+                     es="Iligks Episode IV, de ASCII (1984), por dentro: los diez laberintos resueltos"),
+         resumen=dict(
+             en="A maze seen from the inside, with a clock, a sun that rises in the east and creatures whose heartbeat gives them away. The web has the plan and the solution of each level, the number you hold down to choose one, the gold that is good for nothing, and how a 3D view fits with no perspective sums. Commented to 40.1%.",
+             es="Un laberinto visto desde dentro, con reloj, un sol que sale por el este y bichos a los que delata su latido. La web lleva el plano y la solución de cada nivel, el número que se aprieta para elegirlo, el oro que no sirve para nada y cómo cabe una vista en 3D sin hacer cuentas de perspectiva. Comentado al 40,1 %.")),
     dict(id="iligks1-publicado", clave="iligks1",
          clase="nuevo", fecha="2027-01-01T03:39:09+01:00",
          enlace="https://antxiko.github.io/IligksEpisodeI-disassembly/",
