@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 465 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 466 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T12:05:45+01:00</updated>
+  <updated>2027-01-01T12:17:57+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/motorbikemadness-publicado</id>
+    <title>Motorbike Madness (Mastertronic, 1988), three times: MSX, MS-DOS and Amiga</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MotorbikeMadness-disassembly/"/>
+    <published>2027-01-01T12:17:57+01:00</published>
+    <updated>2027-01-01T12:17:57+01:00</updated>
+    <summary type="text">The first game of the series taken apart on three machines at once. All three listings rebuild the original byte for byte, and the web draws the ten courses whole in each version, puts the three programs side by side and tells why the seventh MSX course cannot be played. Commented to 61.2%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/okhotsk-publicado</id>
     <title>Okhotsk ni Kiyu, by ASCII (1985): Yuji Horii's detective story, in full in English</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T06:20:46+01:00</published>
     <updated>2027-01-01T06:20:46+01:00</updated>
     <summary type="text">A farmer who has to go over his field while bugs and birds chase him. The web plays the three fields from start to finish, explains how each bug decides where to turn, shows the list of 64 numbers the game uses instead of chance, and walks the farmer out of the field, over the trees and past the score. Commented to 42.2%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/midnightbuilding-publicado</id>
-    <title>Midnight Building, by Waylimit for ASCII (1984), taken apart: eight floors with the lights on</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MidnightBuilding-disassembly/"/>
-    <published>2027-01-01T06:00:58+01:00</published>
-    <updated>2027-01-01T06:00:58+01:00</updated>
-    <summary type="text">A thief in the dark who only sees nine squares around him. The web switches the lights on in all eight floors, draws the path our program took through each, explains how the three guards decide where to go, and tells why holding the keyboard and the joystick together makes you walk twice as fast. Commented to 43.1%.</summary>
   </entry>
 </feed>

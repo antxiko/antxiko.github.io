@@ -15685,6 +15685,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="motorbikemadness",
+        grupo="mastertronic",
+        titulo="Motorbike Madness",
+        anio=1988,
+        repo="https://github.com/antxiko/MotorbikeMadness-disassembly",
+        web="https://antxiko.github.io/MotorbikeMadness-disassembly/",
+        meta=dict(
+            en="Mastertronic &middot; MSX, MS-DOS and Amiga",
+            es="Mastertronic &middot; MSX, MS-DOS y Amiga",
+        ),
+        claim=dict(
+            en="One game programmed three times. The web has <b>the ten courses whole in all three versions</b>, a table that says what each routine is in each of them, and an MSX course that cannot be played.",
+            es="Un juego programado tres veces. La web lleva <b>los diez circuitos enteros en las tres versiones</b>, una tabla que dice qu&eacute; es cada rutina en cada una, y un circuito de MSX que no se puede jugar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(124678, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(36772, i)} of code and {cif(87906, i)} of data "
+                          f"&middot; {cif(811, i)} routines &middot; commented "
+                          f"to <b>61.2%</b>"),
+            es=lambda i: (f"{cif(124678, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(36772, i)} de c&oacute;digo y {cif(87906, i)} de datos "
+                          f"&middot; {cif(811, i)} rutinas &middot; comentado "
+                          f"al <b>61,2 %</b>"),
+        ),
+        nota=dict(
+            en="The Amiga says it is a copy by stopping dead.",
+            es="El Amiga, si el disco es una copia, se para sin decir nada.",
+        ),
+    ),
+    dict(
         clave="rastan",
         grupo="ports",
         titulo="Rastan Saga",
@@ -16460,6 +16492,7 @@ GRUPOS = [
     dict(id="hertz", titulo=dict(en="Hertz", es="Hertz")),
     dict(id="packinvideo", titulo=dict(en="Pack-In-Video", es="Pack-In-Video")),
     dict(id="msx-exclusive", titulo=dict(en="MSX Exclusive", es="Exclusivos de MSX")),
+    dict(id="mastertronic", titulo=dict(en="Mastertronic", es="Mastertronic")),
     dict(id="ports", titulo=dict(en="Ports", es="Conversiones")),
     dict(id="casio", titulo=dict(en="Casio", es="Casio")),
 ]
@@ -17383,6 +17416,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="motorbikemadness-publicado", clave="motorbikemadness",
+         clase="nuevo", fecha="2027-01-01T12:17:57+01:00",
+         enlace="https://antxiko.github.io/MotorbikeMadness-disassembly/",
+         titulo=dict(en="Motorbike Madness (Mastertronic, 1988), three times: MSX, MS-DOS and Amiga",
+                     es="Motorbike Madness (Mastertronic, 1988), por triplicado: MSX, MS-DOS y Amiga"),
+         resumen=dict(
+             en="The first game of the series taken apart on three machines at once. All three listings rebuild the original byte for byte, and the web draws the ten courses whole in each version, puts the three programs side by side and tells why the seventh MSX course cannot be played. Commented to 61.2%.",
+             es="Un juego desmontado en tres máquinas a la vez. Los tres listados rehacen el original byte a byte, y la web dibuja los diez circuitos enteros en cada versión, pone los tres programas lado a lado y cuenta por qué el séptimo circuito de MSX no se puede jugar. Comentado al 61,2 %.")),
     dict(id="okhotsk-publicado", clave="okhotsk",
          clase="nuevo", fecha="2027-01-01T12:05:45+01:00",
          enlace="https://antxiko.github.io/OkhotskNiKiyu-disassembly/",
