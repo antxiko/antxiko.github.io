@@ -260,7 +260,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(telenet, {"columns"})
         self.assertEqual(por_grupo["telenet"], telenet)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
-        self.assertEqual(ascii_, {"rotors", "queensgolf", "omacfarmer", "midnightbuilding", "manes", "ladderbuilding", "kungfumaster", "iligks4", "iligks1", "highwaystar", "helitank", "harapeko", "hanafuda", "funkymouse", "flipperslipper", "david2", "dangerx4", "captaincosmo", "boomerang", "bokosuka", "banana", "athleticball", "angelo", "actman", "telebunnie", "starcommand", "scopeon", "sasa", "passball", "pairs", "paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
+        self.assertEqual(ascii_, {"sirius", "rotors", "queensgolf", "omacfarmer", "midnightbuilding", "manes", "ladderbuilding", "kungfumaster", "iligks4", "iligks1", "highwaystar", "helitank", "harapeko", "hanafuda", "funkymouse", "flipperslipper", "david2", "dangerx4", "captaincosmo", "boomerang", "bokosuka", "banana", "athleticball", "angelo", "actman", "telebunnie", "starcommand", "scopeon", "sasa", "passball", "pairs", "paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
         osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
         self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz", "usajong"})

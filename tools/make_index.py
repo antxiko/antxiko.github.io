@@ -13454,6 +13454,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="sirius",
+        grupo="ascii",
+        titulo="Sirius' Turmoil",
+        anio=1984,
+        repo="https://github.com/antxiko/SiriusTurmoil-disassembly",
+        web="https://antxiko.github.io/SiriusTurmoil-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Seven lanes and a ship in the middle. The web has <b>every enemy with its points</b>, a last level that by an oversight is repeated 256 times, and the remains of an Apple II inside the cartridge.",
+            es="Siete calles y una nave en medio. La web lleva <b>cada bicho con sus puntos</b>, un &uacute;ltimo nivel que por un descuido se repite 256 veces y los restos de un Apple II dentro del cartucho.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4473, i)} of code and {cif(11911, i)} of data "
+                          f"&middot; {cif(221, i)} routines &middot; commented "
+                          f"to <b>42.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4473, i)} de c&oacute;digo y {cif(11911, i)} de datos "
+                          f"&middot; {cif(221, i)} rutinas &middot; comentado "
+                          f"al <b>42,7 %</b>"),
+        ),
+        nota=dict(
+            en="Shoot the tank in the back.",
+            es="Al tanque, por la espalda.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16874,6 +16906,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="sirius-publicado", clave="sirius",
+         clase="nuevo", fecha="2027-01-01T07:26:18+01:00",
+         enlace="https://antxiko.github.io/SiriusTurmoil-disassembly/",
+         titulo=dict(en="Sirius' Turmoil, by ASCII (1984), taken apart: a level repeated 256 times and an Apple II inside",
+                     es="Sirius' Turmoil, de ASCII (1984), por dentro: un nivel que se repite 256 veces y un Apple II dentro"),
+         resumen=dict(
+             en="The MSX version of Sirius Software's Turmoil: seven lanes, one ship and enemies from both sides. The web shows every enemy with its points, tells why the last level is repeated 256 times instead of four, and finds the memory of an Apple II at the end of the cartridge. Commented to 42.7%.",
+             es="La versión para MSX del Turmoil de Sirius Software: siete calles, una nave y bichos por los dos lados. La web enseña cada bicho con sus puntos, cuenta por qué el último nivel se repite 256 veces y no cuatro, y encuentra la memoria de un Apple II al final del cartucho. Comentado al 42,7 %.")),
     dict(id="rotors-publicado", clave="rotors",
          clase="nuevo", fecha="2027-01-01T07:05:19+01:00",
          enlace="https://antxiko.github.io/Rotors-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 449 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 450 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T07:05:19+01:00</updated>
+  <updated>2027-01-01T07:26:18+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/sirius-publicado</id>
+    <title>Sirius' Turmoil, de ASCII (1984), por dentro: un nivel que se repite 256 veces y un Apple II dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SiriusTurmoil-disassembly/"/>
+    <published>2027-01-01T07:26:18+01:00</published>
+    <updated>2027-01-01T07:26:18+01:00</updated>
+    <summary type="text">La versión para MSX del Turmoil de Sirius Software: siete calles, una nave y bichos por los dos lados. La web enseña cada bicho con sus puntos, cuenta por qué el último nivel se repite 256 veces y no cuatro, y encuentra la memoria de un Apple II al final del cartucho. Comentado al 42,7 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/rotors-publicado</id>
     <title>Rotors, de ASCII (1984), por dentro: cinco en línea, y un jugador escondido en el tabulador</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T22:26:44+01:00</published>
     <updated>2026-12-31T22:26:44+01:00</updated>
     <summary type="text">Un bumerán que vuela en cuadrado y catorce escenas con catorce juegos de enemigos. La web las lleva todas, las cuatro maneras de perseguirte, las teclas escondidas para saltar de escena o ganar un hombre, una regla que no funciona por una sola instrucción, y ocho sonidos. Comentado al 43,0 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/bokosuka-publicado</id>
-    <title>Bokosuka Wars, de ASCII (1984), por dentro: el rey puede ganar solo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BokosukaWars-disassembly/"/>
-    <published>2026-12-31T21:04:43+01:00</published>
-    <updated>2026-12-31T21:04:43+01:00</updated>
-    <summary type="text">Llevar a 50 soldados por 600 columnas de mapa hasta el castillo enemigo. La web lleva el mapa entero, la cuenta exacta de cada combate, qué hace cada uno de los ocho enemigos, las cárceles, las emboscadas que abren el paso hasta el último rey, diez sonidos, dos de ellos sin usar, y una vuelta entera ganada con las teclas. Comentado al 44,1 %.</summary>
   </entry>
 </feed>
