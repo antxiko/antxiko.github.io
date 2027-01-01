@@ -14282,6 +14282,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="bestnine",
+        grupo="ascii",
+        titulo="Shin Best Nine Pro Yakyuu",
+        anio=1986,
+        repo="https://github.com/antxiko/ShinBestNine-disassembly",
+        web="https://antxiko.github.io/ShinBestNine-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX2 &middot; disk",
+            es="ASCII &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="Baseball for managers. The web has <b>its twelve teams player by player</b>, <b>the tune of each</b>, a whole match played by the computer and <b>two hidden screens</b>.",
+            es="B&eacute;isbol para entrenadores. La web lleva <b>sus doce equipos jugador a jugador</b>, <b>la m&uacute;sica de cada uno</b>, un partido entero jugado por el ordenador y <b>dos pantallas escondidas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(249289, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(956, i)}</b> lines of BASIC, all explained &middot; {cif(162, i)} routines"),
+            es=lambda i: (f"{cif(249289, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(956, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(162, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Hold up and right at start-up.",
+            es="Arriba y derecha, al arrancar.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17736,6 +17764,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="bestnine-publicado", clave="bestnine",
+         clase="nuevo", fecha="2027-01-01T15:49:23+01:00",
+         enlace="https://antxiko.github.io/ShinBestNine-disassembly/",
+         titulo=dict(en="Shin Best Nine Pro Yakyuu, by ASCII (1986), taken apart: twelve teams, their tunes and a hidden title screen",
+                     es="Shin Best Nine Pro Yakyuu, de ASCII (1986), por dentro: doce equipos, su música y una portada escondida"),
+         resumen=dict(
+             en="An MSX2 baseball game where you are the manager, written in BASIC with an engine underneath it. The web has the three hundred players with their skills, the twelve team tunes, a whole computer-against-computer match, how each pitch is decided, and the two screens that only come out holding the cursors at start-up. All 956 lines of BASIC explained.",
+             es="Un béisbol de MSX2 en el que eres el entrenador, escrito en BASIC y con un motor debajo. La web lleva los trescientos jugadores con sus aptitudes, las doce músicas, un partido entero del ordenador contra sí mismo, cómo se decide cada lanzamiento y las dos pantallas que solo salen apretando los cursores al arrancar. Las 956 líneas de BASIC, explicadas.")),
     dict(id="1942-publicado", clave="1942",
          clase="nuevo", fecha="2027-01-01T15:21:43+01:00",
          enlace="https://antxiko.github.io/1942-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 476 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 477 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T15:21:43+01:00</updated>
+  <updated>2027-01-01T15:49:23+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/bestnine-publicado</id>
+    <title>Shin Best Nine Pro Yakyuu, by ASCII (1986), taken apart: twelve teams, their tunes and a hidden title screen</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ShinBestNine-disassembly/"/>
+    <published>2027-01-01T15:49:23+01:00</published>
+    <updated>2027-01-01T15:49:23+01:00</updated>
+    <summary type="text">An MSX2 baseball game where you are the manager, written in BASIC with an engine underneath it. The web has the three hundred players with their skills, the twelve team tunes, a whole computer-against-computer match, how each pitch is decided, and the two screens that only come out holding the cursors at start-up. All 956 lines of BASIC explained.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/1942-publicado</id>
     <title>1942, by ASCII (1986), taken apart: both versions, MSX and MSX2, and four keys that make you invincible</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T10:08:39+01:00</published>
     <updated>2027-01-01T10:08:39+01:00</updated>
     <summary type="text">Ten launches to sink, a helicopter to reach five times and three torpedoes to outrun. The web tells what comes in at each stage and when the river bank starts to kill, finds an automatic fire key that no sign mentions, and plays six notes that were left in the cartridge with nobody to ask for them. Commented to 44.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/trialski-publicado</id>
-    <title>Trial Ski, by ASCII (1984), taken apart: there is a course editor inside</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TrialSki-disassembly/"/>
-    <published>2027-01-01T09:55:21+01:00</published>
-    <updated>2027-01-01T09:55:21+01:00</updated>
-    <summary type="text">Twenty ski courses written in BASIC by Hibiki Godai. The web draws all twenty from start to finish, tells how to open the course editor that nothing on screen mentions, and explains why the clock does not measure time. Machine code commented to 42.9%, and every line of BASIC explained.</summary>
   </entry>
 </feed>
