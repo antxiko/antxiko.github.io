@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 461 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 462 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T10:48:15+01:00</updated>
+  <updated>2027-01-01T11:09:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/f16falcon-publicado</id>
+    <title>F16 Fighting Falcon, by ASCII (1985), taken apart: two MSX, one cable and a hidden heart</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F16FightingFalcon-disassembly/"/>
+    <published>2027-01-01T11:09:56+01:00</published>
+    <updated>2027-01-01T11:09:56+01:00</updated>
+    <summary type="text">A 16 KB flight simulator that lets two MSX computers fight each other through a joystick port. The web tells how they talk, lists every key in the cockpit, shows what changes at each of the ten levels, and finds a message with a heart that needs three keys at once. Commented to 48.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/blackonyx-publicado</id>
     <title>The Black Onyx, by ASCII (1985), taken apart: the whole way to the jewel</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T04:33:56+01:00</published>
     <updated>2027-01-01T04:33:56+01:00</updated>
     <summary type="text">A fighting game from Mass Tael where each enemy falls to only one blow, and where you have to smash vases to put a key together. The web has two phases played from start to finish, the rule that decides which vase has the piece, the three levels that are one and the same ladder, and a score added up straight on the screen. Commented to 42.6%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/iligks4-publicado</id>
-    <title>Iligks Episode IV, by ASCII (1984), taken apart: all ten mazes solved</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IligksEpisodeIV-disassembly/"/>
-    <published>2027-01-01T03:57:45+01:00</published>
-    <updated>2027-01-01T03:57:45+01:00</updated>
-    <summary type="text">A maze seen from the inside, with a clock, a sun that rises in the east and creatures whose heartbeat gives them away. The web has the plan and the solution of each level, the number you hold down to choose one, the gold that is good for nothing, and how a 3D view fits with no perspective sums. Commented to 40.1%.</summary>
   </entry>
 </feed>

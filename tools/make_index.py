@@ -13838,6 +13838,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="f16falcon",
+        grupo="ascii",
+        titulo="F16 Fighting Falcon",
+        anio=1985,
+        repo="https://github.com/antxiko/F16FightingFalcon-disassembly",
+        web="https://antxiko.github.io/F16FightingFalcon-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A flight simulator by Les Watts for Nexa. The web has <b>how two MSX play each other over a cable</b>, every key in the cockpit, the ten levels in a table, and a hidden heart.",
+            es="Un simulador de vuelo de Les Watts para Nexa. La web lleva <b>c&oacute;mo juegan dos MSX unidos por un cable</b>, todas las teclas de la cabina, los diez niveles en una tabla y un coraz&oacute;n escondido.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12805, i)} of code and {cif(3579, i)} of data "
+                          f"&middot; {cif(615, i)} routines &middot; commented "
+                          f"to <b>48.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12805, i)} de c&oacute;digo y {cif(3579, i)} de datos "
+                          f"&middot; {cif(615, i)} rutinas &middot; comentado "
+                          f"al <b>48,6 %</b>"),
+        ),
+        nota=dict(
+            en="Press BS before you bank.",
+            es="Pulsa BS antes de inclinarte.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17259,6 +17291,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="f16falcon-publicado", clave="f16falcon",
+         clase="nuevo", fecha="2027-01-01T11:09:56+01:00",
+         enlace="https://antxiko.github.io/F16FightingFalcon-disassembly/",
+         titulo=dict(en="F16 Fighting Falcon, by ASCII (1985), taken apart: two MSX, one cable and a hidden heart",
+                     es="F16 Fighting Falcon, de ASCII (1985), por dentro: dos MSX, un cable y un corazón escondido"),
+         resumen=dict(
+             en="A 16 KB flight simulator that lets two MSX computers fight each other through a joystick port. The web tells how they talk, lists every key in the cockpit, shows what changes at each of the ten levels, and finds a message with a heart that needs three keys at once. Commented to 48.6%.",
+             es="Un simulador de vuelo de 16 KB en el que dos MSX pueden combatir unidos por un puerto de mando. La web cuenta cómo se hablan, pone todas las teclas de la cabina, enseña qué cambia en cada uno de los diez niveles y encuentra un mensaje con un corazón que pide tres teclas a la vez. Comentado al 48,6 %.")),
     dict(id="blackonyx-publicado", clave="blackonyx",
          clase="nuevo", fecha="2027-01-01T10:48:15+01:00",
          enlace="https://antxiko.github.io/TheBlackOnyx-disassembly/",
