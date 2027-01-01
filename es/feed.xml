@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 480 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 481 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T16:51:37+01:00</updated>
+  <updated>2027-01-01T17:16:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/dungeonmaster-publicado</id>
+    <title>Dungeon Master, de ASCII (1986), por dentro: 31 pisos que no están en el cartucho</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DungeonMaster-disassembly/"/>
+    <published>2027-01-01T17:16:43+01:00</published>
+    <updated>2027-01-01T17:16:43+01:00</updated>
+    <summary type="text">Un juego de rol para tres personajes a la vez, de Eiichi Saida, un año antes que el de FTL. La web lleva los planos de sus 31 pisos, que el juego construye a partir de dos bytes cada uno, con cada llave, cada amuleto y el anillo marcados; los 32 monstruos, las cosas y los conjuros; y las contraseñas, que son cinco versos en japonés. Comentado al 42,1 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/thecastle-publicado</id>
     <title>The Castle, de ASCII (1986), por dentro: cien salas y tres llaves que faltan</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T11:09:56+01:00</published>
     <updated>2027-01-01T11:09:56+01:00</updated>
     <summary type="text">Un simulador de vuelo de 16 KB en el que dos MSX pueden combatir unidos por un puerto de mando. La web cuenta cómo se hablan, pone todas las teclas de la cabina, enseña qué cambia en cada uno de los diez niveles y encuentra un mensaje con un corazón que pide tres teclas a la vez. Comentado al 48,6 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/blackonyx-publicado</id>
-    <title>The Black Onyx, de ASCII (1985), por dentro: el camino entero hasta la joya</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheBlackOnyx-disassembly/"/>
-    <published>2027-01-01T10:48:15+01:00</published>
-    <updated>2027-01-01T10:48:15+01:00</updated>
-    <summary type="text">El juego de rol de B.P.S., en su versión de MSX. La web dibuja los ocho pisos con las tablas del cartucho, da los 195 pasos hasta la joya, explica el acertijo de colores que la guarda, enseña los veintinueve bichos y encuentra un truco que pide ocho cifras apretadas al encender. Comentado al 44,2 %.</summary>
   </entry>
 </feed>

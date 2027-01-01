@@ -14406,6 +14406,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dungeonmaster",
+        grupo="ascii",
+        titulo="Dungeon Master",
+        anio=1986,
+        repo="https://github.com/antxiko/DungeonMaster-disassembly",
+        web="https://antxiko.github.io/DungeonMaster-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A 1986 role-playing game for three characters at once, not to be confused with FTL's. The web has <b>the plans of its 31 floors</b>, where every key, amulet and ring is, and how its passwords in verse work.",
+            es="Un juego de rol de 1986 para tres personajes a la vez, que no es el de FTL. La web lleva <b>los planos de sus 31 pisos</b>, d&oacute;nde est&aacute; cada llave, cada amuleto y el anillo, y c&oacute;mo funcionan sus contrase&ntilde;as en verso.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22052, i)} of code and {cif(10716, i)} of data "
+                          f"&middot; {cif(1180, i)} routines &middot; commented "
+                          f"to <b>42.1%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22052, i)} de c&oacute;digo y {cif(10716, i)} de datos "
+                          f"&middot; {cif(1180, i)} rutinas &middot; comentado "
+                          f"al <b>42,1 %</b>"),
+        ),
+        nota=dict(
+            en="Say your verse to the innkeeper.",
+            es="Rec&iacute;tale la frase a la posadera.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17860,6 +17892,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dungeonmaster-publicado", clave="dungeonmaster",
+         clase="nuevo", fecha="2027-01-01T17:16:43+01:00",
+         enlace="https://antxiko.github.io/DungeonMaster-disassembly/",
+         titulo=dict(en="Dungeon Master, by ASCII (1986), taken apart: 31 floors the cartridge does not hold",
+                     es="Dungeon Master, de ASCII (1986), por dentro: 31 pisos que no están en el cartucho"),
+         resumen=dict(
+             en="A role-playing game for three characters at once, by Eiichi Saida, a year before FTL's. The web has the plans of its 31 floors, which the game builds from two bytes each, with every key, amulet and ring marked; the 32 monsters, the things and the spells; and the passwords, which are five lines of Japanese verse. Commented to 42.1%.",
+             es="Un juego de rol para tres personajes a la vez, de Eiichi Saida, un año antes que el de FTL. La web lleva los planos de sus 31 pisos, que el juego construye a partir de dos bytes cada uno, con cada llave, cada amuleto y el anillo marcados; los 32 monstruos, las cosas y los conjuros; y las contraseñas, que son cinco versos en japonés. Comentado al 42,1 %.")),
     dict(id="thecastle-publicado", clave="thecastle",
          clase="nuevo", fecha="2027-01-01T16:51:37+01:00",
          enlace="https://antxiko.github.io/TheCastle-disassembly/",
