@@ -13870,6 +13870,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fairy",
+        grupo="ascii",
+        titulo="Fairy",
+        anio=1985,
+        repo="https://github.com/antxiko/Fairy-disassembly",
+        web="https://antxiko.github.io/Fairy-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Four rooms full of bugs, by Zap. The web has the eight mazes with the light on, one of which is <b>the authors' signature drawn with walls</b>, a tune the game never plays and a mistake that saves your life.",
+            es="Cuatro habitaciones llenas de bichos, de Zap. La web lleva los ocho laberintos con la luz encendida, uno de ellos <b>la firma de los autores hecha con paredes</b>, una m&uacute;sica que el juego no toca y un fallo que te salva.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9086, i)} of code and {cif(7298, i)} of data "
+                          f"&middot; {cif(513, i)} routines &middot; commented "
+                          f"to <b>48.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9086, i)} de c&oacute;digo y {cif(7298, i)} de datos "
+                          f"&middot; {cif(513, i)} rutinas &middot; comentado "
+                          f"al <b>48,7 %</b>"),
+        ),
+        nota=dict(
+            en="Run to the right.",
+            es="Huye hacia la derecha.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17291,6 +17323,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fairy-publicado", clave="fairy",
+         clase="nuevo", fecha="2027-01-01T11:24:55+01:00",
+         enlace="https://antxiko.github.io/Fairy-disassembly/",
+         titulo=dict(en="Fairy, by ASCII (1985), taken apart: the authors signed it with walls",
+                     es="Fairy, de ASCII (1985), por dentro: sus autores lo firmaron con paredes"),
+         resumen=dict(
+             en="A garden, a dark room, a room of ropes and a mouldy floor. The web shows the eight mazes with the light on and finds that the last one spells the name of its makers, plays a three-voice tune that nobody asks for, and explains why two of the four bugs lose you when you run to the right. Commented to 48.7%.",
+             es="Un jardín, una habitación a oscuras, otra de cuerdas y un suelo con moho. La web enseña los ocho laberintos con la luz encendida y descubre que el último escribe el nombre de sus autores, toca una música a tres voces que no pide nadie y explica por qué dos de los cuatro bichos te pierden si huyes hacia la derecha. Comentado al 48,7 %.")),
     dict(id="f16falcon-publicado", clave="f16falcon",
          clase="nuevo", fecha="2027-01-01T11:09:56+01:00",
          enlace="https://antxiko.github.io/F16FightingFalcon-disassembly/",
