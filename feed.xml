@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 481 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 482 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T17:16:43+01:00</updated>
+  <updated>2027-01-01T17:31:28+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/poppaq-publicado</id>
+    <title>Poppaq the Fish, by ASCII (1986), taken apart: bubbles against oil and atoms</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoppaqTheFish-disassembly/"/>
+    <published>2027-01-01T17:31:28+01:00</published>
+    <updated>2027-01-01T17:31:28+01:00</updated>
+    <summary type="text">A fish cleans the sea by blowing bubbles at what the ships throw, at the oil from the drums and at nuclear waste. The web has the eighteen screens of its three levels, one byte each, how everything moves, the turtle that is really three, and the clean-water bonus. Commented to 40.4%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dungeonmaster-publicado</id>
     <title>Dungeon Master, by ASCII (1986), taken apart: 31 floors the cartridge does not hold</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T11:24:55+01:00</published>
     <updated>2027-01-01T11:24:55+01:00</updated>
     <summary type="text">A garden, a dark room, a room of ropes and a mouldy floor. The web shows the eight mazes with the light on and finds that the last one spells the name of its makers, plays a three-voice tune that nobody asks for, and explains why two of the four bugs lose you when you run to the right. Commented to 48.7%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/f16falcon-publicado</id>
-    <title>F16 Fighting Falcon, by ASCII (1985), taken apart: two MSX, one cable and a hidden heart</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F16FightingFalcon-disassembly/"/>
-    <published>2027-01-01T11:09:56+01:00</published>
-    <updated>2027-01-01T11:09:56+01:00</updated>
-    <summary type="text">A 16 KB flight simulator that lets two MSX computers fight each other through a joystick port. The web tells how they talk, lists every key in the cockpit, shows what changes at each of the ten levels, and finds a message with a heart that needs three keys at once. Commented to 48.6%.</summary>
   </entry>
 </feed>

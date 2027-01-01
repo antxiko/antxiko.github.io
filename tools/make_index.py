@@ -14438,6 +14438,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="poppaq",
+        grupo="ascii",
+        titulo="Poppaq the Fish",
+        anio=1986,
+        repo="https://github.com/antxiko/PoppaqTheFish-disassembly",
+        web="https://antxiko.github.io/PoppaqTheFish-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A fish cleans the sea by blowing bubbles, by Mass Tael. The web has <b>the screens of its three levels one by one</b>, how bottles, drops and atoms move, and the turtle that makes holes in the oil drums.",
+            es="Un pez limpia el mar soplando burbujas, de Mass Tael. La web lleva <b>las pantallas de sus tres niveles una a una</b>, c&oacute;mo se mueven botellas, gotas y &aacute;tomos, y la tortuga que agujerea los bidones de petr&oacute;leo.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9979, i)} of code and {cif(6405, i)} of data "
+                          f"&middot; {cif(784, i)} routines &middot; commented "
+                          f"to <b>40.4%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9979, i)} de c&oacute;digo y {cif(6405, i)} de datos "
+                          f"&middot; {cif(784, i)} rutinas &middot; comentado "
+                          f"al <b>40,4 %</b>"),
+        ),
+        nota=dict(
+            en="Trap the jellyfish.",
+            es="Encierra a la medusa.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17892,6 +17924,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="poppaq-publicado", clave="poppaq",
+         clase="nuevo", fecha="2027-01-01T17:31:28+01:00",
+         enlace="https://antxiko.github.io/PoppaqTheFish-disassembly/",
+         titulo=dict(en="Poppaq the Fish, by ASCII (1986), taken apart: bubbles against oil and atoms",
+                     es="Poppaq the Fish, de ASCII (1986), por dentro: burbujas contra el petróleo y los átomos"),
+         resumen=dict(
+             en="A fish cleans the sea by blowing bubbles at what the ships throw, at the oil from the drums and at nuclear waste. The web has the eighteen screens of its three levels, one byte each, how everything moves, the turtle that is really three, and the clean-water bonus. Commented to 40.4%.",
+             es="Un pez limpia el mar soplando burbujas contra lo que tiran los barcos, el petróleo de los bidones y los residuos nucleares. La web lleva las dieciocho pantallas de sus tres niveles, un byte cada una, cómo se mueve cada cosa, la tortuga que en realidad son tres y el premio por el agua limpia. Comentado al 40,4 %.")),
     dict(id="dungeonmaster-publicado", clave="dungeonmaster",
          clase="nuevo", fecha="2027-01-01T17:16:43+01:00",
          enlace="https://antxiko.github.io/DungeonMaster-disassembly/",

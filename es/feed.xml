@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 481 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 482 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T17:16:43+01:00</updated>
+  <updated>2027-01-01T17:31:28+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/poppaq-publicado</id>
+    <title>Poppaq the Fish, de ASCII (1986), por dentro: burbujas contra el petróleo y los átomos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PoppaqTheFish-disassembly/"/>
+    <published>2027-01-01T17:31:28+01:00</published>
+    <updated>2027-01-01T17:31:28+01:00</updated>
+    <summary type="text">Un pez limpia el mar soplando burbujas contra lo que tiran los barcos, el petróleo de los bidones y los residuos nucleares. La web lleva las dieciocho pantallas de sus tres niveles, un byte cada una, cómo se mueve cada cosa, la tortuga que en realidad son tres y el premio por el agua limpia. Comentado al 40,4 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dungeonmaster-publicado</id>
     <title>Dungeon Master, de ASCII (1986), por dentro: 31 pisos que no están en el cartucho</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T11:24:55+01:00</published>
     <updated>2027-01-01T11:24:55+01:00</updated>
     <summary type="text">Un jardín, una habitación a oscuras, otra de cuerdas y un suelo con moho. La web enseña los ocho laberintos con la luz encendida y descubre que el último escribe el nombre de sus autores, toca una música a tres voces que no pide nadie y explica por qué dos de los cuatro bichos te pierden si huyes hacia la derecha. Comentado al 48,7 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/f16falcon-publicado</id>
-    <title>F16 Fighting Falcon, de ASCII (1985), por dentro: dos MSX, un cable y un corazón escondido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/F16FightingFalcon-disassembly/"/>
-    <published>2027-01-01T11:09:56+01:00</published>
-    <updated>2027-01-01T11:09:56+01:00</updated>
-    <summary type="text">Un simulador de vuelo de 16 KB en el que dos MSX pueden combatir unidos por un puerto de mando. La web cuenta cómo se hablan, pone todas las teclas de la cabina, enseña qué cambia en cada uno de los diez niveles y encuentra un mensaje con un corazón que pide tres teclas a la vez. Comentado al 48,6 %.</summary>
   </entry>
 </feed>
