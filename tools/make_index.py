@@ -13230,6 +13230,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="kungfumaster",
+        grupo="ascii",
+        titulo="Kung Fu Master",
+        anio=1984,
+        repo="https://github.com/antxiko/KungFuMaster-disassembly",
+        web="https://antxiko.github.io/KungFuMaster-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Mass Tael &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Mass Tael &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Punch the reds, kick the blues, and put together a key hidden inside vases. The web has <b>two whole phases played</b>, where the pieces turn up, and the trick behind its three levels.",
+            es="A los rojos, pu&ntilde;etazo; a los azules, patada; y una llave en trozos dentro de unas vasijas. La web lleva <b>dos fases jugadas enteras</b>, d&oacute;nde salen los trozos y el truco de sus tres niveles.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10713, i)} of code and {cif(5671, i)} of data "
+                          f"&middot; {cif(773, i)} routines &middot; commented "
+                          f"to <b>42.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10713, i)} de c&oacute;digo y {cif(5671, i)} de datos "
+                          f"&middot; {cif(773, i)} rutinas &middot; comentado "
+                          f"al <b>42,6 %</b>"),
+        ),
+        nota=dict(
+            en="Presented by ASCII Coporation, with its typo.",
+            es="Lo presenta ASCII Coporation, con su errata.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16650,6 +16682,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="kungfumaster-publicado", clave="kungfumaster",
+         clase="nuevo", fecha="2027-01-01T04:33:56+01:00",
+         enlace="https://antxiko.github.io/KungFuMaster-disassembly/",
+         titulo=dict(en="Kung Fu Master, by Mass Tael for ASCII (1984), taken apart: where the key hides",
+                     es="Kung Fu Master, de Mass Tael para ASCII (1984), por dentro: dónde se esconde la llave"),
+         resumen=dict(
+             en="A fighting game from Mass Tael where each enemy falls to only one blow, and where you have to smash vases to put a key together. The web has two phases played from start to finish, the rule that decides which vase has the piece, the three levels that are one and the same ladder, and a score added up straight on the screen. Commented to 42.6%.",
+             es="Un juego de pelea de Mass Tael donde cada enemigo cae con un solo tipo de golpe y hay que romper vasijas para completar una llave. La web lleva dos fases jugadas de principio a fin, la regla que decide en qué vasija sale el trozo, los tres niveles que son la misma escalera y unos puntos que se suman directamente en la pantalla. Comentado al 42,6 %.")),
     dict(id="iligks4-publicado", clave="iligks4",
          clase="nuevo", fecha="2027-01-01T03:57:45+01:00",
          enlace="https://antxiko.github.io/IligksEpisodeIV-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 442 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 443 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T03:57:45+01:00</updated>
+  <updated>2027-01-01T04:33:56+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/kungfumaster-publicado</id>
+    <title>Kung Fu Master, by Mass Tael for ASCII (1984), taken apart: where the key hides</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/KungFuMaster-disassembly/"/>
+    <published>2027-01-01T04:33:56+01:00</published>
+    <updated>2027-01-01T04:33:56+01:00</updated>
+    <summary type="text">A fighting game from Mass Tael where each enemy falls to only one blow, and where you have to smash vases to put a key together. The web has two phases played from start to finish, the rule that decides which vase has the piece, the three levels that are one and the same ladder, and a score added up straight on the screen. Commented to 42.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/iligks4-publicado</id>
     <title>Iligks Episode IV, by ASCII (1984), taken apart: all ten mazes solved</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T17:11:42+01:00</published>
     <updated>2026-12-31T17:11:42+01:00</updated>
     <summary type="text">A Star Trek in the style of the 1970s mainframes, with a fight mode added. We taught a program to give the orders on the keyboard and it won a game with no casualties, using the sums the web explains. Also a mistyped variable that decides where the reinforcements come from. All 360 lines explained.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/scopeon-publicado</id>
-    <title>Scope On, by ASCII (1983), taken apart: 49 waves and a page of the author's source code</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ScopeOn-disassembly/"/>
-    <published>2026-12-31T17:00:50+01:00</published>
-    <updated>2026-12-31T17:00:50+01:00</updated>
-    <summary type="text">Takeshi Miyaji left some lines of his own assembly program inside the cartridge, tabs and all, and the names of the tools he was using. The web shows them, with every wave, how the seven enemies fly, a tune nobody has heard in the game, and a program of ours that gets to wave 29 with 201,700 points. Commented to 45.5%.</summary>
   </entry>
 </feed>
