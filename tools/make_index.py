@@ -14250,6 +14250,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="1942",
+        grupo="ascii",
+        titulo="1942",
+        anio=1986,
+        repo="https://github.com/antxiko/1942-disassembly",
+        web="https://antxiko.github.io/1942-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX and MSX2 &middot; two 128 KB cartridges",
+            es="ASCII &middot; MSX y MSX2 &middot; dos cartuchos de 128 KB",
+        ),
+        claim=dict(
+            en="Capcom's plane, in ASCII's <b>two versions</b>, MSX and MSX2, side by side. The web has <b>the eight landscapes whole</b>, the keys that make you <b>invincible</b> and the ending.",
+            es="El avi&oacute;n de Capcom en <b>las dos versiones</b> de ASCII, la de MSX y la de MSX2, una al lado de la otra. La web lleva <b>los ocho paisajes enteros</b>, las teclas que te hacen <b>invencible</b> y el final.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(29241, i)} of code and {cif(232903, i)} of data "
+                          f"&middot; {cif(1403, i)} routines &middot; commented "
+                          f"to <b>47.8%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(29241, i)} de c&oacute;digo y {cif(232903, i)} de datos "
+                          f"&middot; {cif(1403, i)} rutinas &middot; comentado "
+                          f"al <b>47,8 %</b>"),
+        ),
+        nota=dict(
+            en="CTRL + Z + A + P.",
+            es="CTRL + Z + A + P.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17704,6 +17736,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="1942-publicado", clave="1942",
+         clase="nuevo", fecha="2027-01-01T15:21:43+01:00",
+         enlace="https://antxiko.github.io/1942-disassembly/",
+         titulo=dict(en="1942, by ASCII (1986), taken apart: both versions, MSX and MSX2, and four keys that make you invincible",
+                     es="1942, de ASCII (1986), por dentro: las dos versiones, MSX y MSX2, y cuatro teclas que te hacen invencible"),
+         resumen=dict(
+             en="Two 128 KB cartridges with the same game underneath, disassembled side by side. The web has the eight landscapes whole, the giants, the eighteen sounds and the ending, which on MSX2 leaves out a line that is in the ROM. And the cheat: CTRL, Z, A and P held together while flying. Commented to 47.8%.",
+             es="Dos cartuchos de 128 KB con el mismo juego debajo, desensamblados uno al lado del otro. La web lleva los ocho paisajes enteros, los gigantes, los dieciocho sonidos y el final, que en MSX2 se come una línea que sí está en la ROM. Y el truco: CTRL, Z, A y P a la vez mientras vuelas. Comentado al 47,8 %.")),
     dict(id="warroid-publicado", clave="warroid",
          clase="nuevo", fecha="2027-01-01T14:44:43+01:00",
          enlace="https://antxiko.github.io/Warroid-disassembly/",
