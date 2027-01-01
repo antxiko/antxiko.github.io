@@ -14154,6 +14154,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="stepper",
+        grupo="ascii",
+        titulo="Stepper",
+        anio=1985,
+        repo="https://github.com/antxiko/Stepper-disassembly",
+        web="https://antxiko.github.io/Stepper-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Ladders, stars and apples, by Isoco. The web has <b>all 32 floors</b>, the final message translated, and how to open the floor editor hidden behind the STOP key.",
+            es="Escaleras, estrellas y manzanas, de Isoco. La web lleva <b>los 32 pisos</b>, el mensaje del final traducido y c&oacute;mo se abre el editor de pisos escondido tras la tecla STOP.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5884, i)} of code and {cif(10500, i)} of data "
+                          f"&middot; {cif(330, i)} routines &middot; commented "
+                          f"to <b>42.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5884, i)} de c&oacute;digo y {cif(10500, i)} de datos "
+                          f"&middot; {cif(330, i)} rutinas &middot; comentado "
+                          f"al <b>42,1 %</b>"),
+        ),
+        nota=dict(
+            en="Take the stars in order.",
+            es="Coge las estrellas en orden.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17608,6 +17640,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="stepper-publicado", clave="stepper",
+         clase="nuevo", fecha="2027-01-01T14:13:54+01:00",
+         enlace="https://antxiko.github.io/Stepper-disassembly/",
+         titulo=dict(en="Stepper, by ASCII (1985), taken apart: 32 floors and an editor behind the STOP key",
+                     es="Stepper, de ASCII (1985), por dentro: 32 pisos y un editor detrás de la tecla STOP"),
+         resumen=dict(
+             en="Four stars per floor, and 5000 points if you take them in the order of the slots. The web shows all 32 floors and what is on each, how to enter the floor editor the title screen does not mention, why a thrown apple opens walls, and the final message in Japanese, translated. Commented to 42.1%.",
+             es="Cuatro estrellas por piso, y 5000 puntos si se cogen en el orden de las ranuras. La web enseña los 32 pisos y lo que hay en cada uno, cómo se entra en el editor de pisos que la portada no cuenta, por qué una manzana lanzada abre paredes y el mensaje final en japonés, traducido. Comentado al 42,1 %.")),
     dict(id="seikenacho-publicado", clave="seikenacho",
          clase="nuevo", fecha="2027-01-01T14:01:09+01:00",
          enlace="https://antxiko.github.io/SeikenAcho-disassembly/",

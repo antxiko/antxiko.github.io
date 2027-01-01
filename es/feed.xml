@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 472 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 473 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T14:01:09+01:00</updated>
+  <updated>2027-01-01T14:13:54+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/stepper-publicado</id>
+    <title>Stepper, de ASCII (1985), por dentro: 32 pisos y un editor detrás de la tecla STOP</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Stepper-disassembly/"/>
+    <published>2027-01-01T14:13:54+01:00</published>
+    <updated>2027-01-01T14:13:54+01:00</updated>
+    <summary type="text">Cuatro estrellas por piso, y 5000 puntos si se cogen en el orden de las ranuras. La web enseña los 32 pisos y lo que hay en cada uno, cómo se entra en el editor de pisos que la portada no cuenta, por qué una manzana lanzada abre paredes y el mensaje final en japonés, traducido. Comentado al 42,1 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/seikenacho-publicado</id>
     <title>Seiken Acho, de ASCII (1985), por dentro: el Kung-Fu Master de Irem y un cuchillo que no corta</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T08:58:13+01:00</published>
     <updated>2027-01-01T08:58:13+01:00</updated>
     <summary type="text">Un robot devuelve el género a los estantes de un supermercado por la noche, entre fantasmas, gusanos y fuegos. La web dibuja el almacén entero, recorre las once escenas de medianoche a mediodía y explica por qué el volcado que corre por ahí no pasa de la segunda: un byte mal busca el extintor donde no está. Comentado al 42,6 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/starshipsim-publicado</id>
-    <title>Starship Simulator, de ASCII (1984), por dentro: tres dimensiones sin multiplicar</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarshipSimulator-disassembly/"/>
-    <published>2027-01-01T08:39:19+01:00</published>
-    <updated>2027-01-01T08:39:19+01:00</updated>
-    <summary type="text">Las batallas espaciales de Gilman G. Louie para NEXA, publicadas en Japón por ASCII. La web explica la cabina piloto a piloto, el rayo, los torpedos, las bombas y el salto, cómo piensa el enemigo, los 22 enganches a una página de memoria vacía y cómo se calculan ángulos, distancias y raíces con un procesador que no sabe multiplicar. Comentado al 40,3 %.</summary>
   </entry>
 </feed>
