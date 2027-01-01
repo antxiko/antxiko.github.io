@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 435 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 436 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T00:56:46+01:00</updated>
+  <updated>2027-01-01T01:20:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/funkymouse-publicado</id>
+    <title>Funky Mouse, de ZAP Corp. y ASCII (1984), por dentro: las diez casas, enteras</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FunkyMouse-disassembly/"/>
+    <published>2027-01-01T01:20:43+01:00</published>
+    <updated>2027-01-01T01:20:43+01:00</updated>
+    <summary type="text">Un ratón, cinco pasteles por casa y tres gatos que también saben esconderse. La web lleva las diez casas dibujadas enteras, con los pasteles y la ratonera en su sitio, el salto encima de un gato, las cajas, la jaula que esconde cada casa y toda la música. Comentado al 41,5 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/flipperslipper-publicado</id>
     <title>Flipper Slipper, de Spectravideo y ASCII (1984), por dentro: soltar a la nutria</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T14:43:54+01:00</published>
     <updated>2026-12-31T14:43:54+01:00</updated>
     <summary type="text">Si juegas con el teclado, el joystick pasa a ser el enemigo: saca topos del color del martillo. La web cuenta también por qué cada topo vale 60 puntos por muy rápido que seas, qué rangos son el mismo dos veces, y el trozo de un mapa de Moon Landing que se quedó en el cartucho. Rehecho byte a byte y comentado al 44,3 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/marinebattle-publicado</id>
-    <title>Marine Battle, de ASCII (1983), por dentro: el barco fantasma del fondo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MarineBattle-disassembly/"/>
-    <published>2026-12-31T14:27:12+01:00</published>
-    <updated>2026-12-31T14:27:12+01:00</updated>
-    <summary type="text">Quince submarinos que hundir antes de que se acabe el tiempo, con una palanca y sin botón. La web lleva los puntos, las cuatro cosas que vuelan, el paracaidista que hay que recoger para no perder diez puntos, y cómo un solo dibujo mueve todo el mar. Rehecho byte a byte y comentado al 46,5 %.</summary>
   </entry>
 </feed>

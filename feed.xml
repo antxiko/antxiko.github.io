@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 435 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 436 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T00:56:46+01:00</updated>
+  <updated>2027-01-01T01:20:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/funkymouse-publicado</id>
+    <title>Funky Mouse, by ZAP Corp. and ASCII (1984), taken apart: the ten houses, whole</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FunkyMouse-disassembly/"/>
+    <published>2027-01-01T01:20:43+01:00</published>
+    <updated>2027-01-01T01:20:43+01:00</updated>
+    <summary type="text">A mouse, five cakes per house and three cats that also know how to hide. The web has the ten houses drawn whole, with the cakes and the mousetrap in their place, the jump on top of a cat, the boxes, the cage each house hides and all the music. Commented to 41.5%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/flipperslipper-publicado</id>
     <title>Flipper Slipper, by Spectravideo and ASCII (1984), taken apart: free the otter</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T14:43:54+01:00</published>
     <updated>2026-12-31T14:43:54+01:00</updated>
     <summary type="text">Play with the keyboard and the joystick becomes the enemy: it brings up moles of the hammer's colour. The web also shows why every mole is worth 60 points however fast you are, which ranks are the same one twice, and the piece of a Moon Landing map left in the cartridge. Rebuilt byte for byte and commented to 44.3%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/marinebattle-publicado</id>
-    <title>Marine Battle, by ASCII (1983), taken apart: the ghost ship on the bottom</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MarineBattle-disassembly/"/>
-    <published>2026-12-31T14:27:12+01:00</published>
-    <updated>2026-12-31T14:27:12+01:00</updated>
-    <summary type="text">Fifteen submarines to sink before time runs out, with a stick and no button. The web has the points, the four things that fly, the parachutist you have to pick up so as not to lose ten points, and how one drawing moves the whole sea. Rebuilt byte for byte and commented to 46.5%.</summary>
   </entry>
 </feed>

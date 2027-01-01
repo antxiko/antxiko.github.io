@@ -13006,6 +13006,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="funkymouse",
+        grupo="ascii",
+        titulo="Funky Mouse",
+        anio=1984,
+        repo="https://github.com/antxiko/FunkyMouse-disassembly",
+        web="https://antxiko.github.io/FunkyMouse-disassembly/",
+        meta=dict(
+            en="ZAP Corp. &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ZAP Corp. &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A mouse who steals cakes, three cats and ten houses full of ladders. The web draws <b>all ten houses whole</b>, which the game never shows, and tells how to hide from a cat, how to knock it out and <b>how to lock it up for good</b>.",
+            es="Un rat&oacute;n que roba pasteles, tres gatos y diez casas llenas de escaleras. La web dibuja <b>las diez casas enteras</b>, que el juego nunca ense&ntilde;a, y cuenta c&oacute;mo esconderse de un gato, c&oacute;mo atontarlo y <b>c&oacute;mo dejarlo encerrado</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5272, i)} of code and {cif(11112, i)} of data "
+                          f"&middot; {cif(303, i)} routines &middot; commented "
+                          f"to <b>41.5%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5272, i)} de c&oacute;digo y {cif(11112, i)} de datos "
+                          f"&middot; {cif(303, i)} rutinas &middot; comentado "
+                          f"al <b>41,5 %</b>"),
+        ),
+        nota=dict(
+            en="The mouse is faster than all three cats.",
+            es="El rat&oacute;n corre m&aacute;s que los tres gatos.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16426,6 +16458,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="funkymouse-publicado", clave="funkymouse",
+         clase="nuevo", fecha="2027-01-01T01:20:43+01:00",
+         enlace="https://antxiko.github.io/FunkyMouse-disassembly/",
+         titulo=dict(en="Funky Mouse, by ZAP Corp. and ASCII (1984), taken apart: the ten houses, whole",
+                     es="Funky Mouse, de ZAP Corp. y ASCII (1984), por dentro: las diez casas, enteras"),
+         resumen=dict(
+             en="A mouse, five cakes per house and three cats that also know how to hide. The web has the ten houses drawn whole, with the cakes and the mousetrap in their place, the jump on top of a cat, the boxes, the cage each house hides and all the music. Commented to 41.5%.",
+             es="Un ratón, cinco pasteles por casa y tres gatos que también saben esconderse. La web lleva las diez casas dibujadas enteras, con los pasteles y la ratonera en su sitio, el salto encima de un gato, las cajas, la jaula que esconde cada casa y toda la música. Comentado al 41,5 %.")),
     dict(id="flipperslipper-publicado", clave="flipperslipper",
          clase="nuevo", fecha="2027-01-01T00:56:46+01:00",
          enlace="https://antxiko.github.io/FlipperSlipper-disassembly/",
