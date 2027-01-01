@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 482 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 483 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T17:31:28+01:00</updated>
+  <updated>2027-01-01T17:40:36+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/seikan-publicado</id>
+    <title>Seikan Tokkoutai, by ASCII (1986), taken apart: 1,681 bytes and you are the missile</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SeikanTokkoutai-disassembly/"/>
+    <published>2027-01-01T17:40:36+01:00</published>
+    <updated>2027-01-01T17:40:36+01:00</updated>
+    <summary type="text">A tiny game from number 18 of MSX Pocket Bank. The web explains all its 1,681 bytes: the eight saucers you have to bring down with a single missile, the sixteen speeds after which it is slow again, the eighth asteroid that cannot be seen and an enemy left half done. Commented to 50.5%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/poppaq-publicado</id>
     <title>Poppaq the Fish, by ASCII (1986), taken apart: bubbles against oil and atoms</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T11:36:19+01:00</published>
     <updated>2027-01-01T11:36:19+01:00</updated>
     <summary type="text">Four events with a light plane: check points, landings, bombs and staying up. The web draws the whole map from the cartridge, explains what the colour of each ring means and where the bomb lands, finds rising currents over the volcano and shows six pieces of map that were never used, one of them with a third petrol station. Commented to 49.0%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/fairy-publicado</id>
-    <title>Fairy, by ASCII (1985), taken apart: the authors signed it with walls</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Fairy-disassembly/"/>
-    <published>2027-01-01T11:24:55+01:00</published>
-    <updated>2027-01-01T11:24:55+01:00</updated>
-    <summary type="text">A garden, a dark room, a room of ropes and a mouldy floor. The web shows the eight mazes with the light on and finds that the last one spells the name of its makers, plays a three-voice tune that nobody asks for, and explains why two of the four bugs lose you when you run to the right. Commented to 48.7%.</summary>
   </entry>
 </feed>

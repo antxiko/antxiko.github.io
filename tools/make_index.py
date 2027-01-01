@@ -14470,6 +14470,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="seikan",
+        grupo="ascii",
+        titulo="Seikan Tokkoutai",
+        anio=1986,
+        repo="https://github.com/antxiko/SeikanTokkoutai-disassembly",
+        web="https://antxiko.github.io/SeikanTokkoutai-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; Pocket Bank 18",
+            es="ASCII &middot; MSX &middot; Pocket Bank 18",
+        ),
+        claim=dict(
+            en="A tiny game from a little book: 1,681 bytes in which you are the missile. The web has <b>the whole program explained</b>, an enemy nobody calls and an asteroid nobody sees.",
+            es="Un juego diminuto de un librito: 1.681 bytes en los que eres el misil. La web lleva <b>el programa entero explicado</b>, un enemigo al que nadie llama y un asteroide que nadie ve.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(1681, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1430, i)} of code and {cif(251, i)} of data "
+                          f"&middot; {cif(63, i)} routines &middot; commented "
+                          f"to <b>50.5%</b>"),
+            es=lambda i: (f"{cif(1681, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1430, i)} de c&oacute;digo y {cif(251, i)} de datos "
+                          f"&middot; {cif(63, i)} rutinas &middot; comentado "
+                          f"al <b>50,5 %</b>"),
+        ),
+        nota=dict(
+            en="Take off and steer.",
+            es="Despega y dirige.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17924,6 +17956,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="seikan-publicado", clave="seikan",
+         clase="nuevo", fecha="2027-01-01T17:40:36+01:00",
+         enlace="https://antxiko.github.io/SeikanTokkoutai-disassembly/",
+         titulo=dict(en="Seikan Tokkoutai, by ASCII (1986), taken apart: 1,681 bytes and you are the missile",
+                     es="Seikan Tokkoutai, de ASCII (1986), por dentro: 1.681 bytes y el misil eres tú"),
+         resumen=dict(
+             en="A tiny game from number 18 of MSX Pocket Bank. The web explains all its 1,681 bytes: the eight saucers you have to bring down with a single missile, the sixteen speeds after which it is slow again, the eighth asteroid that cannot be seen and an enemy left half done. Commented to 50.5%.",
+             es="Un juego diminuto del número 18 de MSX Pocket Bank. La web explica sus 1.681 bytes enteros: los ocho platillos que hay que derribar con un solo misil, las dieciséis velocidades tras las que vuelve a ir despacio, el octavo asteroide que no se ve y un enemigo que se quedó a medias. Comentado al 50,5 %.")),
     dict(id="poppaq-publicado", clave="poppaq",
          clase="nuevo", fecha="2027-01-01T17:31:28+01:00",
          enlace="https://antxiko.github.io/PoppaqTheFish-disassembly/",
