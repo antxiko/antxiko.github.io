@@ -13710,6 +13710,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="turboat",
+        grupo="ascii",
+        titulo="Turboat",
+        anio=1984,
+        repo="https://github.com/antxiko/Turboat-disassembly",
+        web="https://antxiko.github.io/Turboat-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A speedboat on a diagonal river, by Mass Tael Ltd. The web has <b>the key that fires by itself</b>, what comes in at each stage, the rockets with their routes, and a little tune the game never plays.",
+            es="Una lancha en un r&iacute;o en diagonal, de Mass Tael Ltd. La web lleva <b>la tecla que dispara sola</b>, qu&eacute; va saliendo en cada fase, los cohetes con sus rutas y una musiquilla que el juego no toca nunca.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10936, i)} of code and {cif(5448, i)} of data "
+                          f"&middot; {cif(707, i)} routines &middot; commented "
+                          f"to <b>44.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10936, i)} de c&oacute;digo y {cif(5448, i)} de datos "
+                          f"&middot; {cif(707, i)} rutinas &middot; comentado "
+                          f"al <b>44,1 %</b>"),
+        ),
+        nota=dict(
+            en="Press SHIFT.",
+            es="Aprieta MAY&Uacute;SCULAS.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17130,6 +17162,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="turboat-publicado", clave="turboat",
+         clase="nuevo", fecha="2027-01-01T10:08:39+01:00",
+         enlace="https://antxiko.github.io/Turboat-disassembly/",
+         titulo=dict(en="Turboat, by ASCII (1984), taken apart: a key that fires by itself",
+                     es="Turboat, de ASCII (1984), por dentro: una tecla que dispara sola"),
+         resumen=dict(
+             en="Ten launches to sink, a helicopter to reach five times and three torpedoes to outrun. The web tells what comes in at each stage and when the river bank starts to kill, finds an automatic fire key that no sign mentions, and plays six notes that were left in the cartridge with nobody to ask for them. Commented to 44.1%.",
+             es="Diez lanchas que hundir, un helicóptero al que llegar cinco veces y tres torpedos de los que escapar. La web cuenta qué va saliendo en cada fase y desde cuándo mata la orilla, encuentra una tecla de disparo automático que no dice ningún letrero y toca seis notas que se quedaron en el cartucho sin que nadie las pida. Comentado al 44,1 %.")),
     dict(id="trialski-publicado", clave="trialski",
          clase="nuevo", fecha="2027-01-01T09:55:21+01:00",
          enlace="https://antxiko.github.io/TrialSki-disassembly/",

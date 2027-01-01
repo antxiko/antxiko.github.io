@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 457 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 458 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T09:55:21+01:00</updated>
+  <updated>2027-01-01T10:08:39+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/turboat-publicado</id>
+    <title>Turboat, by ASCII (1984), taken apart: a key that fires by itself</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Turboat-disassembly/"/>
+    <published>2027-01-01T10:08:39+01:00</published>
+    <updated>2027-01-01T10:08:39+01:00</updated>
+    <summary type="text">Ten launches to sink, a helicopter to reach five times and three torpedoes to outrun. The web tells what comes in at each stage and when the river bank starts to kill, finds an automatic fire key that no sign mentions, and plays six notes that were left in the cartridge with nobody to ask for them. Commented to 44.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/trialski-publicado</id>
     <title>Trial Ski, by ASCII (1984), taken apart: there is a course editor inside</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T02:14:59+01:00</published>
     <updated>2027-01-01T02:14:59+01:00</updated>
     <summary type="text">Nine rooms, eight tanks in each and bullets that bounce. The web has the plan of the rooms put together, how the enemies hunt you, why the helicopter comes out after 239 counts and not 61,440, the one that explodes in the wrong colour, and the noises. Commented to 49.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/harapeko-publicado</id>
-    <title>Harapeko Pakkun, by Pax Softonica and ASCII (1984), taken apart: all 30 puzzles solved</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HarapekoPakkun-disassembly/"/>
-    <published>2027-01-01T01:54:46+01:00</published>
-    <updated>2027-01-01T01:54:46+01:00</updated>
-    <summary type="text">Eat everything without turning back, thirty times over. The web has the rules as the cartridge applies them, the route for each page with its GIF, how to get stuck, why 4,550 is the perfect score, and the sounds. Commented to 40.3%.</summary>
   </entry>
 </feed>
