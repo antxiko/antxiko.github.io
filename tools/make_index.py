@@ -14122,6 +14122,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="seikenacho",
+        grupo="ascii",
+        titulo="Seiken Acho",
+        anio=1985,
+        repo="https://github.com/antxiko/SeikenAcho-disassembly",
+        web="https://antxiko.github.io/SeikenAcho-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Irem's Kung-Fu Master, in its Japanese MSX cartridge. The web has <b>every enemy and every boss moving</b>, what each blow takes off, and the only one that hurts the magician.",
+            es="El Kung-Fu Master de Irem, en su cartucho japon&eacute;s para MSX. La web lleva <b>cada enemigo y cada jefe en movimiento</b>, lo que quita cada golpe y el &uacute;nico que le duele al mago.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(13981, i)} of code and {cif(18787, i)} of data "
+                          f"&middot; {cif(719, i)} routines &middot; commented "
+                          f"to <b>48.7%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(13981, i)} de c&oacute;digo y {cif(18787, i)} de datos "
+                          f"&middot; {cif(719, i)} rutinas &middot; comentado "
+                          f"al <b>48,7 %</b>"),
+        ),
+        nota=dict(
+            en="The third knife does not cut.",
+            es="El tercer cuchillo no corta.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17576,6 +17608,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="seikenacho-publicado", clave="seikenacho",
+         clase="nuevo", fecha="2027-01-01T14:01:09+01:00",
+         enlace="https://antxiko.github.io/SeikenAcho-disassembly/",
+         titulo=dict(en="Seiken Acho, by ASCII (1985), taken apart: Irem's Kung-Fu Master and a knife that does not cut",
+                     es="Seiken Acho, de ASCII (1985), por dentro: el Kung-Fu Master de Irem y un cuchillo que no corta"),
+         resumen=dict(
+             en="Irem's Kung-Fu Master in a 32 KB Japanese cartridge. The web shows every enemy and every boss moving, a table of what each blow does to each boss, why only the crouching punch beats the magician, the third knife that goes through you, and the dwarf who falls by himself if you stand up. Commented to 48.7%.",
+             es="El Kung-Fu Master de Irem en un cartucho japonés de 32 KB. La web enseña cada enemigo y cada jefe en movimiento, una tabla con lo que le quita cada golpe a cada jefe, por qué al mago solo le gana el golpe agachado, el tercer cuchillo que te atraviesa sin hacer nada y el enano que cae solo si te levantas. Comentado al 48,7 %.")),
     dict(id="robofrog-publicado", clave="robofrog",
          clase="nuevo", fecha="2027-01-01T13:38:08+01:00",
          enlace="https://antxiko.github.io/Robofrog-disassembly/",

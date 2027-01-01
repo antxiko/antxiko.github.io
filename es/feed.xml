@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 471 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 472 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T13:38:08+01:00</updated>
+  <updated>2027-01-01T14:01:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/seikenacho-publicado</id>
+    <title>Seiken Acho, de ASCII (1985), por dentro: el Kung-Fu Master de Irem y un cuchillo que no corta</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SeikenAcho-disassembly/"/>
+    <published>2027-01-01T14:01:09+01:00</published>
+    <updated>2027-01-01T14:01:09+01:00</updated>
+    <summary type="text">El Kung-Fu Master de Irem en un cartucho japonés de 32 KB. La web enseña cada enemigo y cada jefe en movimiento, una tabla con lo que le quita cada golpe a cada jefe, por qué al mago solo le gana el golpe agachado, el tercer cuchillo que te atraviesa sin hacer nada y el enano que cae solo si te levantas. Comentado al 48,7 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/robofrog-publicado</id>
     <title>Robofrog, de ASCII (1985), por dentro: un renacuajo, seis disparos y demasiadas moscas</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T08:39:19+01:00</published>
     <updated>2027-01-01T08:39:19+01:00</updated>
     <summary type="text">Las batallas espaciales de Gilman G. Louie para NEXA, publicadas en Japón por ASCII. La web explica la cabina piloto a piloto, el rayo, los torpedos, las bombas y el salto, cómo piensa el enemigo, los 22 enganches a una página de memoria vacía y cómo se calculan ángulos, distancias y raíces con un procesador que no sabe multiplicar. Comentado al 40,3 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/squishem-publicado</id>
-    <title>Squish'em, de ASCII (1984), por dentro: cómo sube un edificio punto a punto</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Squishem-disassembly/"/>
-    <published>2027-01-01T08:25:44+01:00</published>
-    <updated>2027-01-01T08:25:44+01:00</updated>
-    <summary type="text">La versión para MSX del juego de Tony Ngo para Sirius Software: 48 pisos de vigas, bichos que se aplastan con las botas y un maletín arriba. La web enseña los bichos de cada nivel, lo que cae de arriba, el paracaídas, las iniciales del autor en un ordenador que cae y el truco de los ocho juegos de letras. Comentado al 49,9 %.</summary>
   </entry>
 </feed>
