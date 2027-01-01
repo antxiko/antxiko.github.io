@@ -13582,6 +13582,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="suparobo",
+        grupo="ascii",
+        titulo="Suparobo",
+        anio=1984,
+        repo="https://github.com/antxiko/Suparobo-disassembly",
+        web="https://antxiko.github.io/Suparobo-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The night shift of a supermarket robot, by Mass Tael. The web has <b>its eleven scenes hour by hour</b>, the whole store, and the two wrong bytes that leave scene 2 with no way out.",
+            es="El turno de noche de un robot de supermercado, de Mass Tael. La web lleva <b>sus once escenas hora a hora</b>, el almac&eacute;n entero y los dos bytes mal que dejan la escena 2 sin salida.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10821, i)} of code and {cif(5563, i)} of data "
+                          f"&middot; {cif(784, i)} routines &middot; commented "
+                          f"to <b>42.6%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10821, i)} de c&oacute;digo y {cif(5563, i)} de datos "
+                          f"&middot; {cif(784, i)} rutinas &middot; comentado "
+                          f"al <b>42,6 %</b>"),
+        ),
+        nota=dict(
+            en="The manager says FIRE.",
+            es="El encargado dice FIRE.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17002,6 +17034,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="suparobo-publicado", clave="suparobo",
+         clase="nuevo", fecha="2027-01-01T08:58:13+01:00",
+         enlace="https://antxiko.github.io/Suparobo-disassembly/",
+         titulo=dict(en="Suparobo, by ASCII (1984), taken apart: two wrong bytes and a scene with no way out",
+                     es="Suparobo, de ASCII (1984), por dentro: dos bytes mal y una escena sin salida"),
+         resumen=dict(
+             en="A robot puts the goods back on the shelves of a supermarket at night, chased by ghosts, worms and fires. The web draws the whole store, goes through the eleven scenes from midnight to noon, and explains why the dump that is going round cannot get past the second: a wrong byte looks for the fire extinguisher where it is not. Commented to 42.6%.",
+             es="Un robot devuelve el género a los estantes de un supermercado por la noche, entre fantasmas, gusanos y fuegos. La web dibuja el almacén entero, recorre las once escenas de medianoche a mediodía y explica por qué el volcado que corre por ahí no pasa de la segunda: un byte mal busca el extintor donde no está. Comentado al 42,6 %.")),
     dict(id="starshipsim-publicado", clave="starshipsim",
          clase="nuevo", fecha="2027-01-01T08:39:19+01:00",
          enlace="https://antxiko.github.io/StarshipSimulator-disassembly/",

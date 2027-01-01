@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 453 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 454 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T08:39:19+01:00</updated>
+  <updated>2027-01-01T08:58:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/suparobo-publicado</id>
+    <title>Suparobo, by ASCII (1984), taken apart: two wrong bytes and a scene with no way out</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Suparobo-disassembly/"/>
+    <published>2027-01-01T08:58:13+01:00</published>
+    <updated>2027-01-01T08:58:13+01:00</updated>
+    <summary type="text">A robot puts the goods back on the shelves of a supermarket at night, chased by ghosts, worms and fires. The web draws the whole store, goes through the eleven scenes from midnight to noon, and explains why the dump that is going round cannot get past the second: a wrong byte looks for the fire extinguisher where it is not. Commented to 42.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/starshipsim-publicado</id>
     <title>Starship Simulator, by ASCII (1984), taken apart: three dimensions without multiplying</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T00:56:46+01:00</published>
     <updated>2027-01-01T00:56:46+01:00</updated>
     <summary type="text">Two curved paddles, two tanks of fish and a caged otter. The web has the value of every hit, the two-coloured paddles, what the game makes harder on its own at 10,000, 20,000, 30,000 and 40,000 points, nine sounds and how the ball reads the screen to know where it has hit. Commented to 42.4%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/david2-publicado</id>
-    <title>David II, by Ample and ASCII (1984), taken apart: two hidden messages</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DavidII-disassembly/"/>
-    <published>2027-01-01T00:19:08+01:00</published>
-    <updated>2027-01-01T00:19:08+01:00</updated>
-    <summary type="text">A plane over an endless map. The web has all 387 rows drawn whole, the ten enemies with their points and their six steps, the music, two noises, the messages the programmers left where nobody would look, and the loops the game uses to waste time on purpose. Commented to 45.9%.</summary>
   </entry>
 </feed>
