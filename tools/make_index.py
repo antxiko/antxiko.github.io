@@ -13358,6 +13358,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="omacfarmer",
+        grupo="ascii",
+        titulo="O'Mac Farmer",
+        anio=1984,
+        repo="https://github.com/antxiko/OMacFarmer-disassembly",
+        web="https://antxiko.github.io/OMacFarmer-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Mass Tael &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Mass Tael &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Step on 57 dots in a slanted field, with bugs, diving birds and a chick that undoes your work. The web has <b>the three fields played through</b> and how to walk out of them.",
+            es="Pisa 57 puntos en un campo torcido, con bichos, p&aacute;jaros que se tiran y un polluelo que deshace lo hecho. La web lleva <b>los tres campos jugados enteros</b> y c&oacute;mo salirse de ellos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9431, i)} of code and {cif(6953, i)} of data "
+                          f"&middot; {cif(630, i)} routines &middot; commented "
+                          f"to <b>42.2%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9431, i)} de c&oacute;digo y {cif(6953, i)} de datos "
+                          f"&middot; {cif(630, i)} rutinas &middot; comentado "
+                          f"al <b>42,2 %</b>"),
+        ),
+        nota=dict(
+            en="All rights resevred, it says.",
+            es="All rights resevred, dice.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16778,6 +16810,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="omacfarmer-publicado", clave="omacfarmer",
+         clase="nuevo", fecha="2027-01-01T06:20:46+01:00",
+         enlace="https://antxiko.github.io/OMacFarmer-disassembly/",
+         titulo=dict(en="O'Mac Farmer, by Mass Tael for ASCII (1984), taken apart: a walk across the sky",
+                     es="O'Mac Farmer, de Mass Tael para ASCII (1984), por dentro: un paseo por el cielo"),
+         resumen=dict(
+             en="A farmer who has to go over his field while bugs and birds chase him. The web plays the three fields from start to finish, explains how each bug decides where to turn, shows the list of 64 numbers the game uses instead of chance, and walks the farmer out of the field, over the trees and past the score. Commented to 42.2%.",
+             es="Un granjero que tiene que repasar su campo mientras lo persiguen bichos y pájaros. La web juega los tres campos de principio a fin, explica cómo decide cada bicho por dónde girar, enseña la lista de 64 números que el juego usa en vez del azar y saca al granjero del campo, por encima de los árboles y por delante del marcador. Comentado al 42,2 %.")),
     dict(id="midnightbuilding-publicado", clave="midnightbuilding",
          clase="nuevo", fecha="2027-01-01T06:00:58+01:00",
          enlace="https://antxiko.github.io/MidnightBuilding-disassembly/",

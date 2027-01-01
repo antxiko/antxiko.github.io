@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 446 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 447 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T06:00:58+01:00</updated>
+  <updated>2027-01-01T06:20:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/omacfarmer-publicado</id>
+    <title>O'Mac Farmer, de Mass Tael para ASCII (1984), por dentro: un paseo por el cielo</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OMacFarmer-disassembly/"/>
+    <published>2027-01-01T06:20:46+01:00</published>
+    <updated>2027-01-01T06:20:46+01:00</updated>
+    <summary type="text">Un granjero que tiene que repasar su campo mientras lo persiguen bichos y pájaros. La web juega los tres campos de principio a fin, explica cómo decide cada bicho por dónde girar, enseña la lista de 64 números que el juego usa en vez del azar y saca al granjero del campo, por encima de los árboles y por delante del marcador. Comentado al 42,2 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/midnightbuilding-publicado</id>
     <title>Midnight Building, de Waylimit para ASCII (1984), por dentro: ocho plantas con la luz encendida</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T19:51:07+01:00</published>
     <updated>2026-12-31T19:51:07+01:00</updated>
     <summary type="text">Llevas a un fantasma que da patadas a una bola para tocar ocho flores y sacarla por una verja. Dentro había renglones del ensamblador original, escritos en los comentarios de un programa en BASIC, un trozo del propio ensamblador, una versión antigua de una rutina y un fallo que corta la música en la séptima nota. Comentado al 57,1 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/angelo-publicado</id>
-    <title>Angelo, de Mass Tael y ASCII (1984), por dentro: un ángel construye un arcoíris</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Angelo-disassembly/"/>
-    <published>2026-12-31T19:23:37+01:00</published>
-    <updated>2026-12-31T19:23:37+01:00</updated>
-    <summary type="text">Posar nubes en pedestales, cocer ladrillos de colores y lanzar platos a los tubos. La web lleva las tres escenas con todas sus reglas, jugadas con las teclas, el premio de seis veces los puntos, trece sonidos y un detalle: los platos tocan la música del final nota a nota. Comentado al 40,3 %.</summary>
   </entry>
 </feed>
