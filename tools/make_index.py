@@ -13518,6 +13518,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="squishem",
+        grupo="ascii",
+        titulo="Squish'em",
+        anio=1984,
+        repo="https://github.com/antxiko/Squishem-disassembly",
+        web="https://antxiko.github.io/Squishem-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Climb 48 floors of girders with your boots as your only weapon. The web has <b>the enemies of all its levels</b>, everything that falls on you, toilet included, and how the building rises dot by dot.",
+            es="Trepar 48 pisos de vigas sin m&aacute;s armas que las botas. La web lleva <b>los bichos de todos sus niveles</b>, todo lo que te cae encima, retrete incluido, y c&oacute;mo sube el edificio punto a punto.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4543, i)} of code and {cif(11841, i)} of data "
+                          f"&middot; {cif(212, i)} routines &middot; commented "
+                          f"to <b>49.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4543, i)} de c&oacute;digo y {cif(11841, i)} de datos "
+                          f"&middot; {cif(212, i)} rutinas &middot; comentado "
+                          f"al <b>49,9 %</b>"),
+        ),
+        nota=dict(
+            en="The squished ones come back.",
+            es="Los aplastados vuelven.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16938,6 +16970,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="squishem-publicado", clave="squishem",
+         clase="nuevo", fecha="2027-01-01T08:25:44+01:00",
+         enlace="https://antxiko.github.io/Squishem-disassembly/",
+         titulo=dict(en="Squish'em, by ASCII (1984), taken apart: how a building rises dot by dot",
+                     es="Squish'em, de ASCII (1984), por dentro: cómo sube un edificio punto a punto"),
+         resumen=dict(
+             en="The MSX version of Tony Ngo's game for Sirius Software: 48 floors of girders, enemies you squish with your boots and a suitcase at the top. The web shows the enemies of every level, what falls from above, the parachute, the author's initials on a falling computer, and the trick of the eight character sets. Commented to 49.9%.",
+             es="La versión para MSX del juego de Tony Ngo para Sirius Software: 48 pisos de vigas, bichos que se aplastan con las botas y un maletín arriba. La web enseña los bichos de cada nivel, lo que cae de arriba, el paracaídas, las iniciales del autor en un ordenador que cae y el truco de los ocho juegos de letras. Comentado al 49,9 %.")),
     dict(id="soukoban-publicado", clave="soukoban",
          clase="nuevo", fecha="2027-01-01T08:15:25+01:00",
          enlace="https://antxiko.github.io/Soukoban-disassembly/",

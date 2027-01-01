@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 451 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 452 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T08:15:25+01:00</updated>
+  <updated>2027-01-01T08:25:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/squishem-publicado</id>
+    <title>Squish'em, by ASCII (1984), taken apart: how a building rises dot by dot</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Squishem-disassembly/"/>
+    <published>2027-01-01T08:25:44+01:00</published>
+    <updated>2027-01-01T08:25:44+01:00</updated>
+    <summary type="text">The MSX version of Tony Ngo's game for Sirius Software: 48 floors of girders, enemies you squish with your boots and a suitcase at the top. The web shows the enemies of every level, what falls from above, the parachute, the author's initials on a falling computer, and the trick of the eight character sets. Commented to 49.9%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/soukoban-publicado</id>
     <title>Soukoban, by ASCII (1984), taken apart: an encrypted message and a tape that changes the game</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T23:47:49+01:00</published>
     <updated>2026-12-31T23:47:49+01:00</updated>
     <summary type="text">A Harrier against thirty enemies who come walking on the sea. The web has the whole map, the seven things each enemy can be doing, seven noises, a sky drawn by reading the computer's own BIOS, balls that cannot be shot down because of a bug, and a scene that runs out of number. Commented to 43.9%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/captaincosmo-publicado</id>
-    <title>Captain Cosmo, by Nexa and ASCII (1984), taken apart: the zoo has got out</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/CaptainCosmo-disassembly/"/>
-    <published>2026-12-31T23:21:00+01:00</published>
-    <updated>2026-12-31T23:21:00+01:00</updated>
-    <summary type="text">A captain with a jet pack puts the zoo's creatures back in their cages. The web has the rules of the twenty scenes, what each opponent can do, how the points are counted, the ray that takes prisoners away, twelve sounds and two slips by the programmers that nobody notices. Commented to 40.0%.</summary>
   </entry>
 </feed>
