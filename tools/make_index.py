@@ -13422,6 +13422,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="rotors",
+        grupo="ascii",
+        titulo="Rotors",
+        anio=1984,
+        repo="https://github.com/antxiko/Rotors-disassembly",
+        web="https://antxiko.github.io/Rotors-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Push fruit until five are in line, with ghosts behind you. The web explains <b>how a whole level can be cleared</b>, shows the 25 rock patterns and finds a second player hidden on the TAB key.",
+            es="Empuja frutas hasta poner cinco en l&iacute;nea, con fantasmas detr&aacute;s. La web explica <b>c&oacute;mo se limpia un nivel entero</b>, ense&ntilde;a los 25 dibujos de piedras y destapa un segundo jugador en el tabulador.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(4092, i)} of code and {cif(12292, i)} of data "
+                          f"&middot; {cif(191, i)} routines &middot; commented "
+                          f"to <b>40.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(4092, i)} de c&oacute;digo y {cif(12292, i)} de datos "
+                          f"&middot; {cif(191, i)} rutinas &middot; comentado "
+                          f"al <b>40,0 %</b>"),
+        ),
+        nota=dict(
+            en="A puzzle from 1984.",
+            es="Un rompecabezas de 1984.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16842,6 +16874,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="rotors-publicado", clave="rotors",
+         clase="nuevo", fecha="2027-01-01T07:05:19+01:00",
+         enlace="https://antxiko.github.io/Rotors-disassembly/",
+         titulo=dict(en="Rotors, by ASCII (1984), taken apart: five in line, and a player hidden on TAB",
+                     es="Rotors, de ASCII (1984), por dentro: cinco en línea, y un jugador escondido en el tabulador"),
+         resumen=dict(
+             en="Twenty-five pieces of fruit that slide when you push them, two ghosts and skulls you must not line up. The web tells the trick that makes it possible to clear all twenty-five places, shows the 25 rock patterns, finds the keys for a second player on the same keyboard and wonders who Hibiki Godai was. Machine code commented to 40.0%, and every line of BASIC explained.",
+             es="Veinticinco frutas que se deslizan al empujarlas, dos fantasmas y unas calaveras que no hay que poner en fila. La web cuenta el truco que permite limpiar los veinticinco sitios, enseña los 25 dibujos de piedras, encuentra las teclas de un segundo jugador en el mismo teclado y se pregunta quién era Hibiki Godai. El código máquina, comentado al 40,0 %, y todas las líneas del BASIC, explicadas.")),
     dict(id="queensgolf-publicado", clave="queensgolf",
          clase="nuevo", fecha="2027-01-01T06:59:28+01:00",
          enlace="https://antxiko.github.io/QueensGolf-disassembly/",
