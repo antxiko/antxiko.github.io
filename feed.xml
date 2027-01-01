@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 439 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 440 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T02:14:59+01:00</updated>
+  <updated>2027-01-01T02:31:13+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/highwaystar-publicado</id>
+    <title>High Way Star, by Way Limit and ASCII (1984), taken apart: the whole city</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HighWayStar-disassembly/"/>
+    <published>2027-01-01T02:31:13+01:00</published>
+    <updated>2027-01-01T02:31:13+01:00</updated>
+    <summary type="text">Five flags, little petrol and three cars behind you. The web has the city drawn whole, where everything is in each round, how the pursuers decide, why two games with the same keys come out identical, and what it shares with Funky Mouse. Commented to 40.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/helitank-publicado</id>
     <title>Heli Tank, by NABU Network and ASCII (1984), taken apart: a countdown that gets it wrong</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T16:34:07+01:00</published>
     <updated>2026-12-31T16:34:07+01:00</updated>
     <summary type="text">The program never checks the net, and a ball that leaves by the back line is a point for whoever hit it. The web explains how to choose among nine directions, why the computer hits when it does (one turn in sixteen, wherever the ball is), and shows the machine code kept twice in the cartridge. Commented to 40.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/pairs-publicado</id>
-    <title>Pairs, by ASCII (1983), taken apart: a memory game with a card that lies</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Pairs-disassembly/"/>
-    <published>2026-12-31T16:10:03+01:00</published>
-    <updated>2026-12-31T16:10:03+01:00</updated>
-    <summary type="text">Twenty cards, ten pairs and up to two chasers. One card on each board shows a character that isn't its picture, and the game never says so. The web also has the third set of keys for two players on one keyboard, and the names the author gave the variables, left in the cartridge by accident. Commented to 41.3%.</summary>
   </entry>
 </feed>

@@ -13134,6 +13134,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="highwaystar",
+        grupo="ascii",
+        titulo="High Way Star",
+        anio=1984,
+        repo="https://github.com/antxiko/HighWayStar-disassembly",
+        web="https://antxiko.github.io/HighWayStar-disassembly/",
+        meta=dict(
+            en="Way Limit &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Way Limit &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A red car, five flags and three pursuers. The web has <b>the whole city drawn</b>, with the flags of each round in order, and the discovery that under the bonnet it is the same game as Funky Mouse.",
+            es="Un coche rojo, cinco banderas y tres perseguidores. La web lleva <b>la ciudad entera dibujada</b>, con las banderas de cada ronda en orden, y el descubrimiento de que bajo el cap&oacute; es el mismo juego que Funky Mouse.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5108, i)} of code and {cif(11276, i)} of data "
+                          f"&middot; {cif(264, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5108, i)} de c&oacute;digo y {cif(11276, i)} de datos "
+                          f"&middot; {cif(264, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Take the underpass.",
+            es="M&eacute;tete por debajo del puente.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16554,6 +16586,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="highwaystar-publicado", clave="highwaystar",
+         clase="nuevo", fecha="2027-01-01T02:31:13+01:00",
+         enlace="https://antxiko.github.io/HighWayStar-disassembly/",
+         titulo=dict(en="High Way Star, by Way Limit and ASCII (1984), taken apart: the whole city",
+                     es="High Way Star, de Way Limit y ASCII (1984), por dentro: la ciudad entera"),
+         resumen=dict(
+             en="Five flags, little petrol and three cars behind you. The web has the city drawn whole, where everything is in each round, how the pursuers decide, why two games with the same keys come out identical, and what it shares with Funky Mouse. Commented to 40.1%.",
+             es="Cinco banderas, poca gasolina y tres coches detrás. La web lleva la ciudad dibujada entera, dónde está todo en cada ronda, cómo deciden los perseguidores, por qué dos partidas con las mismas teclas salen iguales y lo que comparte con Funky Mouse. Comentado al 40,1 %.")),
     dict(id="helitank-publicado", clave="helitank",
          clase="nuevo", fecha="2027-01-01T02:14:59+01:00",
          enlace="https://antxiko.github.io/HeliTank-disassembly/",
