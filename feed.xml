@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 459 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 460 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T10:23:23+01:00</updated>
+  <updated>2027-01-01T10:34:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/magnum-publicado</id>
+    <title>Magnum Kikkippatsu, taken apart: a pistol, a street and a very expensive bird</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MagnumKikkippatsu-disassembly/"/>
+    <published>2027-01-01T10:34:44+01:00</published>
+    <updated>2027-01-01T10:34:44+01:00</updated>
+    <summary type="text">Toshiba-EMI's 1988 shooting gallery, 128 KB rebuilt byte for byte and commented to 47.4%. Gangsters lean out of windows, doors and manholes, and a number counts down to their shot. The stages are here, whole, with every enemy in place. The listing gives up the cheat (type NO- at the title screen), the spot in each street that hides the bulletproof vests, a bird that divides your score by ten and a 3,200-point prize that can only be collected in one instant.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/warrior-publicado</id>
     <title>Warrior, by ASCII (1984), taken apart: the map to the dragon</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T03:39:09+01:00</published>
     <updated>2027-01-01T03:39:09+01:00</updated>
     <summary type="text">Ring, key and Ariadne, thirteen times over. The web has every maze drawn whole with everything in its place, the codes that skip levels, what each thing takes away, how a smooth scroll in eight directions fits an MSX, and the initials hidden at the end of the cartridge. Commented to 40.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/highwaystar-publicado</id>
-    <title>High Way Star, by Way Limit and ASCII (1984), taken apart: the whole city</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HighWayStar-disassembly/"/>
-    <published>2027-01-01T02:31:13+01:00</published>
-    <updated>2027-01-01T02:31:13+01:00</updated>
-    <summary type="text">Five flags, little petrol and three cars behind you. The web has the city drawn whole, where everything is in each round, how the pursuers decide, why two games with the same keys come out identical, and what it shares with Funky Mouse. Commented to 40.1%.</summary>
   </entry>
 </feed>

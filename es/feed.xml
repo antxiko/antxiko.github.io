@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 459 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 460 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T10:23:23+01:00</updated>
+  <updated>2027-01-01T10:34:44+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/magnum-publicado</id>
+    <title>Magnum Kikkippatsu, desmontado: una pistola, una calle y un pájaro muy caro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MagnumKikkippatsu-disassembly/"/>
+    <published>2027-01-01T10:34:44+01:00</published>
+    <updated>2027-01-01T10:34:44+01:00</updated>
+    <summary type="text">La galería de tiro de Toshiba-EMI de 1988, 128 KB rehechos byte a byte y comentados al 47,4 %. Los gánsteres se asoman a ventanas, puertas y alcantarillas, y un número cuenta hacia atrás hasta su disparo. Están las fases enteras, con todos los enemigos en su sitio. El listado descubre el truco (teclear NO- en la presentación), el punto de cada calle que esconde los chalecos antibalas, un pájaro que divide tus puntos entre diez y un premio de 3.200 puntos que solo se puede cobrar en un instante.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/warrior-publicado</id>
     <title>Warrior, de ASCII (1984), por dentro: el mapa hasta el dragón</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T03:39:09+01:00</published>
     <updated>2027-01-01T03:39:09+01:00</updated>
     <summary type="text">Anillo, llave y Ariadna, trece veces. La web lleva cada laberinto dibujado entero con todo en su sitio, las claves que saltan niveles, lo que quita cada cosa, cómo cabe en un MSX un scroll suave en ocho direcciones y las iniciales escondidas al final del cartucho. Comentado al 40,1 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/highwaystar-publicado</id>
-    <title>High Way Star, de Way Limit y ASCII (1984), por dentro: la ciudad entera</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HighWayStar-disassembly/"/>
-    <published>2027-01-01T02:31:13+01:00</published>
-    <updated>2027-01-01T02:31:13+01:00</updated>
-    <summary type="text">Cinco banderas, poca gasolina y tres coches detrás. La web lleva la ciudad dibujada entera, dónde está todo en cada ronda, cómo deciden los perseguidores, por qué dos partidas con las mismas teclas salen iguales y lo que comparte con Funky Mouse. Comentado al 40,1 %.</summary>
   </entry>
 </feed>

@@ -233,7 +233,7 @@ class TestPortada(unittest.TestCase):
         mi = modulo()
         mi.comprueba()
         self.assertEqual([g["id"] for g in mi.GRUPOS],
-                         ["konami", "konami-disco", "konami-otros", "compile", "telenet", "ascii", "osaru", "capcom", "pony-canyon", "toho", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
+                         ["konami", "konami-disco", "konami-otros", "compile", "telenet", "ascii", "osaru", "capcom", "pony-canyon", "toho", "toshiba-emi", "namcot", "bit2", "opera", "topo", "zigurat", "dinamic", "bps", "hal", "sony", "hertz", "packinvideo", "msx-exclusive", "ports",
                           "casio"])
         claves = {p["clave"] for p in mi.DESENSAMBLADOS}
         por_grupo = {g["id"]: {p["clave"] for p in mi.del_grupo(g["id"])}
@@ -272,6 +272,8 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(pony, {"lance", "atrain", "judo", "starvirgin", "kujakuou", "outrun", "shinan2", "kempelen", "hacker", "ultima4", "asada", "zanac2", "ultima3", "ultima2", "skooter", "superrunner", "projecta2", "gabalin", "kimengumi", "fantasyzone2", "dawnpatrol", "arctic", "ultima1", "zanacex", "zanac", "tanigawa", "othello", "hangon", "ninjaprincess", "hiranya", "picot", "gulkave", "golgo13", "flightdeck2", "eidolon", "fantasyzone", "cityfight", "kendo", "icehockey", "bttf2", "alpharoid", "rocknbolt", "zoom909", "zaxxon", "warhead", "spartanx", "shougi", "renju", "protector", "policestory", "pitfall2", "dokidoki", "swing", "lunarball", "ghostbusters", "finaljustice", "gpworld", "dizzyballoon", "xabungle", "tantantanuki", "cso", "championsoccer", "championprowrestling", "championboxing", "challengederby", "bankpanic", "zenji", "riverraid", "backtothefuture", "pastfinder", "projecta", "hero", "keystonekapers", "locke", "fruitpanic", "decathlon", "dizzyball", "beamrider", "grandnational", "chiemihori", "nankyoku", "amidakuji", "malaya", "crusader", "koronisrift"})
         toho = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toho"}
         self.assertEqual(toho, {"cagliostro", "babylon"})
+        toshiba = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "toshiba-emi"}
+        self.assertEqual(toshiba, {"magnum"})
         namcot = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "namcot"}
         self.assertEqual(namcot, {"bosconian", "barunba", "pacman", "digdug", "galaga", "galaxian", "kingballoon", "mappy", "rallyx", "tankbattalion", "warpwarp", "minigolf", "towerofdruaga", "dragonbuster", "returnofishtar", "xevious", "pacmania", "familystadium", "homeruncontest", "xvm", "diskng1", "shm", "diskng2", "f1douchuuki"})
         bit2 = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "bit2"}
@@ -296,7 +298,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(packinvideo, {"rambo"})
         casio = {p["clave"] for p in mi.DESENSAMBLADOS if p["meta"]["en"].startswith("Casio")}
         self.assertEqual(por_grupo["casio"], casio)
-        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - telenet - ascii_ - osaru - capcom - pony - toho - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
+        self.assertEqual(por_grupo["ports"], claves - konami - discos - otros - exclusivos - casio - compile_ - telenet - ascii_ - osaru - capcom - pony - toho - toshiba - namcot - bit2 - opera - topo - zigurat - dinamic - bps - hal - sony - hertz - packinvideo)
         for gid, en_el in por_grupo.items():
             self.assertTrue(en_el, "el grupo %s se ha quedado sin juegos" % gid)
         # la lista crece, no encoge: los diecinueve publicados siguen ahi

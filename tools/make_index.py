@@ -9349,6 +9349,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="magnum",
+        grupo="toshiba-emi",
+        titulo="Magnum Kikkippatsu - Empire City 1931",
+        anio=1988,
+        repo="https://github.com/antxiko/MagnumKikkippatsu-disassembly",
+        web="https://antxiko.github.io/MagnumKikkippatsu-disassembly/",
+        meta=dict(
+            en="Toshiba-EMI &middot; MSX &middot; 128 KB cartridge",
+            es="Toshiba-EMI &middot; MSX &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="A shooting gallery in the streets of 1931. The stages, whole, with <b>every enemy in place</b> and the secret spot of each street. Type <b>NO-</b> at the title screen and bullets no longer kill you.",
+            es="Una galer&iacute;a de tiro en las calles de 1931. Las fases, enteras, con <b>todos los enemigos en su sitio</b> y el lugar secreto de cada calle. Teclea <b>NO-</b> en la presentaci&oacute;n y los tiros ya no te matan.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9939, i)} of code and {cif(121133, i)} of data "
+                          f"&middot; {cif(678, i)} routines &middot; commented "
+                          f"to <b>47.4%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9939, i)} de c&oacute;digo y {cif(121133, i)} de datos "
+                          f"&middot; {cif(678, i)} rutinas &middot; comentado "
+                          f"al <b>47,4 %</b>"),
+        ),
+        nota=dict(
+            en="If your score lands exactly on a multiple of 10,000, a bird comes: shoot it, or you lose nine out of every ten points.",
+            es="Si tus puntos caen justo en un m&uacute;ltiplo de 10.000 viene un p&aacute;jaro: dale, o pierdes nueve de cada diez puntos.",
+        ),
+    ),
+    dict(
         clave="vaxol",
         grupo="msx-exclusive",
         titulo="Vaxol",
@@ -16259,6 +16291,7 @@ GRUPOS = [
     dict(id="capcom", titulo=dict(en="Capcom", es="Capcom")),
     dict(id="pony-canyon", titulo=dict(en="Pony Canyon", es="Pony Canyon")),
     dict(id="toho", titulo=dict(en="Toho", es="Toho")),
+    dict(id="toshiba-emi", titulo=dict(en="Toshiba-EMI", es="Toshiba-EMI")),
     dict(id="namcot", titulo=dict(en="Namcot", es="Namcot")),
     dict(id="bit2", titulo=dict(en="Bit&sup2;", es="Bit&sup2;")),
     dict(id="opera", titulo=dict(en="Opera Soft", es="Opera Soft")),
@@ -17194,6 +17227,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="magnum-publicado", clave="magnum",
+         clase="nuevo", fecha="2027-01-01T10:34:44+01:00",
+         enlace="https://antxiko.github.io/MagnumKikkippatsu-disassembly/",
+         titulo=dict(en="Magnum Kikkippatsu, taken apart: a pistol, a street and a very expensive bird",
+                     es="Magnum Kikkippatsu, desmontado: una pistola, una calle y un pájaro muy caro"),
+         resumen=dict(
+             en="Toshiba-EMI's 1988 shooting gallery, 128 KB rebuilt byte for byte and commented to 47.4%. Gangsters lean out of windows, doors and manholes, and a number counts down to their shot. The stages are here, whole, with every enemy in place. The listing gives up the cheat (type NO- at the title screen), the spot in each street that hides the bulletproof vests, a bird that divides your score by ten and a 3,200-point prize that can only be collected in one instant.",
+             es="La galería de tiro de Toshiba-EMI de 1988, 128 KB rehechos byte a byte y comentados al 47,4 %. Los gánsteres se asoman a ventanas, puertas y alcantarillas, y un número cuenta hacia atrás hasta su disparo. Están las fases enteras, con todos los enemigos en su sitio. El listado descubre el truco (teclear NO- en la presentación), el punto de cada calle que esconde los chalecos antibalas, un pájaro que divide tus puntos entre diez y un premio de 3.200 puntos que solo se puede cobrar en un instante.")),
     dict(id="warrior-publicado", clave="warrior",
          clase="nuevo", fecha="2027-01-01T10:23:23+01:00",
          enlace="https://antxiko.github.io/Warrior-disassembly/",
