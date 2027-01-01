@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 458 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 459 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T10:08:39+01:00</updated>
+  <updated>2027-01-01T10:23:23+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/warrior-publicado</id>
+    <title>Warrior, by ASCII (1984), taken apart: the map to the dragon</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Warrior-disassembly/"/>
+    <published>2027-01-01T10:23:23+01:00</published>
+    <updated>2027-01-01T10:23:23+01:00</updated>
+    <summary type="text">A role-playing game written in BASIC that fits a maze of 2,352 rooms in one byte each. The web draws the whole map with its 160 chests and 85 monsters, marks the shortest way to the dragon, translates what the chests hold, and shows that the money is good for nothing. Machine code commented to 41.0%, and every line of BASIC explained.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/turboat-publicado</id>
     <title>Turboat, by ASCII (1984), taken apart: a key that fires by itself</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T02:31:13+01:00</published>
     <updated>2027-01-01T02:31:13+01:00</updated>
     <summary type="text">Five flags, little petrol and three cars behind you. The web has the city drawn whole, where everything is in each round, how the pursuers decide, why two games with the same keys come out identical, and what it shares with Funky Mouse. Commented to 40.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/helitank-publicado</id>
-    <title>Heli Tank, by NABU Network and ASCII (1984), taken apart: a countdown that gets it wrong</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeliTank-disassembly/"/>
-    <published>2027-01-01T02:14:59+01:00</published>
-    <updated>2027-01-01T02:14:59+01:00</updated>
-    <summary type="text">Nine rooms, eight tanks in each and bullets that bounce. The web has the plan of the rooms put together, how the enemies hunt you, why the helicopter comes out after 239 counts and not 61,440, the one that explodes in the wrong colour, and the noises. Commented to 49.1%.</summary>
   </entry>
 </feed>

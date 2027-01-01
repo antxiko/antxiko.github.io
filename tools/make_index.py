@@ -13742,6 +13742,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="warrior",
+        grupo="ascii",
+        titulo="Warrior",
+        anio=1984,
+        repo="https://github.com/antxiko/Warrior-disassembly",
+        web="https://antxiko.github.io/Warrior-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="An early MSX role-playing game: a maze, chests and a dragon. The web has <b>the whole map of 2,352 rooms</b>, the shortest way to the dragon, and what every chest holds, translated from Japanese.",
+            es="Un juego de rol de los primeros de MSX: un laberinto, cofres y un drag&oacute;n. La web lleva <b>el mapa entero, de 2.352 habitaciones</b>, el camino m&aacute;s corto hasta el drag&oacute;n y lo que hay en cada cofre, traducido del japon&eacute;s.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1138, i)} of code and {cif(15246, i)} of data "
+                          f"&middot; {cif(50, i)} routines &middot; commented "
+                          f"to <b>41.0%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1138, i)} de c&oacute;digo y {cif(15246, i)} de datos "
+                          f"&middot; {cif(50, i)} rutinas &middot; comentado "
+                          f"al <b>41,0 %</b>"),
+        ),
+        nota=dict(
+            en="The money is useless.",
+            es="El dinero no sirve.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17162,6 +17194,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="warrior-publicado", clave="warrior",
+         clase="nuevo", fecha="2027-01-01T10:23:23+01:00",
+         enlace="https://antxiko.github.io/Warrior-disassembly/",
+         titulo=dict(en="Warrior, by ASCII (1984), taken apart: the map to the dragon",
+                     es="Warrior, de ASCII (1984), por dentro: el mapa hasta el dragón"),
+         resumen=dict(
+             en="A role-playing game written in BASIC that fits a maze of 2,352 rooms in one byte each. The web draws the whole map with its 160 chests and 85 monsters, marks the shortest way to the dragon, translates what the chests hold, and shows that the money is good for nothing. Machine code commented to 41.0%, and every line of BASIC explained.",
+             es="Un juego de rol escrito en BASIC que mete un laberinto de 2.352 habitaciones a un byte cada una. La web dibuja el mapa entero, con sus 160 cofres y sus 85 monstruos, marca el camino más corto hasta el dragón, traduce lo que hay en los cofres y enseña que el dinero no sirve para nada. El código máquina, comentado al 41,0 %, y todas las líneas del BASIC, explicadas.")),
     dict(id="turboat-publicado", clave="turboat",
          clase="nuevo", fecha="2027-01-01T10:08:39+01:00",
          enlace="https://antxiko.github.io/Turboat-disassembly/",
