@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 460 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 461 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T10:34:44+01:00</updated>
+  <updated>2027-01-01T10:48:15+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/blackonyx-publicado</id>
+    <title>The Black Onyx, by ASCII (1985), taken apart: the whole way to the jewel</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheBlackOnyx-disassembly/"/>
+    <published>2027-01-01T10:48:15+01:00</published>
+    <updated>2027-01-01T10:48:15+01:00</updated>
+    <summary type="text">The role-playing game by B.P.S., in its MSX version. The web draws the eight floors from the cartridge's own tables, walks the 195 steps to the jewel, explains the colour riddle that guards it, shows the twenty-nine creatures, and finds a cheat that needs eight digits held down at switch-on. Commented to 44.2%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/magnum-publicado</id>
     <title>Magnum Kikkippatsu, taken apart: a pistol, a street and a very expensive bird</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T03:57:45+01:00</published>
     <updated>2027-01-01T03:57:45+01:00</updated>
     <summary type="text">A maze seen from the inside, with a clock, a sun that rises in the east and creatures whose heartbeat gives them away. The web has the plan and the solution of each level, the number you hold down to choose one, the gold that is good for nothing, and how a 3D view fits with no perspective sums. Commented to 40.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/iligks1-publicado</id>
-    <title>Iligks Episode I: Theseus, by ASCII (1984), taken apart: the thirteen mazes, whole</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IligksEpisodeI-disassembly/"/>
-    <published>2027-01-01T03:39:09+01:00</published>
-    <updated>2027-01-01T03:39:09+01:00</updated>
-    <summary type="text">Ring, key and Ariadne, thirteen times over. The web has every maze drawn whole with everything in its place, the codes that skip levels, what each thing takes away, how a smooth scroll in eight directions fits an MSX, and the initials hidden at the end of the cartridge. Commented to 40.1%.</summary>
   </entry>
 </feed>

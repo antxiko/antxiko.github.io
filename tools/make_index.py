@@ -13806,6 +13806,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="blackonyx",
+        grupo="ascii",
+        titulo="The Black Onyx",
+        anio=1985,
+        repo="https://github.com/antxiko/TheBlackOnyx-disassembly",
+        web="https://antxiko.github.io/TheBlackOnyx-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A role-playing game by B.P.S.: a town, a maze and a black jewel. The web has <b>the eight floors drawn out</b>, the whole way to the jewel with its colour riddle, the creatures one by one and the texts translated.",
+            es="Un juego de rol de B.P.S.: una ciudad, un laberinto y una joya negra. La web lleva <b>los ocho pisos dibujados</b>, el camino entero hasta la joya con su acertijo de colores, los bichos uno a uno y los textos traducidos.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14368, i)} of code and {cif(18400, i)} of data "
+                          f"&middot; {cif(791, i)} routines &middot; commented "
+                          f"to <b>44.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14368, i)} de c&oacute;digo y {cif(18400, i)} de datos "
+                          f"&middot; {cif(791, i)} rutinas &middot; comentado "
+                          f"al <b>44,2 %</b>"),
+        ),
+        nota=dict(
+            en="The colours, once each.",
+            es="Los colores, una vez cada uno.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17227,6 +17259,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="blackonyx-publicado", clave="blackonyx",
+         clase="nuevo", fecha="2027-01-01T10:48:15+01:00",
+         enlace="https://antxiko.github.io/TheBlackOnyx-disassembly/",
+         titulo=dict(en="The Black Onyx, by ASCII (1985), taken apart: the whole way to the jewel",
+                     es="The Black Onyx, de ASCII (1985), por dentro: el camino entero hasta la joya"),
+         resumen=dict(
+             en="The role-playing game by B.P.S., in its MSX version. The web draws the eight floors from the cartridge's own tables, walks the 195 steps to the jewel, explains the colour riddle that guards it, shows the twenty-nine creatures, and finds a cheat that needs eight digits held down at switch-on. Commented to 44.2%.",
+             es="El juego de rol de B.P.S., en su versión de MSX. La web dibuja los ocho pisos con las tablas del cartucho, da los 195 pasos hasta la joya, explica el acertijo de colores que la guarda, enseña los veintinueve bichos y encuentra un truco que pide ocho cifras apretadas al encender. Comentado al 44,2 %.")),
     dict(id="magnum-publicado", clave="magnum",
          clase="nuevo", fecha="2027-01-01T10:34:44+01:00",
          enlace="https://antxiko.github.io/MagnumKikkippatsu-disassembly/",
