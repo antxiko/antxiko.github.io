@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 452 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 453 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T08:25:44+01:00</updated>
+  <updated>2027-01-01T08:39:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/starshipsim-publicado</id>
+    <title>Starship Simulator, by ASCII (1984), taken apart: three dimensions without multiplying</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarshipSimulator-disassembly/"/>
+    <published>2027-01-01T08:39:19+01:00</published>
+    <updated>2027-01-01T08:39:19+01:00</updated>
+    <summary type="text">Gilman G. Louie's space battles for NEXA, published in Japan by ASCII. The web explains the cockpit light by light, the beam, the torpedoes, the bombs and the jump, how the enemy thinks, the 22 hooks to an empty page of memory, and how angles, distances and square roots are worked out on a processor that cannot multiply. Commented to 40.3%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/squishem-publicado</id>
     <title>Squish'em, by ASCII (1984), taken apart: how a building rises dot by dot</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T00:19:08+01:00</published>
     <updated>2027-01-01T00:19:08+01:00</updated>
     <summary type="text">A plane over an endless map. The web has all 387 rows drawn whole, the ten enemies with their points and their six steps, the music, two noises, the messages the programmers left where nobody would look, and the loops the game uses to waste time on purpose. Commented to 45.9%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/dangerx4-publicado</id>
-    <title>Danger X4, by ASCII (1984), taken apart: clouds made of BIOS</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DangerX4-disassembly/"/>
-    <published>2026-12-31T23:47:49+01:00</published>
-    <updated>2026-12-31T23:47:49+01:00</updated>
-    <summary type="text">A Harrier against thirty enemies who come walking on the sea. The web has the whole map, the seven things each enemy can be doing, seven noises, a sky drawn by reading the computer's own BIOS, balls that cannot be shot down because of a bug, and a scene that runs out of number. Commented to 43.9%.</summary>
   </entry>
 </feed>

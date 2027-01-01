@@ -13550,6 +13550,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="starshipsim",
+        grupo="ascii",
+        titulo="Starship Simulator",
+        anio=1984,
+        repo="https://github.com/antxiko/StarshipSimulator-disassembly",
+        web="https://antxiko.github.io/StarshipSimulator-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Battles in space, in three dimensions, by Gilman G. Louie. The web has <b>the whole cockpit explained</b>, every weapon, how the score is worked out, and the arithmetic of a processor that cannot multiply.",
+            es="Batallas en el espacio, en tres dimensiones, de Gilman G. Louie. La web lleva <b>la cabina entera explicada</b>, cada arma, c&oacute;mo se cuenta la puntuaci&oacute;n y las cuentas de un procesador que no sabe multiplicar.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(11622, i)} of code and {cif(4762, i)} of data "
+                          f"&middot; {cif(599, i)} routines &middot; commented "
+                          f"to <b>40.3%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(11622, i)} de c&oacute;digo y {cif(4762, i)} de datos "
+                          f"&middot; {cif(599, i)} rutinas &middot; comentado "
+                          f"al <b>40,3 %</b>"),
+        ),
+        nota=dict(
+            en="Press F1 to F5 to begin.",
+            es="Se empieza con F1 a F5.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16970,6 +17002,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="starshipsim-publicado", clave="starshipsim",
+         clase="nuevo", fecha="2027-01-01T08:39:19+01:00",
+         enlace="https://antxiko.github.io/StarshipSimulator-disassembly/",
+         titulo=dict(en="Starship Simulator, by ASCII (1984), taken apart: three dimensions without multiplying",
+                     es="Starship Simulator, de ASCII (1984), por dentro: tres dimensiones sin multiplicar"),
+         resumen=dict(
+             en="Gilman G. Louie's space battles for NEXA, published in Japan by ASCII. The web explains the cockpit light by light, the beam, the torpedoes, the bombs and the jump, how the enemy thinks, the 22 hooks to an empty page of memory, and how angles, distances and square roots are worked out on a processor that cannot multiply. Commented to 40.3%.",
+             es="Las batallas espaciales de Gilman G. Louie para NEXA, publicadas en Japón por ASCII. La web explica la cabina piloto a piloto, el rayo, los torpedos, las bombas y el salto, cómo piensa el enemigo, los 22 enganches a una página de memoria vacía y cómo se calculan ángulos, distancias y raíces con un procesador que no sabe multiplicar. Comentado al 40,3 %.")),
     dict(id="squishem-publicado", clave="squishem",
          clase="nuevo", fecha="2027-01-01T08:25:44+01:00",
          enlace="https://antxiko.github.io/Squishem-disassembly/",
