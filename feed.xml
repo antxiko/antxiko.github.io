@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 477 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 478 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T15:49:23+01:00</updated>
+  <updated>2027-01-01T16:22:03+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/blackonyx2-publicado</id>
+    <title>The Black Onyx II, by ASCII (1986), taken apart: a cartridge that talks and an ending you reach with your soul</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheBlackOnyxII-disassembly/"/>
+    <published>2027-01-01T16:22:03+01:00</published>
+    <updated>2027-01-01T16:22:03+01:00</updated>
+    <summary type="text">The sequel opens the Temple door. The web has the plan of its eight floors, the twenty-eight spells one by one, the forty creatures with their numbers, the three recorded voices and the whole script translated. And what the game never explains: that the password is your own wizard's name, and that the Crystal's square can only be entered with the Astral spell. Commented to 43.8%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/bestnine-publicado</id>
     <title>Shin Best Nine Pro Yakyuu, by ASCII (1986), taken apart: twelve teams, their tunes and a hidden title screen</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T10:23:23+01:00</published>
     <updated>2027-01-01T10:23:23+01:00</updated>
     <summary type="text">A role-playing game written in BASIC that fits a maze of 2,352 rooms in one byte each. The web draws the whole map with its 160 chests and 85 monsters, marks the shortest way to the dragon, translates what the chests hold, and shows that the money is good for nothing. Machine code commented to 41.0%, and every line of BASIC explained.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/turboat-publicado</id>
-    <title>Turboat, by ASCII (1984), taken apart: a key that fires by itself</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Turboat-disassembly/"/>
-    <published>2027-01-01T10:08:39+01:00</published>
-    <updated>2027-01-01T10:08:39+01:00</updated>
-    <summary type="text">Ten launches to sink, a helicopter to reach five times and three torpedoes to outrun. The web tells what comes in at each stage and when the river bank starts to kill, finds an automatic fire key that no sign mentions, and plays six notes that were left in the cartridge with nobody to ask for them. Commented to 44.1%.</summary>
   </entry>
 </feed>

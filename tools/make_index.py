@@ -14310,6 +14310,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="blackonyx2",
+        grupo="ascii",
+        titulo="The Black Onyx II",
+        anio=1986,
+        repo="https://github.com/antxiko/TheBlackOnyxII-disassembly",
+        web="https://antxiko.github.io/TheBlackOnyxII-disassembly/",
+        meta=dict(
+            en="B.P.S. and ASCII &middot; MSX &middot; 128 KB cartridge",
+            es="B.P.S. y ASCII &middot; MSX &middot; cartucho de 128 KB",
+        ),
+        claim=dict(
+            en="Search for the Fire Crystal. The web has <b>the eight floors</b>, the twenty-eight spells, the forty creatures, <b>three recorded voices</b> and how to reach the ending, <b>out of your body</b>.",
+            es="En busca del Cristal de Fuego. La web lleva <b>los ocho pisos</b>, los veintiocho hechizos, los cuarenta bichos, <b>tres voces grabadas</b> y c&oacute;mo se llega al final, <b>fuera del cuerpo</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(30880, i)} of code and {cif(100192, i)} of data "
+                          f"&middot; {cif(1720, i)} routines &middot; commented "
+                          f"to <b>43.8%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(30880, i)} de c&oacute;digo y {cif(100192, i)} de datos "
+                          f"&middot; {cif(1720, i)} rutinas &middot; comentado "
+                          f"al <b>43,8 %</b>"),
+        ),
+        nota=dict(
+            en="The password is your wizard's name.",
+            es="La palabra es el nombre de tu mago.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17764,6 +17796,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="blackonyx2-publicado", clave="blackonyx2",
+         clase="nuevo", fecha="2027-01-01T16:22:03+01:00",
+         enlace="https://antxiko.github.io/TheBlackOnyxII-disassembly/",
+         titulo=dict(en="The Black Onyx II, by ASCII (1986), taken apart: a cartridge that talks and an ending you reach with your soul",
+                     es="The Black Onyx II, de ASCII (1986), por dentro: un cartucho que habla y un final al que se llega con el alma"),
+         resumen=dict(
+             en="The sequel opens the Temple door. The web has the plan of its eight floors, the twenty-eight spells one by one, the forty creatures with their numbers, the three recorded voices and the whole script translated. And what the game never explains: that the password is your own wizard's name, and that the Crystal's square can only be entered with the Astral spell. Commented to 43.8%.",
+             es="La continuación abre la puerta del templo. La web lleva el plano de sus ocho pisos, los veintiocho hechizos uno a uno, los cuarenta bichos con sus números, las tres voces grabadas y todo lo que dice, traducido. Y lo que el juego no explica: que la palabra mágica es el nombre de tu propio mago, y que en la casilla del Cristal solo se entra con el hechizo Astral. Comentado al 43,8 %.")),
     dict(id="bestnine-publicado", clave="bestnine",
          clase="nuevo", fecha="2027-01-01T15:49:23+01:00",
          enlace="https://antxiko.github.io/ShinBestNine-disassembly/",
