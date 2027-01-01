@@ -13166,6 +13166,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="iligks1",
+        grupo="ascii",
+        titulo="Iligks Episode I",
+        anio=1984,
+        repo="https://github.com/antxiko/IligksEpisodeI-disassembly",
+        web="https://antxiko.github.io/IligksEpisodeI-disassembly/",
+        meta=dict(
+            en="Theseus &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="Theseus &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Theseus looks for Ariadne in thirteen mazes that scroll dot by dot. The web has <b>all thirteen drawn whole</b>, the three codes to skip levels, and solutions in motion.",
+            es="Teseo busca a Ariadna en trece laberintos que corren punto a punto. La web lleva <b>los trece dibujados enteros</b>, las tres claves para saltarse niveles y soluciones en marcha.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5681, i)} of code and {cif(10703, i)} of data "
+                          f"&middot; {cif(267, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5681, i)} de c&oacute;digo y {cif(10703, i)} de datos "
+                          f"&middot; {cif(267, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Theseus, thou hast done well.",
+            es="Teseo, lo has hecho bien.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16586,6 +16618,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="iligks1-publicado", clave="iligks1",
+         clase="nuevo", fecha="2027-01-01T03:39:09+01:00",
+         enlace="https://antxiko.github.io/IligksEpisodeI-disassembly/",
+         titulo=dict(en="Iligks Episode I: Theseus, by ASCII (1984), taken apart: the thirteen mazes, whole",
+                     es="Iligks Episode I: Theseus, de ASCII (1984), por dentro: los trece laberintos, enteros"),
+         resumen=dict(
+             en="Ring, key and Ariadne, thirteen times over. The web has every maze drawn whole with everything in its place, the codes that skip levels, what each thing takes away, how a smooth scroll in eight directions fits an MSX, and the initials hidden at the end of the cartridge. Commented to 40.1%.",
+             es="Anillo, llave y Ariadna, trece veces. La web lleva cada laberinto dibujado entero con todo en su sitio, las claves que saltan niveles, lo que quita cada cosa, cómo cabe en un MSX un scroll suave en ocho direcciones y las iniciales escondidas al final del cartucho. Comentado al 40,1 %.")),
     dict(id="highwaystar-publicado", clave="highwaystar",
          clase="nuevo", fecha="2027-01-01T02:31:13+01:00",
          enlace="https://antxiko.github.io/HighWayStar-disassembly/",

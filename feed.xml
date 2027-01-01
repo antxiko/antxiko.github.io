@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 440 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 441 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T02:31:13+01:00</updated>
+  <updated>2027-01-01T03:39:09+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/iligks1-publicado</id>
+    <title>Iligks Episode I: Theseus, by ASCII (1984), taken apart: the thirteen mazes, whole</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/IligksEpisodeI-disassembly/"/>
+    <published>2027-01-01T03:39:09+01:00</published>
+    <updated>2027-01-01T03:39:09+01:00</updated>
+    <summary type="text">Ring, key and Ariadne, thirteen times over. The web has every maze drawn whole with everything in its place, the codes that skip levels, what each thing takes away, how a smooth scroll in eight directions fits an MSX, and the initials hidden at the end of the cartridge. Commented to 40.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/highwaystar-publicado</id>
     <title>High Way Star, by Way Limit and ASCII (1984), taken apart: the whole city</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T16:47:49+01:00</published>
     <updated>2026-12-31T16:47:49+01:00</updated>
     <summary type="text">From the makers of Candoo Ninja. Each shot pushes you 19 dots the other way and there is no other way to fly. The web has the four scenes played with the keys, the scores, sixteen sounds, and a curiosity: our program died four times in a row at exactly the same instant, because the game has no real chance. Commented to 45.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/passball-publicado</id>
-    <title>Pass Ball, by ASCII (1983), taken apart: volleyball with a net that isn't there</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PassBall-disassembly/"/>
-    <published>2026-12-31T16:34:07+01:00</published>
-    <updated>2026-12-31T16:34:07+01:00</updated>
-    <summary type="text">The program never checks the net, and a ball that leaves by the back line is a point for whoever hit it. The web explains how to choose among nine directions, why the computer hits when it does (one turn in sixteen, wherever the ball is), and shows the machine code kept twice in the cartridge. Commented to 40.8%.</summary>
   </entry>
 </feed>
