@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 474 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 475 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T14:31:11+01:00</updated>
+  <updated>2027-01-01T14:44:43+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/warroid-publicado</id>
+    <title>Warroid, by ASCII (1985), taken apart: four hidden scenes and robots that turn into balls</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Warroid-disassembly/"/>
+    <published>2027-01-01T14:44:43+01:00</published>
+    <updated>2027-01-01T14:44:43+01:00</updated>
+    <summary type="text">Two robots, a rifle that aims by itself and energy that is also ammunition. The web shows the sixteen scenes and the four secret ones, opened by winning four times with the right last digit, plus the hidden keys: balls instead of robots, scene select, scenes from tape and changing sides during the pause. Commented to 43.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/thunderball-publicado</id>
     <title>Thunder Ball, by ASCII (1985), taken apart: a pinball workshop with a hidden portrait</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T09:41:07+01:00</published>
     <updated>2027-01-01T09:41:07+01:00</updated>
     <summary type="text">Spell FUEL to fill the flamethrower, then burn the skulls before they blow up. The web explains why some flames go right over them, what happens when you fall down the shaft, how the stages get harder, and why this copy cannot spell JOYSTICK. All twenty-one sounds are there. Commented to 53.5%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/tawara-publicado</id>
-    <title>Tawara, by ASCII (1984), taken apart: a flood that nobody draws</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Tawara-disassembly/"/>
-    <published>2027-01-01T09:19:50+01:00</published>
-    <updated>2027-01-01T09:19:50+01:00</updated>
-    <summary type="text">A boy with rice bales in a house that is flooding. The web explains how hatches hold the water back and how long they last, shows the four houses, the ghost that throws the bales back at you and the shark, and tells how the water rises by changing a colour. The tape Philips sold in Spain holds the same program, byte for byte. Commented to 40.1%.</summary>
   </entry>
 </feed>

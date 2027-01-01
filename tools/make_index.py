@@ -14218,6 +14218,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="warroid",
+        grupo="ascii",
+        titulo="Warroid",
+        anio=1985,
+        repo="https://github.com/antxiko/Warroid-disassembly",
+        web="https://antxiko.github.io/Warroid-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A robot duel for one or two, by Y. Takata. The web has <b>all its scenes</b>, including <b>the four hidden ones</b> and the digit that opens them, and the keys for balls, scene and tape.",
+            es="Un duelo de robots para uno o dos, de Y. Takata. La web lleva <b>todas sus escenas</b>, con <b>las cuatro escondidas</b> y la cifra que las abre, y las teclas de las bolas, la escena y la cinta.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10371, i)} of code and {cif(22397, i)} of data "
+                          f"&middot; {cif(486, i)} routines &middot; commented "
+                          f"to <b>43.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10371, i)} de c&oacute;digo y {cif(22397, i)} de datos "
+                          f"&middot; {cif(486, i)} rutinas &middot; comentado "
+                          f"al <b>43,6 %</b>"),
+        ),
+        nota=dict(
+            en="Win with energy ending in 1.",
+            es="Gana con la energ&iacute;a acabada en 1.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17672,6 +17704,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="warroid-publicado", clave="warroid",
+         clase="nuevo", fecha="2027-01-01T14:44:43+01:00",
+         enlace="https://antxiko.github.io/Warroid-disassembly/",
+         titulo=dict(en="Warroid, by ASCII (1985), taken apart: four hidden scenes and robots that turn into balls",
+                     es="Warroid, de ASCII (1985), por dentro: cuatro escenas escondidas y robots que se vuelven bolas"),
+         resumen=dict(
+             en="Two robots, a rifle that aims by itself and energy that is also ammunition. The web shows the sixteen scenes and the four secret ones, opened by winning four times with the right last digit, plus the hidden keys: balls instead of robots, scene select, scenes from tape and changing sides during the pause. Commented to 43.6%.",
+             es="Dos robots, un fusil que apunta solo y una energía que también es la munición. La web enseña las dieciséis escenas y las cuatro secretas, que se abren ganando cuatro veces con la última cifra que toca, y las teclas escondidas: bolas en vez de robots, elegir escena, escenas de cinta y cambiar de bando en la pausa. Comentado al 43,6 %.")),
     dict(id="thunderball-publicado", clave="thunderball",
          clase="nuevo", fecha="2027-01-01T14:31:11+01:00",
          enlace="https://antxiko.github.io/ThunderBall-disassembly/",
