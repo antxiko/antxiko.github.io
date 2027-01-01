@@ -13070,6 +13070,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="harapeko",
+        grupo="ascii",
+        titulo="Harapeko Pakkun",
+        anio=1984,
+        repo="https://github.com/antxiko/HarapekoPakkun-disassembly",
+        web="https://antxiko.github.io/HarapekoPakkun-disassembly/",
+        meta=dict(
+            en="Pax Softonica &middot; ASCII &middot; MSX &middot; 8 KB cartridge",
+            es="Pax Softonica &middot; ASCII &middot; MSX &middot; cartucho de 8 KB",
+        ),
+        claim=dict(
+            en="A hungry squirrel, or something like one, that can't turn back. The web has <b>all 30 puzzles solved</b>, each with its route and a GIF, and the highest score there is.",
+            es="Una ardilla hambrienta, o algo parecido, que no sabe volver atr&aacute;s. La web lleva <b>los 30 puzles resueltos</b>, cada uno con su camino y su GIF, y la puntuaci&oacute;n m&aacute;s alta que hay.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(2762, i)} of code and {cif(5430, i)} of data "
+                          f"&middot; {cif(217, i)} routines &middot; commented "
+                          f"to <b>40.3%</b>"),
+            es=lambda i: (f"{cif(8192, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(2762, i)} de c&oacute;digo y {cif(5430, i)} de datos "
+                          f"&middot; {cif(217, i)} rutinas &middot; comentado "
+                          f"al <b>40,3 %</b>"),
+        ),
+        nota=dict(
+            en="Think first, then eat.",
+            es="Primero piensa, luego come.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16490,6 +16522,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="harapeko-publicado", clave="harapeko",
+         clase="nuevo", fecha="2027-01-01T01:54:46+01:00",
+         enlace="https://antxiko.github.io/HarapekoPakkun-disassembly/",
+         titulo=dict(en="Harapeko Pakkun, by Pax Softonica and ASCII (1984), taken apart: all 30 puzzles solved",
+                     es="Harapeko Pakkun, de Pax Softonica y ASCII (1984), por dentro: los 30 puzles resueltos"),
+         resumen=dict(
+             en="Eat everything without turning back, thirty times over. The web has the rules as the cartridge applies them, the route for each page with its GIF, how to get stuck, why 4,550 is the perfect score, and the sounds. Commented to 40.3%.",
+             es="Comérselo todo sin volver atrás, treinta veces. La web lleva las reglas tal como las aplica el cartucho, el camino de cada página con su GIF, cómo se queda uno atascado, por qué 4.550 es la puntuación perfecta y los sonidos. Comentado al 40,3 %.")),
     dict(id="hanafuda-publicado", clave="hanafuda",
          clase="nuevo", fecha="2027-01-01T01:38:41+01:00",
          enlace="https://antxiko.github.io/HanafudaKoiKoi-disassembly/",

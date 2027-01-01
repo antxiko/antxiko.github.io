@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 437 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 438 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T01:38:41+01:00</updated>
+  <updated>2027-01-01T01:54:46+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/harapeko-publicado</id>
+    <title>Harapeko Pakkun, de Pax Softonica y ASCII (1984), por dentro: los 30 puzles resueltos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HarapekoPakkun-disassembly/"/>
+    <published>2027-01-01T01:54:46+01:00</published>
+    <updated>2027-01-01T01:54:46+01:00</updated>
+    <summary type="text">Comérselo todo sin volver atrás, treinta veces. La web lleva las reglas tal como las aplica el cartucho, el camino de cada página con su GIF, cómo se queda uno atascado, por qué 4.550 es la puntuación perfecta y los sonidos. Comentado al 40,3 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/hanafuda-publicado</id>
     <title>Hanafuda Koi Koi, de RAMSOFT y ASCII (1984), por dentro: la máquina no piensa</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T15:37:54+01:00</published>
     <updated>2026-12-31T15:37:54+01:00</updated>
     <summary type="text">Le hemos preguntado al cartucho cuánto valían 20.000 manos y lo hemos comparado con las reglas: acierta en casi todas, pero se deja una jugada cuando la pareja es la más alta. La web lleva las veintiséis jugadas dibujadas, cómo botan los dados y los nombres de los músicos, escondidos en la ROM. Comentado al 40,9 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/moonlanding-publicado</id>
-    <title>Moon Landing, de ASCII (1983), por dentro: 262 líneas de BASIC y una nave cochambrosa</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MoonLanding-disassembly/"/>
-    <published>2026-12-31T15:00:39+01:00</published>
-    <updated>2026-12-31T15:00:39+01:00</updated>
-    <summary type="text">Un aterrizaje lunar con cueva en cada mapa. Un programa nuestro calcula antes los trece aterrizajes con las cuentas del propio juego y luego los vuela con las teclas; dos van en GIF. Además, la historia del piloto traducida, un aviso de combustible que no puede sonar y un signo sin usar. Las 262 líneas, explicadas.</summary>
   </entry>
 </feed>
