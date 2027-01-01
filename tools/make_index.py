@@ -13262,6 +13262,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ladderbuilding",
+        grupo="ascii",
+        titulo="Ladder Building",
+        anio=1984,
+        repo="https://github.com/antxiko/LadderBuilding-disassembly",
+        web="https://antxiko.github.io/LadderBuilding-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Climb a building, steal five documents and leave by the roof. The web has <b>all nine buildings drawn in full</b>, one of them shaped like a rocket and another like a key, and the unfinished game left inside the cartridge.",
+            es="Sube por un edificio, roba cinco documentos y sal por la azotea. La web lleva <b>los nueve edificios dibujados enteros</b>, uno con forma de cohete y otro de llave, y la partida a medias que qued&oacute; dentro del cartucho.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1619, i)} of code and {cif(14765, i)} of data "
+                          f"&middot; {cif(64, i)} routines &middot; commented "
+                          f"to <b>49.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1619, i)} de c&oacute;digo y {cif(14765, i)} de datos "
+                          f"&middot; {cif(64, i)} rutinas &middot; comentado "
+                          f"al <b>49,9 %</b>"),
+        ),
+        nota=dict(
+            en="Written in BASIC.",
+            es="Escrito en BASIC.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16682,6 +16714,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ladderbuilding-publicado", clave="ladderbuilding",
+         clase="nuevo", fecha="2027-01-01T05:16:29+01:00",
+         enlace="https://antxiko.github.io/LadderBuilding-disassembly/",
+         titulo=dict(en="Ladder Building, by ASCII (1984), taken apart: somebody's unfinished game is still inside",
+                     es="Ladder Building, de ASCII (1984), por dentro: dentro sigue la partida a medias de alguien"),
+         resumen=dict(
+             en="A thief, two guards and nine buildings of up to forty floors, written in BASIC. The web draws the nine in full, tells what is behind the doors and how often, shows why the game wipes its own high score after scene 18, and recovers the game that somebody at ASCII was playing when the cartridge was made: fifth floor, no documents. Machine code commented to 49.9%, and every line of BASIC explained.",
+             es="Un ladrón, dos guardias y nueve edificios de hasta cuarenta pisos, escrito en BASIC. La web dibuja los nueve enteros, cuenta qué hay detrás de las puertas y cada cuánto, por qué el juego borra su propio récord después de la escena 18, y recupera la partida que jugaba alguien de ASCII cuando se grabó el cartucho: quinto piso, ningún documento. El código máquina, comentado al 49,9 %, y todas las líneas del BASIC, explicadas.")),
     dict(id="kungfumaster-publicado", clave="kungfumaster",
          clase="nuevo", fecha="2027-01-01T04:33:56+01:00",
          enlace="https://antxiko.github.io/KungFuMaster-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 443 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 444 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T04:33:56+01:00</updated>
+  <updated>2027-01-01T05:16:29+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ladderbuilding-publicado</id>
+    <title>Ladder Building, by ASCII (1984), taken apart: somebody's unfinished game is still inside</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/LadderBuilding-disassembly/"/>
+    <published>2027-01-01T05:16:29+01:00</published>
+    <updated>2027-01-01T05:16:29+01:00</updated>
+    <summary type="text">A thief, two guards and nine buildings of up to forty floors, written in BASIC. The web draws the nine in full, tells what is behind the doors and how often, shows why the game wipes its own high score after scene 18, and recovers the game that somebody at ASCII was playing when the cartridge was made: fifth floor, no documents. Machine code commented to 49.9%, and every line of BASIC explained.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/kungfumaster-publicado</id>
     <title>Kung Fu Master, by Mass Tael for ASCII (1984), taken apart: where the key hides</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T17:35:56+01:00</published>
     <updated>2026-12-31T17:35:56+01:00</updated>
     <summary type="text">You move a rabbit, and a turtle obeys it from afar. The web has all the rules, the twelve screens, the teleport, the bonus, twenty-two sounds and a bug: the walls of the last screen should light up while the insect flies, but the order goes to the wrong port. Commented to 46.6%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/starcommand-publicado</id>
-    <title>Star Command, by ASCII (1983), taken apart: the Enterprise in 360 lines of BASIC</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/StarCommand-disassembly/"/>
-    <published>2026-12-31T17:11:42+01:00</published>
-    <updated>2026-12-31T17:11:42+01:00</updated>
-    <summary type="text">A Star Trek in the style of the 1970s mainframes, with a fight mode added. We taught a program to give the orders on the keyboard and it won a game with no casualties, using the sums the web explains. Also a mistyped variable that decides where the reinforcements come from. All 360 lines explained.</summary>
   </entry>
 </feed>
