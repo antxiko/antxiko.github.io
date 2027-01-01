@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 467 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 468 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T12:31:32+01:00</updated>
+  <updated>2027-01-01T12:53:16+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/penguinkun-publicado</id>
+    <title>Penguin Kun Wars, by ASCII (1985), taken apart: a tournament with no lottery</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PenguinKunWars-disassembly/"/>
+    <published>2027-01-01T12:53:16+01:00</published>
+    <updated>2027-01-01T12:53:16+01:00</updated>
+    <summary type="text">Sixteen animals, ten balls and a minute per set. The web shows that the four rivals are always the same and how each one plays, when shots can bend, what the three bonus games pay and what comes after the final: an obstacle worth 10,000 points and a blue ball with a fuse that decides the set. Commented to 42.8%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/jump-publicado</id>
     <title>Jump, by ASCII (1985), taken apart: the 27 stages and a missing path</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T07:05:19+01:00</published>
     <updated>2027-01-01T07:05:19+01:00</updated>
     <summary type="text">Twenty-five pieces of fruit that slide when you push them, two ghosts and skulls you must not line up. The web tells the trick that makes it possible to clear all twenty-five places, shows the 25 rock patterns, finds the keys for a second player on the same keyboard and wonders who Hibiki Godai was. Machine code commented to 40.0%, and every line of BASIC explained.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/queensgolf-publicado</id>
-    <title>Queen's Golf, by ASCII (1984), taken apart: a hidden key that loads another course</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/QueensGolf-disassembly/"/>
-    <published>2027-01-01T06:59:28+01:00</published>
-    <updated>2027-01-01T06:59:28+01:00</updated>
-    <summary type="text">Eighteen holes seen from above, with wind, slopes, sand and water. The web draws each hole with the shots of a round our program played from start to finish, explains the physics of the ball and the square root done by subtracting, and uncovers the L key, which asks for a tape with another course. Commented to 40.1%.</summary>
   </entry>
 </feed>

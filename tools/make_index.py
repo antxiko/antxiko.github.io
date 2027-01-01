@@ -13994,6 +13994,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="penguinkun",
+        grupo="ascii",
+        titulo="Penguin Kun Wars",
+        anio=1985,
+        repo="https://github.com/antxiko/PenguinKunWars-disassembly",
+        web="https://antxiko.github.io/PenguinKunWars-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Penguin against bear, panda, koala and a red one, rolling balls at each other. The web has <b>the whole tournament</b>, which is decided beforehand, the three bonus games and the blue ball with a fuse.",
+            es="Un ping&uuml;ino contra un oso, un panda, un koala y uno rojo, a bolazos. La web lleva <b>el torneo entero</b>, que ya viene decidido, las tres pruebas y la bola azul con mecha.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14536, i)} of code and {cif(18232, i)} of data "
+                          f"&middot; {cif(708, i)} routines &middot; commented "
+                          f"to <b>42.8%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14536, i)} de c&oacute;digo y {cif(18232, i)} de datos "
+                          f"&middot; {cif(708, i)} rutinas &middot; comentado "
+                          f"al <b>42,8 %</b>"),
+        ),
+        nota=dict(
+            en="Stunned? Hammer the button.",
+            es="&iquest;Mareado? Aporrea el bot&oacute;n.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17448,6 +17480,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="penguinkun-publicado", clave="penguinkun",
+         clase="nuevo", fecha="2027-01-01T12:53:16+01:00",
+         enlace="https://antxiko.github.io/PenguinKunWars-disassembly/",
+         titulo=dict(en="Penguin Kun Wars, by ASCII (1985), taken apart: a tournament with no lottery",
+                     es="Penguin Kun Wars, de ASCII (1985), por dentro: un torneo sin sorteo"),
+         resumen=dict(
+             en="Sixteen animals, ten balls and a minute per set. The web shows that the four rivals are always the same and how each one plays, when shots can bend, what the three bonus games pay and what comes after the final: an obstacle worth 10,000 points and a blue ball with a fuse that decides the set. Commented to 42.8%.",
+             es="Dieciséis animales, diez bolas y un minuto por manga. La web enseña que los cuatro rivales son siempre los mismos y cómo juega cada uno, cuándo se pueden torcer los tiros, lo que dan las tres pruebas y lo que viene después de la final: un estorbo que vale 10.000 puntos y una bola azul con mecha que decide la manga. Comentado al 42,8 %.")),
     dict(id="jump-publicado", clave="jump",
          clase="nuevo", fecha="2027-01-01T12:31:32+01:00",
          enlace="https://antxiko.github.io/Jump-disassembly/",
