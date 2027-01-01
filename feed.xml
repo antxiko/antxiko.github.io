@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 445 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 446 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T06:00:25+01:00</updated>
+  <updated>2027-01-01T06:00:58+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/midnightbuilding-publicado</id>
+    <title>Midnight Building, by Waylimit for ASCII (1984), taken apart: eight floors with the lights on</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MidnightBuilding-disassembly/"/>
+    <published>2027-01-01T06:00:58+01:00</published>
+    <updated>2027-01-01T06:00:58+01:00</updated>
+    <summary type="text">A thief in the dark who only sees nine squares around him. The web switches the lights on in all eight floors, draws the path our program took through each, explains how the three guards decide where to go, and tells why holding the keyboard and the joystick together makes you walk twice as fast. Commented to 43.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/manes-publicado</id>
     <title>Manes, by Zap for ASCII (1984), taken apart: the four floors and the way out</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T19:23:37+01:00</published>
     <updated>2026-12-31T19:23:37+01:00</updated>
     <summary type="text">Set clouds on pedestals, bake coloured bricks and throw plates into tubes. The web has the three scenes with all their rules, played with the keys, the bonus of six times your score, thirteen sounds and a detail: the plates play the final tune note by note. Commented to 40.3%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/actman-publicado</id>
-    <title>Actman, by Mass Tael and ASCII (1984), taken apart: a jigsaw among rats</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Actman-disassembly/"/>
-    <published>2026-12-31T18:31:19+01:00</published>
-    <updated>2026-12-31T18:31:19+01:00</updated>
-    <summary type="text">A platform game with poles and cables where you collect jigsaw pieces. The web has the six enemies, the nine layouts, the full 50,000-point bonus, eighteen sounds, and a typo nobody noticed: the title says ASCII COPORATION. Commented to 40.1%.</summary>
   </entry>
 </feed>

@@ -13326,6 +13326,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="midnightbuilding",
+        grupo="ascii",
+        titulo="Midnight Building",
+        anio=1984,
+        repo="https://github.com/antxiko/MidnightBuilding-disassembly",
+        web="https://antxiko.github.io/MidnightBuilding-disassembly/",
+        meta=dict(
+            en="ASCII &middot; Waylimit &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; Waylimit &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Five keys, a safe and a door, with a light that only reaches nine squares. The web has <b>all eight floors with the lights on</b>, each with its way through and a GIF.",
+            es="Cinco llaves, una caja fuerte y una puerta, con una luz que solo alcanza nueve casillas. La web lleva <b>las ocho plantas con la luz encendida</b>, cada una con su camino y su GIF.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(5886, i)} of code and {cif(10498, i)} of data "
+                          f"&middot; {cif(302, i)} routines &middot; commented "
+                          f"to <b>43.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(5886, i)} de c&oacute;digo y {cif(10498, i)} de datos "
+                          f"&middot; {cif(302, i)} rutinas &middot; comentado "
+                          f"al <b>43,1 %</b>"),
+        ),
+        nota=dict(
+            en="Play it with keyboard and joystick at once.",
+            es="Prueba a jugar con teclado y joystick a la vez.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16746,6 +16778,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="midnightbuilding-publicado", clave="midnightbuilding",
+         clase="nuevo", fecha="2027-01-01T06:00:58+01:00",
+         enlace="https://antxiko.github.io/MidnightBuilding-disassembly/",
+         titulo=dict(en="Midnight Building, by Waylimit for ASCII (1984), taken apart: eight floors with the lights on",
+                     es="Midnight Building, de Waylimit para ASCII (1984), por dentro: ocho plantas con la luz encendida"),
+         resumen=dict(
+             en="A thief in the dark who only sees nine squares around him. The web switches the lights on in all eight floors, draws the path our program took through each, explains how the three guards decide where to go, and tells why holding the keyboard and the joystick together makes you walk twice as fast. Commented to 43.1%.",
+             es="Un ladrón a oscuras que solo ve nueve casillas a su alrededor. La web enciende la luz en las ocho plantas, dibuja el camino que siguió nuestro programa en cada una, explica cómo deciden los tres guardias por dónde ir y cuenta por qué con el teclado y el joystick a la vez se anda el doble de rápido. Comentado al 43,1 %.")),
     dict(id="manes-publicado", clave="manes",
          clase="nuevo", fecha="2027-01-01T06:00:25+01:00",
          enlace="https://antxiko.github.io/Manes-disassembly/",
