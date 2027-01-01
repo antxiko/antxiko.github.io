@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 464 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 465 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T11:36:19+01:00</updated>
+  <updated>2027-01-01T12:05:45+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/okhotsk-publicado</id>
+    <title>Okhotsk ni Kiyu, by ASCII (1985): Yuji Horii's detective story, in full in English</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OkhotskNiKiyu-disassembly/"/>
+    <published>2027-01-01T12:05:45+01:00</published>
+    <updated>2027-01-01T12:05:45+01:00</updated>
+    <summary type="text">Two tapes, five BASIC programs and a string of murders in Hokkaido, written by the author of Dragon Quest a year earlier. The web has the 588 messages translated, the 75 pictures traced by the game itself, every step of the solution, the three passwords with their meaning and the five authors who answer if you dial at random. All 1,542 lines of BASIC explained.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/glider-publicado</id>
     <title>Glider, by ASCII (1985), taken apart: three islands on one map</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T06:00:58+01:00</published>
     <updated>2027-01-01T06:00:58+01:00</updated>
     <summary type="text">A thief in the dark who only sees nine squares around him. The web switches the lights on in all eight floors, draws the path our program took through each, explains how the three guards decide where to go, and tells why holding the keyboard and the joystick together makes you walk twice as fast. Commented to 43.1%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/manes-publicado</id>
-    <title>Manes, by Zap for ASCII (1984), taken apart: the four floors and the way out</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Manes-disassembly/"/>
-    <published>2027-01-01T06:00:25+01:00</published>
-    <updated>2027-01-01T06:00:25+01:00</updated>
-    <summary type="text">Four mazes you only see a tenth of at a time. The web draws them in full, with the path our program took through each, and tells of the key that kills you on the spot, the fifteen rafts that travel on top of each other and the difficulty that was written but never rises. Commented to 41.5%.</summary>
   </entry>
 </feed>

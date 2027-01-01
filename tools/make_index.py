@@ -13934,6 +13934,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="okhotsk",
+        grupo="ascii",
+        titulo="Okhotsk ni Kiyu",
+        anio=1985,
+        repo="https://github.com/antxiko/OkhotskNiKiyu-disassembly",
+        web="https://antxiko.github.io/OkhotskNiKiyu-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; two tapes",
+            es="ASCII &middot; MSX &middot; dos cintas",
+        ),
+        claim=dict(
+            en="The detective story Yuji Horii wrote a year before Dragon Quest. The web has <b>the whole script in English</b>, its 75 pictures, the solution step by step and the authors who answer the phone.",
+            es="La novela policiaca que Yuji Horii escribi&oacute; un a&ntilde;o antes de Dragon Quest. La web lleva <b>el guion entero en espa&ntilde;ol</b>, sus 75 dibujos, la soluci&oacute;n paso a paso y los autores que cogen el tel&eacute;fono.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(135063, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(1542, i)}</b> lines of BASIC, all explained &middot; {cif(110, i)} routines"),
+            es=lambda i: (f"{cif(135063, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(1542, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(110, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Dial any number.",
+            es="Marca cualquier n&uacute;mero.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17355,6 +17383,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="okhotsk-publicado", clave="okhotsk",
+         clase="nuevo", fecha="2027-01-01T12:05:45+01:00",
+         enlace="https://antxiko.github.io/OkhotskNiKiyu-disassembly/",
+         titulo=dict(en="Okhotsk ni Kiyu, by ASCII (1985): Yuji Horii's detective story, in full in English",
+                     es="Okhotsk ni Kiyu, de ASCII (1985): la novela policiaca de Yuji Horii, entera en español"),
+         resumen=dict(
+             en="Two tapes, five BASIC programs and a string of murders in Hokkaido, written by the author of Dragon Quest a year earlier. The web has the 588 messages translated, the 75 pictures traced by the game itself, every step of the solution, the three passwords with their meaning and the five authors who answer if you dial at random. All 1,542 lines of BASIC explained.",
+             es="Dos cintas, cinco programas BASIC y una cadena de asesinatos en Hokkaido, escritos por el autor de Dragon Quest un año antes. La web lleva los 588 mensajes traducidos, los 75 dibujos trazados por el propio juego, cada paso de la solución, las tres contraseñas con su significado y los cinco autores que contestan si marcas al azar. Explicadas las 1.542 líneas de BASIC.")),
     dict(id="glider-publicado", clave="glider",
          clase="nuevo", fecha="2027-01-01T11:36:19+01:00",
          enlace="https://antxiko.github.io/Glider-disassembly/",
