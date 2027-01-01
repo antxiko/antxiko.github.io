@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 456 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 457 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T09:41:07+01:00</updated>
+  <updated>2027-01-01T09:55:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/trialski-publicado</id>
+    <title>Trial Ski, de ASCII (1984), por dentro: hay un editor de pistas dentro</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TrialSki-disassembly/"/>
+    <published>2027-01-01T09:55:21+01:00</published>
+    <updated>2027-01-01T09:55:21+01:00</updated>
+    <summary type="text">Veinte pistas de esquí escritas en BASIC por Hibiki Godai. La web las dibuja enteras, cuenta cómo se abre el editor de pistas que nada en la pantalla menciona y explica por qué el reloj no mide el tiempo. El código máquina, comentado al 42,9 %, y todas las líneas del BASIC, explicadas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tetrahorror-publicado</id>
     <title>Tetra Horror, de ASCII (1984), por dentro: calaveras que solo se queman de lado</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T01:54:46+01:00</published>
     <updated>2027-01-01T01:54:46+01:00</updated>
     <summary type="text">Comérselo todo sin volver atrás, treinta veces. La web lleva las reglas tal como las aplica el cartucho, el camino de cada página con su GIF, cómo se queda uno atascado, por qué 4.550 es la puntuación perfecta y los sonidos. Comentado al 40,3 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/hanafuda-publicado</id>
-    <title>Hanafuda Koi Koi, de RAMSOFT y ASCII (1984), por dentro: la máquina no piensa</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HanafudaKoiKoi-disassembly/"/>
-    <published>2027-01-01T01:38:41+01:00</published>
-    <updated>2027-01-01T01:38:41+01:00</updated>
-    <summary type="text">Koi-koi con cartas de flores, a doce rondas. La web lleva las reglas desde cero, las 48 cartas dibujadas desde el cartucho, lo que vale cada jugada, cuándo pide koi la máquina y la regla con la que elige carta, comprobada en quince partidas enteras. Comentado al 41,8 %.</summary>
   </entry>
 </feed>

@@ -13678,6 +13678,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="trialski",
+        grupo="ascii",
+        titulo="Trial Ski",
+        anio=1984,
+        repo="https://github.com/antxiko/TrialSki-disassembly",
+        web="https://antxiko.github.io/TrialSki-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Skiing against the clock, by Hibiki Godai. The web has <b>all twenty courses drawn in full</b>, and the way into a hidden course editor that saves to tape.",
+            es="Esqu&iacute; contra el reloj, de Hibiki Godai. La web lleva <b>las veinte pistas dibujadas enteras</b>, y c&oacute;mo entrar en un editor de pistas escondido que guarda en cinta.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(1102, i)} of code and {cif(15282, i)} of data "
+                          f"&middot; {cif(56, i)} routines &middot; commented "
+                          f"to <b>42.9%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(1102, i)} de c&oacute;digo y {cif(15282, i)} de datos "
+                          f"&middot; {cif(56, i)} rutinas &middot; comentado "
+                          f"al <b>42,9 %</b>"),
+        ),
+        nota=dict(
+            en="Hold down and press.",
+            es="Mant&eacute;n abajo y pulsa.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17098,6 +17130,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="trialski-publicado", clave="trialski",
+         clase="nuevo", fecha="2027-01-01T09:55:21+01:00",
+         enlace="https://antxiko.github.io/TrialSki-disassembly/",
+         titulo=dict(en="Trial Ski, by ASCII (1984), taken apart: there is a course editor inside",
+                     es="Trial Ski, de ASCII (1984), por dentro: hay un editor de pistas dentro"),
+         resumen=dict(
+             en="Twenty ski courses written in BASIC by Hibiki Godai. The web draws all twenty from start to finish, tells how to open the course editor that nothing on screen mentions, and explains why the clock does not measure time. Machine code commented to 42.9%, and every line of BASIC explained.",
+             es="Veinte pistas de esquí escritas en BASIC por Hibiki Godai. La web las dibuja enteras, cuenta cómo se abre el editor de pistas que nada en la pantalla menciona y explica por qué el reloj no mide el tiempo. El código máquina, comentado al 42,9 %, y todas las líneas del BASIC, explicadas.")),
     dict(id="tetrahorror-publicado", clave="tetrahorror",
          clase="nuevo", fecha="2027-01-01T09:41:07+01:00",
          enlace="https://antxiko.github.io/TetraHorror-disassembly/",

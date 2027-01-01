@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 456 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 457 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T09:41:07+01:00</updated>
+  <updated>2027-01-01T09:55:21+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/trialski-publicado</id>
+    <title>Trial Ski, by ASCII (1984), taken apart: there is a course editor inside</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TrialSki-disassembly/"/>
+    <published>2027-01-01T09:55:21+01:00</published>
+    <updated>2027-01-01T09:55:21+01:00</updated>
+    <summary type="text">Twenty ski courses written in BASIC by Hibiki Godai. The web draws all twenty from start to finish, tells how to open the course editor that nothing on screen mentions, and explains why the clock does not measure time. Machine code commented to 42.9%, and every line of BASIC explained.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/tetrahorror-publicado</id>
     <title>Tetra Horror, by ASCII (1984), taken apart: skulls that only burn sideways</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T01:54:46+01:00</published>
     <updated>2027-01-01T01:54:46+01:00</updated>
     <summary type="text">Eat everything without turning back, thirty times over. The web has the rules as the cartridge applies them, the route for each page with its GIF, how to get stuck, why 4,550 is the perfect score, and the sounds. Commented to 40.3%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/hanafuda-publicado</id>
-    <title>Hanafuda Koi Koi, by RAMSOFT and ASCII (1984), taken apart: the machine does not think</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HanafudaKoiKoi-disassembly/"/>
-    <published>2027-01-01T01:38:41+01:00</published>
-    <updated>2027-01-01T01:38:41+01:00</updated>
-    <summary type="text">Koi-koi with flower cards, over twelve rounds. The web has the rules from scratch, all 48 cards drawn from the cartridge, what each combination is worth, when the machine calls koi, and the rule it picks its cards by, checked over fifteen whole games. Commented to 41.8%.</summary>
   </entry>
 </feed>
