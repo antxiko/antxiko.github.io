@@ -14058,6 +14058,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="redzone",
+        grupo="ascii",
+        titulo="Red Zone",
+        anio=1985,
+        repo="https://github.com/antxiko/RedZone-disassembly",
+        web="https://antxiko.github.io/RedZone-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A 3D flight close to the ground, by Yellow Horn. The web has <b>the map of its sixteen areas</b>, each enemy on its own and the hidden keys that take you to any area.",
+            es="Un vuelo rasante en 3D, de Yellow Horn. La web lleva <b>el mapa de sus diecis&eacute;is &aacute;reas</b>, cada enemigo por separado y las teclas escondidas que llevan a cualquiera.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(8770, i)} of code and {cif(7614, i)} of data "
+                          f"&middot; {cif(467, i)} routines &middot; commented "
+                          f"to <b>41.8%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(8770, i)} de c&oacute;digo y {cif(7614, i)} de datos "
+                          f"&middot; {cif(467, i)} rutinas &middot; comentado "
+                          f"al <b>41,8 %</b>"),
+        ),
+        nota=dict(
+            en="Shoot it when it opens.",
+            es="Disp&aacute;rale cuando se abra.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17512,6 +17544,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="redzone-publicado", clave="redzone",
+         clase="nuevo", fecha="2027-01-01T13:24:19+01:00",
+         enlace="https://antxiko.github.io/RedZone-disassembly/",
+         titulo=dict(en="Red Zone, by ASCII (1985), taken apart: sixteen areas and a hidden way to choose them",
+                     es="Red Zone, de ASCII (1985), por dentro: dieciséis áreas y una forma escondida de elegirlas"),
+         resumen=dict(
+             en="Three-dimensional flight in 16 KB. The web maps the sixteen areas from the cartridge, shows each enemy and the only moment the sphere can be broken, and tells how to jump to any area: pause, and then BS, SELECT and a number in binary. Commented to 41.8%.",
+             es="Vuelo en tres dimensiones en 16 KB. La web saca del cartucho el mapa de las dieciséis áreas, enseña cada enemigo y el único momento en que se rompe la esfera, y cuenta cómo saltar a cualquier área: pausa, y luego BS, SELECT y un número en binario. Comentado al 41,8 %.")),
     dict(id="queenstc-publicado", clave="queenstc",
          clase="nuevo", fecha="2027-01-01T13:09:37+01:00",
          enlace="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/",

@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 469 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 470 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T13:09:37+01:00</updated>
+  <updated>2027-01-01T13:24:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/redzone-publicado</id>
+    <title>Red Zone, by ASCII (1985), taken apart: sixteen areas and a hidden way to choose them</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RedZone-disassembly/"/>
+    <published>2027-01-01T13:24:19+01:00</published>
+    <updated>2027-01-01T13:24:19+01:00</updated>
+    <summary type="text">Three-dimensional flight in 16 KB. The web maps the sixteen areas from the cartridge, shows each enemy and the only moment the sphere can be broken, and tells how to jump to any area: pause, and then BS, SELECT and a number in binary. Commented to 41.8%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/queenstc-publicado</id>
     <title>Queen's Golf Training Center, by ASCII (1985): two flipped bits and the ball does not fly</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T08:15:25+01:00</published>
     <updated>2027-01-01T08:15:25+01:00</updated>
     <summary type="text">The MSX version of Thinking Rabbit's Sokoban, with its tapes. The web draws the 60 levels and the 41 new ones, shows the encrypted message that appears with exactly 77 moves and 7 pushes, and takes apart the Power Up, a tape that hooks into the cartridge and adds undo, replay and fast walking. Commented to 40.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/sirius-publicado</id>
-    <title>Sirius' Turmoil, by ASCII (1984), taken apart: a level repeated 256 times and an Apple II inside</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SiriusTurmoil-disassembly/"/>
-    <published>2027-01-01T07:26:18+01:00</published>
-    <updated>2027-01-01T07:26:18+01:00</updated>
-    <summary type="text">The MSX version of Sirius Software's Turmoil: seven lanes, one ship and enemies from both sides. The web shows every enemy with its points, tells why the last level is repeated 256 times instead of four, and finds the memory of an Apple II at the end of the cartridge. Commented to 42.7%.</summary>
   </entry>
 </feed>
