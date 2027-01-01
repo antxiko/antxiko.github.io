@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 473 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 474 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T14:13:54+01:00</updated>
+  <updated>2027-01-01T14:31:11+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/thunderball-publicado</id>
+    <title>Thunder Ball, de ASCII (1985), por dentro: un taller de pinball con un retrato escondido</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ThunderBall-disassembly/"/>
+    <published>2027-01-01T14:31:11+01:00</published>
+    <updated>2027-01-01T14:31:11+01:00</updated>
+    <summary type="text">Un pinball en el que pintas la mesa, colocas las piezas y eliges la gravedad. La web enseña las diez mesas, cada pieza en marcha, los premios de las dianas de colores y algo que el juego no cuenta: un retrato firmado que sale escribiendo SATOMI y apretando cuatro teclas. Comentado al 41,6 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/stepper-publicado</id>
     <title>Stepper, de ASCII (1985), por dentro: 32 pisos y un editor detrás de la tecla STOP</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T09:19:50+01:00</published>
     <updated>2027-01-01T09:19:50+01:00</updated>
     <summary type="text">Un chico con balas de arroz en una casa que se inunda. La web explica cómo aguantan el agua las trampillas y cuánto duran, enseña las cuatro casas, el fantasma que te devuelve las balas y el tiburón, y cuenta cómo sube el agua cambiando un color. La cinta que vendió Philips en España lleva el mismo programa, byte a byte. Comentado al 40,1 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/suparobo-publicado</id>
-    <title>Suparobo, de ASCII (1984), por dentro: dos bytes mal y una escena sin salida</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Suparobo-disassembly/"/>
-    <published>2027-01-01T08:58:13+01:00</published>
-    <updated>2027-01-01T08:58:13+01:00</updated>
-    <summary type="text">Un robot devuelve el género a los estantes de un supermercado por la noche, entre fantasmas, gusanos y fuegos. La web dibuja el almacén entero, recorre las once escenas de medianoche a mediodía y explica por qué el volcado que corre por ahí no pasa de la segunda: un byte mal busca el extintor donde no está. Comentado al 42,6 %.</summary>
   </entry>
 </feed>

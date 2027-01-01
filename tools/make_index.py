@@ -14186,6 +14186,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="thunderball",
+        grupo="ascii",
+        titulo="Thunder Ball",
+        anio=1985,
+        repo="https://github.com/antxiko/ThunderBall-disassembly",
+        web="https://antxiko.github.io/ThunderBall-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="A pinball construction kit. The web has <b>its ten tables</b>, every part at work and how to bring up <b>the portrait hidden in the cartridge</b>, with a name and four keys at once.",
+            es="Un pinball para construirse las mesas. La web lleva <b>las diez que trae</b>, cada pieza en marcha y c&oacute;mo sacar <b>el retrato escondido en el cartucho</b>, con un nombre y cuatro teclas a la vez.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14293, i)} of code and {cif(18475, i)} of data "
+                          f"&middot; {cif(816, i)} routines &middot; commented "
+                          f"to <b>41.6%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14293, i)} de c&oacute;digo y {cif(18475, i)} de datos "
+                          f"&middot; {cif(816, i)} rutinas &middot; comentado "
+                          f"al <b>41,6 %</b>"),
+        ),
+        nota=dict(
+            en="Type SATOMI.",
+            es="Escribe SATOMI.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17640,6 +17672,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="thunderball-publicado", clave="thunderball",
+         clase="nuevo", fecha="2027-01-01T14:31:11+01:00",
+         enlace="https://antxiko.github.io/ThunderBall-disassembly/",
+         titulo=dict(en="Thunder Ball, by ASCII (1985), taken apart: a pinball workshop with a hidden portrait",
+                     es="Thunder Ball, de ASCII (1985), por dentro: un taller de pinball con un retrato escondido"),
+         resumen=dict(
+             en="A pinball where you paint the table, place the parts and set the gravity. The web shows the ten tables, every part working, the prizes of the coloured targets and something the game never mentions: a signed portrait that appears by typing SATOMI and holding four keys. Commented to 41.6%.",
+             es="Un pinball en el que pintas la mesa, colocas las piezas y eliges la gravedad. La web enseña las diez mesas, cada pieza en marcha, los premios de las dianas de colores y algo que el juego no cuenta: un retrato firmado que sale escribiendo SATOMI y apretando cuatro teclas. Comentado al 41,6 %.")),
     dict(id="stepper-publicado", clave="stepper",
          clase="nuevo", fecha="2027-01-01T14:13:54+01:00",
          enlace="https://antxiko.github.io/Stepper-disassembly/",
