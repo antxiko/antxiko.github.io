@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 438 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 439 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T01:54:46+01:00</updated>
+  <updated>2027-01-01T02:14:59+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/helitank-publicado</id>
+    <title>Heli Tank, by NABU Network and ASCII (1984), taken apart: a countdown that gets it wrong</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/HeliTank-disassembly/"/>
+    <published>2027-01-01T02:14:59+01:00</published>
+    <updated>2027-01-01T02:14:59+01:00</updated>
+    <summary type="text">Nine rooms, eight tanks in each and bullets that bounce. The web has the plan of the rooms put together, how the enemies hunt you, why the helicopter comes out after 239 counts and not 61,440, the one that explodes in the wrong colour, and the noises. Commented to 49.1%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/harapeko-publicado</id>
     <title>Harapeko Pakkun, by Pax Softonica and ASCII (1984), taken apart: all 30 puzzles solved</title>
@@ -159,13 +167,5 @@
     <published>2026-12-31T16:10:03+01:00</published>
     <updated>2026-12-31T16:10:03+01:00</updated>
     <summary type="text">Twenty cards, ten pairs and up to two chasers. One card on each board shows a character that isn't its picture, and the game never says so. The web also has the third set of keys for two players on one keyboard, and the names the author gave the variables, left in the cartridge by accident. Commented to 41.3%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/paipanic-publicado</id>
-    <title>Pai Panic, by ASCII (1983), taken apart: mahjong with a hammer, and two hands counted wrong</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PaiPanic-disassembly/"/>
-    <published>2026-12-31T15:37:54+01:00</published>
-    <updated>2026-12-31T15:37:54+01:00</updated>
-    <summary type="text">We asked the cartridge what 20,000 hands were worth and compared the answers with the rules: it is right in almost all of them, but misses one hand whenever the pair is the highest. The web has the twenty-six hands drawn, how the dice bounce, and the names of the musicians, hidden in the ROM. Commented to 40.9%.</summary>
   </entry>
 </feed>

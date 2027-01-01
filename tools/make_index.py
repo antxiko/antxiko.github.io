@@ -13102,6 +13102,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="helitank",
+        grupo="ascii",
+        titulo="Heli Tank",
+        anio=1984,
+        repo="https://github.com/antxiko/HeliTank-disassembly",
+        web="https://antxiko.github.io/HeliTank-disassembly/",
+        meta=dict(
+            en="NABU Network &middot; ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="NABU Network &middot; ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="Tanks in a maze, from a Canadian computer that got its games by cable. The web has the plan of the nine rooms and the sum that makes <b>the helicopter arrive in half a minute instead of two hours</b>.",
+            es="Tanques en un laberinto, de un ordenador canadiense que recib&iacute;a los juegos por cable. La web lleva el plano de las nueve salas y la cuenta que hace que <b>el helic&oacute;ptero llegue en medio minuto y no en dos horas</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(10748, i)} of code and {cif(5636, i)} of data "
+                          f"&middot; {cif(439, i)} routines &middot; commented "
+                          f"to <b>49.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(10748, i)} de c&oacute;digo y {cif(5636, i)} de datos "
+                          f"&middot; {cif(439, i)} rutinas &middot; comentado "
+                          f"al <b>49,1 %</b>"),
+        ),
+        nota=dict(
+            en="Don't shoot at the red wall.",
+            es="No dispares al muro rojo.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -16522,6 +16554,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="helitank-publicado", clave="helitank",
+         clase="nuevo", fecha="2027-01-01T02:14:59+01:00",
+         enlace="https://antxiko.github.io/HeliTank-disassembly/",
+         titulo=dict(en="Heli Tank, by NABU Network and ASCII (1984), taken apart: a countdown that gets it wrong",
+                     es="Heli Tank, de NABU Network y ASCII (1984), por dentro: una cuenta atrás que se equivoca"),
+         resumen=dict(
+             en="Nine rooms, eight tanks in each and bullets that bounce. The web has the plan of the rooms put together, how the enemies hunt you, why the helicopter comes out after 239 counts and not 61,440, the one that explodes in the wrong colour, and the noises. Commented to 49.1%.",
+             es="Nueve salas, ocho tanques en cada una y balas que rebotan. La web lleva el plano de las salas montado, cómo te buscan los enemigos, por qué el helicóptero sale a las 239 cuentas y no a las 61.440, el que estalla del color que no es y los ruidos. Comentado al 49,1 %.")),
     dict(id="harapeko-publicado", clave="harapeko",
          clase="nuevo", fecha="2027-01-01T01:54:46+01:00",
          enlace="https://antxiko.github.io/HarapekoPakkun-disassembly/",
