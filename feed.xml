@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 479 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 480 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T16:41:40+01:00</updated>
+  <updated>2027-01-01T16:51:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/thecastle-publicado</id>
+    <title>The Castle, by ASCII (1986), taken apart: a hundred rooms and three keys missing</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheCastle-disassembly/"/>
+    <published>2027-01-01T16:51:37+01:00</published>
+    <updated>2027-01-01T16:51:37+01:00</updated>
+    <summary type="text">A prince with no weapons looks for a princess in a castle of a hundred rooms. The web shows the whole castle in one map, counts the keys against the doors (blue, pink and red are one short each), explains each enemy and each machine, and tells of the cherries that open all 147 doors, the two fairies and the ending with its question mark and its password. Commented to 43.5%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/castleexcellent-publicado</id>
     <title>Castle Excellent, by ASCII (1986), taken apart: a hundred rooms and not one key to spare</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T10:48:15+01:00</published>
     <updated>2027-01-01T10:48:15+01:00</updated>
     <summary type="text">The role-playing game by B.P.S., in its MSX version. The web draws the eight floors from the cartridge's own tables, walks the 195 steps to the jewel, explains the colour riddle that guards it, shows the twenty-nine creatures, and finds a cheat that needs eight digits held down at switch-on. Commented to 44.2%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/magnum-publicado</id>
-    <title>Magnum Kikkippatsu, taken apart: a pistol, a street and a very expensive bird</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MagnumKikkippatsu-disassembly/"/>
-    <published>2027-01-01T10:34:44+01:00</published>
-    <updated>2027-01-01T10:34:44+01:00</updated>
-    <summary type="text">Toshiba-EMI's 1988 shooting gallery, 128 KB rebuilt byte for byte and commented to 47.4%. Gangsters lean out of windows, doors and manholes, and a number counts down to their shot. The stages are here, whole, with every enemy in place. The listing gives up the cheat (type NO- at the title screen), the spot in each street that hides the bulletproof vests, a bird that divides your score by ten and a 3,200-point prize that can only be collected in one instant.</summary>
   </entry>
 </feed>

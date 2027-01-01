@@ -14374,6 +14374,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="thecastle",
+        grupo="ascii",
+        titulo="The Castle",
+        anio=1986,
+        repo="https://github.com/antxiko/TheCastle-disassembly",
+        web="https://antxiko.github.io/TheCastle-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 32 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 32 KB",
+        ),
+        claim=dict(
+            en="Prince Rafaelo pushes blocks through a castle of a hundred rooms. The web has <b>the whole castle in one map</b>, the keys counted against the doors, and the cherries that open all 147 at once.",
+            es="El pr&iacute;ncipe Rafaelo empuja bloques por un castillo de cien salas. La web lleva <b>el castillo entero en un mapa</b>, las llaves contadas contra las puertas, y las cerezas que abren las 147 de golpe.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(12953, i)} of code and {cif(19815, i)} of data "
+                          f"&middot; {cif(913, i)} routines &middot; commented "
+                          f"to <b>43.5%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(12953, i)} de c&oacute;digo y {cif(19815, i)} de datos "
+                          f"&middot; {cif(913, i)} rutinas &middot; comentado "
+                          f"al <b>43,5 %</b>"),
+        ),
+        nota=dict(
+            en="Look for the cherries.",
+            es="Busca las cerezas.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17828,6 +17860,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="thecastle-publicado", clave="thecastle",
+         clase="nuevo", fecha="2027-01-01T16:51:37+01:00",
+         enlace="https://antxiko.github.io/TheCastle-disassembly/",
+         titulo=dict(en="The Castle, by ASCII (1986), taken apart: a hundred rooms and three keys missing",
+                     es="The Castle, de ASCII (1986), por dentro: cien salas y tres llaves que faltan"),
+         resumen=dict(
+             en="A prince with no weapons looks for a princess in a castle of a hundred rooms. The web shows the whole castle in one map, counts the keys against the doors (blue, pink and red are one short each), explains each enemy and each machine, and tells of the cherries that open all 147 doors, the two fairies and the ending with its question mark and its password. Commented to 43.5%.",
+             es="Un príncipe sin armas busca a una princesa en un castillo de cien salas. La web enseña el castillo entero en un mapa, cuenta las llaves contra las puertas (de azul, rosa y rojo falta una de cada), explica cada enemigo y cada máquina, y cuenta lo de las cerezas que abren las 147 puertas, las dos hadas y el final con su interrogación y su contraseña. Comentado al 43,5 %.")),
     dict(id="castleexcellent-publicado", clave="castleexcellent",
          clase="nuevo", fecha="2027-01-01T16:41:40+01:00",
          enlace="https://antxiko.github.io/CastleExcellent-disassembly/",

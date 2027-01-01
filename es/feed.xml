@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 479 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 480 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T16:41:40+01:00</updated>
+  <updated>2027-01-01T16:51:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/thecastle-publicado</id>
+    <title>The Castle, de ASCII (1986), por dentro: cien salas y tres llaves que faltan</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/TheCastle-disassembly/"/>
+    <published>2027-01-01T16:51:37+01:00</published>
+    <updated>2027-01-01T16:51:37+01:00</updated>
+    <summary type="text">Un príncipe sin armas busca a una princesa en un castillo de cien salas. La web enseña el castillo entero en un mapa, cuenta las llaves contra las puertas (de azul, rosa y rojo falta una de cada), explica cada enemigo y cada máquina, y cuenta lo de las cerezas que abren las 147 puertas, las dos hadas y el final con su interrogación y su contraseña. Comentado al 43,5 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/castleexcellent-publicado</id>
     <title>Castle Excellent, de ASCII (1986), por dentro: cien salas y ni una llave de más</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T10:48:15+01:00</published>
     <updated>2027-01-01T10:48:15+01:00</updated>
     <summary type="text">El juego de rol de B.P.S., en su versión de MSX. La web dibuja los ocho pisos con las tablas del cartucho, da los 195 pasos hasta la joya, explica el acertijo de colores que la guarda, enseña los veintinueve bichos y encuentra un truco que pide ocho cifras apretadas al encender. Comentado al 44,2 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/magnum-publicado</id>
-    <title>Magnum Kikkippatsu, desmontado: una pistola, una calle y un pájaro muy caro</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MagnumKikkippatsu-disassembly/"/>
-    <published>2027-01-01T10:34:44+01:00</published>
-    <updated>2027-01-01T10:34:44+01:00</updated>
-    <summary type="text">La galería de tiro de Toshiba-EMI de 1988, 128 KB rehechos byte a byte y comentados al 47,4 %. Los gánsteres se asoman a ventanas, puertas y alcantarillas, y un número cuenta hacia atrás hasta su disparo. Están las fases enteras, con todos los enemigos en su sitio. El listado descubre el truco (teclear NO- en la presentación), el punto de cada calle que esconde los chalecos antibalas, un pájaro que divide tus puntos entre diez y un premio de 3.200 puntos que solo se puede cobrar en un instante.</summary>
   </entry>
 </feed>
