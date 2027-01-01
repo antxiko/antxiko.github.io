@@ -13614,6 +13614,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="tawara",
+        grupo="ascii",
+        titulo="Tawara",
+        anio=1984,
+        repo="https://github.com/antxiko/Tawara-disassembly",
+        web="https://antxiko.github.io/Tawara-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="A flooding house, hatches and rice bales, by S. Miyazaki. The web has <b>how the water is held back</b>, the four houses, the enemies one by one, and how the water rises without being drawn.",
+            es="Una casa que se inunda, trampillas y balas de arroz, de S. Miyazaki. La web lleva <b>c&oacute;mo se para el agua</b>, las cuatro casas, los enemigos uno a uno y c&oacute;mo sube el agua sin dibujarse.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9743, i)} of code and {cif(6641, i)} of data "
+                          f"&middot; {cif(606, i)} routines &middot; commented "
+                          f"to <b>40.1%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9743, i)} de c&oacute;digo y {cif(6641, i)} de datos "
+                          f"&middot; {cif(606, i)} rutinas &middot; comentado "
+                          f"al <b>40,1 %</b>"),
+        ),
+        nota=dict(
+            en="Put a bale in the hatch.",
+            es="Mete una bala en la trampilla.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17034,6 +17066,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="tawara-publicado", clave="tawara",
+         clase="nuevo", fecha="2027-01-01T09:19:50+01:00",
+         enlace="https://antxiko.github.io/Tawara-disassembly/",
+         titulo=dict(en="Tawara, by ASCII (1984), taken apart: a flood that nobody draws",
+                     es="Tawara, de ASCII (1984), por dentro: una inundación que nadie dibuja"),
+         resumen=dict(
+             en="A boy with rice bales in a house that is flooding. The web explains how hatches hold the water back and how long they last, shows the four houses, the ghost that throws the bales back at you and the shark, and tells how the water rises by changing a colour. The tape Philips sold in Spain holds the same program, byte for byte. Commented to 40.1%.",
+             es="Un chico con balas de arroz en una casa que se inunda. La web explica cómo aguantan el agua las trampillas y cuánto duran, enseña las cuatro casas, el fantasma que te devuelve las balas y el tiburón, y cuenta cómo sube el agua cambiando un color. La cinta que vendió Philips en España lleva el mismo programa, byte a byte. Comentado al 40,1 %.")),
     dict(id="suparobo-publicado", clave="suparobo",
          clase="nuevo", fecha="2027-01-01T08:58:13+01:00",
          enlace="https://antxiko.github.io/Suparobo-disassembly/",
