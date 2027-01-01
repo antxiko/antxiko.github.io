@@ -14026,6 +14026,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="queenstc",
+        grupo="ascii",
+        titulo="Queen's Golf Training Center",
+        anio=1985,
+        repo="https://github.com/antxiko/QueensGolfTrainingCenter-disassembly",
+        web="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX &middot; 16 KB cartridge",
+            es="ASCII &middot; MSX &middot; cartucho de 16 KB",
+        ),
+        claim=dict(
+            en="The practice ground of Queen's Golf. The dump that goes round has <b>two flipped bits</b> and the ball never flies: the web says where they are and shows the game mended, plus a whole song left over from the first one.",
+            es="El campo de pr&aacute;cticas de Queen's Golf. El volcado que circula tiene <b>dos bits cambiados</b> y la bola no vuela nunca: la web dice d&oacute;nde est&aacute;n y ense&ntilde;a el juego arreglado, m&aacute;s una canci&oacute;n entera que qued&oacute; del primero.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(6341, i)} of code and {cif(10043, i)} of data "
+                          f"&middot; {cif(347, i)} routines &middot; commented "
+                          f"to <b>43.7%</b>"),
+            es=lambda i: (f"{cif(16384, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(6341, i)} de c&oacute;digo y {cif(10043, i)} de datos "
+                          f"&middot; {cif(347, i)} rutinas &middot; comentado "
+                          f"al <b>43,7 %</b>"),
+        ),
+        nota=dict(
+            en="Byte 0097: put 36.",
+            es="Byte 0097: pon 36.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17480,6 +17512,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="queenstc-publicado", clave="queenstc",
+         clase="nuevo", fecha="2027-01-01T13:09:37+01:00",
+         enlace="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/",
+         titulo=dict(en="Queen's Golf Training Center, by ASCII (1985): two flipped bits and the ball does not fly",
+                     es="Queen's Golf Training Center, de ASCII (1985): dos bits cambiados y la bola no vuela"),
+         resumen=dict(
+             en="Every copy we have of this cartridge carries the same two flipped bits. With one, the ball never leaves the ground; with the other, two of the eight putting slopes are impossible. The web says which bytes to change, shows the game working and plays the Queen's Golf song, left inside and never used. Commented to 43.7%.",
+             es="Todas las copias que tenemos de este cartucho llevan los mismos dos bits cambiados. Con uno, la bola no despega nunca; con el otro, dos de las ocho cuestas del putt son imposibles. La web dice qué bytes hay que cambiar, enseña el juego funcionando y toca la canción de Queen's Golf, que se quedó dentro sin usar. Comentado al 43,7 %.")),
     dict(id="penguinkun-publicado", clave="penguinkun",
          clase="nuevo", fecha="2027-01-01T12:53:16+01:00",
          enlace="https://antxiko.github.io/PenguinKunWars-disassembly/",

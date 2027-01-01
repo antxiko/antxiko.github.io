@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 468 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 469 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-01T12:53:16+01:00</updated>
+  <updated>2027-01-01T13:09:37+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/queenstc-publicado</id>
+    <title>Queen's Golf Training Center, by ASCII (1985): two flipped bits and the ball does not fly</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/"/>
+    <published>2027-01-01T13:09:37+01:00</published>
+    <updated>2027-01-01T13:09:37+01:00</updated>
+    <summary type="text">Every copy we have of this cartridge carries the same two flipped bits. With one, the ball never leaves the ground; with the other, two of the eight putting slopes are impossible. The web says which bytes to change, shows the game working and plays the Queen's Golf song, left inside and never used. Commented to 43.7%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/penguinkun-publicado</id>
     <title>Penguin Kun Wars, by ASCII (1985), taken apart: a tournament with no lottery</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T07:26:18+01:00</published>
     <updated>2027-01-01T07:26:18+01:00</updated>
     <summary type="text">The MSX version of Sirius Software's Turmoil: seven lanes, one ship and enemies from both sides. The web shows every enemy with its points, tells why the last level is repeated 256 times instead of four, and finds the memory of an Apple II at the end of the cartridge. Commented to 42.7%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/rotors-publicado</id>
-    <title>Rotors, by ASCII (1984), taken apart: five in line, and a player hidden on TAB</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Rotors-disassembly/"/>
-    <published>2027-01-01T07:05:19+01:00</published>
-    <updated>2027-01-01T07:05:19+01:00</updated>
-    <summary type="text">Twenty-five pieces of fruit that slide when you push them, two ghosts and skulls you must not line up. The web tells the trick that makes it possible to clear all twenty-five places, shows the 25 rock patterns, finds the keys for a second player on the same keyboard and wonders who Hibiki Godai was. Machine code commented to 40.0%, and every line of BASIC explained.</summary>
   </entry>
 </feed>
