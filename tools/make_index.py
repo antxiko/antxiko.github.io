@@ -14722,6 +14722,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="wizardry2",
+        grupo="ascii",
+        titulo="Wizardry II",
+        anio=1989,
+        repo="https://github.com/antxiko/Wizardry2-disassembly",
+        web="https://antxiko.github.io/Wizardry2-disassembly/",
+        meta=dict(
+            en="ASCII &middot; one disk &middot; MSX2",
+            es="ASCII &middot; un disquete &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>The Knight of Diamonds</b>, the second part of the Apple II role-playing game. The web has <b>the six floors, square by square</b>, with every riddle and its answer, the 78 monsters, the 130 items and the ending, with <b>the five pieces of an armour that fights back</b>.",
+            es="<b>The Knight of Diamonds</b>, la segunda parte del juego de rol del Apple II. La web lleva <b>los seis pisos, casilla a casilla</b>, con cada acertijo y su respuesta, los 78 monstruos, los 130 objetos y el final, con <b>las cinco piezas de una armadura que se defiende</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(84334, i)} of code and {cif(652946, i)} of data "
+                          f"&middot; {cif(466, i)} routines &middot; commented "
+                          f"to <b>42.1%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(84334, i)} de c&oacute;digo y {cif(652946, i)} de datos "
+                          f"&middot; {cif(466, i)} rutinas &middot; comentado "
+                          f"al <b>42,1 %</b>"),
+        ),
+        nota=dict(
+            en="The wishing well takes 5,000 coins and grants nothing.",
+            es="El pozo de los deseos cobra 5.000 monedas y no concede nada.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18176,6 +18208,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="wizardry2-publicado", clave="wizardry2",
+         clase="nuevo", fecha="2027-01-02T12:12:46+01:00",
+         enlace="https://antxiko.github.io/Wizardry2-disassembly/",
+         titulo=dict(en="Wizardry II on the MSX2, taken apart: treasures that turn on you the second time, and a wishing well that grants nothing",
+                     es="Wizardry II de MSX2, por dentro: tesoros que la segunda vez se vuelven contra ti y un pozo de los deseos que no concede nada"),
+         resumen=dict(
+             en="The Knight of Diamonds, on a floppy that carries a Pascal disk inside an MSX-DOS one. The six floors drawn from the data, with every message, riddle and teleport; the 78 monsters, 130 items and 50 spells; the five pieces of armour that have to be beaten one by one, the whole ending, and a duplicate disk the game demands and does not need. The Z80 part is commented to 42.1%, and the 613 Pascal routines have names and their statements put back together.",
+             es="The Knight of Diamonds, en un disquete que lleva un disco de Pascal dentro de otro de MSX-DOS. Los seis pisos dibujados desde los datos, con cada mensaje, acertijo y teletransporte; los 78 monstruos, los 130 objetos y los 50 hechizos; las cinco piezas de la armadura, que hay que vencer una a una, el final entero y un disco duplicado que el juego exige y no necesita. La parte del Z80 está comentada al 42,1 %, y las 613 rutinas de Pascal tienen nombre y sus frases recompuestas.")),
     dict(id="ryukyu-publicado", clave="ryukyu",
          clase="nuevo", fecha="2027-01-02T11:46:31+01:00",
          enlace="https://antxiko.github.io/Ryukyu-disassembly/",
