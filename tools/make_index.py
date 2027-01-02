@@ -14814,6 +14814,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="wizardry3",
+        grupo="ascii",
+        titulo="Wizardry III",
+        anio=1990,
+        repo="https://github.com/antxiko/Wizardry3-disassembly",
+        web="https://antxiko.github.io/Wizardry3-disassembly/",
+        meta=dict(
+            en="ASCII &middot; two disks &middot; MSX2",
+            es="ASCII &middot; dos disquetes &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>The Legacy of Llylgamyn</b>, the third part of the Apple II role-playing game, played by the heirs of your old party. The web has <b>the six floors, square by square</b>, with every riddle and its answer, the 78 monsters, the 104 items and <b>the whole way to the ending</b>.",
+            es="<b>The Legacy of Llylgamyn</b>, la tercera parte del juego de rol del Apple II, que juegan los herederos de tu grupo de antes. La web lleva <b>los seis pisos, casilla a casilla</b>, con cada acertijo y su respuesta, los 78 monstruos, los 104 objetos y <b>el camino entero hasta el final</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(91920, i)} of code and {cif(645360, i)} of data "
+                          f"&middot; {cif(478, i)} routines &middot; commented "
+                          f"to <b>43.1%</b>"),
+            es=lambda i: (f"{cif(737280, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(91920, i)} de c&oacute;digo y {cif(645360, i)} de datos "
+                          f"&middot; {cif(478, i)} rutinas &middot; comentado "
+                          f"al <b>43,1 %</b>"),
+        ),
+        nota=dict(
+            en="The ruby slippers take you home, as in the film.",
+            es="Los zapatos de rub&iacute;es te llevan a casa, como en la pel&iacute;cula.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18268,6 +18300,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="wizardry3-publicado", clave="wizardry3",
+         clase="nuevo", fecha="2027-01-02T14:34:08+01:00",
+         enlace="https://antxiko.github.io/Wizardry3-disassembly/",
+         titulo=dict(en="Wizardry III on the MSX2, taken apart: Dorothy's ruby slippers, a false orb and a crystal ball that sees nothing",
+                     es="Wizardry III de MSX2, por dentro: los zapatos de rubíes de Dorothy, un orbe falso y una bola de cristal que no ve nada"),
+         resumen=dict(
+             en="The Legacy of Llylgamyn, on two floppies that carry a Pascal disk inside an MSX-DOS one. The six floors drawn from the data, with every message, riddle and teleport; the 78 monsters, 104 items and 50 spells; the rite that turns your old heroes into their heirs, and the way to the ending, which takes a good party and an evil one. The Z80 part is commented to 43.1%, and the 666 Pascal routines have names and their statements put back together.",
+             es="The Legacy of Llylgamyn, en dos disquetes que llevan un disco de Pascal dentro de otro de MSX-DOS. Los seis pisos dibujados desde los datos, con cada mensaje, acertijo y teletransporte; los 78 monstruos, los 104 objetos y los 50 hechizos; el rito que convierte a tus héroes de antes en sus herederos, y el camino hasta el final, que pide un grupo de buenos y otro de malvados. La parte del Z80 está comentada al 43,1 %, y las 666 rutinas de Pascal tienen nombre y sus frases recompuestas.")),
     dict(id="ogiss-publicado", clave="ogiss",
          clase="nuevo", fecha="2027-01-02T14:09:24+01:00",
          enlace="https://antxiko.github.io/Ogiss-disassembly/",

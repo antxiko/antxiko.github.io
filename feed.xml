@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 493 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 494 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T14:09:24+01:00</updated>
+  <updated>2027-01-02T14:34:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/wizardry3-publicado</id>
+    <title>Wizardry III on the MSX2, taken apart: Dorothy's ruby slippers, a false orb and a crystal ball that sees nothing</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Wizardry3-disassembly/"/>
+    <published>2027-01-02T14:34:08+01:00</published>
+    <updated>2027-01-02T14:34:08+01:00</updated>
+    <summary type="text">The Legacy of Llylgamyn, on two floppies that carry a Pascal disk inside an MSX-DOS one. The six floors drawn from the data, with every message, riddle and teleport; the 78 monsters, 104 items and 50 spells; the rite that turns your old heroes into their heirs, and the way to the ending, which takes a good party and an evil one. The Z80 part is commented to 43.1%, and the 666 Pascal routines have names and their statements put back together.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/ogiss-publicado</id>
     <title>Ogiss for the MSX2, taken apart: six passwords, a hidden stage 17 and a parody by its own authors</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T14:44:43+01:00</published>
     <updated>2027-01-01T14:44:43+01:00</updated>
     <summary type="text">Two robots, a rifle that aims by itself and energy that is also ammunition. The web shows the sixteen scenes and the four secret ones, opened by winning four times with the right last digit, plus the hidden keys: balls instead of robots, scene select, scenes from tape and changing sides during the pause. Commented to 43.6%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/thunderball-publicado</id>
-    <title>Thunder Ball, by ASCII (1985), taken apart: a pinball workshop with a hidden portrait</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ThunderBall-disassembly/"/>
-    <published>2027-01-01T14:31:11+01:00</published>
-    <updated>2027-01-01T14:31:11+01:00</updated>
-    <summary type="text">A pinball where you paint the table, place the parts and set the gravity. The web shows the ten tables, every part working, the prizes of the coloured targets and something the game never mentions: a signed portrait that appears by typing SATOMI and holding four keys. Commented to 41.6%.</summary>
   </entry>
 </feed>

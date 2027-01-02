@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 493 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 494 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T14:09:24+01:00</updated>
+  <updated>2027-01-02T14:34:08+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/wizardry3-publicado</id>
+    <title>Wizardry III de MSX2, por dentro: los zapatos de rubíes de Dorothy, un orbe falso y una bola de cristal que no ve nada</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Wizardry3-disassembly/"/>
+    <published>2027-01-02T14:34:08+01:00</published>
+    <updated>2027-01-02T14:34:08+01:00</updated>
+    <summary type="text">The Legacy of Llylgamyn, en dos disquetes que llevan un disco de Pascal dentro de otro de MSX-DOS. Los seis pisos dibujados desde los datos, con cada mensaje, acertijo y teletransporte; los 78 monstruos, los 104 objetos y los 50 hechizos; el rito que convierte a tus héroes de antes en sus herederos, y el camino hasta el final, que pide un grupo de buenos y otro de malvados. La parte del Z80 está comentada al 43,1 %, y las 666 rutinas de Pascal tienen nombre y sus frases recompuestas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ogiss-publicado</id>
     <title>Ogiss de MSX2, por dentro: seis contraseñas, una fase 17 escondida y una parodia de sus propios autores</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T14:44:43+01:00</published>
     <updated>2027-01-01T14:44:43+01:00</updated>
     <summary type="text">Dos robots, un fusil que apunta solo y una energía que también es la munición. La web enseña las dieciséis escenas y las cuatro secretas, que se abren ganando cuatro veces con la última cifra que toca, y las teclas escondidas: bolas en vez de robots, elegir escena, escenas de cinta y cambiar de bando en la pausa. Comentado al 43,6 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/thunderball-publicado</id>
-    <title>Thunder Ball, de ASCII (1985), por dentro: un taller de pinball con un retrato escondido</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ThunderBall-disassembly/"/>
-    <published>2027-01-01T14:31:11+01:00</published>
-    <updated>2027-01-01T14:31:11+01:00</updated>
-    <summary type="text">Un pinball en el que pintas la mesa, colocas las piezas y eliges la gravedad. La web enseña las diez mesas, cada pieza en marcha, los premios de las dianas de colores y algo que el juego no cuenta: un retrato firmado que sale escribiendo SATOMI y apretando cuatro teclas. Comentado al 41,6 %.</summary>
   </entry>
 </feed>
