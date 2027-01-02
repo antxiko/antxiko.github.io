@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 486 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 487 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T09:25:40+01:00</updated>
+  <updated>2027-01-02T10:02:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/balancepower-publicado</id>
+    <title>Balance of Power de MSX2, por dentro: la Guerra Fría en 62 países, y anuncios escondidos en los periódicos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BalanceOfPower-disassembly/"/>
+    <published>2027-01-02T10:02:06+01:00</published>
+    <updated>2027-01-02T10:02:06+01:00</updated>
+    <summary type="text">El juego de la Guerra Fría de Chris Crawford, en la versión japonesa de ASCII. Los 62 países con quien manda y quien se rebela; las 84 frases de los periódicos traducidas, con las predicciones de Farrah Fawcett y anuncios de los juegos de la propia editorial; cómo decide el ordenador si cede en una crisis nuclear; las 25 fotos de la portada; y los dibujos de otro juego, Tamba, que siguen en el disco. Comentado al 41,6 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/wizardry1-publicado</id>
     <title>Wizardry de MSX2, por dentro: un disquete de Pascal en un cartucho, y los monstruos del Apple II todavía ahí</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T12:53:16+01:00</published>
     <updated>2027-01-01T12:53:16+01:00</updated>
     <summary type="text">Dieciséis animales, diez bolas y un minuto por manga. La web enseña que los cuatro rivales son siempre los mismos y cómo juega cada uno, cuándo se pueden torcer los tiros, lo que dan las tres pruebas y lo que viene después de la final: un estorbo que vale 10.000 puntos y una bola azul con mecha que decide la manga. Comentado al 42,8 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/jump-publicado</id>
-    <title>Jump, de ASCII (1985), por dentro: las 27 fases y un camino que falta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jump-disassembly/"/>
-    <published>2027-01-01T12:31:32+01:00</published>
-    <updated>2027-01-01T12:31:32+01:00</updated>
-    <summary type="text">Un robot pinta cuatro pisos para que se parezcan a un modelo. La web trae las 27 fases con sus luces, agujeros y minas, explica los rodillos (JUMP da 20.000 y la pantalla no lo dice), enseña que los robots dejan de perseguirte al llegar a tu piso y dibuja el cuarto camino del platillo, perdido por un salto sin condición. Comentado al 45,6 %.</summary>
   </entry>
 </feed>

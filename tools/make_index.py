@@ -14598,6 +14598,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="balancepower",
+        grupo="ascii",
+        titulo="Balance of Power",
+        anio=1988,
+        repo="https://github.com/antxiko/BalanceOfPower-disassembly",
+        web="https://antxiko.github.io/BalanceOfPower-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 720 KB disk &middot; MSX2",
+            es="ASCII &middot; disco de 720 KB &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>Chris Crawford's Cold War game</b>: eight years to win the world over without a nuclear war. The web has <b>the 62 countries</b> with their rulers and rebels, <b>the 84 newspaper sentences translated</b>, how a crisis is decided, and <b>another game</b> left over on the disk.",
+            es="<b>La Guerra Fr&iacute;a de Chris Crawford</b>: ocho a&ntilde;os para ganarse el mundo sin una guerra nuclear. La web lleva <b>los 62 pa&iacute;ses</b> con quien manda y quien se rebela, <b>las 84 frases de los peri&oacute;dicos traducidas</b>, c&oacute;mo se decide una crisis y <b>otro juego</b> que qued&oacute; en el disco.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(125952, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(46605, i)} of code and {cif(79347, i)} of data "
+                          f"&middot; {cif(1886, i)} routines &middot; commented "
+                          f"to <b>41.6%</b>"),
+            es=lambda i: (f"{cif(125952, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(46605, i)} de c&oacute;digo y {cif(79347, i)} de datos "
+                          f"&middot; {cif(1886, i)} rutinas &middot; comentado "
+                          f"al <b>41,6 %</b>"),
+        ),
+        nota=dict(
+            en="We do not reward failure.",
+            es="Aqu&iacute; no se premia el fracaso.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18052,6 +18084,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="balancepower-publicado", clave="balancepower",
+         clase="nuevo", fecha="2027-01-02T10:02:06+01:00",
+         enlace="https://antxiko.github.io/BalanceOfPower-disassembly/",
+         titulo=dict(en="Balance of Power on the MSX2, taken apart: the Cold War in 62 countries, and adverts hidden in the newspapers",
+                     es="Balance of Power de MSX2, por dentro: la Guerra Fría en 62 países, y anuncios escondidos en los periódicos"),
+         resumen=dict(
+             en="Chris Crawford's Cold War game, in ASCII's Japanese version. The 62 countries with rulers and rebels; the 84 newspaper sentences translated, with Farrah Fawcett's predictions and adverts for the publisher's own games; how the computer decides whether to back down in a nuclear crisis; the 25 title photos; and the pictures of another game, Tamba, still on the disk. Commented to 41.6%.",
+             es="El juego de la Guerra Fría de Chris Crawford, en la versión japonesa de ASCII. Los 62 países con quien manda y quien se rebela; las 84 frases de los periódicos traducidas, con las predicciones de Farrah Fawcett y anuncios de los juegos de la propia editorial; cómo decide el ordenador si cede en una crisis nuclear; las 25 fotos de la portada; y los dibujos de otro juego, Tamba, que siguen en el disco. Comentado al 41,6 %.")),
     dict(id="wizardry1-publicado", clave="wizardry1",
          clase="nuevo", fecha="2027-01-02T09:25:40+01:00",
          enlace="https://antxiko.github.io/Wizardry-disassembly/",

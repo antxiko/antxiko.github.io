@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 486 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 487 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T09:25:40+01:00</updated>
+  <updated>2027-01-02T10:02:06+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/balancepower-publicado</id>
+    <title>Balance of Power on the MSX2, taken apart: the Cold War in 62 countries, and adverts hidden in the newspapers</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/BalanceOfPower-disassembly/"/>
+    <published>2027-01-02T10:02:06+01:00</published>
+    <updated>2027-01-02T10:02:06+01:00</updated>
+    <summary type="text">Chris Crawford's Cold War game, in ASCII's Japanese version. The 62 countries with rulers and rebels; the 84 newspaper sentences translated, with Farrah Fawcett's predictions and adverts for the publisher's own games; how the computer decides whether to back down in a nuclear crisis; the 25 title photos; and the pictures of another game, Tamba, still on the disk. Commented to 41.6%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/wizardry1-publicado</id>
     <title>Wizardry on the MSX2, taken apart: a Pascal floppy inside a cartridge, and the Apple II monsters still there</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T12:53:16+01:00</published>
     <updated>2027-01-01T12:53:16+01:00</updated>
     <summary type="text">Sixteen animals, ten balls and a minute per set. The web shows that the four rivals are always the same and how each one plays, when shots can bend, what the three bonus games pay and what comes after the final: an obstacle worth 10,000 points and a blue ball with a fuse that decides the set. Commented to 42.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/jump-publicado</id>
-    <title>Jump, by ASCII (1985), taken apart: the 27 stages and a missing path</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Jump-disassembly/"/>
-    <published>2027-01-01T12:31:32+01:00</published>
-    <updated>2027-01-01T12:31:32+01:00</updated>
-    <summary type="text">A robot paints four floors to match a model. The web lists the 27 stages with their lights, holes and mines, explains the slot machine (JUMP pays 20,000 and the screen never says so), shows that robots stop chasing you once they reach your floor, and draws the flying saucer's fourth path, lost to a jump without its condition. Commented to 45.6%.</summary>
   </entry>
 </feed>
