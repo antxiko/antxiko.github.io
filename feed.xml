@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 487 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 488 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T10:02:06+01:00</updated>
+  <updated>2027-01-02T10:40:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/penguinkun2-publicado</id>
+    <title>Penguin Kun Wars 2 taken apart: an invisible chameleon, and a key straight to the emperor</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PenguinKunWars2-disassembly/"/>
+    <published>2027-01-02T10:40:31+01:00</published>
+    <updated>2027-01-02T10:40:31+01:00</updated>
+    <summary type="text">ASCII's 256 KB cartridge for the MSX2. The 21 rivals one by one: a seal that hoards the balls, a turtle you should not hit twice, a dolphin that gets stronger with every hit. Hold M on the map to go straight to the emperor; play as Pen-pii for an easy mode the game never mentions. Eleven tunes on PSG and FM, and all 17 listings commented, 41.7% of the instructions.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/balancepower-publicado</id>
     <title>Balance of Power on the MSX2, taken apart: the Cold War in 62 countries, and adverts hidden in the newspapers</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:09:37+01:00</published>
     <updated>2027-01-01T13:09:37+01:00</updated>
     <summary type="text">Every copy we have of this cartridge carries the same two flipped bits. With one, the ball never leaves the ground; with the other, two of the eight putting slopes are impossible. The web says which bytes to change, shows the game working and plays the Queen's Golf song, left inside and never used. Commented to 43.7%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/penguinkun-publicado</id>
-    <title>Penguin Kun Wars, by ASCII (1985), taken apart: a tournament with no lottery</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PenguinKunWars-disassembly/"/>
-    <published>2027-01-01T12:53:16+01:00</published>
-    <updated>2027-01-01T12:53:16+01:00</updated>
-    <summary type="text">Sixteen animals, ten balls and a minute per set. The web shows that the four rivals are always the same and how each one plays, when shots can bend, what the three bonus games pay and what comes after the final: an obstacle worth 10,000 points and a blue ball with a fuse that decides the set. Commented to 42.8%.</summary>
   </entry>
 </feed>

@@ -14630,6 +14630,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="penguinkun2",
+        grupo="ascii",
+        titulo="Penguin Kun Wars 2",
+        anio=1988,
+        repo="https://github.com/antxiko/PenguinKunWars2-disassembly",
+        web="https://antxiko.github.io/PenguinKunWars2-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 256 KB cartridge &middot; MSX2",
+            es="ASCII &middot; cartucho de 256 KB &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>Throwing balls across a table</b> at twenty animals and an emperor penguin. The web has <b>the 21 rivals, each with its trick</b>, every pose, the eleven tunes on PSG and FM, and <b>the key that takes you straight to the emperor</b>.",
+            es="<b>Bolazos de lado a lado de una mesa</b> contra veinte animales y un ping&uuml;ino emperador. La web lleva <b>los 21 rivales con su truco</b>, todas sus posturas, las once m&uacute;sicas en PSG y en FM, y <b>la tecla que lleva directo al emperador</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(26168, i)} of code and {cif(235976, i)} of data "
+                          f"&middot; {cif(1302, i)} routines &middot; commented "
+                          f"to <b>41.7%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(26168, i)} de c&oacute;digo y {cif(235976, i)} de datos "
+                          f"&middot; {cif(1302, i)} rutinas &middot; comentado "
+                          f"al <b>41,7 %</b>"),
+        ),
+        nota=dict(
+            en="The chameleon really is there.",
+            es="El camale&oacute;n s&iacute; que est&aacute;.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18084,6 +18116,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="penguinkun2-publicado", clave="penguinkun2",
+         clase="nuevo", fecha="2027-01-02T10:40:31+01:00",
+         enlace="https://antxiko.github.io/PenguinKunWars2-disassembly/",
+         titulo=dict(en="Penguin Kun Wars 2 taken apart: an invisible chameleon, and a key straight to the emperor",
+                     es="Penguin Kun Wars 2, por dentro: un camaleón invisible y una tecla directa al emperador"),
+         resumen=dict(
+             en="ASCII's 256 KB cartridge for the MSX2. The 21 rivals one by one: a seal that hoards the balls, a turtle you should not hit twice, a dolphin that gets stronger with every hit. Hold M on the map to go straight to the emperor; play as Pen-pii for an easy mode the game never mentions. Eleven tunes on PSG and FM, and all 17 listings commented, 41.7% of the instructions.",
+             es="El cartucho de 256 KB de ASCII para MSX2. Los 21 rivales uno a uno: una foca que se guarda las bolas, una tortuga a la que no conviene dar dos veces, un delfín que con cada golpe tira más fuerte. Con la M en el mapa se va directo al emperador, y con Pen-pii hay un modo fácil que el juego no cuenta. Once músicas en PSG y en FM, y los 17 listados comentados, el 41,7 % de las instrucciones.")),
     dict(id="balancepower-publicado", clave="balancepower",
          clase="nuevo", fecha="2027-01-02T10:02:06+01:00",
          enlace="https://antxiko.github.io/BalanceOfPower-disassembly/",

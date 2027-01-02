@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 487 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 488 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T10:02:06+01:00</updated>
+  <updated>2027-01-02T10:40:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/penguinkun2-publicado</id>
+    <title>Penguin Kun Wars 2, por dentro: un camaleón invisible y una tecla directa al emperador</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PenguinKunWars2-disassembly/"/>
+    <published>2027-01-02T10:40:31+01:00</published>
+    <updated>2027-01-02T10:40:31+01:00</updated>
+    <summary type="text">El cartucho de 256 KB de ASCII para MSX2. Los 21 rivales uno a uno: una foca que se guarda las bolas, una tortuga a la que no conviene dar dos veces, un delfín que con cada golpe tira más fuerte. Con la M en el mapa se va directo al emperador, y con Pen-pii hay un modo fácil que el juego no cuenta. Once músicas en PSG y en FM, y los 17 listados comentados, el 41,7 % de las instrucciones.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/balancepower-publicado</id>
     <title>Balance of Power de MSX2, por dentro: la Guerra Fría en 62 países, y anuncios escondidos en los periódicos</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:09:37+01:00</published>
     <updated>2027-01-01T13:09:37+01:00</updated>
     <summary type="text">Todas las copias que tenemos de este cartucho llevan los mismos dos bits cambiados. Con uno, la bola no despega nunca; con el otro, dos de las ocho cuestas del putt son imposibles. La web dice qué bytes hay que cambiar, enseña el juego funcionando y toca la canción de Queen's Golf, que se quedó dentro sin usar. Comentado al 43,7 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/penguinkun-publicado</id>
-    <title>Penguin Kun Wars, de ASCII (1985), por dentro: un torneo sin sorteo</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/PenguinKunWars-disassembly/"/>
-    <published>2027-01-01T12:53:16+01:00</published>
-    <updated>2027-01-01T12:53:16+01:00</updated>
-    <summary type="text">Dieciséis animales, diez bolas y un minuto por manga. La web enseña que los cuatro rivales son siempre los mismos y cómo juega cada uno, cuándo se pueden torcer los tiros, lo que dan las tres pruebas y lo que viene después de la final: un estorbo que vale 10.000 puntos y una bola azul con mecha que decide la manga. Comentado al 42,8 %.</summary>
   </entry>
 </feed>
