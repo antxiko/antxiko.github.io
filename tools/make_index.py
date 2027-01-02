@@ -14846,6 +14846,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ishidou",
+        grupo="ascii",
+        titulo="Ishidou",
+        anio=1990,
+        repo="https://github.com/antxiko/Ishidou-disassembly",
+        web="https://antxiko.github.io/Ishidou-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 2 disks of 720 KB &middot; MSX2",
+            es="ASCII &middot; 2 discos de 720 KB &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>Michael Feinberg's solitaire of stones</b>, with an oracle that speaks after your best moves. The web has <b>the 8 boards and 8 sets of stones</b>, <b>the 16 tunes</b>, the titles of <b>the oracle's 64 figures translated</b> and the 448 answers that can never come out.",
+            es="<b>El solitario de piedras de Michael Feinberg</b>, con un or&aacute;culo que habla despu&eacute;s de tus mejores jugadas. La web lleva <b>los 8 tableros y los 8 juegos de piedras</b>, <b>las 16 m&uacute;sicas</b>, los t&iacute;tulos de <b>las 64 figuras del or&aacute;culo traducidos</b> y las 448 respuestas que no pueden salir nunca.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(87476, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(65896, i)} of code and {cif(21580, i)} of data "
+                          f"&middot; {cif(2832, i)} routines &middot; commented "
+                          f"to <b>47.0%</b>"),
+            es=lambda i: (f"{cif(87476, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(65896, i)} de c&oacute;digo y {cif(21580, i)} de datos "
+                          f"&middot; {cif(2832, i)} rutinas &middot; comentado "
+                          f"al <b>47,0 %</b>"),
+        ),
+        nota=dict(
+            en="The pouch shows the future.",
+            es="La bolsa ense&ntilde;a el futuro.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18300,6 +18332,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ishidou-publicado", clave="ishidou",
+         clase="nuevo", fecha="2027-01-02T15:01:30+01:00",
+         enlace="https://antxiko.github.io/Ishidou-disassembly/",
+         titulo=dict(en="Ishidou on the MSX2, taken apart: a pouch that shows the future and an oracle that keeps quiet about three quarters",
+                     es="Ishidou de MSX2, por dentro: una bolsa que enseña el futuro y un oráculo que se calla tres cuartas partes"),
+         resumen=dict(
+             en="Michael Feinberg's solitaire of stones, in ASCII's Japanese version. The eight boards, the eight sets of stones and their endings; the sixteen tunes; the titles of the oracle's 64 figures translated, and why 448 of its answers can never come out; the pouch that shows the stones in the order they will appear; and how to read the password given to the best players. Commented to 47.0%.",
+             es="El solitario de piedras de Michael Feinberg, en la versión japonesa de ASCII. Los ocho tableros, los ocho juegos de piedras y sus finales; las dieciséis músicas; los títulos de las 64 figuras del oráculo, traducidos, y por qué 448 de sus respuestas no pueden salir nunca; la bolsa que enseña las piedras en el orden en que van a salir; y cómo se lee la contraseña de los mejores. Comentado al 47,0 %.")),
     dict(id="wizardry3-publicado", clave="wizardry3",
          clase="nuevo", fecha="2027-01-02T14:34:08+01:00",
          enlace="https://antxiko.github.io/Wizardry3-disassembly/",
