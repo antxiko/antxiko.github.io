@@ -14566,6 +14566,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="wizardry1",
+        grupo="ascii",
+        titulo="Wizardry",
+        anio=1988,
+        repo="https://github.com/antxiko/Wizardry-disassembly",
+        web="https://antxiko.github.io/Wizardry-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 512 KB cartridge &middot; MSX2",
+            es="ASCII &middot; cartucho de 512 KB &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>The Apple II role-playing game</b>, on a cartridge with a whole Pascal floppy disk inside. The web has <b>the ten floors, square by square</b>, the 101 monsters, every item and spell, and <b>twenty Apple II pictures</b> the MSX never shows.",
+            es="<b>El juego de rol del Apple II</b>, en un cartucho con un disquete entero de Pascal dentro. La web lleva <b>los diez pisos, casilla a casilla</b>, los 101 monstruos, cada objeto y cada hechizo, y <b>veinte dibujos del Apple II</b> que el MSX nunca ense&ntilde;a.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(524288, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(86209, i)} of code and {cif(438079, i)} of data "
+                          f"&middot; {cif(556, i)} routines &middot; commented "
+                          f"to <b>41.1%</b>"),
+            es=lambda i: (f"{cif(524288, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(86209, i)} de c&oacute;digo y {cif(438079, i)} de datos "
+                          f"&middot; {cif(556, i)} rutinas &middot; comentado "
+                          f"al <b>41,1 %</b>"),
+        ),
+        nota=dict(
+            en="The gold key opens nothing.",
+            es="La llave de oro no abre nada.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18020,6 +18052,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="wizardry1-publicado", clave="wizardry1",
+         clase="nuevo", fecha="2027-01-02T09:25:40+01:00",
+         enlace="https://antxiko.github.io/Wizardry-disassembly/",
+         titulo=dict(en="Wizardry on the MSX2, taken apart: a Pascal floppy inside a cartridge, and the Apple II monsters still there",
+                     es="Wizardry de MSX2, por dentro: un disquete de Pascal en un cartucho, y los monstruos del Apple II todavía ahí"),
+         resumen=dict(
+             en="ASCII's 512 KB cartridge with the Greenberg and Woodhead role-playing game. The ten floors drawn from the data, with every message, trap and teleport; the 101 monsters, 101 items and 50 spells; a spell that always skips the first monster, a gold key that opens nothing and five sounds that are asked for and never play. The Z80 part is commented to 41.1%, and the 614 Pascal routines have names and their statements put back together.",
+             es="El cartucho de 512 KB de ASCII con el juego de rol de Greenberg y Woodhead. Los diez pisos dibujados desde los datos, con cada mensaje, trampa y teletransporte; los 101 monstruos, los 101 objetos y los 50 hechizos; un hechizo que siempre se salta al primer monstruo, una llave de oro que no abre nada y cinco sonidos que se piden y no suenan. La parte del Z80 está comentada al 41,1 %, y las 614 rutinas de Pascal tienen nombre y sus frases recompuestas.")),
     dict(id="ookami-publicado", clave="ookami",
          clase="nuevo", fecha="2027-01-02T07:56:19+01:00",
          enlace="https://antxiko.github.io/SenjyoNoOokami-disassembly/",

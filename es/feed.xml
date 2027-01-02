@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 485 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 486 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T07:56:19+01:00</updated>
+  <updated>2027-01-02T09:25:40+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/wizardry1-publicado</id>
+    <title>Wizardry de MSX2, por dentro: un disquete de Pascal en un cartucho, y los monstruos del Apple II todavía ahí</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Wizardry-disassembly/"/>
+    <published>2027-01-02T09:25:40+01:00</published>
+    <updated>2027-01-02T09:25:40+01:00</updated>
+    <summary type="text">El cartucho de 512 KB de ASCII con el juego de rol de Greenberg y Woodhead. Los diez pisos dibujados desde los datos, con cada mensaje, trampa y teletransporte; los 101 monstruos, los 101 objetos y los 50 hechizos; un hechizo que siempre se salta al primer monstruo, una llave de oro que no abre nada y cinco sonidos que se piden y no suenan. La parte del Z80 está comentada al 41,1 %, y las 614 rutinas de Pascal tienen nombre y sus frases recompuestas.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/ookami-publicado</id>
     <title>Senjyo no Ookami, el Commando de ASCII (1987), por dentro: una segunda banda sonora y dos nombres que hay que escribir</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T12:31:32+01:00</published>
     <updated>2027-01-01T12:31:32+01:00</updated>
     <summary type="text">Un robot pinta cuatro pisos para que se parezcan a un modelo. La web trae las 27 fases con sus luces, agujeros y minas, explica los rodillos (JUMP da 20.000 y la pantalla no lo dice), enseña que los robots dejan de perseguirte al llegar a tu piso y dibuja el cuarto camino del platillo, perdido por un salto sin condición. Comentado al 45,6 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/motorbikemadness-publicado</id>
-    <title>Motorbike Madness (Mastertronic, 1988), por triplicado: MSX, MS-DOS y Amiga</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/MotorbikeMadness-disassembly/"/>
-    <published>2027-01-01T12:17:57+01:00</published>
-    <updated>2027-01-01T12:17:57+01:00</updated>
-    <summary type="text">Un juego desmontado en tres máquinas a la vez. Los tres listados rehacen el original byte a byte, y la web dibuja los diez circuitos enteros en cada versión, pone los tres programas lado a lado y cuenta por qué el séptimo circuito de MSX no se puede jugar. Comentado al 61,2 %.</summary>
   </entry>
 </feed>
