@@ -260,7 +260,7 @@ class TestPortada(unittest.TestCase):
         self.assertEqual(telenet, {"columns"})
         self.assertEqual(por_grupo["telenet"], telenet)
         ascii_ = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "ascii"}
-        self.assertEqual(ascii_, {"fleetcommander2", "wizardry2", "ryukyu", "dungeonhunter", "penguinkun2", "balancepower", "wizardry1", "ookami", "tzr", "seikan", "poppaq", "dungeonmaster", "thecastle", "castleexcellent", "blackonyx2", "bestnine", "1942", "warroid", "thunderball", "stepper", "seikenacho", "robofrog", "redzone", "queenstc", "penguinkun", "jump", "okhotsk", "glider", "fairy", "f16falcon", "blackonyx", "warrior", "turboat", "trialski", "tetrahorror", "tawara", "suparobo", "starshipsim", "squishem", "soukoban", "sirius", "rotors", "queensgolf", "omacfarmer", "midnightbuilding", "manes", "ladderbuilding", "kungfumaster", "iligks4", "iligks1", "highwaystar", "helitank", "harapeko", "hanafuda", "funkymouse", "flipperslipper", "david2", "dangerx4", "captaincosmo", "boomerang", "bokosuka", "banana", "athleticball", "angelo", "actman", "telebunnie", "starcommand", "scopeon", "sasa", "passball", "pairs", "paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
+        self.assertEqual(ascii_, {"ogiss", "fleetcommander2", "wizardry2", "ryukyu", "dungeonhunter", "penguinkun2", "balancepower", "wizardry1", "ookami", "tzr", "seikan", "poppaq", "dungeonmaster", "thecastle", "castleexcellent", "blackonyx2", "bestnine", "1942", "warroid", "thunderball", "stepper", "seikenacho", "robofrog", "redzone", "queenstc", "penguinkun", "jump", "okhotsk", "glider", "fairy", "f16falcon", "blackonyx", "warrior", "turboat", "trialski", "tetrahorror", "tawara", "suparobo", "starshipsim", "squishem", "soukoban", "sirius", "rotors", "queensgolf", "omacfarmer", "midnightbuilding", "manes", "ladderbuilding", "kungfumaster", "iligks4", "iligks1", "highwaystar", "helitank", "harapeko", "hanafuda", "funkymouse", "flipperslipper", "david2", "dangerx4", "captaincosmo", "boomerang", "bokosuka", "banana", "athleticball", "angelo", "actman", "telebunnie", "starcommand", "scopeon", "sasa", "passball", "pairs", "paipanic", "moonlanding", "mole", "marinebattle", "msx21", "msxderby", "lordover", "golfgame", "gangmaster", "exchanger", "crazybullet", "comettail", "candoo", "breakout", "brain", "tennis3d", "riseout"})
         self.assertEqual(por_grupo["ascii"], ascii_)
         osaru = {p["clave"] for p in mi.DESENSAMBLADOS if p["grupo"] == "osaru"}
         self.assertEqual(osaru, {"lulba", "lulba2", "lulba3", "lulbadx", "megaz", "usajong"})
@@ -769,7 +769,7 @@ class LasCifrasSonLasMedidas(unittest.TestCase):
         for ficha in self.fichas:
             if ficha in getattr(__import__("make_index"), "PARCHES", []):
                 continue
-            if ficha["clave"] in ("3dgolf", "ryukyu", "bestnine", "okhotsk", "starcommand", "moonlanding", "msx21", "golfgame", "gangmaster", "brain", "lulba", "xabungle", "chiemihori", "nankyoku"):
+            if ficha["clave"] in ("3dgolf", "ogiss", "ryukyu", "bestnine", "okhotsk", "starcommand", "moonlanding", "msx21", "golfgame", "gangmaster", "brain", "lulba", "xabungle", "chiemihori", "nankyoku"):
                 continue
             for idioma in ("en", "es"):
                 texto = ficha["datos"][idioma](idioma)

@@ -14786,6 +14786,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ogiss",
+        grupo="ascii",
+        titulo="Ogiss",
+        anio=1990,
+        repo="https://github.com/antxiko/Ogiss-disassembly",
+        web="https://antxiko.github.io/Ogiss-disassembly/",
+        meta=dict(
+            en="Ichigo / ASCII &middot; MSX2 &middot; disk",
+            es="Ichigo / ASCII &middot; MSX2 &middot; disquete",
+        ),
+        claim=dict(
+            en="<b>A shooting game and its parody on the same disk.</b> The web has <b>the 16 stages</b> with their backgrounds and bosses, the six passwords, all the music in FM and PSG, and <b>a whole stage 17 that cannot be reached</b>.",
+            es="<b>Un juego de disparos y su parodia en el mismo disquete.</b> La web lleva <b>las 16 fases</b> con sus fondos y sus jefes, las seis contrase&ntilde;as, toda la m&uacute;sica en FM y en PSG, y <b>una fase 17 entera a la que no se llega</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(140132, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(271, i)}</b> lines of BASIC, all explained &middot; {cif(1361, i)} routines"),
+            es=lambda i: (f"{cif(140132, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(271, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(1361, i)} rutinas"),
+        ),
+        nota=dict(
+            en="In the parody, stage four is called &ldquo;death&rdquo;.",
+            es="En la parodia, la cuarta fase se llama &laquo;muerte&raquo;.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18240,6 +18268,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ogiss-publicado", clave="ogiss",
+         clase="nuevo", fecha="2027-01-02T14:09:24+01:00",
+         enlace="https://antxiko.github.io/Ogiss-disassembly/",
+         titulo=dict(en="Ogiss for the MSX2, taken apart: six passwords, a hidden stage 17 and a parody by its own authors",
+                     es="Ogiss de MSX2, por dentro: seis contraseñas, una fase 17 escondida y una parodia de sus propios autores"),
+         resumen=dict(
+             en="Ichigo's shooting game, published by ASCII in 1990, and Parogiss, the parody that came with it. The 16 stages with their backgrounds and every boss; the six passwords and what each one does; the 28 ways enemies attack; a seventeenth stage, complete with boss and its own tune, that cannot be reached; an earlier version of the bosses left behind in the parody's file; and the music in FM and PSG. All 271 lines of BASIC explained, and the machine code commented to 43.7%.",
+             es="El juego de disparos de Ichigo, publicado por ASCII en 1990, y Parogiss, la parodia que lo acompañaba. Las 16 fases con sus fondos y todos los jefes; las seis contraseñas y lo que hace cada una; las 28 maneras de atacar de los enemigos; una fase diecisiete completa, con jefe y canción propia, a la que no se puede llegar; una versión anterior de los jefes olvidada en el fichero de la parodia; y la música en FM y en PSG. Las 271 líneas de BASIC explicadas, y el código máquina comentado al 43,7 %.")),
     dict(id="fleetcommander2-publicado", clave="fleetcommander2",
          clase="nuevo", fecha="2027-01-02T13:30:04+01:00",
          enlace="https://antxiko.github.io/FleetCommander2-disassembly/",

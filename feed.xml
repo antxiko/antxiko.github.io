@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 492 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 493 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T13:30:04+01:00</updated>
+  <updated>2027-01-02T14:09:24+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ogiss-publicado</id>
+    <title>Ogiss for the MSX2, taken apart: six passwords, a hidden stage 17 and a parody by its own authors</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ogiss-disassembly/"/>
+    <published>2027-01-02T14:09:24+01:00</published>
+    <updated>2027-01-02T14:09:24+01:00</updated>
+    <summary type="text">Ichigo's shooting game, published by ASCII in 1990, and Parogiss, the parody that came with it. The 16 stages with their backgrounds and every boss; the six passwords and what each one does; the 28 ways enemies attack; a seventeenth stage, complete with boss and its own tune, that cannot be reached; an earlier version of the bosses left behind in the parody's file; and the music in FM and PSG. All 271 lines of BASIC explained, and the machine code commented to 43.7%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/fleetcommander2-publicado</id>
     <title>Fleet Commander II on the MSX2, taken apart: the clock picks the enemy's plan, and some orders do not mean what they say</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T14:31:11+01:00</published>
     <updated>2027-01-01T14:31:11+01:00</updated>
     <summary type="text">A pinball where you paint the table, place the parts and set the gravity. The web shows the ten tables, every part working, the prizes of the coloured targets and something the game never mentions: a signed portrait that appears by typing SATOMI and holding four keys. Commented to 41.6%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/stepper-publicado</id>
-    <title>Stepper, by ASCII (1985), taken apart: 32 floors and an editor behind the STOP key</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Stepper-disassembly/"/>
-    <published>2027-01-01T14:13:54+01:00</published>
-    <updated>2027-01-01T14:13:54+01:00</updated>
-    <summary type="text">Four stars per floor, and 5000 points if you take them in the order of the slots. The web shows all 32 floors and what is on each, how to enter the floor editor the title screen does not mention, why a thrown apple opens walls, and the final message in Japanese, translated. Commented to 42.1%.</summary>
   </entry>
 </feed>
