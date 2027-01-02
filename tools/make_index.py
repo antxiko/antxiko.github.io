@@ -14878,6 +14878,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="airhockey",
+        grupo="ascii",
+        titulo="Air Hockey",
+        anio=1992,
+        repo="https://github.com/antxiko/AirHockey-disassembly",
+        web="https://antxiko.github.io/AirHockey-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 32 KB cartridge &middot; MSX &middot; light gun",
+            es="ASCII &middot; cartucho de 32 KB &middot; MSX &middot; pistola de luz",
+        ),
+        claim=dict(
+            en="<b>Table hockey where you shoot the puck</b> with a light gun; on screen it is called AIR SHOOT. The web explains <b>how the game knows what you aimed at</b>, gives the numbers of the computer's ten levels, and has <b>the song nobody had heard</b> and two games no menu offers.",
+            es="<b>Hockey de mesa en el que al disco se le dispara</b> con una pistola de luz; en pantalla se llama AIR SHOOT. La web cuenta <b>c&oacute;mo sabe el juego a qu&eacute; has apuntado</b>, da los n&uacute;meros de los diez niveles del ordenador y lleva <b>la canci&oacute;n que no suena nunca</b> y dos juegos que ning&uacute;n men&uacute; ense&ntilde;a.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(9710, i)} of code and {cif(23058, i)} of data "
+                          f"&middot; {cif(519, i)} routines &middot; commented "
+                          f"to <b>49.2%</b>"),
+            es=lambda i: (f"{cif(32768, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(9710, i)} de c&oacute;digo y {cif(23058, i)} de datos "
+                          f"&middot; {cif(519, i)} rutinas &middot; comentado "
+                          f"al <b>49,2 %</b>"),
+        ),
+        nota=dict(
+            en="The song is complete, and never plays.",
+            es="La canci&oacute;n est&aacute; entera y no suena nunca.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18332,6 +18364,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="airhockey-publicado", clave="airhockey",
+         clase="nuevo", fecha="2027-01-02T15:21:45+01:00",
+         enlace="https://antxiko.github.io/AirHockey-disassembly/",
+         titulo=dict(en="Air Hockey for MSX, taken apart: shooting the puck with a light gun, and a song that never plays",
+                     es="Air Hockey de MSX, por dentro: el disco a tiros con una pistola de luz, y una canción que no suena nunca"),
+         resumen=dict(
+             en="ASCII's 32 KB light gun cartridge, called AIR SHOOT on screen. How the game finds out what you aimed at, frame by frame; the three games and their endings; the ten levels of the computer player with their numbers; a whole song left in the cartridge with nobody to start it; two games no menu offers, an eleventh level, and what happens with an ordinary joystick. Commented to 49.2%.",
+             es="El cartucho de 32 KB de ASCII para pistola de luz, que en pantalla se llama AIR SHOOT. Cómo averigua el juego a qué has apuntado, cuadro a cuadro; los tres juegos y sus finales; los diez niveles del ordenador con sus números; una canción entera que se quedó en el cartucho sin nadie que la ponga; dos juegos que ningún menú enseña, un undécimo nivel, y lo que pasa con un mando corriente. Comentado al 49,2 %.")),
     dict(id="ishidou-publicado", clave="ishidou",
          clase="nuevo", fecha="2027-01-02T15:01:30+01:00",
          enlace="https://antxiko.github.io/Ishidou-disassembly/",
