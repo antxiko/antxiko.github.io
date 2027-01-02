@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 488 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 489 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T10:40:31+01:00</updated>
+  <updated>2027-01-02T11:22:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/dungeonhunter-publicado</id>
+    <title>Dungeon Hunter, por dentro: cómo sabe una pistola de luz a quién le has dado, y un laberinto que no se acaba nunca</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DungeonHunter-disassembly/"/>
+    <published>2027-01-02T11:22:25+01:00</published>
+    <updated>2027-01-02T11:22:25+01:00</updated>
+    <summary type="text">El juego de pistola de ASCII de 1989 para MSX. openMSX 22 emula su pistola con el ratón, y la web dice cómo. También enseña un tiro imagen a imagen, los doce monstruos y los diez bichos que vuelan con sus números, el modo de pruebas que quedó en el menú (CTRL, M y ESC) y por qué uno de cada noventa laberintos cuelga el juego. Diez canciones, y el programa comentado al 42,3 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/penguinkun2-publicado</id>
     <title>Penguin Kun Wars 2, por dentro: un camaleón invisible y una tecla directa al emperador</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:24:19+01:00</published>
     <updated>2027-01-01T13:24:19+01:00</updated>
     <summary type="text">Vuelo en tres dimensiones en 16 KB. La web saca del cartucho el mapa de las dieciséis áreas, enseña cada enemigo y el único momento en que se rompe la esfera, y cuenta cómo saltar a cualquier área: pausa, y luego BS, SELECT y un número en binario. Comentado al 41,8 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/queenstc-publicado</id>
-    <title>Queen's Golf Training Center, de ASCII (1985): dos bits cambiados y la bola no vuela</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/"/>
-    <published>2027-01-01T13:09:37+01:00</published>
-    <updated>2027-01-01T13:09:37+01:00</updated>
-    <summary type="text">Todas las copias que tenemos de este cartucho llevan los mismos dos bits cambiados. Con uno, la bola no despega nunca; con el otro, dos de las ocho cuestas del putt son imposibles. La web dice qué bytes hay que cambiar, enseña el juego funcionando y toca la canción de Queen's Golf, que se quedó dentro sin usar. Comentado al 43,7 %.</summary>
   </entry>
 </feed>

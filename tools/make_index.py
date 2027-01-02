@@ -14662,6 +14662,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="dungeonhunter",
+        grupo="ascii",
+        titulo="Dungeon Hunter",
+        anio=1989,
+        repo="https://github.com/antxiko/DungeonHunter-disassembly",
+        web="https://antxiko.github.io/DungeonHunter-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 128 KB cartridge &middot; MSX &middot; light gun",
+            es="ASCII &middot; cartucho de 128 KB &middot; MSX &middot; pistola de luz",
+        ),
+        claim=dict(
+            en="<b>Three mazes you walk by shooting</b>, with a light gun. The web has <b>how to play it today with the mouse</b>, one shot seen frame by frame, the twelve monsters with their numbers and <b>the bug that hangs one maze in ninety</b>.",
+            es="<b>Tres laberintos que se recorren a tiros</b>, con una pistola de luz. La web lleva <b>c&oacute;mo jugarlo hoy con el rat&oacute;n</b>, un tiro visto imagen a imagen, los doce monstruos con sus n&uacute;meros y <b>el fallo que cuelga un laberinto de cada noventa</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(23279, i)} of code and {cif(107793, i)} of data "
+                          f"&middot; {cif(1179, i)} routines &middot; commented "
+                          f"to <b>42.3%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(23279, i)} de c&oacute;digo y {cif(107793, i)} de datos "
+                          f"&middot; {cif(1179, i)} rutinas &middot; comentado "
+                          f"al <b>42,3 %</b>"),
+        ),
+        nota=dict(
+            en="CTRL, M and ESC in the menu.",
+            es="CTRL, M y ESC en el men&uacute;.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18116,6 +18148,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="dungeonhunter-publicado", clave="dungeonhunter",
+         clase="nuevo", fecha="2027-01-02T11:22:25+01:00",
+         enlace="https://antxiko.github.io/DungeonHunter-disassembly/",
+         titulo=dict(en="Dungeon Hunter taken apart: how a light gun knows who you hit, and a maze that never ends",
+                     es="Dungeon Hunter, por dentro: cómo sabe una pistola de luz a quién le has dado, y un laberinto que no se acaba nunca"),
+         resumen=dict(
+             en="ASCII's 1989 light gun game for the MSX. openMSX 22 emulates its gun with the mouse, and the web says how. It also shows a single shot frame by frame, the twelve monsters and ten flying creatures with their numbers, the debug mode left in the menu (CTRL, M and ESC) and why one maze in ninety hangs the game. Ten tunes, and the program commented to 42.3%.",
+             es="El juego de pistola de ASCII de 1989 para MSX. openMSX 22 emula su pistola con el ratón, y la web dice cómo. También enseña un tiro imagen a imagen, los doce monstruos y los diez bichos que vuelan con sus números, el modo de pruebas que quedó en el menú (CTRL, M y ESC) y por qué uno de cada noventa laberintos cuelga el juego. Diez canciones, y el programa comentado al 42,3 %.")),
     dict(id="penguinkun2-publicado", clave="penguinkun2",
          clase="nuevo", fecha="2027-01-02T10:40:31+01:00",
          enlace="https://antxiko.github.io/PenguinKunWars2-disassembly/",

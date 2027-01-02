@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 488 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 489 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T10:40:31+01:00</updated>
+  <updated>2027-01-02T11:22:25+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/dungeonhunter-publicado</id>
+    <title>Dungeon Hunter taken apart: how a light gun knows who you hit, and a maze that never ends</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/DungeonHunter-disassembly/"/>
+    <published>2027-01-02T11:22:25+01:00</published>
+    <updated>2027-01-02T11:22:25+01:00</updated>
+    <summary type="text">ASCII's 1989 light gun game for the MSX. openMSX 22 emulates its gun with the mouse, and the web says how. It also shows a single shot frame by frame, the twelve monsters and ten flying creatures with their numbers, the debug mode left in the menu (CTRL, M and ESC) and why one maze in ninety hangs the game. Ten tunes, and the program commented to 42.3%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/penguinkun2-publicado</id>
     <title>Penguin Kun Wars 2 taken apart: an invisible chameleon, and a key straight to the emperor</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:24:19+01:00</published>
     <updated>2027-01-01T13:24:19+01:00</updated>
     <summary type="text">Three-dimensional flight in 16 KB. The web maps the sixteen areas from the cartridge, shows each enemy and the only moment the sphere can be broken, and tells how to jump to any area: pause, and then BS, SELECT and a number in binary. Commented to 41.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/queenstc-publicado</id>
-    <title>Queen's Golf Training Center, by ASCII (1985): two flipped bits and the ball does not fly</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/QueensGolfTrainingCenter-disassembly/"/>
-    <published>2027-01-01T13:09:37+01:00</published>
-    <updated>2027-01-01T13:09:37+01:00</updated>
-    <summary type="text">Every copy we have of this cartridge carries the same two flipped bits. With one, the ball never leaves the ground; with the other, two of the eight putting slopes are impossible. The web says which bytes to change, shows the game working and plays the Queen's Golf song, left inside and never used. Commented to 43.7%.</summary>
   </entry>
 </feed>
