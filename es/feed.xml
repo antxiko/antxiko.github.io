@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 489 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 490 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T11:22:25+01:00</updated>
+  <updated>2027-01-02T11:46:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/ryukyu-publicado</id>
+    <title>Ryukyu, de ASCII (1989), por dentro: un juego de cartas con solo 16 comienzos</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ryukyu-disassembly/"/>
+    <published>2027-01-02T11:46:31+01:00</published>
+    <updated>2027-01-02T11:46:31+01:00</updated>
+    <summary type="text">Un solitario de póquer para MSX2, sobre fotos de Okinawa. Al encender, su primera ronda solo puede repartir 16 barajas, y la web las da enteras: con las cuatro cartas de arriba sabes cuál te ha tocado. También lleva las reglas que el juego no explica, las fotos para MSX2 y MSX2+, seis canciones en FM y en PSG, y un programa que se esconde diciendo que está vacío. Las 208 líneas de BASIC, explicadas, y el motor de debajo.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/dungeonhunter-publicado</id>
     <title>Dungeon Hunter, por dentro: cómo sabe una pistola de luz a quién le has dado, y un laberinto que no se acaba nunca</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:38:08+01:00</published>
     <updated>2027-01-01T13:38:08+01:00</updated>
     <summary type="text">Una rana de cuerda salta entre balancines para soltar a un renacuajo. La web enseña los seis niveles juntos con el byte que decide sus peligros, para qué sirven la llave y las dos barras, cómo tirar a una araña cortándole el hilo, y que la barra de la comida decide cuántos pájaros salen. Comentado al 50,0 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/redzone-publicado</id>
-    <title>Red Zone, de ASCII (1985), por dentro: dieciséis áreas y una forma escondida de elegirlas</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RedZone-disassembly/"/>
-    <published>2027-01-01T13:24:19+01:00</published>
-    <updated>2027-01-01T13:24:19+01:00</updated>
-    <summary type="text">Vuelo en tres dimensiones en 16 KB. La web saca del cartucho el mapa de las dieciséis áreas, enseña cada enemigo y el único momento en que se rompe la esfera, y cuenta cómo saltar a cualquier área: pausa, y luego BS, SELECT y un número en binario. Comentado al 41,8 %.</summary>
   </entry>
 </feed>

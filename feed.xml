@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 489 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 490 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T11:22:25+01:00</updated>
+  <updated>2027-01-02T11:46:31+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/ryukyu-publicado</id>
+    <title>Ryukyu, by ASCII (1989), taken apart: a card game with only 16 ways to start</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/Ryukyu-disassembly/"/>
+    <published>2027-01-02T11:46:31+01:00</published>
+    <updated>2027-01-02T11:46:31+01:00</updated>
+    <summary type="text">A poker solitaire for the MSX2, over photos of Okinawa. After switching on, its first round can only deal 16 decks, and the web gives them in full: the four top cards tell you which one you have. It also has the rules the game does not explain, the photos for MSX2 and MSX2+, six tunes in FM and PSG, and a program that hides by saying it is empty. All 208 lines of BASIC explained, and the engine beneath.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/dungeonhunter-publicado</id>
     <title>Dungeon Hunter taken apart: how a light gun knows who you hit, and a maze that never ends</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T13:38:08+01:00</published>
     <updated>2027-01-01T13:38:08+01:00</updated>
     <summary type="text">A clockwork frog hops between seesaws to free a tadpole. The web shows the six levels side by side with the byte that sets their dangers, what the key and the two bars do, how to bring a spider down by its thread, and that the food bar decides how many birds come out. Commented to 50.0%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/redzone-publicado</id>
-    <title>Red Zone, by ASCII (1985), taken apart: sixteen areas and a hidden way to choose them</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/RedZone-disassembly/"/>
-    <published>2027-01-01T13:24:19+01:00</published>
-    <updated>2027-01-01T13:24:19+01:00</updated>
-    <summary type="text">Three-dimensional flight in 16 KB. The web maps the sixteen areas from the cartridge, shows each enemy and the only moment the sphere can be broken, and tells how to jump to any area: pause, and then BS, SELECT and a number in binary. Commented to 41.8%.</summary>
   </entry>
 </feed>

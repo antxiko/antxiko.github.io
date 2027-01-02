@@ -14694,6 +14694,34 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ryukyu",
+        grupo="ascii",
+        titulo="Ryukyu",
+        anio=1989,
+        repo="https://github.com/antxiko/Ryukyu-disassembly",
+        web="https://antxiko.github.io/Ryukyu-disassembly/",
+        meta=dict(
+            en="ASCII &middot; MSX2 and MSX2+ &middot; two disks",
+            es="ASCII &middot; MSX2 y MSX2+ &middot; dos disquetes",
+        ),
+        claim=dict(
+            en="<b>A poker solitaire over photos of Okinawa.</b> The web has <b>the 16 decks the first round can deal</b>, card by card, its six tunes in FM and PSG, and <b>how the program passes itself off as empty</b>.",
+            es="<b>Un solitario de p&oacute;quer sobre fotos de Okinawa.</b> La web lleva <b>las 16 barajas que puede repartir la primera ronda</b>, carta a carta, sus seis canciones en FM y en PSG, y <b>c&oacute;mo el programa se hace pasar por vac&iacute;o</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(468999, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"<b>{cif(208, i)}</b> lines of BASIC, all explained &middot; {cif(396, i)} routines"),
+            es=lambda i: (f"{cif(468999, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"<b>{cif(208, i)}</b> l&iacute;neas de BASIC, todas explicadas &middot; {cif(396, i)} rutinas"),
+        ),
+        nota=dict(
+            en="Hold down P while it loads.",
+            es="Deja apretada la P mientras carga.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18148,6 +18176,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ryukyu-publicado", clave="ryukyu",
+         clase="nuevo", fecha="2027-01-02T11:46:31+01:00",
+         enlace="https://antxiko.github.io/Ryukyu-disassembly/",
+         titulo=dict(en="Ryukyu, by ASCII (1989), taken apart: a card game with only 16 ways to start",
+                     es="Ryukyu, de ASCII (1989), por dentro: un juego de cartas con solo 16 comienzos"),
+         resumen=dict(
+             en="A poker solitaire for the MSX2, over photos of Okinawa. After switching on, its first round can only deal 16 decks, and the web gives them in full: the four top cards tell you which one you have. It also has the rules the game does not explain, the photos for MSX2 and MSX2+, six tunes in FM and PSG, and a program that hides by saying it is empty. All 208 lines of BASIC explained, and the engine beneath.",
+             es="Un solitario de póquer para MSX2, sobre fotos de Okinawa. Al encender, su primera ronda solo puede repartir 16 barajas, y la web las da enteras: con las cuatro cartas de arriba sabes cuál te ha tocado. También lleva las reglas que el juego no explica, las fotos para MSX2 y MSX2+, seis canciones en FM y en PSG, y un programa que se esconde diciendo que está vacío. Las 208 líneas de BASIC, explicadas, y el motor de debajo.")),
     dict(id="dungeonhunter-publicado", clave="dungeonhunter",
          clase="nuevo", fecha="2027-01-02T11:22:25+01:00",
          enlace="https://antxiko.github.io/DungeonHunter-disassembly/",
