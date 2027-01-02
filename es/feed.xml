@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 484 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 485 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-01T17:56:29+01:00</updated>
+  <updated>2027-01-02T07:56:19+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/ookami-publicado</id>
+    <title>Senjyo no Ookami, el Commando de ASCII (1987), por dentro: una segunda banda sonora y dos nombres que hay que escribir</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SenjyoNoOokami-disassembly/"/>
+    <published>2027-01-02T07:56:19+01:00</published>
+    <updated>2027-01-02T07:56:19+01:00</updated>
+    <summary type="text">Un cartucho de 128 KB con la recreativa de Capcom. Si hay un MSX-AUDIO enchufado la música es otra, con voces FM y tambores: la web lleva las dos, melodía a melodía. También las ocho fases enteras, cada enemigo y cada vehículo, y el truco: HIROYUKI y YOSHIMI, rellenos de corazones, entre los cinco mejores. Comentado al 47,6 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/tzr-publicado</id>
     <title>TZR Grand Prix Rider, de ASCII (1986), por dentro: nueve circuitos, uno escondido</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T12:17:57+01:00</published>
     <updated>2027-01-01T12:17:57+01:00</updated>
     <summary type="text">Un juego desmontado en tres máquinas a la vez. Los tres listados rehacen el original byte a byte, y la web dibuja los diez circuitos enteros en cada versión, pone los tres programas lado a lado y cuenta por qué el séptimo circuito de MSX no se puede jugar. Comentado al 61,2 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/okhotsk-publicado</id>
-    <title>Okhotsk ni Kiyu, de ASCII (1985): la novela policiaca de Yuji Horii, entera en español</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/OkhotskNiKiyu-disassembly/"/>
-    <published>2027-01-01T12:05:45+01:00</published>
-    <updated>2027-01-01T12:05:45+01:00</updated>
-    <summary type="text">Dos cintas, cinco programas BASIC y una cadena de asesinatos en Hokkaido, escritos por el autor de Dragon Quest un año antes. La web lleva los 588 mensajes traducidos, los 75 dibujos trazados por el propio juego, cada paso de la solución, las tres contraseñas con su significado y los cinco autores que contestan si marcas al azar. Explicadas las 1.542 líneas de BASIC.</summary>
   </entry>
 </feed>

@@ -14534,6 +14534,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="ookami",
+        grupo="ascii",
+        titulo="Senjyo no Ookami",
+        anio=1987,
+        repo="https://github.com/antxiko/SenjyoNoOokami-disassembly",
+        web="https://antxiko.github.io/SenjyoNoOokami-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 128 KB cartridge &middot; PSG and MSX-AUDIO",
+            es="ASCII &middot; cartucho de 128 KB &middot; PSG y MSX-AUDIO",
+        ),
+        claim=dict(
+            en="<b>Commando</b>, the Capcom arcade game, with <b>two soundtracks</b>: you can hear the MSX-AUDIO one next to the usual one. The web has <b>the eight stages whole</b> and two names that, typed into the table, give you grenades, lives and the stage you want.",
+            es="<b>Commando</b>, la recreativa de Capcom, con <b>dos bandas sonoras</b>: se puede o&iacute;r la del MSX-AUDIO al lado de la de siempre. La web lleva <b>las ocho fases enteras</b> y dos nombres que, escritos en la tabla, dan granadas, vidas y la fase que quieras.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(22303, i)} of code and {cif(108769, i)} of data "
+                          f"&middot; {cif(1151, i)} routines &middot; commented "
+                          f"to <b>47.6%</b>"),
+            es=lambda i: (f"{cif(131072, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(22303, i)} de c&oacute;digo y {cif(108769, i)} de datos "
+                          f"&middot; {cif(1151, i)} rutinas &middot; comentado "
+                          f"al <b>47,6 %</b>"),
+        ),
+        nota=dict(
+            en="HIROYUKI and YOSHIMI, with hearts.",
+            es="HIROYUKI y YOSHIMI, con corazones.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -17988,6 +18020,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="ookami-publicado", clave="ookami",
+         clase="nuevo", fecha="2027-01-02T07:56:19+01:00",
+         enlace="https://antxiko.github.io/SenjyoNoOokami-disassembly/",
+         titulo=dict(en="Senjyo no Ookami, ASCII's Commando (1987), taken apart: a second soundtrack and two names worth typing",
+                     es="Senjyo no Ookami, el Commando de ASCII (1987), por dentro: una segunda banda sonora y dos nombres que hay que escribir"),
+         resumen=dict(
+             en="A 128 KB cartridge with the Capcom arcade game. If there is an MSX-AUDIO plugged in, the music is a different one, with FM voices and drums: the web has both, tune by tune. Also the eight stages whole, every enemy and vehicle, and the cheat: HIROYUKI and YOSHIMI, filled up with hearts, among the five best. Commented to 47.6%.",
+             es="Un cartucho de 128 KB con la recreativa de Capcom. Si hay un MSX-AUDIO enchufado la música es otra, con voces FM y tambores: la web lleva las dos, melodía a melodía. También las ocho fases enteras, cada enemigo y cada vehículo, y el truco: HIROYUKI y YOSHIMI, rellenos de corazones, entre los cinco mejores. Comentado al 47,6 %.")),
     dict(id="tzr-publicado", clave="tzr",
          clase="nuevo", fecha="2027-01-01T17:56:29+01:00",
          enlace="https://antxiko.github.io/TZRGrandPrixRider-disassembly/",
