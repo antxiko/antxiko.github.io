@@ -14910,6 +14910,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="shooting",
+        grupo="ascii",
+        titulo="Shooting Collection / Pig Race",
+        anio=1992,
+        repo="https://github.com/antxiko/ShootingCollection-disassembly",
+        web="https://antxiko.github.io/ShootingCollection-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 2 cartridges of 32 KB &middot; MSX &middot; light gun",
+            es="ASCII &middot; 2 cartuchos de 32 KB &middot; MSX &middot; pistola de luz",
+        ),
+        claim=dict(
+            en="<b>Five light gun games</b>: clay pigeons, balls, targets, cans, and a race where you steer a pig by shooting at it. The web has <b>the whole race track</b>, the pig in its 46 poses, a UFO that gives no points and <b>how to cross the line first and lose</b>.",
+            es="<b>Cinco juegos de pistola de luz</b>: platillos, bolas, dianas, latas y una carrera en la que al cerdo se le gu&iacute;a a tiros. La web lleva <b>la pista entera</b>, el cerdo en sus 46 posturas, un ovni que no da puntos y <b>c&oacute;mo cruzar la meta primero y perder</b>.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(14872, i)} of code and {cif(50664, i)} of data "
+                          f"&middot; {cif(753, i)} routines &middot; commented "
+                          f"to <b>51.2%</b>"),
+            es=lambda i: (f"{cif(65536, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(14872, i)} de c&oacute;digo y {cif(50664, i)} de datos "
+                          f"&middot; {cif(753, i)} rutinas &middot; comentado "
+                          f"al <b>51,2 %</b>"),
+        ),
+        nota=dict(
+            en="You can cross the line first and lose.",
+            es="Se puede cruzar la meta primero y perder.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18364,6 +18396,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="shooting-publicado", clave="shooting",
+         clase="nuevo", fecha="2027-01-02T15:44:05+01:00",
+         enlace="https://antxiko.github.io/ShootingCollection-disassembly/",
+         titulo=dict(en="Shooting Collection and Pig Race for MSX, taken apart: five light gun games and a race you can win and lose",
+                     es="Shooting Collection y Pig Race de MSX, por dentro: cinco juegos de pistola y una carrera que se gana y se pierde"),
+         resumen=dict(
+             en="The two other light gun cartridges ASCII made in 1992, in one go. The four shooting games with their numbers; the whole track of the pig race, hurdle by hurdle; a UFO that counts as a miss; a score that goes below zero; a finish line you can cross first and still lose; and where the song hidden in Air Hockey comes from: it is the pig's. Commented to 51.2%.",
+             es="Los otros dos cartuchos de pistola que ASCII hizo en 1992, de una vez. Los cuatro juegos de tiro con sus números; la pista entera de la carrera de cerdos, valla a valla; un ovni que cuenta como fallo; un marcador que baja de cero; una meta que se cruza primero y aun así se pierde; y de dónde sale la canción escondida en Air Hockey: es la del cerdo. Comentado al 51,2 %.")),
     dict(id="airhockey-publicado", clave="airhockey",
          clase="nuevo", fecha="2027-01-02T15:21:45+01:00",
          enlace="https://antxiko.github.io/AirHockey-disassembly/",

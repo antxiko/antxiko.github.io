@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="en">
   <title>antxiko — commented disassemblies of 8-bit games</title>
-  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 496 MSX games.</subtitle>
+  <subtitle>Old 8-bit binaries taken apart byte by byte and commented, with the tools to rebuild them: nothing gets claimed that the binary does not show, and the source has to give the original back, byte for byte. Right now that means 497 MSX games.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/en</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="en" href="https://antxiko.github.io/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="es" href="https://antxiko.github.io/es/feed.xml"/>
-  <updated>2027-01-02T15:21:45+01:00</updated>
+  <updated>2027-01-02T15:44:05+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/en/shooting-publicado</id>
+    <title>Shooting Collection and Pig Race for MSX, taken apart: five light gun games and a race you can win and lose</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ShootingCollection-disassembly/"/>
+    <published>2027-01-02T15:44:05+01:00</published>
+    <updated>2027-01-02T15:44:05+01:00</updated>
+    <summary type="text">The two other light gun cartridges ASCII made in 1992, in one go. The four shooting games with their numbers; the whole track of the pig race, hurdle by hurdle; a UFO that counts as a miss; a score that goes below zero; a finish line you can cross first and still lose; and where the song hidden in Air Hockey comes from: it is the pig's. Commented to 51.2%.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/en/airhockey-publicado</id>
     <title>Air Hockey for MSX, taken apart: shooting the puck with a light gun, and a song that never plays</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T16:22:03+01:00</published>
     <updated>2027-01-01T16:22:03+01:00</updated>
     <summary type="text">The sequel opens the Temple door. The web has the plan of its eight floors, the twenty-eight spells one by one, the forty creatures with their numbers, the three recorded voices and the whole script translated. And what the game never explains: that the password is your own wizard's name, and that the Crystal's square can only be entered with the Astral spell. Commented to 43.8%.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/en/bestnine-publicado</id>
-    <title>Shin Best Nine Pro Yakyuu, by ASCII (1986), taken apart: twelve teams, their tunes and a hidden title screen</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/ShinBestNine-disassembly/"/>
-    <published>2027-01-01T15:49:23+01:00</published>
-    <updated>2027-01-01T15:49:23+01:00</updated>
-    <summary type="text">An MSX2 baseball game where you are the manager, written in BASIC with an engine underneath it. The web has the three hundred players with their skills, the twelve team tunes, a whole computer-against-computer match, how each pitch is decided, and the two screens that only come out holding the cursors at start-up. All 956 lines of BASIC explained.</summary>
   </entry>
 </feed>
