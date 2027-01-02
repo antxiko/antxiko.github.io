@@ -1,13 +1,21 @@
 <?xml version="1.0" encoding="utf-8"?>
 <feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
   <title>antxiko — desensamblados comentados de juegos de 8 bits</title>
-  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 491 juegos de MSX.</subtitle>
+  <subtitle>Binarios viejos de 8 bits desmontados byte a byte y comentados, con las herramientas para volver a montarlos: no se afirma nada que el binario no enseñe, y el código fuente tiene que devolver el original, byte a byte. Ahora mismo son 492 juegos de MSX.</subtitle>
   <id>tag:antxiko.github.io,2026:feed/es</id>
   <link rel="self" type="application/atom+xml" href="https://antxiko.github.io/es/feed.xml"/>
   <link rel="alternate" type="text/html" hreflang="es" href="https://antxiko.github.io/es/"/>
   <link rel="alternate" type="application/atom+xml" hreflang="en" href="https://antxiko.github.io/feed.xml"/>
-  <updated>2027-01-02T12:12:46+01:00</updated>
+  <updated>2027-01-02T13:30:04+01:00</updated>
   <author><name>antxiko</name><uri>https://github.com/antxiko</uri></author>
+  <entry>
+    <id>tag:antxiko.github.io,2026:novedad/es/fleetcommander2-publicado</id>
+    <title>Fleet Commander II de MSX2, por dentro: el reloj elige el plan del enemigo y algunas órdenes no dicen la verdad</title>
+    <link rel="alternate" type="text/html" href="https://antxiko.github.io/FleetCommander2-disassembly/"/>
+    <published>2027-01-02T13:30:04+01:00</published>
+    <updated>2027-01-02T13:30:04+01:00</updated>
+    <summary type="text">El juego de guerra naval de ASCII para MSX2. Los veinte mapas con las rutas de las flotas enemigas, que dependen de los segundos del reloj del ordenador; una fase que no se gana sin destruir un aeródromo que la orden no menciona; una retirada del enemigo que está escrita y nunca ocurre; 454 nombres de barco, las nueve canciones en PSG y en FM, y todos los textos traducidos. Comentado al 45,1 %.</summary>
+  </entry>
   <entry>
     <id>tag:antxiko.github.io,2026:novedad/es/wizardry2-publicado</id>
     <title>Wizardry II de MSX2, por dentro: tesoros que la segunda vez se vuelven contra ti y un pozo de los deseos que no concede nada</title>
@@ -159,13 +167,5 @@
     <published>2027-01-01T14:13:54+01:00</published>
     <updated>2027-01-01T14:13:54+01:00</updated>
     <summary type="text">Cuatro estrellas por piso, y 5000 puntos si se cogen en el orden de las ranuras. La web enseña los 32 pisos y lo que hay en cada uno, cómo se entra en el editor de pisos que la portada no cuenta, por qué una manzana lanzada abre paredes y el mensaje final en japonés, traducido. Comentado al 42,1 %.</summary>
-  </entry>
-  <entry>
-    <id>tag:antxiko.github.io,2026:novedad/es/seikenacho-publicado</id>
-    <title>Seiken Acho, de ASCII (1985), por dentro: el Kung-Fu Master de Irem y un cuchillo que no corta</title>
-    <link rel="alternate" type="text/html" href="https://antxiko.github.io/SeikenAcho-disassembly/"/>
-    <published>2027-01-01T14:01:09+01:00</published>
-    <updated>2027-01-01T14:01:09+01:00</updated>
-    <summary type="text">El Kung-Fu Master de Irem en un cartucho japonés de 32 KB. La web enseña cada enemigo y cada jefe en movimiento, una tabla con lo que le quita cada golpe a cada jefe, por qué al mago solo le gana el golpe agachado, el tercer cuchillo que te atraviesa sin hacer nada y el enano que cae solo si te levantas. Comentado al 48,7 %.</summary>
   </entry>
 </feed>

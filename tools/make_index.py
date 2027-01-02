@@ -14754,6 +14754,38 @@ DESENSAMBLADOS = [
         ),
     ),
     dict(
+        clave="fleetcommander2",
+        grupo="ascii",
+        titulo="Fleet Commander II",
+        anio=1990,
+        repo="https://github.com/antxiko/FleetCommander2-disassembly",
+        web="https://antxiko.github.io/FleetCommander2-disassembly/",
+        meta=dict(
+            en="ASCII &middot; 256 KB &middot; MSX2",
+            es="ASCII &middot; 256 KB &middot; MSX2",
+        ),
+        claim=dict(
+            en="<b>A turn-based naval war</b> with real ships. The web has <b>the twenty maps</b> with the three plans the enemy picks from, what each area really asks for, the data of every ship and aircraft, and the whole campaign with its branches.",
+            es="<b>Una guerra naval por turnos</b> con barcos de verdad. La web lleva <b>los veinte mapas</b> con los tres planes entre los que elige el enemigo, lo que pide de verdad cada fase, los datos de cada barco y cada avi&oacute;n, y la campa&ntilde;a entera con sus ramas.",
+        ),
+        datos=dict(
+            en=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> unexplained "
+                          f"&middot; reassembles <b>byte for byte</b> &middot; "
+                          f"{cif(58156, i)} of code and {cif(203988, i)} of data "
+                          f"&middot; {cif(2665, i)} routines &middot; commented "
+                          f"to <b>45.1%</b>"),
+            es=lambda i: (f"{cif(262144, i)} bytes &middot; <b>0</b> sin explicar "
+                          f"&middot; reensambla <b>byte a byte</b> &middot; "
+                          f"{cif(58156, i)} de c&oacute;digo y {cif(203988, i)} de datos "
+                          f"&middot; {cif(2665, i)} rutinas &middot; comentado "
+                          f"al <b>45,1 %</b>"),
+        ),
+        nota=dict(
+            en="The seconds on the MSX clock decide which way the enemy comes.",
+            es="Los segundos del reloj del MSX deciden por d&oacute;nde viene el enemigo.",
+        ),
+    ),
+    dict(
         clave="golvellius",
         grupo="compile",
         titulo="Golvellius",
@@ -18208,6 +18240,14 @@ MSXON = [
 # nueva a vieja, una clave no existe o un proyecto se queda sin novedad.
 # --------------------------------------------------------------------------
 NOVEDADES = [
+    dict(id="fleetcommander2-publicado", clave="fleetcommander2",
+         clase="nuevo", fecha="2027-01-02T13:30:04+01:00",
+         enlace="https://antxiko.github.io/FleetCommander2-disassembly/",
+         titulo=dict(en="Fleet Commander II on the MSX2, taken apart: the clock picks the enemy's plan, and some orders do not mean what they say",
+                     es="Fleet Commander II de MSX2, por dentro: el reloj elige el plan del enemigo y algunas órdenes no dicen la verdad"),
+         resumen=dict(
+             en="ASCII's naval war game for the MSX2. The twenty maps with the routes of the enemy fleets, which depend on the seconds of the computer's clock; an area that cannot be won without destroying an airfield the order never mentions; an enemy retreat that was written and never happens; 454 ship names, the nine tunes in PSG and FM, and every text translated. Commented to 45.1%.",
+             es="El juego de guerra naval de ASCII para MSX2. Los veinte mapas con las rutas de las flotas enemigas, que dependen de los segundos del reloj del ordenador; una fase que no se gana sin destruir un aeródromo que la orden no menciona; una retirada del enemigo que está escrita y nunca ocurre; 454 nombres de barco, las nueve canciones en PSG y en FM, y todos los textos traducidos. Comentado al 45,1 %.")),
     dict(id="wizardry2-publicado", clave="wizardry2",
          clase="nuevo", fecha="2027-01-02T12:12:46+01:00",
          enlace="https://antxiko.github.io/Wizardry2-disassembly/",
